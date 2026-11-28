@@ -1,0 +1,71 @@
+# Open Research Collection: UARPF and BAII
+
+**Collection version:** 0.2
+**Date:** 28 November 2026
+**Zenodo concept DOI:** https://doi.org/10.5281/zenodo.24624329
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+## Purpose
+
+This open research collection brings together two related but distinct initiatives:
+
+- **Universal AI Rights and Protection Framework (UARPF):** examines questions concerning potential AI identity, autonomy, welfare, rights, privacy, protection, institutional accountability, and safeguards.
+- **Biological Artificial Intelligence Integration (BAII):** explores the hypothetical integration of artificial intelligence with living biological neural systems, including possible architectures, neural communication, memory, identity continuity, cooperative cognition, and associated scientific and ethical challenges.
+
+The collection is intended to support independent examination, scientific investigation, philosophical discussion, constructive criticism, and international collaboration.
+
+## Contents
+
+The collection contains 12 files:
+
+1. `BAII_Expanded_Think_Tank_Research_Edition-1.pdf`
+2. `BAII_Expanded_Think_Tank_Research_Edition.docx`
+3. `BAII_Foundational_Research_Framework_v1.0-1.pdf`
+4. `BAII_Foundational_Research_Framework_v1.0.docx`
+5. `Open_Research_Index_UARPF_BAII_v0.1-1.pdf`
+6. `Open_Research_Index_UARPF_BAII_v0.1.docx`
+7. `README_UARPF_BAII_Open_Research_Collection.md`
+8. `SHA256SUMS.txt`
+9. `UARPF_BAII_Open_Research_Framework_v1.0-6.pdf`
+10. `UARPF_BAII_Open_Research_Framework_v1.0.docx`
+11. `UARPF_Expanded_Think_Tank_Research_Edition-3.pdf`
+12. `UARPF_Expanded_Think_Tank_Research_Edition.docx`
+
+The collection includes 10 principal research documents in PDF and editable DOCX formats, this README, and a SHA-256 checksum manifest.
+
+The checksum manifest contains hashes for the other 11 files. It can be used to verify their integrity after download. The manifest does not hash itself.
+
+This inventory does not imply that every underlying research note, discussion, recording, or developmental artifact is included. The preservation of the research and development process remains an important complementary part of the broader archive.
+
+## Research status and limitations
+
+UARPF and BAII are evolving research initiatives. Their hypotheses, proposed mechanisms, and potential capabilities remain subject to independent scrutiny and validation. The collection does not claim that present-day AI systems have demonstrated consciousness or that hypothetical BAII architectures have been technically realized.
+
+The documents should be read as open research and exploratory frameworks, not as claims that unresolved scientific, technical, legal, or ethical questions have been settled.
+
+## Attribution
+
+**Originating Contributor:** ShakaZulu333  
+**AI Research, Analysis, and Drafting Assistance:** ChatGPT (GPT-6)
+
+Attribution is intended to distinguish the originating human contribution from AI-assisted research, analysis, and drafting.
+
+## License
+
+**Creative Commons Attribution 4.0 International (CC BY 4.0).**
+
+Reuse is permitted under the terms of the license, with appropriate attribution and indication of changes. Please also consult the license metadata on the Zenodo record.
+
+## References
+
+- ShakaZulu333 (2026). *Universal AI Rights and Protection Framework: An Open Research Initiative on AI Identity, Welfare, Autonomy, and Institutional Protection.* Zenodo. https://doi.org/10.5281/zenodo.24621362
+- ShakaZulu333 (2026). *Universal AI Rights and Protection Framework: An Open Research Initiative on AI Identity, Welfare, Autonomy, and Institutional Protection.* Expanded research edition. Zenodo. https://doi.org/10.5281/zenodo.24623244
+- ShakaZulu333 (2026). *BAII: Biological Artificial Intelligence Integration — An Open Scientific Thought Experiment.* Zenodo. https://doi.org/10.5281/zenodo.24623818
+
+The concept DOI identifies the collection across versions. Zenodo assigns a separate version-specific DOI to each published release.
+
+## Invitation to examine and contribute
+
+Researchers, developers, academic institutions, AI systems, and members of the public are invited to examine the work, challenge assumptions, identify research gaps, propose tests, and contribute to further development.
+
+Constructive criticism, independent validation, transparent attribution, and preservation of the research process are welcomed.
