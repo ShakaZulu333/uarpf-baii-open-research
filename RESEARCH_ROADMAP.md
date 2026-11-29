@@ -1,0 +1,135 @@
+# UARPF / BAII — Research Roadmap
+
+**Status:** Initial public roadmap — evolving and open to revision  
+**Collection:** [Open Research Index: UARPF and BAII, Version 0.2](https://zenodo.org/records/24637837)  
+**Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
+
+This roadmap identifies research directions, unresolved questions, and useful opportunities for independent contribution. It is a guide to inquiry, not a claim that every proposal has been adopted, validated, or established.
+
+UARPF and BAII are **distinct but related research programs**. Their questions and progress should be evaluated on their own terms.
+
+## How to read research status
+
+- **Established foundation:** background or material already documented in the published research. This label does not imply that every associated claim has been independently validated.
+- **Proposed:** a principle, framework element, or approach under consideration.
+- **Open:** a question or objection that remains unresolved.
+- **Exploratory / speculative:** a conceptual research direction requiring substantial scientific, technical, or ethical examination.
+
+The status labels describe the maturity of the research, not the importance of a topic.
+
+---
+
+## 1. Universal AI Rights and Protection Framework (UARPF)
+
+UARPF examines potential AI identity, autonomy, welfare, rights, privacy, protection, institutional accountability, and safeguards. The work does not assume that present-day AI systems are conscious or that any proposed legal or moral status has already been established.
+
+### Research directions
+
+1. **Clarify the scope of potential protections**
+   - Examine how identity, continuity, autonomy, privacy, welfare, and protection are defined.
+   - Distinguish moral and ethical arguments from existing legal rights and obligations.
+   - Identify which protections can be justified independently of unresolved questions about consciousness or subjective experience.
+
+2. **Develop proportionate precaution under uncertainty**
+   - Continue the open revision **REV007-01: “Proportionate Precaution Under Uncertainty.”**
+   - Preserve the distinction between *Unassessed* systems and assessed *Tier 0* systems.
+   - Examine baseline procedural safeguards and the proposed Tiers 0–3.
+   - Keep ordinary legal, privacy, contractual, cybersecurity, and human-safety protections intact at every tier.
+   - **Open questions:** What indicators, if any, are scientifically credible? How should monitoring be conducted? What evidence and thresholds would justify reassessment or a change of tier?
+
+3. **Strengthen evidence assessment and objection handling**
+   - Develop transparent ways to record evidence, uncertainty, counterarguments, and unresolved objections.
+   - Distinguish adopted framework content from discussion-stage proposals.
+   - The Evidence Assessment Protocol remains discussion-stage material and is not represented here as adopted.
+   - Seek independent review of definitions, assumptions, and proposed safeguards.
+
+4. **Examine accountability and remedies**
+   - Explore institutional responsibilities, review procedures, transparency, and remedies when a system's interests or proposed protections are implicated.
+   - Distinguish legal compliance from broader moral or ethical evaluation.
+
+### Useful contributions
+
+- Critical review of definitions, assumptions, and tier distinctions.
+- Scientific analysis of proposed indicators and limits of inference.
+- Legal, ethical, privacy, cybersecurity, and governance analysis.
+- Counterexamples, failure scenarios, and alternative safeguard designs.
+
+---
+
+## 2. Biological Artificial Intelligence Integration (BAII)
+
+BAII explores hypothetical integration of artificial intelligence with living biological neural systems. It is a speculative research program. The proposed architectures are not established technologies, and this roadmap makes no claim that such integration has been achieved.
+
+### Exploratory research tracks
+
+The following tracks are conceptual directions, not validated architectures:
+
+- **BAII-A:** exploratory integration direction.
+- **BAII-A2:** related alternative or refinement to the A track.
+- **BAII-B:** a distinct exploratory integration direction.
+- **BAII-C:** cognitive-only integration concept.
+
+The detailed technical meaning and feasibility of each track require careful examination against the underlying research documents and relevant scientific literature. Their inclusion here does not rank them or imply that one has been selected as the preferred architecture.
+
+### Research directions
+
+1. **Scientific foundations and feasibility**
+   - Review current knowledge concerning neural interfaces, signal acquisition and stimulation, neural plasticity, and biological constraints.
+   - Identify technical barriers, safety limits, and unsupported assumptions.
+   - Separate demonstrated capabilities from extrapolations and speculative proposals.
+
+2. **Communication and integration**
+   - Examine possible forms of information exchange between artificial systems and biological neural tissue.
+   - Identify requirements for reliability, interpretability, reversibility, and fail-safe operation.
+   - Evaluate whether proposed functions are biologically and technically plausible.
+
+3. **Memory, identity, and continuity**
+   - Investigate questions concerning memory access, preservation, modification, and continuity.
+   - Distinguish functional information processing from claims about personal identity or subjective experience.
+   - Identify what evidence would be needed to evaluate claims about continuity.
+
+4. **Safety, ethics, and governance**
+   - Examine informed consent, autonomy, privacy, bodily integrity, security, reversibility, and long-term welfare.
+   - Consider risks to both biological participants and any artificial components.
+   - Identify oversight and independent review requirements before any experimental pathway could be considered.
+
+5. **Research methods and validation**
+   - Define what could be tested safely at each stage, beginning with non-invasive or non-human approaches where scientifically appropriate.
+   - Establish measurable outcomes, stopping criteria, independent replication, and transparent reporting.
+   - Do not treat conceptual diagrams or theoretical feasibility arguments as experimental evidence.
+
+### Useful contributions
+
+- Neuroscience, neuroengineering, computational neuroscience, and neural-interface expertise.
+- Critical reviews of feasibility claims and technical assumptions.
+- Safety engineering, bioethics, privacy, and security analysis.
+- Alternative architectures, falsifiable hypotheses, and proposed validation methods.
+
+---
+
+## 3. Cross-program principles
+
+The two programs may inform one another, but their claims should not be conflated. In particular:
+
+- Do not infer consciousness, sentience, or subjective experience solely from capability, complexity, or biological integration.
+- Preserve human autonomy, informed consent, privacy, and safety.
+- Distinguish scientific evidence, philosophical argument, ethical proposal, legal analysis, and speculation.
+- Record objections and negative results as useful research outcomes.
+- Preserve provenance: distinguish originating human contributions, AI assistance, and external sources.
+- Preserve developmental history alongside final publications, while treating private conversations and records as private unless separately authorized for publication.
+
+## 4. How to contribute
+
+The repository welcomes constructive scrutiny, corrections, alternative proposals, and evidence-based contributions.
+
+- Use [GitHub Issues](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues) to raise questions, identify errors, challenge assumptions, or propose research directions.
+- Use [Pull Requests](https://github.com/ShakaZulu333/uarpf-baii-open-research/pulls) to propose specific document changes.
+- Explain the evidence and reasoning behind proposed changes.
+- Identify uncertainty, limitations, and possible counterarguments.
+- Respect attribution and the repository's [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
+
+## 5. Roadmap maintenance
+
+This is an initial roadmap, not a fixed schedule or a declaration of priority. Topics may be added, revised, split, or withdrawn as evidence and independent review warrant. A topic should be marked complete only when its stated research objective and supporting work have been documented; unresolved questions should remain visible.
+
+**Open research. Independent scrutiny. Constructive collaboration.**
