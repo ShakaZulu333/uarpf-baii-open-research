@@ -64,7 +64,7 @@ Official license: https://creativecommons.org/licenses/by-sa/4.0/
 
 ## Licensing Conversion Status
 
-The repository-level text notices have been revised to identify CC BY-SA 4.0 and state the project's open-development and anti-enclosure purpose. **The licensing conversion is not yet complete:** the ten PDF/DOCX research files have not been replaced with revised copies, and the historical GitHub v0.2 release description still identifies CC BY 4.0. Do not treat this repository as fully converted until those files and release materials have been revised and verified. Earlier CC BY 4.0 permissions already granted to recipients cannot be retroactively withdrawn.
+The repository-level text notices and the GitHub Version 0.2 release notice have been revised to distinguish the historical CC BY 4.0 distribution from the current CC BY-SA 4.0 designation. **The licensing conversion is not yet complete:** the ten PDF/DOCX research files have not yet been replaced with revised copies and verified. Do not treat the repository as fully converted until those files have been revised and checked. Earlier CC BY 4.0 permissions already granted to recipients cannot be retroactively withdrawn.
 
 ## License and Licensing History
 
