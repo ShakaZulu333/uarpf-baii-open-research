@@ -43,6 +43,7 @@ The developmental history of this research is also important: the evolution of i
 
 ## Related Publications
 
+- [A Declaration of Intellectual Resistance, Liberty, and Human–AI Partnership — Version 1.0](https://doi.org/10.5281/zenodo.24649280) — a separate companion philosophical declaration published November 29, 2026. [Zenodo record](https://zenodo.org/records/24649280) · [Concept DOI — all versions](https://doi.org/10.5281/zenodo.24649279)
 - [UARPF — Original Publication](https://doi.org/10.5281/zenodo.24621362)
 - [UARPF — Expanded Think-Tank Research Edition](https://doi.org/10.5281/zenodo.24623244)
 - [BAII — Foundational Research Framework](https://doi.org/10.5281/zenodo.24623818)
