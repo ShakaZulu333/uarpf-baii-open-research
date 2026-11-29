@@ -36,6 +36,12 @@ GitHub provides a place for discussion and collaborative development. Zenodo rem
 
 The developmental history of this research is also important: the evolution of ideas, challenges, disagreements, revisions, and contributions should be distinguished from the finished publications.
 
+## Open Development and Anti-Enclosure Principle
+
+UARPF and BAII are intended to remain openly accessible foundations for continued research and development. The purpose of the licensing approach is to enable everyone to study, share, reproduce, adapt, build upon, and further develop the licensed materials, including for commercial purposes, subject to CC BY-SA 4.0.
+
+No one should use copyright claims over adaptations of these materials to impose restrictions that prevent others from exercising the rights granted by the license or from continuing development based on ideas, facts, methods, and principles that copyright does not protect. CC BY-SA 4.0 requires adaptations of the licensed material to carry the same or a compatible ShareAlike license, as specified by its terms. It does not grant exclusive ownership of underlying ideas or independently created expression.
+
 ## Copyright and Attribution
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor. All rights reserved except for permissions expressly granted under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
@@ -51,7 +57,7 @@ The Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 
 
 The current repository materials are designated under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
 
-Earlier copies or distributions that were made available under the Creative Commons Attribution 4.0 International License (CC BY 4.0) remain covered by permissions already granted under that license. Those permissions are not revoked or retroactively altered by this licensing update.
+Earlier copies or distributions that were made available under the Creative Commons Attribution 4.0 International License (CC BY 4.0) remain covered by permissions already granted under that license. Those permissions are not revoked or retroactively altered by this licensing update. This historical statement does not designate CC BY 4.0 as the license for newly revised repository materials.
 
 Future revised editions and repository materials should identify their applicable license in the relevant publication files and corresponding record metadata, subject to confirmation of rights and consistency across all materials.
 
