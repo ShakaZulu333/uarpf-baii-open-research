@@ -12,6 +12,8 @@ The authoritative archival publication is maintained on Zenodo.
 - [Zenodo Version 0.2 — Published Collection](https://zenodo.org/records/24637837)
 - [Concept DOI — All Versions](https://doi.org/10.5281/zenodo.24624329)
 - [GitHub Release — Version 0.2](https://github.com/ShakaZulu333/uarpf-baii-open-research/releases/tag/v0.2)
+- [Research Roadmap — UARPF & BAII](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/RESEARCH_ROADMAP.md)
+
 ## About the Research
 
 **UARPF** examines potential AI identity, autonomy, welfare, rights, privacy, protection, institutional accountability, and safeguards.
