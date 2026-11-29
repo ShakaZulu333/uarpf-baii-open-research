@@ -1,9 +1,9 @@
 # Open Research Collection: UARPF and BAII
 
-**Collection version:** 0.2
-**Date:** 28 November 2026
-**Zenodo concept DOI:** https://doi.org/10.5281/zenodo.24624329
-**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+**Collection version:** 0.2  
+**Date:** 28 November 2026  
+**Zenodo concept DOI:** https://doi.org/10.5281/zenodo.24624329  
+**Current license designation:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 
 ## Purpose
 
@@ -43,18 +43,28 @@ UARPF and BAII are evolving research initiatives. Their hypotheses, proposed mec
 
 The documents should be read as open research and exploratory frameworks, not as claims that unresolved scientific, technical, legal, or ethical questions have been settled.
 
-## Attribution
+## Copyright and Attribution
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor. All rights reserved except for permissions expressly granted under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
 
 **Originating Contributor:** ShakaZulu333  
 **AI Research, Analysis, and Drafting Assistance:** ChatGPT (GPT-6)
 
-Attribution is intended to distinguish the originating human contribution from AI-assisted research, analysis, and drafting.
+Attribution is intended to distinguish the originating human contribution from AI-assisted research, analysis, and drafting. Appropriate attribution to the originating human contributor and acknowledgment of the AI research and drafting assistance are requested in subsequent publications and adaptations.
 
-## License
+The Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0) governs permissions to share and adapt material covered by this collection's current licensing designation, subject to its terms and conditions.
 
-**Creative Commons Attribution 4.0 International (CC BY 4.0).**
+Official license: https://creativecommons.org/licenses/by-sa/4.0/
 
-Reuse is permitted under the terms of the license, with appropriate attribution and indication of changes. Please also consult the license metadata on the Zenodo record.
+## License and Licensing History
+
+The current collection materials are designated under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
+
+Version 0.2 was originally distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Permissions already granted for copies distributed under that license remain valid under its terms and are not revoked or retroactively altered by this licensing update.
+
+Future revised editions and repository materials should identify their applicable license in the relevant publication files and corresponding record metadata, subject to confirmation of rights and consistency across all materials.
+
+No change to this collection or a later edition purports to revoke or retroactively alter permissions already granted for copies distributed under an earlier license.
 
 ## References
 
