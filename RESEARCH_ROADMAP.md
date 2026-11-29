@@ -126,7 +126,24 @@ The repository welcomes constructive scrutiny, corrections, alternative proposal
 - Use [Pull Requests](https://github.com/ShakaZulu333/uarpf-baii-open-research/pulls) to propose specific document changes.
 - Explain the evidence and reasoning behind proposed changes.
 - Identify uncertainty, limitations, and possible counterarguments.
-- Respect attribution and the repository's [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
+- Respect attribution and the repository's [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Copyright and Attribution
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor. All rights reserved except for permissions expressly granted under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+**Originating Contributor:** ShakaZulu333  
+**AI Research, Analysis, and Drafting Assistance:** ChatGPT (GPT-6)
+
+Appropriate attribution to the originating human contributor and acknowledgment of the AI research and drafting assistance are requested in subsequent publications and adaptations.
+
+## License and Licensing History
+
+This current roadmap is designated under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0), subject to its terms and conditions.
+
+Earlier copies or distributions that were made available under the Creative Commons Attribution 4.0 International License (CC BY 4.0) remain covered by permissions already granted under that license. Those permissions are not revoked or retroactively altered by this licensing update.
+
+Official license: https://creativecommons.org/licenses/by-sa/4.0/
 
 ## 5. Roadmap maintenance
 
