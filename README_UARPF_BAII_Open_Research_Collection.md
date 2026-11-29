@@ -33,7 +33,7 @@ The collection contains 12 files:
 
 The collection includes 10 principal research documents in PDF and editable DOCX formats, this README, and a SHA-256 checksum manifest.
 
-The checksum manifest contains hashes for the other 11 files. It can be used to verify their integrity after download. The manifest does not hash itself.
+The checksum manifest contains hashes for the other 11 files as they appeared in the original Zenodo Version 0.2 collection. It does not hash itself. Repository documentation has since received licensing and attribution updates and may differ from the archived Zenodo copies; use this manifest to verify the original Zenodo snapshot, not the subsequently revised repository README files.
 
 This inventory does not imply that every underlying research note, discussion, recording, or developmental artifact is included. The preservation of the research and development process remains an important complementary part of the broader archive.
 
