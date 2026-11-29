@@ -128,6 +128,10 @@ The repository welcomes constructive scrutiny, corrections, alternative proposal
 - Identify uncertainty, limitations, and possible counterarguments.
 - Respect attribution and the repository's [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).
 
+## Open Development and Anti-Enclosure Principle
+
+This roadmap supports open, cumulative research. The project aims to enable everyone to study, share, adapt, and build upon licensed materials under CC BY-SA 4.0, including for commercial purposes. Copyright claims over adaptations must not be used to prevent others from exercising the license rights. Copyright does not create exclusive ownership of underlying ideas, facts, methods, or principles, or independently created expression.
+
 ## Copyright and Attribution
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor. All rights reserved except for permissions expressly granted under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
