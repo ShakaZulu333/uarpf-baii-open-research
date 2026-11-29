@@ -43,6 +43,12 @@ UARPF and BAII are evolving research initiatives. Their hypotheses, proposed mec
 
 The documents should be read as open research and exploratory frameworks, not as claims that unresolved scientific, technical, legal, or ethical questions have been settled.
 
+## Open Development and Anti-Enclosure Principle
+
+This collection is intended to remain an openly accessible foundation for continued research and development. Everyone should be able to study, share, reproduce, adapt, build upon, and further develop the licensed materials, including for commercial purposes, subject to CC BY-SA 4.0.
+
+Copyright in adaptations must not be used to impose restrictions that prevent others from exercising the rights granted by the license. The license applies to protected expression, not exclusive ownership of underlying ideas, facts, methods, or principles, or independently created expression. Adaptations of licensed material are subject to the ShareAlike requirements in the license.
+
 ## Copyright and Attribution
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor. All rights reserved except for permissions expressly granted under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
