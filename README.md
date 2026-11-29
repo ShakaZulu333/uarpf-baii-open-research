@@ -53,6 +53,10 @@ Appropriate attribution to the originating human contributor and acknowledgment 
 
 The Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0) governs permissions to share and adapt material covered by this repository's current licensing designation, subject to its terms and conditions.
 
+## Licensing Conversion Status
+
+The repository-level text notices have been revised to identify CC BY-SA 4.0 and state the project's open-development and anti-enclosure purpose. **The licensing conversion is not yet complete:** the ten PDF/DOCX research files have not been replaced with revised copies, and the historical GitHub v0.2 release description still identifies CC BY 4.0. Do not treat this repository as fully converted until those files and release materials have been revised and verified. Earlier CC BY 4.0 permissions already granted to recipients cannot be retroactively withdrawn.
+
 ## License and Licensing History
 
 The current repository materials are designated under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
