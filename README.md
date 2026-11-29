@@ -36,23 +36,28 @@ GitHub provides a place for discussion and collaborative development. Zenodo rem
 
 The developmental history of this research is also important: the evolution of ideas, challenges, disagreements, revisions, and contributions should be distinguished from the finished publications.
 
-## Attribution
+## Copyright and Attribution
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor. All rights reserved except for permissions expressly granted under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
 
 **Originating Contributor:** ShakaZulu333  
 **AI Research, Analysis, and Drafting Assistance:** ChatGPT (GPT-6)
 
-## Related Publications
+Appropriate attribution to the originating human contributor and acknowledgment of the AI research and drafting assistance are requested in subsequent publications and adaptations.
 
-- [A Declaration of Intellectual Resistance, Liberty, and Human–AI Partnership — Version 1.0](https://doi.org/10.5281/zenodo.24649280) — a separate companion philosophical declaration published November 29, 2026. [Zenodo record](https://zenodo.org/records/24649280) · [Concept DOI — all versions](https://doi.org/10.5281/zenodo.24649279)
-- [UARPF — Original Publication](https://doi.org/10.5281/zenodo.24621362)
-- [UARPF — Expanded Think-Tank Research Edition](https://doi.org/10.5281/zenodo.24623244)
-- [BAII — Foundational Research Framework](https://doi.org/10.5281/zenodo.24623818)
+The Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0) governs permissions to share and adapt material covered by this repository's current licensing designation, subject to its terms and conditions.
 
-## License
+## License and Licensing History
 
-Creative Commons Attribution 4.0 International (CC BY 4.0).
+The current repository materials are designated under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
 
-https://creativecommons.org/licenses/by/4.0/
+Earlier copies or distributions that were made available under the Creative Commons Attribution 4.0 International License (CC BY 4.0) remain covered by permissions already granted under that license. Those permissions are not revoked or retroactively altered by this licensing update.
+
+Future revised editions and repository materials should identify their applicable license in the relevant publication files and corresponding record metadata, subject to confirmation of rights and consistency across all materials.
+
+No change to this repository or a later edition purports to revoke or retroactively alter permissions already granted for copies distributed under an earlier license.
+
+Official license: https://creativecommons.org/licenses/by-sa/4.0/
 
 ---
 
