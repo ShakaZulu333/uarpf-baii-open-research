@@ -45,3 +45,16 @@ The current GitHub repository still contains its previously published/repository
 ## Process/provenance note
 
 The corrections above were performed as a separate editorial and archival maintenance pass. They preserve the research direction and substantive proposals while correcting publication-history metadata, source attribution, and document consistency. The original uploaded files remain unchanged; this record accompanies the corrected staging package rather than replacing the formal research documents.
+
+
+## Follow-up milestone — staging upload and checksum verification (30 November 2026)
+
+After the initial review record was created, the ten revised binary documents (five PDFs and five ODTs), the editable README ODT, and the README Markdown were uploaded to the `collection-v0.3-draft/` directory on the `collection-v0.3-staging` branch. The staging directory was inspected and contains the expected 14 files: 10 research binaries, README in two formats, the replacement plan, and the checksum manifest.
+
+The first local checksum run found one mismatch: the Markdown README's bytes did not match the hash originally recorded in the manifest. The README content was reviewed and its byte characteristics were checked (6,910 bytes, LF line endings, no BOM, final newline). Its actual SHA-256 was `65c3108281f87b2a10caf2d145367ef1215c9f38a8993cf50186ae2ca4203adf`. The manifest entry was corrected to that exact hash; the user then reran verification and all 12 entries returned `OK`.
+
+The corrected manifest was committed to the staging branch. It was subsequently fetched from GitHub and confirmed to contain the corrected README hash and the full 12-entry list. This is an integrity verification of the downloaded local files and the staged manifest; it is not a binary-byte-for-byte comparison between the local files and GitHub's binary objects.
+
+The replacement plan and draft pull-request description were then identified as stale because they still said the revised binaries had not been committed. They are being updated to distinguish: (a) binaries now staged and verified locally, from (b) main-branch active distribution and navigation not yet replaced. The pull request remains draft and unmerged. No main-branch files, historical releases, or Zenodo records have been changed.
+
+**Human/AI process note:** The user performed the local download, extraction, checksum commands, manifest correction, and GitHub UI commit. ChatGPT assisted with the review, troubleshooting, GitHub inspection, and archival documentation.
