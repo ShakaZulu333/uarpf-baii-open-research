@@ -5,7 +5,7 @@
 **README revision:** 0.3 — 29 November 2026  
 **Concept DOI:** https://doi.org/10.5281/zenodo.24624329  
 **Zenodo record/version DOI:** https://doi.org/10.5281/zenodo.24660166  
-**Status:** Published on Zenodo on 29 November 2026 before final review was complete. The originating contributor has confirmed that publication occurred accidentally. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. This GitHub package is retained for review and correction; do not treat the Zenodo v0.3 deposit as the finalized collection. The editable ODT counterpart of this README has not yet been synchronized with this correction and must be revised, reviewed, and re-hashed before any corrected deposit.
+**Status:** Published on Zenodo on 29 November 2026 before final review was complete. The originating contributor has confirmed that publication occurred before final review and explicit approval were complete. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. This GitHub package is retained for review and correction; do not treat the Zenodo v0.3 deposit as the finalized collection. The editable ODT counterpart of this README has not yet been synchronized with this correction and must be revised, reviewed, and re-hashed before any corrected deposit.
 
 ## Purpose
 
