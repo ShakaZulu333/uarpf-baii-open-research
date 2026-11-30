@@ -7,7 +7,7 @@ An open research collection exploring two related initiatives:
 
 ## Publication and edition status
 
-The latest collection record is the **UARPF/BAII Open Research Collection, Version 0.3**, published on Zenodo on 29 November 2026. **Publication-status warning:** the originating contributor subsequently confirmed that publication occurred before final review and explicit approval were complete. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. Treat it as a premature publication pending full content, file, and licensing review. Do not cite it as the approved final collection:
+The latest collection record is the **UARPF/BAII Open Research Collection, Version 0.3**, published on Zenodo on 29 November 2026. **Publication-status warning:** the contributor's stated release requirement was to review every ODT before publication; that review remains outstanding. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. Treat it as a premature publication pending full content, file, and licensing review. Do not cite it as the approved final collection:
 
 - [Zenodo Version 0.3 — Prematurely published record under review](https://zenodo.org/records/24660166)
 - [Concept DOI — All Collection Versions](https://doi.org/10.5281/zenodo.24624329)
