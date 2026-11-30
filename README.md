@@ -7,9 +7,9 @@ An open research collection exploring two related initiatives:
 
 ## Publication and edition status
 
-The latest archival collection publication is the **UARPF/BAII Open Research Collection, Version 0.3**, published on Zenodo on 29 November 2026:
+The latest collection record is the **UARPF/BAII Open Research Collection, Version 0.3**, published on Zenodo on 29 November 2026. **Publication-status warning:** the originating contributor subsequently confirmed that publication occurred accidentally, before final review was complete. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. Treat it as a premature publication pending full content, file, and licensing review. Do not cite it as the approved final collection:
 
-- [Zenodo Version 0.3 — Published Collection](https://zenodo.org/records/24660166)
+- [Zenodo Version 0.3 — Prematurely published record under review](https://zenodo.org/records/24660166)
 - [Concept DOI — All Collection Versions](https://doi.org/10.5281/zenodo.24624329)
 - [Historical Zenodo Version 0.2](https://zenodo.org/records/24637837)
 - [GitHub Release — Version 0.2](https://github.com/ShakaZulu333/uarpf-baii-open-research/releases/tag/v0.2)
@@ -22,7 +22,7 @@ Two standalone research editions have also been republished through Zenodo's New
 
 The New Version workflow preserves the earlier records in each version history. The **UARPF Original Research Edition, Version 1.0** has now also been republished: [record](https://zenodo.org/records/24668884) · [version DOI](https://doi.org/10.5281/zenodo.24668884) · [version-family concept DOI](https://doi.org/10.5281/zenodo.24621361).
 
-The repository's [collection-v0.3-draft directory](collection-v0.3-draft/) retains the corresponding working package and supporting files as a GitHub-accessible copy. Its directory name is retained for continuity; the collection itself is no longer merely a draft on Zenodo.
+The repository's [collection-v0.3-draft directory](collection-v0.3-draft/) retains the corresponding working package and supporting files as a GitHub-accessible review copy. Its directory name reflects its review status: although a Zenodo v0.3 record exists, that record was published prematurely and the collection has not been approved as final.
 
 ## Collection Version 0.3 documents
 
@@ -68,11 +68,11 @@ CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a co
 
 **AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6).
 
-The published collection Version 0.3 is designated under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), subject to third-party rights and any specific notices in individual documents.
+The Zenodo Version 0.3 record identifies the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) as its current license, subject to third-party rights and any specific notices in individual documents. This records the deposited metadata; it does not mean the contributor approved the prematurely published collection as final.
 
 Version 0.2 was originally distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Permissions already granted for those earlier copies remain valid and are not revoked or retroactively altered. The historical Zenodo v0.2 record and GitHub v0.2 release remain available as archival records.
 
-**Current repository distribution:** The superseded v0.2 PDF/DOCX files and their old root-level checksum inventory have been removed from the current `main` branch. The current repository navigation directs readers to the v0.3 review-draft files instead. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The collection v0.3 materials were formally published on Zenodo as noted above. The separate UARPF Original Research Edition version update remains pending.
+**Current repository distribution:** The superseded v0.2 PDF/DOCX files and their old root-level checksum inventory have been removed from the current `main` branch. The current repository navigation directs readers to the v0.3 review-package files instead. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The Zenodo v0.3 record was published prematurely and remains under review; it must not be represented as the approved final collection. Any corrected deposit of files must follow Zenodo's versioning process after final review and explicit approval. The separate UARPF Original Research Edition version update remains pending.
 
 ---
 
