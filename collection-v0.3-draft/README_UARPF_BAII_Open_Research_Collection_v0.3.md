@@ -71,7 +71,7 @@ Third-party material remains subject to its own rights and license terms. Its in
 
 ## Related publications and publication history
 
-Earlier project publications and the previously published collection edition remain available as separate Zenodo records. The published Version 0.2 collection is preserved; this revised Version 0.3 draft is not yet published:
+Earlier project publications and the previously published collection edition remain available as separate Zenodo records. The published Version 0.2 collection is preserved. A Zenodo Version 0.3 record also exists (DOI 10.5281/zenodo.24660166), but it was published prematurely before final review and is not approved as the final edition. This GitHub package is the review/correction copy:
 
 - **BAII Foundational Research Framework:** https://zenodo.org/records/24623818
 - **UARPF Expanded Research Edition, Version 2:** https://zenodo.org/records/24623244
