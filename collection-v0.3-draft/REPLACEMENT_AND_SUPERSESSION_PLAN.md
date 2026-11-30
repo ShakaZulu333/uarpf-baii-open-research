@@ -1,6 +1,6 @@
 # v0.3 replacement and supersession record
 
-**Status:** Superseded v0.2 files removed from the current `main` branch. Zenodo Collection v0.3 (record 24660166) was published on 29 November 2026 before final review; the originating contributor confirms this was accidental. The record is not an approved final edition. The GitHub v0.3 package remains a review/correction package.
+**Status:** Superseded v0.2 files removed from the current `main` branch. Zenodo Collection v0.3 (record 24660166) was published on 29 November 2026 before final review; the publication preceded completion of final review and explicit approval. The record is not an approved final edition. The GitHub v0.3 package remains a review/correction package.
 **Last status update:** 30 November 2026
 
 ## v0.3 package
