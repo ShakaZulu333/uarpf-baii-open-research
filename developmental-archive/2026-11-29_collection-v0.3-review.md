@@ -159,7 +159,7 @@ The originating contributor subsequently supplied the Zenodo record page showing
 - **Displayed status:** Published 29 November 2026, Version 0.3, Public/Open.
 - **Deposited file count shown on the page:** 13.
 
-The contributor explicitly clarified that the record was published accidentally before the collection was finished and checked. Accordingly, the correct status distinction is:
+The record was published before the collection's final review and the originating contributor's explicit approval were complete. The contributor's previously stated publication sequence required final review before a release was treated as approved. Accordingly, the correct status distinction is:
 
 - The Zenodo v0.3 record **is published** and remains an existing public archival record.
 - The contributor has **not approved it as the final collection edition**.
