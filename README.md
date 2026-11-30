@@ -16,9 +16,9 @@ The latest archival publication is the **UARPF/BAII Open Research Collection, Ve
 
 A revised **Collection Version 0.3** has been prepared and is available for review in the [v0.3 draft collection directory](collection-v0.3-draft/) on the main branch. It is not yet designated as the active/current edition and has not been published to Zenodo. Do not cite it as a published edition or assign it a version-specific DOI. The v0.2 publication remains the published archival edition until a later version is formally approved and deposited.
 
-### Staged Version 0.3 documents
+### Version 0.3 draft documents
 
-The staging directory contains five revised research documents, each in PDF and editable ODT form:
+The `collection-v0.3-draft/` directory contains five revised research documents, each in PDF and editable ODT form. These links point to the review draft, not a formally approved or Zenodo-published edition:
 
 - [Open Research Index v0.2 (PDF)](collection-v0.3-draft/Open_Research_Index_UARPF_BAII_v0.2.pdf) · [ODT](collection-v0.3-draft/Open_Research_Index_UARPF_BAII_v0.2.odt)
 - [Joint UARPF/BAII Open Research Framework v1.0 (PDF)](collection-v0.3-draft/UARPF_BAII_Open_Research_Framework_v1.0.pdf) · [ODT](collection-v0.3-draft/UARPF_BAII_Open_Research_Framework_v1.0.odt)
@@ -28,7 +28,7 @@ The staging directory contains five revised research documents, each in PDF and 
 
 Supporting files: [Version 0.3 README](collection-v0.3-draft/README_UARPF_BAII_Open_Research_Collection_v0.3.md), [replacement and supersession plan](collection-v0.3-draft/REPLACEMENT_AND_SUPERSESSION_PLAN.md), and [SHA-256 manifest](collection-v0.3-draft/SHA256SUMS.txt).
 
-The user downloaded and checked the staged package locally; all 12 manifest-listed files passed SHA-256 verification after the README checksum was corrected. This is a staging verification, not confirmation that the v0.3 collection has replaced the main-branch files.
+The package was downloaded and checked locally; all 12 manifest-listed files passed SHA-256 verification after the README checksum was corrected. This verifies the local package against its manifest; it is not a claim that GitHub's binary objects were independently downloaded and byte-compared.
 
 ## About the research
 
@@ -62,7 +62,7 @@ The revised Version 0.3 draft is designated under the [Creative Commons Attribut
 
 Earlier copies distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0) remain covered by permissions already granted under that license. Those permissions are not revoked or retroactively altered by this licensing update. The current revised edition's CC BY-SA 4.0 designation does not override third-party rights or terms.
 
-**Important:** The older PDF/DOCX files remain in the main branch until the proposed replacement has been reviewed and approved. The v0.3 PDFs and ODTs are staged for review; the repository-wide replacement and licensing transition are not yet complete.
+**Repository file status:** The older root-level PDF/DOCX files are retained as legacy copies for provenance and continuity. They have not been deleted or overwritten. The v0.3 PDF/ODT files are the proposed revised collection, currently identified as a draft pending final document and licensing review. The repository's root-level legacy files have not yet been moved into a clearly labelled archive, and the repository-wide replacement/supersession process is not complete.
 
 ---
 
