@@ -67,3 +67,57 @@ Following the user's reaffirmation that the original objective was to stop futur
 The published Zenodo v0.2 record and GitHub v0.2 release were deliberately preserved. No Git history rewrite was performed. Consequently, prior commits, release assets, forks, caches, and previously downloaded copies may remain accessible; this action removes the old files from the current main-branch distribution, not from every historical or third-party location. No prior CC BY 4.0 permission is revoked or retroactively altered. The v0.3 documents remain a review draft and have not been published to Zenodo.
 
 **Human/AI process note:** The user reaffirmed the objective and authorized completion. ChatGPT performed the repository inspection, file removals, navigation correction, and archival update. No historical publication or Git history was rewritten.
+
+
+## Follow-up milestone — Zenodo publication of collection v0.3 and standalone revised editions (30 November 2026)
+
+### Collection v0.3 publication
+
+The UARPF/BAII Open Research Index and Collection Version 0.3 was published on Zenodo on 29 November 2026:
+
+- Record/version DOI: https://doi.org/10.5281/zenodo.24660166
+- Concept DOI: https://doi.org/10.5281/zenodo.24624329
+- The published record contains 13 files and identifies CC BY-SA 4.0 as the current edition license.
+- The record's description documents attribution, licensing, version history, related publications, and the GitHub repository.
+- Earlier CC BY 4.0 permissions remain valid for copies distributed under that license; the new license does not retroactively revoke or alter them.
+
+The v0.3 publication supersedes the earlier description in this review that characterized the collection as an unpublished draft. The original v0.2 Zenodo record remains preserved as a historical version.
+
+### UARPF Expanded Research Edition — Version 3
+
+A new version was published through Zenodo's New Version workflow on 30 November 2026:
+
+- Version 3 record DOI: https://doi.org/10.5281/zenodo.24667626
+- Version-family concept DOI: https://doi.org/10.5281/zenodo.24621361
+- Prior versions remain in the version history.
+- The new record is Open and its corrected PDF and ODT files are publicly downloadable.
+- The record identifies CC BY-SA 4.0 as the current license and preserves the validity of permissions already granted under CC BY 4.0.
+- The record identifies ShakaZulu333 aka M.K.E. as creator and ChatGPT (GPT-6) aka Freddy as AI research, analysis, and drafting collaborator.
+
+The user independently tested a download from the new version. The New Version workflow preserved the prior version history and DOI family.
+
+### BAII Foundational Research Framework — Version 2.0
+
+A new version was published through Zenodo's New Version workflow on 30 November 2026:
+
+- Version 2.0 record DOI: https://doi.org/10.5281/zenodo.24668140
+- Version-family concept DOI: https://doi.org/10.5281/zenodo.24623817
+- Previous version v1 remains listed in the version history at https://doi.org/10.5281/zenodo.24623818.
+- The new record is Open and lists the corrected PDF and ODT files.
+- The current license is CC BY-SA 4.0. The description expressly states that Version 0.2 was originally distributed under CC BY 4.0 and that permissions already granted remain valid.
+- The description distinguishes established scientific knowledge from hypotheses, speculative proposals, and unresolved questions, and explicitly states that BAII is a thought experiment rather than a claim of realized or scientifically validated systems.
+- The record identifies ShakaZulu333 aka M.K.E. as creator and ChatGPT (GPT-6) aka Freddy as contributor.
+
+### Decisions, corrections, and process
+
+The standalone revised editions were created using Zenodo's New Version workflow rather than as unrelated new records. This preserves the relationship between each edition and its earlier record. The DOI field was left unreserved in the new-version metadata form; Zenodo assigned the version DOI upon publication. The version-family concept DOI continues to resolve to the latest version.
+
+For the BAII record, the version label entered was 2.0. The published record confirms Version 2.0, published 30 November 2026, with the expected prior v1 record in its version history. The user supplied and reviewed the published record details in the conversation.
+
+The user caught and corrected an inconsistent assistant instruction about manually reserving a DOI. The procedure was clarified: do not manually reserve a separate DOI when using New Version; leave that field blank and allow Zenodo to assign the new version DOI upon publication. This correction is retained here as part of the procedural history.
+
+### Human/AI contribution and verification limits
+
+The user directed the publication decisions, completed the Zenodo interface actions, reviewed metadata and published record details, supplied the public record contents for verification, and tested at least one UARPF v3 download. ChatGPT assisted with file identification, metadata guidance, process explanation, and this archival update. This record documents the collaboration and does not claim independent scientific peer review or validation of the research hypotheses.
+
+This milestone updates the publication status only. It does not itself revise the research content, establish scientific validation, alter prior licenses, or modify historical Zenodo versions.
