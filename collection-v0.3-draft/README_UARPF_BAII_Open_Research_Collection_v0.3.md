@@ -5,7 +5,7 @@
 **README revision:** 0.3 — 29 November 2026  
 **Concept DOI:** https://doi.org/10.5281/zenodo.24624329  
 **Zenodo record/version DOI:** https://doi.org/10.5281/zenodo.24660166  
-**Status:** Published on Zenodo on 29 November 2026 before final review was complete. The originating contributor has confirmed that publication occurred before final review and explicit approval were complete. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. This GitHub package is retained for review and correction; do not treat the Zenodo v0.3 deposit as the finalized collection. The editable ODT counterpart of this README has not yet been synchronized with this correction and must be revised, reviewed, and re-hashed before any corrected deposit.
+**Status:** Published on Zenodo on 29 November 2026 before final review was complete. The contributor's stated release requirement was to review every ODT before publication; that review remains outstanding. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. This GitHub package is retained for review and correction; do not treat the Zenodo v0.3 deposit as the finalized collection. The editable ODT counterpart of this README has not yet been synchronized with this correction and must be revised, reviewed, and re-hashed before any corrected deposit.
 
 ## Purpose
 
@@ -88,6 +88,6 @@ Please preserve accurate attribution and distinguish original contributions, AI-
 
 ## Citation guidance
 
-The Zenodo v0.3 record (DOI 10.5281/zenodo.24660166) is already published, but it was published accidentally before final review was complete. It should be cited only when specifically discussing that premature v0.3 deposit, not as the approved final collection. The concept DOI identifies the continuing collection; the version-specific DOI identifies this particular deposit.
+The Zenodo v0.3 record (DOI 10.5281/zenodo.24660166) is already published, but it was published before the required final review was complete. It should be cited only when specifically discussing that premature v0.3 deposit, not as the approved final collection. The concept DOI identifies the continuing collection; the version-specific DOI identifies this particular deposit.
 
 After the documents have been fully reviewed and the originating contributor explicitly approves the corrected edition, prepare a **new Zenodo version** from record 24660166. Do not attempt to represent changed files as though they were silently substituted into the existing published version. Zenodo's [versioning guidance](https://help.zenodo.org/docs/deposit/manage-versions/) explains the new-version workflow.
