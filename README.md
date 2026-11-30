@@ -20,7 +20,7 @@ Two standalone research editions have also been republished through Zenodo's New
 - **UARPF Expanded Research Edition, Version 3** — [record](https://zenodo.org/records/24667626) · [version DOI](https://doi.org/10.5281/zenodo.24667626) · [version-family concept DOI](https://doi.org/10.5281/zenodo.24621361)
 - **BAII Foundational Research Framework, Version 2.0** — [record](https://zenodo.org/records/24668140) · [version DOI](https://doi.org/10.5281/zenodo.24668140) · [version-family concept DOI](https://doi.org/10.5281/zenodo.24623817)
 
-The New Version workflow preserves the earlier records in each version history. The UARPF Original Research Edition remains to be updated; it is not represented here as republished.
+The New Version workflow preserves the earlier records in each version history. The **UARPF Original Research Edition, Version 1.0** has now also been republished: [record](https://zenodo.org/records/24668884) · [version DOI](https://doi.org/10.5281/zenodo.24668884) · [version-family concept DOI](https://doi.org/10.5281/zenodo.24621361).
 
 The repository's [collection-v0.3-draft directory](collection-v0.3-draft/) retains the corresponding working package and supporting files as a GitHub-accessible copy. Its directory name is retained for continuity; the collection itself is no longer merely a draft on Zenodo.
 
