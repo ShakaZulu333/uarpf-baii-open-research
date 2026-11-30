@@ -51,3 +51,24 @@ A separate research task concerning prejudice arising from difference, AI threat
 - Obtain the user's approval before external publication, distribution, or other consequential changes.
 
 **Archival note:** This project is explicitly ongoing. This initial entry is intended to be supplemented by later dated records as the document's source material is examined and the work advances.
+
+
+## Amendment to standing instructions — Rule 4 (30 November 2026)
+
+At the user's request, the following additional rule was added after the initial archive entry:
+
+4. **Maintain exceptionally detailed historical trails and archival provenance ("OCD-level" historical trails and archiving).** The record should preserve, as far as the available evidence permits:
+   - **Origins:** earliest thoughts, original dictations, source materials, and inspirations.
+   - **Chronology:** dated discussions, decisions, revisions, and developments.
+   - **Original wording:** source material retained so edits can be traced back to it.
+   - **Editorial changes:** what changed, why, and whether each change was grammatical, interpretive, or substantive.
+   - **Contributions:** clear distinctions between the user's contributions, ChatGPT's assistance, and material from other sources or collaborators.
+   - **Challenges and disagreements:** objections, alternative interpretations, and how they were resolved or left unresolved.
+   - **Evidence and references:** sources, links, transcripts, images, supporting materials, and their provenance.
+   - **Version history:** document versions, dates, changes, and file checksums where useful.
+   - **Decisions and authorization:** what the user approved, what remains provisional, and what has not been authorized.
+   - **Publication history:** eventual releases, corrections, supersession, and related records.
+
+**Accuracy safeguard:** Unverified dates, sources, wording, or sequences must be marked as uncertain, not presented as established fact. The conversation record, document revision history, and external archival record are distinct records and should be maintained or described accordingly.
+
+This amendment does not claim that any later-stage work has already occurred. It records the user's instruction for the project's future development.
