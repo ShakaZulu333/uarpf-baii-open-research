@@ -7,16 +7,24 @@ An open research collection exploring two related initiatives:
 
 ## Publication and edition status
 
-The latest archival publication is the **UARPF/BAII Open Research Collection, Version 0.2**, preserved on Zenodo:
+The latest archival collection publication is the **UARPF/BAII Open Research Collection, Version 0.3**, published on Zenodo on 29 November 2026:
 
-- [Zenodo Version 0.2 — Published Collection](https://zenodo.org/records/24637837)
-- [Concept DOI — All Versions](https://doi.org/10.5281/zenodo.24624329)
+- [Zenodo Version 0.3 — Published Collection](https://zenodo.org/records/24660166)
+- [Concept DOI — All Collection Versions](https://doi.org/10.5281/zenodo.24624329)
+- [Historical Zenodo Version 0.2](https://zenodo.org/records/24637837)
 - [GitHub Release — Version 0.2](https://github.com/ShakaZulu333/uarpf-baii-open-research/releases/tag/v0.2)
 - [Research Roadmap](RESEARCH_ROADMAP.md)
 
-A revised **Collection Version 0.3** is available in the [v0.3 draft collection directory](collection-v0.3-draft/). It remains a review draft: it has not been formally approved as the active edition or published as a new Zenodo version. Do not cite it as a published edition or assign it a version-specific DOI. The v0.2 Zenodo record remains the latest published archival edition.
+Two standalone research editions have also been republished through Zenodo's New Version workflow:
 
-## Version 0.3 draft documents
+- **UARPF Expanded Research Edition, Version 3** — [record](https://zenodo.org/records/24667626) · [version DOI](https://doi.org/10.5281/zenodo.24667626) · [version-family concept DOI](https://doi.org/10.5281/zenodo.24621361)
+- **BAII Foundational Research Framework, Version 2.0** — [record](https://zenodo.org/records/24668140) · [version DOI](https://doi.org/10.5281/zenodo.24668140) · [version-family concept DOI](https://doi.org/10.5281/zenodo.24623817)
+
+The New Version workflow preserves the earlier records in each version history. The UARPF Original Research Edition remains to be updated; it is not represented here as republished.
+
+The repository's [collection-v0.3-draft directory](collection-v0.3-draft/) retains the corresponding working package and supporting files as a GitHub-accessible copy. Its directory name is retained for continuity; the collection itself is no longer merely a draft on Zenodo.
+
+## Collection Version 0.3 documents
 
 The `collection-v0.3-draft/` directory contains five revised research documents, each in PDF and editable ODT form:
 
@@ -28,7 +36,7 @@ The `collection-v0.3-draft/` directory contains five revised research documents,
 
 Supporting files: [Version 0.3 README](collection-v0.3-draft/README_UARPF_BAII_Open_Research_Collection_v0.3.md), [replacement and supersession plan](collection-v0.3-draft/REPLACEMENT_AND_SUPERSESSION_PLAN.md), and [SHA-256 manifest](collection-v0.3-draft/SHA256SUMS.txt).
 
-The 12 manifest-listed files in the prepared v0.3 package passed local SHA-256 verification. This verifies the local package against its manifest; it is not a claim that GitHub's binary objects were independently downloaded and byte-compared.
+The 12 manifest-listed files in the prepared v0.3 package passed local SHA-256 verification. This verifies the local package against its manifest; it is not a claim that GitHub's binary objects were independently downloaded and byte-compared. The Zenodo v0.3 publication record lists 13 deposited files.
 
 ## About the research
 
@@ -58,11 +66,11 @@ CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a co
 
 **AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6).
 
-The revised Version 0.3 draft is designated under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), subject to third-party rights and any specific notices in individual documents.
+The published collection Version 0.3 is designated under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), subject to third-party rights and any specific notices in individual documents.
 
 Version 0.2 was originally distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Permissions already granted for those earlier copies remain valid and are not revoked or retroactively altered. The historical Zenodo v0.2 record and GitHub v0.2 release remain available as archival records.
 
-**Current repository distribution:** The superseded v0.2 PDF/DOCX files and their old root-level checksum inventory have been removed from the current `main` branch. The current repository navigation directs readers to the v0.3 review-draft files instead. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The v0.3 materials remain a draft pending final document/licensing review and formal publication.
+**Current repository distribution:** The superseded v0.2 PDF/DOCX files and their old root-level checksum inventory have been removed from the current `main` branch. The current repository navigation directs readers to the v0.3 review-draft files instead. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The collection v0.3 materials were formally published on Zenodo as noted above. The separate UARPF Original Research Edition version update remains pending.
 
 ---
 
