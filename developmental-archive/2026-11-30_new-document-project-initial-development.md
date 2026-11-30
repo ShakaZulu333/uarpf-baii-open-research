@@ -72,3 +72,12 @@ At the user's request, the following additional rule was added after the initial
 **Accuracy safeguard:** Unverified dates, sources, wording, or sequences must be marked as uncertain, not presented as established fact. The conversation record, document revision history, and external archival record are distinct records and should be maintained or described accordingly.
 
 This amendment does not claim that any later-stage work has already occurred. It records the user's instruction for the project's future development.
+
+
+## Provenance note — User screen recording of the development process (30 November 2026)
+
+The user stated that they are screen-recording the full development process for this document. This is an additional user-maintained provenance source intended to preserve the development as it unfolds.
+
+The screen recordings should be treated as complementary evidence alongside the conversation history, original dictations and source files, edited document versions, and GitHub archival entries. Where a specific event, wording, date, or sequence matters, the recordings may help corroborate the record. The existence of recordings is user-reported; no recording files have been supplied or independently examined in this session.
+
+Future archival notes should identify relevant recordings or recording segments when the user provides them, while avoiding exposure of private information (such as account details, email addresses, credentials, or unrelated personal material) in public project records.
