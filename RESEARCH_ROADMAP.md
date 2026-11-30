@@ -1,10 +1,11 @@
 # UARPF / BAII — Research Roadmap
 
 **Status:** Initial public roadmap — evolving and open to revision  
-**Collection:** [Open Research Index: UARPF and BAII, Version 0.2](https://zenodo.org/records/24637837)  
+**Current collection record:** [UARPF/BAII Collection Version 0.3 — prematurely published and not approved as final](https://zenodo.org/records/24660166)  
+**Historical collection:** [Version 0.2](https://zenodo.org/records/24637837)  
 **Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
 
-This roadmap identifies research directions, unresolved questions, and useful opportunities for independent contribution. It is a guide to inquiry, not a claim that every proposal has been adopted, validated, or established.
+This roadmap identifies research directions, unresolved questions, and useful opportunities for independent contribution. The Zenodo v0.3 record linked above was published accidentally before final review was complete; it is not endorsed here as the approved final collection. The v0.2 link is retained as the historical predecessor. It is a guide to inquiry, not a claim that every proposal has been adopted, validated, or established.
 
 UARPF and BAII are **distinct but related research programs**. Their questions and progress should be evaluated on their own terms.
 
