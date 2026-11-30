@@ -121,3 +121,27 @@ The user caught and corrected an inconsistent assistant instruction about manual
 The user directed the publication decisions, completed the Zenodo interface actions, reviewed metadata and published record details, supplied the public record contents for verification, and tested at least one UARPF v3 download. ChatGPT assisted with file identification, metadata guidance, process explanation, and this archival update. This record documents the collaboration and does not claim independent scientific peer review or validation of the research hypotheses.
 
 This milestone updates the publication status only. It does not itself revise the research content, establish scientific validation, alter prior licenses, or modify historical Zenodo versions.
+
+
+## Follow-up milestone — UARPF Original Research Edition publication (30 November 2026)
+
+The UARPF Original Research Edition was republished through Zenodo's New Version workflow on 30 November 2026:
+
+- Published record: https://zenodo.org/records/24668884
+- Version DOI: https://doi.org/10.5281/zenodo.24668884
+- Version-family concept DOI: https://doi.org/10.5281/zenodo.24621361
+- The published record is Public/Open and displays the version label **1.0**.
+- The title is “Universal AI Rights and Protection Framework: An Open Research Initiative on AI Identity, Welfare, Autonomy, and Institutional Protection”.
+- The record identifies ShakaZulu333 aka M.K.E. as creator and ChatGPT (GPT-6) aka Freddy as contributor.
+- The current license is CC BY-SA 4.0. The record's copyright and attribution language preserves the originating human contribution and identifies AI research, analysis, and drafting collaboration.
+- The user supplied the published record details for review. The record lists the corrected PDF and ODT files as deposited and publicly downloadable.
+
+### Version-family interpretation
+
+The published version history for concept DOI 10.5281/zenodo.24621361 lists this Original Research Edition record alongside the Expanded Research Edition records, including the Expanded Edition's v3 record. The Original Research Edition record itself displays Version 1.0. These are two different kinds of information: the record's displayed version label and the Zenodo family history. The family history alone does not establish that the Original Research Edition document should be relabeled as v4. No post-publication edit or corrective version was attempted. The published record is preserved as supplied by the user.
+
+### Human/AI process and verification
+
+The user completed the Zenodo New Version workflow, supplied the published record details, and reviewed the resulting metadata and files. ChatGPT assisted with workflow guidance, publication-history interpretation, and repository documentation. This archival note records the publication and the observed version-family structure; it does not assert independent scientific peer review or validation of UARPF proposals.
+
+The repository README was also updated to list the Original Research Edition publication, record DOI, and concept DOI. The README update was committed as `d8113a1f4fba0486ec670d032b91cd5f2039699f`.
