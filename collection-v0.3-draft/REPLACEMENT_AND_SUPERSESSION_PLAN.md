@@ -1,6 +1,6 @@
 # v0.3 replacement and supersession record
 
-**Status:** Superseded v0.2 files removed from the current `main` branch; v0.3 review package remains unpublished and pending final review.
+**Status:** Superseded v0.2 files removed from the current `main` branch. Zenodo Collection v0.3 (record 24660166) was published on 29 November 2026 before final review; the originating contributor confirms this was accidental. The record is not an approved final edition. The GitHub v0.3 package remains a review/correction package.
 **Last status update:** 30 November 2026
 
 ## v0.3 package
@@ -14,7 +14,7 @@ The `collection-v0.3-draft/` directory on `main` contains:
 
 The user downloaded and extracted the staging package on Fedora. The local `sha256sum -c SHA256SUMS.txt` check returned **12/12 OK** after the Markdown README checksum was corrected. The corrected manifest was committed and independently fetched from GitHub. This verifies the local package against its manifest; it is not a binary-byte-for-byte comparison of every GitHub object.
 
-PR #1 was merged into `main` on 30 November 2026 (merge commit `195f829b0d539f0bd096ac3e27e13eadd5d8c4f5`). The package remains a review draft and is not a published Zenodo version.
+PR #1 was merged into `main` on 30 November 2026 (merge commit `195f829b0d539f0bd096ac3e27e13eadd5d8c4f5`). The GitHub package remains under review. Separately, Zenodo record 24660166 was published on 29 November 2026 before final review was complete; the originating contributor later confirmed that publication was accidental. Therefore, the record is published but not approved as the final collection.
 
 ## Active distribution cleanup completed
 
@@ -44,11 +44,11 @@ This cleanup removes those files from the current branch's ordinary file listing
 
 ## Remaining work
 
-1. Complete final content and licensing review of the v0.3 PDFs/ODTs, including third-party rights.
-2. Confirm the user approves v0.3 as the active edition.
-3. Only after approval, prepare and submit a new Zenodo version. Do not publish it or claim a version-specific DOI until Zenodo registers it.
-4. After publication, update the repository status and links to identify the approved edition and its version DOI.
+1. Complete final content and licensing review of the v0.3 PDFs/ODTs, including third-party rights, and compare the GitHub review package with the 13 files deposited in Zenodo record 24660166.
+2. Record all required corrections and obtain the originating contributor's explicit approval of the corrected edition.
+3. Only after approval, create a **new Zenodo version from record 24660166** and deposit the corrected files. The existing published version must remain a historical record; do not imply its files were silently replaced.
+4. After the corrected version is published, update the repository status and links to identify the approved edition and its new version DOI.
 
 ## Scope and limitations
 
-This repository cleanup is not legal advice and does not guarantee removal of historic copies from all locations. The repository's Git history was deliberately preserved for provenance. No Zenodo record, historical GitHub release, or prior permission was modified.
+This repository cleanup is not legal advice and does not guarantee removal of historic copies from all locations. The repository's Git history was deliberately preserved for provenance. No Zenodo record, metadata, file, historical GitHub release, or prior permission was modified by this repository update.
