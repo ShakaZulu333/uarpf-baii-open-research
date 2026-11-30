@@ -1,11 +1,12 @@
 # v0.3 replacement and supersession plan
 
-**Status:** corrected v0.3 package staged on `collection-v0.3-staging`; repository-wide replacement and publication remain pending.
+**Status:** v0.3 review package merged into `main` under `collection-v0.3-draft/`; active-file replacement and Zenodo publication remain pending.
+**Last status update:** 30 November 2026
 **Last updated:** 30 November 2026
 
 ## Staged package
 
-The `collection-v0.3-draft/` directory on the staging branch contains:
+The `collection-v0.3-draft/` directory now exists on `main` following merge of PR #1 and contains:
 
 - Five revised PDFs.
 - Five corresponding editable ODT documents.
@@ -15,7 +16,7 @@ The `collection-v0.3-draft/` directory on the staging branch contains:
 
 The user downloaded and extracted the staging package on Fedora. The local `sha256sum -c SHA256SUMS.txt` check returned **12/12 OK** after the Markdown README checksum was corrected. The corrected manifest was committed to the staging branch and independently fetched from GitHub; its contents match the verified local manifest.
 
-The package is a draft collection, not a published Zenodo version. The GitHub staging directory is a review location, not yet the repository's active/current distribution.
+The package is a draft collection, not a published Zenodo version. The GitHub `collection-v0.3-draft/` directory is a review location, not yet the repository's active/current distribution. PR #1 was merged into `main` on 30 November 2026 (merge commit `195f829b0d539f0bd096ac3e27e13eadd5d8c4f5`). The merge added the draft package and README navigation; it did not replace the old root-level PDFs/DOCXs, publish a release, or modify Zenodo.
 
 ## Current active files on GitHub main
 
@@ -32,7 +33,7 @@ The current main-branch inventory includes these older binary files:
 - `UARPF_Expanded_Think_Tank_Research_Edition-3.pdf`
 - `UARPF_Expanded_Think_Tank_Research_Edition.docx`
 
-These ten older files remain in the main branch. The corrected PDF/ODT replacements are now committed on the staging branch inside `collection-v0.3-draft/`; they have **not** replaced the main-branch files or current top-level navigation. The reviewed package supplies ODT editions, not DOCX editions. Do not silently relabel ODT files as DOCX.
+These ten older files remain in the main branch. The corrected PDF/ODT files are now committed on `main` inside `collection-v0.3-draft/`; the README links to them as a draft. They have **not** replaced the older root-level files as the active/current distribution. The reviewed package supplies ODT editions, not DOCX editions. Do not silently relabel ODT files as DOCX.
 
 ## Replacement policy and remaining work
 
