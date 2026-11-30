@@ -44,7 +44,7 @@ This cleanup removes those files from the current branch's ordinary file listing
 
 ## Remaining work
 
-1. Complete final content and licensing review of the v0.3 PDFs/ODTs, including third-party rights, and compare the GitHub review package with the 13 files deposited in Zenodo record 24660166.
+1. Complete final content and licensing review of the v0.3 PDFs/ODTs, including third-party rights; reconcile the 13 Zenodo-deposited files against the 12 files in the GitHub SHA-256 manifest; synchronize the collection README ODT with its corrected Markdown counterpart; regenerate the manifest; and compare the GitHub review package with the Zenodo deposit.
 2. Record all required corrections and obtain the originating contributor's explicit approval of the corrected edition.
 3. Only after approval, create a **new Zenodo version from record 24660166** and deposit the corrected files. The existing published version must remain a historical record; do not imply its files were silently replaced.
 4. After the corrected version is published, update the repository status and links to identify the approved edition and its new version DOI.
