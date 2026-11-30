@@ -147,3 +147,58 @@ The roles above are distinct. This entry acknowledges participation in the devel
 ---
 
 **Archival principle:** The development process is part of the research. Origins, contributions, challenges, revisions, and unresolved questions should remain visible alongside the published outcomes.
+
+
+---
+
+## 7. Document identity and checksum chronology — clarification (30 November 2026)
+
+The recovered Claude review identifies the exact UARPF Expanded Think-Tank Research Edition PDF that Claude says it examined by its SHA-256:
+
+`e9458b5a71e66cbe4c9bdd167cca2b19fb0c0fdccb36dbe77bba0a051b9fe08f`.
+
+That hash identifies **Claude's reviewed UARPF source PDF**, not the four-page Claude review PDF itself.
+
+The four-page review PDF supplied to this archive process has a separately calculated SHA-256:
+
+`c47de89cb2ba38862dcb321a62af21b8f3bd9daa185e1d5ccc286fd1478bd373`.
+
+A later checksum value discussed during the collection review was:
+
+`96dd5e14a69361a4ada632601845c00a35327b45ff91e61a3440de84857c0ada`.
+
+The current GitHub v0.3 collection manifest, committed on 30 November 2026, identifies the UARPF Expanded Think-Tank Research Edition PDF with this SHA-256:
+
+`44bb91f16f2805d1856d71d6c5084f3624a7f3c3c8fe44e843d9779d736af184`.
+
+Its corresponding ODT entry is:
+
+`a30df36ddb3bf1a18b47c0631213bfc7a7f52485614f7b9ba8f1e2f8d82bf120`.
+
+The current manifest is available at [collection-v0.3-draft/SHA256SUMS.txt](../collection-v0.3-draft/SHA256SUMS.txt). GitHub history shows the manifest was first committed on 29 November and its README checksum was corrected on 30 November; the UARPF PDF entry is the same in both manifest commits. The value `96dd...` does **not** appear in the current manifest or its two recorded GitHub revisions and its source file/version has not yet been identified.
+
+### Contributor's recollection and evidentiary status
+
+The originating contributor clarified that the project went through two distinct checksum rounds. The earlier round related to a document/version that was subsequently restricted on Zenodo because of the licensing and copyright problems. A later round was generated for newer material incorporating the corrected licensing and copyright treatment. The contributor considers it likely that the later checksum corresponds to the corrected material.
+
+This recollection is important provenance, but the exact mapping of the earlier and later checksum values to the Zenodo deposits and local source files is not yet established from the available checksum manifests. In particular, it would be premature to assert that `96dd...` is the corrected edition's hash, or that the current GitHub v0.3 hash `44bb...` is byte-identical to the Zenodo file, without obtaining and hashing the corresponding deposited binaries.
+
+### Current interpretation — keep the identities separate
+
+1. `e945...` — the UARPF PDF Claude says it reviewed on 28 November 2026.
+2. `c47...` — the four-page Claude review PDF itself, supplied for archival examination.
+3. `96dd...` — a later checksum value previously recorded in the project discussion; its exact file/version association remains unverified.
+4. `44bb...` — the UARPF Expanded Think-Tank PDF listed in the current GitHub v0.3 SHA-256 manifest.
+5. `a30d...` — the matching current-manifest ODT file's separate checksum.
+
+Different SHA-256 values establish that the byte sequences differ; they do not, by themselves, establish which passages changed or whether a change was specifically about licensing, copyright, research content, or PDF generation. The Claude review therefore remains attached to the exact source hash Claude named. It must not automatically be treated as a review of the later corrected edition.
+
+### Verification steps still required
+
+- Locate the earlier checksum manifest or Zenodo file metadata that contains `96dd...`.
+- Identify the exact Zenodo record/version and filename associated with each checksum round.
+- If the corresponding binary files are available, download them and calculate SHA-256 locally; compare text and document structure to identify substantive changes.
+- Preserve the earlier restricted record as historical evidence; do not infer that restriction erased its publication or licensing history.
+- Do not replace, delete, or overwrite any historical checksum. Add later verification results as dated entries.
+
+**Process/provenance:** The contributor supplied the distinction between the earlier licensing-problem version and the later corrected material. ChatGPT inspected the recovered Claude review PDF and the GitHub manifest history, separated the hashes by what they identify, and recorded unresolved mappings rather than guessing.
