@@ -14,7 +14,7 @@ The latest archival publication is the **UARPF/BAII Open Research Collection, Ve
 - [GitHub Release — Version 0.2](https://github.com/ShakaZulu333/uarpf-baii-open-research/releases/tag/v0.2)
 - [Research Roadmap](RESEARCH_ROADMAP.md)
 
-A revised **Collection Version 0.3** has been prepared and is available for review in the [staging collection directory](collection-v0.3-draft/). It is not yet the active main-branch distribution and has not been published to Zenodo. Do not cite it as a published edition or assign it a version-specific DOI. The v0.2 publication remains the published archival edition until a later version is formally approved and deposited.
+A revised **Collection Version 0.3** has been prepared and is available for review in the [v0.3 draft collection directory](collection-v0.3-draft/) on the main branch. It is not yet designated as the active/current edition and has not been published to Zenodo. Do not cite it as a published edition or assign it a version-specific DOI. The v0.2 publication remains the published archival edition until a later version is formally approved and deposited.
 
 ### Staged Version 0.3 documents
 
