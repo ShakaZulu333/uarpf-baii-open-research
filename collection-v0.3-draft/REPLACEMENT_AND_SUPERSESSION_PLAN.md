@@ -1,26 +1,24 @@
-# v0.3 replacement and supersession plan
+# v0.3 replacement and supersession record
 
-**Status:** v0.3 review package merged into `main` under `collection-v0.3-draft/`; active-file replacement and Zenodo publication remain pending.
+**Status:** Superseded v0.2 files removed from the current `main` branch; v0.3 review package remains unpublished and pending final review.
 **Last status update:** 30 November 2026
-**Last updated:** 30 November 2026
 
-## Staged package
+## v0.3 package
 
-The `collection-v0.3-draft/` directory now exists on `main` following merge of PR #1 and contains:
+The `collection-v0.3-draft/` directory on `main` contains:
 
-- Five revised PDFs.
-- Five corresponding editable ODT documents.
+- Five revised PDFs and five corresponding editable ODT documents.
 - The v0.3 collection README in Markdown and ODT.
-- `SHA256SUMS.txt`, covering the 12 collection documents.
-- This replacement and supersession plan.
+- `SHA256SUMS.txt`, covering the 12 collection files.
+- This replacement and supersession record.
 
-The user downloaded and extracted the staging package on Fedora. The local `sha256sum -c SHA256SUMS.txt` check returned **12/12 OK** after the Markdown README checksum was corrected. The corrected manifest was committed to the staging branch and independently fetched from GitHub; its contents match the verified local manifest.
+The user downloaded and extracted the staging package on Fedora. The local `sha256sum -c SHA256SUMS.txt` check returned **12/12 OK** after the Markdown README checksum was corrected. The corrected manifest was committed and independently fetched from GitHub. This verifies the local package against its manifest; it is not a binary-byte-for-byte comparison of every GitHub object.
 
-The package is a draft collection, not a published Zenodo version. The GitHub `collection-v0.3-draft/` directory is a review location, not yet the repository's active/current distribution. PR #1 was merged into `main` on 30 November 2026 (merge commit `195f829b0d539f0bd096ac3e27e13eadd5d8c4f5`). The merge added the draft package and README navigation; it did not replace the old root-level PDFs/DOCXs, publish a release, or modify Zenodo.
+PR #1 was merged into `main` on 30 November 2026 (merge commit `195f829b0d539f0bd096ac3e27e13eadd5d8c4f5`). The package remains a review draft and is not a published Zenodo version.
 
-## Current active files on GitHub main
+## Active distribution cleanup completed
 
-The current main-branch inventory includes these older binary files:
+On 30 November 2026, the following ten superseded root-level v0.2 PDF/DOCX files were deleted from the current `main` tree:
 
 - `BAII_Expanded_Think_Tank_Research_Edition-1.pdf`
 - `BAII_Expanded_Think_Tank_Research_Edition.docx`
@@ -33,27 +31,24 @@ The current main-branch inventory includes these older binary files:
 - `UARPF_Expanded_Think_Tank_Research_Edition-3.pdf`
 - `UARPF_Expanded_Think_Tank_Research_Edition.docx`
 
-These ten older files remain in the main branch. The corrected PDF/ODT files are now committed on `main` inside `collection-v0.3-draft/`; the README links to them as a draft. They have **not** replaced the older root-level files as the active/current distribution. The reviewed package supplies ODT editions, not DOCX editions. Do not silently relabel ODT files as DOCX.
+The old root-level collection README and checksum manifest were also removed from the current tree because they described the superseded downloadable file set. The root README was rewritten to direct readers to the v0.3 review package and to explain the historical licensing distinction.
 
-## Replacement policy and remaining work
+This cleanup removes those files from the current branch's ordinary file listing and current download paths. It does **not** erase earlier Git commits, GitHub release assets, forks, caches, the published Zenodo v0.2 record, or copies already downloaded. No Git history rewrite was performed.
 
-1. Review the staged documents and confirm the PDF/ODT pairs and license notices are acceptable.
-2. Prepare a deliberate update to the repository README and index/navigation so the v0.3 files are clearly identified as the proposed current edition.
-3. Only after review and explicit approval, update the main branch's active distribution/navigation and clearly mark older files as superseded or move them into a historical archive. Preserve provenance and links.
-4. Preserve the old v0.2 Zenodo record and GitHub release. Do not delete or rewrite historical records.
-5. State clearly that prior CC BY 4.0 permissions remain in force for copies previously distributed under that license; the revised current edition is CC BY-SA 4.0. Do not claim retroactive revocation.
-6. Recompute and verify hashes for the final repository distribution after any approved changes. The current manifest covers the 12 collection documents, not the ZIP itself.
-7. Only after repository review and approval, prepare a Zenodo new-version deposit. Do not publish it or claim a version-specific DOI until the user explicitly approves publication and Zenodo registers the version DOI.
+## Licensing distinction
 
-## Current status and limitations
+- The revised v0.3 draft documents are designated CC BY-SA 4.0, subject to third-party rights and their individual notices.
+- Version 0.2 was originally distributed under CC BY 4.0. Permissions already granted for those copies remain valid and are not revoked or retroactively altered.
+- The historical v0.2 Zenodo record and GitHub release are preserved as archival records. Their existence does not make the old root-level documents part of the current main-branch distribution.
+- The repository's current `LICENSE` notice explains the general current license and historical exception. It does not purport to relicense copies already distributed under CC BY 4.0.
 
-- The ten corrected binary files are present on the staging branch in `collection-v0.3-draft/`.
-- The corrected manifest is committed to staging and its GitHub copy has been checked.
-- Local verification returned 12/12 OK.
-- Main-branch files and top-level README remain unchanged; therefore the repository-wide replacement and licensing conversion are not complete.
-- No Zenodo record or published GitHub release has been changed.
-- The draft pull request remains open and unmerged.
+## Remaining work
 
-## Preservation and authorization
+1. Complete final content and licensing review of the v0.3 PDFs/ODTs, including third-party rights.
+2. Confirm the user approves v0.3 as the active edition.
+3. Only after approval, prepare and submit a new Zenodo version. Do not publish it or claim a version-specific DOI until Zenodo registers it.
+4. After publication, update the repository status and links to identify the approved edition and its version DOI.
 
-The v0.3 branch and pull request are staging/review artifacts only. Historical v0.2 records and files must remain available as historical material. Do not merge the pull request, delete or relocate historical files, change main-branch distribution, or publish a Zenodo version without the user's explicit approval.
+## Scope and limitations
+
+This repository cleanup is not legal advice and does not guarantee removal of historic copies from all locations. The repository's Git history was deliberately preserved for provenance. No Zenodo record, historical GitHub release, or prior permission was modified.
