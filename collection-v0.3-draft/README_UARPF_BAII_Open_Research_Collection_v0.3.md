@@ -1,10 +1,11 @@
 # Open Research Collection: UARPF and BAII
 
 **Collection title:** Open Research Index: Universal AI Rights and Protection Framework (UARPF) and Biological Artificial Intelligence Integration (BAII)  
-**Collection version:** 0.3 — revised collection draft  
+**Collection version:** 0.3 — prematurely published edition under review  
 **README revision:** 0.3 — 29 November 2026  
 **Concept DOI:** https://doi.org/10.5281/zenodo.24624329  
-**Status:** Unpublished Zenodo new-version draft. The version-specific DOI will be identified in the published record.
+**Zenodo record/version DOI:** https://doi.org/10.5281/zenodo.24660166  
+**Status:** Published on Zenodo on 29 November 2026 before final review was complete. The originating contributor has confirmed that publication occurred accidentally. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. This GitHub package is retained for review and correction; do not treat the Zenodo v0.3 deposit as the finalized collection.
 
 ## Purpose
 
@@ -87,6 +88,6 @@ Please preserve accurate attribution and distinguish original contributions, AI-
 
 ## Citation guidance
 
-Once the new Zenodo version is published and its version-specific DOI is registered, cite the collection using its final Zenodo metadata and DOI. The concept DOI identifies the continuing collection. The version-specific DOI identifies this particular edition.
+The Zenodo v0.3 record (DOI 10.5281/zenodo.24660166) is already published, but it was published accidentally before final review was complete. It should be cited only when specifically discussing that premature v0.3 deposit, not as the approved final collection. The concept DOI identifies the continuing collection; the version-specific DOI identifies this particular deposit.
 
-Until publication, the new-version draft remains unpublished and its version-specific DOI should not be represented as an active, registered publication identifier.
+After the documents have been fully reviewed and the originating contributor explicitly approves the corrected edition, prepare a **new Zenodo version** from record 24660166. Do not attempt to represent changed files as though they were silently substituted into the existing published version. Zenodo's [versioning guidance](https://help.zenodo.org/docs/deposit/manage-versions/) explains the new-version workflow.
