@@ -1,0 +1,53 @@
+# Initial Development Record — New Document Project
+
+**Date:** 30 November 2026  
+**Status:** Initial development only; work is expected to continue.  
+**Document subject:** Not yet disclosed or formally identified.
+
+## Purpose of this record
+
+This entry preserves the initial setup conversation for a forthcoming document. The user indicated that the subject has been hinted at in earlier conversations and developmental work, but has not yet been fully introduced in this session. The subject must not be guessed or inferred prematurely.
+
+This is an opening provenance record, not a completed research record or a statement of the document's conclusions.
+
+## Standing instructions established by the user
+
+The user established the following rules for work on this document:
+
+1. **Record and archive the interaction.** All interaction between the user and ChatGPT concerning this document is to be recorded and archived as the work develops. The developmental record should preserve the evolution of the material, including original ideas, questions, edits, corrections, additions, disagreements, and decisions.
+2. **Watch for legal risk.** ChatGPT is to flag material or wording that could reasonably be conveyed as illegal or as endorsing unlawful conduct. Concerns should be explained before potentially problematic wording is incorporated. The user's intended meaning should not be silently changed. ChatGPT should not present its review as a definitive legal determination.
+3. **Remain faithful to source material.** Editing should stay as true to the user's source material as possible. The user's meaning, terminology, and intent should be preserved. The user's original material must be distinguishable from editorial changes, interpretations, and suggestions. Substantive changes should not be made silently.
+
+The user stated that additional rules may be added as the project progresses. Any such additions should be recorded as amendments to these initial instructions.
+
+## Source material and editing plan
+
+The user plans to provide:
+- An ODT document containing dictated thoughts.
+- A ZIP archive containing related material.
+- Images and ZIP material may be supplied later if upload limits or other constraints prevent providing them immediately.
+
+The user intends ChatGPT to edit the dictated material rather than requiring the user to clean up the speech-to-text transcription first. The editing work is to correct transcription errors, spelling, punctuation, grammar, and sentence structure while preserving the user's meaning. Uncertainties and potentially substantive editorial decisions should be flagged rather than guessed.
+
+No source files had been uploaded at the time of this initial record. No substantive editing or conclusions have therefore been made.
+
+## YouTube channel context
+
+The user stated that their YouTube channel will be mentioned in the document. The user specifically clarified that the channel is **not primarily devoted to the subject matter of this forthcoming document**. Any description should accurately reflect that distinction and must not imply that the channel's principal purpose or content is this subject.
+
+The channel name or URL has not yet been supplied. Relevant channel material, the user's own statements, third-party material, and any jointly developed text should be distinguished accurately. No ownership, authorship, quotation, or republication assumptions should be made without evidence.
+
+## Related work deliberately on hold
+
+A separate research task concerning prejudice arising from difference, AI threat narratives, and the video that prompted that discussion remains on hold until the user returns to it. It is not to be conflated with this new document, whose subject is not yet identified.
+
+## Current status and next steps
+
+- This entry records only the initial project instructions and context.
+- Await the user's ODT and ZIP uploads.
+- Review the supplied source material before attempting substantive editing.
+- Preserve an identifiable original-source record alongside edited text.
+- Maintain a dated developmental history as further interactions occur.
+- Obtain the user's approval before external publication, distribution, or other consequential changes.
+
+**Archival note:** This project is explicitly ongoing. This initial entry is intended to be supplemented by later dated records as the document's source material is examined and the work advances.
