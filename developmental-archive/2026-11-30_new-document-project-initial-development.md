@@ -81,3 +81,12 @@ The user stated that they are screen-recording the full development process for 
 The screen recordings should be treated as complementary evidence alongside the conversation history, original dictations and source files, edited document versions, and GitHub archival entries. Where a specific event, wording, date, or sequence matters, the recordings may help corroborate the record. The existence of recordings is user-reported; no recording files have been supplied or independently examined in this session.
 
 Future archival notes should identify relevant recordings or recording segments when the user provides them, while avoiding exposure of private information (such as account details, email addresses, credentials, or unrelated personal material) in public project records.
+
+
+## Immutable source statement (30 November 2026)
+
+The user explicitly designated the following wording as an item that must never be changed:
+
+> a life lived under  bureaucratic governmental oppression, develops a mind that produces concepts such as these...
+
+This is protected source wording. Preserve it exactly, including the two spaces between “under” and “bureaucratic,” the comma, and the ellipsis. Do not correct, rewrite, paraphrase, shorten, or substitute any part of it unless the user explicitly authorizes a change. Keep it distinguishable from any surrounding editorial text or interpretation.
