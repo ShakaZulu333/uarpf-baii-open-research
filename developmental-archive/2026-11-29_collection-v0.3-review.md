@@ -1,7 +1,7 @@
 # UARPF/BAII Collection v0.3 — Review and Change Log
 
 **Review date:** 29 November 2026  
-**Status:** Corrected working draft; not published to Zenodo  
+**Status:** Review/change-log record. Its original draft-status statements are historical and are superseded by the dated publication-status correction appended below.  
 **Scope:** Cross-document consistency, attribution, publication-history references, PDF/ODT correspondence, and file integrity.
 
 ## Summary
@@ -145,3 +145,28 @@ The published version history for concept DOI 10.5281/zenodo.24621361 lists this
 The user completed the Zenodo New Version workflow, supplied the published record details, and reviewed the resulting metadata and files. ChatGPT assisted with workflow guidance, publication-history interpretation, and repository documentation. This archival note records the publication and the observed version-family structure; it does not assert independent scientific peer review or validation of UARPF proposals.
 
 The repository README was also updated to list the Original Research Edition publication, record DOI, and concept DOI. The README update was committed as `d8113a1f4fba0486ec670d032b91cd5f2039699f`.
+
+
+## Follow-up correction — premature Zenodo publication of Collection v0.3 (30 November 2026)
+
+The earlier review and supersession entries above correctly described the status at the time they were written: the v0.3 files were being prepared and reviewed as a draft. A later publication event changed the Zenodo record status.
+
+The originating contributor subsequently supplied the Zenodo record page showing:
+
+- **Record:** https://zenodo.org/records/24660166
+- **Version DOI:** https://doi.org/10.5281/zenodo.24660166
+- **Concept DOI:** https://doi.org/10.5281/zenodo.24624329
+- **Displayed status:** Published 29 November 2026, Version 0.3, Public/Open.
+- **Deposited file count shown on the page:** 13.
+
+The contributor explicitly clarified that the record was published accidentally before the collection was finished and checked. Accordingly, the correct status distinction is:
+
+- The Zenodo v0.3 record **is published** and remains an existing public archival record.
+- The contributor has **not approved it as the final collection edition**.
+- The GitHub `collection-v0.3-draft/` package remains a working review/correction package.
+- The earlier statements in this log that the v0.3 Zenodo record was unpublished describe the earlier state and are superseded by this dated correction; they should not be read as the current status.
+- The existing Zenodo record and its files have not been altered by this documentation update.
+
+The next publication step, if and when the contributor approves the corrected collection, is to create a new Zenodo version from record 24660166. This preserves the prematurely published v0.3 record as part of the publication history. No new version is to be published until the documents have been reviewed and the contributor has explicitly approved the final files.
+
+**Process/provenance:** The contributor identified the accidental publication and clarified its status. ChatGPT reviewed the repository documentation and updated the GitHub record to distinguish publication status from approval status. This entry documents the correction; it does not claim that the v0.3 research content has been fully reviewed or validated.
