@@ -58,3 +58,12 @@ The corrected manifest was committed to the staging branch. It was subsequently 
 The replacement plan and draft pull-request description were then identified as stale because they still said the revised binaries had not been committed. They are being updated to distinguish: (a) binaries now staged and verified locally, from (b) main-branch active distribution and navigation not yet replaced. The pull request remains draft and unmerged. No main-branch files, historical releases, or Zenodo records have been changed.
 
 **Human/AI process note:** The user performed the local download, extraction, checksum commands, manifest correction, and GitHub UI commit. ChatGPT assisted with the review, troubleshooting, GitHub inspection, and archival documentation.
+
+
+## Follow-up milestone — removal of superseded root-level downloads (30 November 2026)
+
+Following the user's reaffirmation that the original objective was to stop future visitors from obtaining the superseded v0.2 documents and treating their CC BY 4.0 notices as the current distribution, the active `main` branch was cleaned up. Ten old root-level PDF/DOCX research files, the old root-level collection README, and its checksum inventory were removed from the current branch. The root README was rewritten to direct readers to the v0.3 review package and accurately explain the historical license distinction. The v0.3 replacement/supersession plan was updated to record the exact removals and remaining review steps.
+
+The published Zenodo v0.2 record and GitHub v0.2 release were deliberately preserved. No Git history rewrite was performed. Consequently, prior commits, release assets, forks, caches, and previously downloaded copies may remain accessible; this action removes the old files from the current main-branch distribution, not from every historical or third-party location. No prior CC BY 4.0 permission is revoked or retroactively altered. The v0.3 documents remain a review draft and have not been published to Zenodo.
+
+**Human/AI process note:** The user reaffirmed the objective and authorized completion. ChatGPT performed the repository inspection, file removals, navigation correction, and archival update. No historical publication or Git history was rewritten.
