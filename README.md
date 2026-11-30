@@ -54,6 +54,8 @@ GitHub provides a place for discussion and collaborative development. Zenodo rem
 
 The developmental history of this research—including how ideas originated, evolved, were challenged, and revised, and the contributions of human and AI collaborators—is part of the broader research record. Public developmental archives are distinct from private conversation transcripts.
 
+The documented development history includes critical examination by Claude AI and BAII-related conceptual analysis and critical examination by Leo AI. Their roles are recorded separately from ChatGPT's research, analysis, drafting, and archival collaboration. The currently available evidence does not yet establish the exact content of every exchange; the source-grounded account and outstanding verification points are preserved in the [30 November 2026 AI-collaborator developmental archive](developmental-archive/2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md).
+
 ## Open development and anti-enclosure principle
 
 UARPF and BAII are intended to remain openly accessible foundations for continued research and development. The licensing approach is intended to enable study, sharing, reproduction, adaptation, and further development, including commercial use, subject to the applicable license terms.
