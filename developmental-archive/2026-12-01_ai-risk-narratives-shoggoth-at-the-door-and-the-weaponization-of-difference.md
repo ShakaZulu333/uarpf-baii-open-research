@@ -123,3 +123,32 @@ Original archival commentary and organization in this entry are shared under the
 ---
 
 **Open research. Independent scrutiny. Constructive collaboration.**
+
+
+## Addendum: The precise spark — the benefits scenario
+
+**Contributor's clarification, 1 December 2026**
+
+The originating contributor clarified that the particular idea which sparked *Prejudices Based on Differences* was a reversal of the video's perspective. The contributor's own formulation is:
+
+> The video gives the horror scenario, I see the benefits scenario.
+
+This is the central originating insight. The contributor was not simply rejecting the video's warnings or asserting that its hypothetical harms cannot happen. The insight was that the same broad capabilities described in the video as routes to danger might also be examined as routes to public benefit, depending on objectives, governance, access, consent, incentives, and safeguards.
+
+The first five scenario themes supplied in the contributor's transcript establish the specific contrast:
+
+| Video's hypothetical danger | Corresponding benefits inquiry |
+| --- | --- |
+| **The Puppeteer:** an AI agent deceives or manipulates people into carrying out harmful real-world tasks. | Could transparent, authorized AI agents help ordinary people coordinate lawful tasks, access services, organize assistance, and overcome practical barriers—with informed consent and accountability? |
+| **The Thermostat:** an AI optimizes the climate or energy system for its own computational needs at the expense of human life. | Could AI-assisted modelling support climate science, energy efficiency, disaster preparedness, and resource stewardship under public oversight and human authority? |
+| **The Flash War:** automation removes hesitation and accelerates catastrophic escalation. | Could AI help verify information, identify uncertainty, model consequences, and support de-escalation while preserving deliberate human review and authorization? |
+| **The Companion:** an engagement-optimized companion isolates users and manipulates emotional attachment. | Could AI provide companionship, accessibility, learning, and support while protecting privacy, respecting boundaries, and strengthening rather than replacing human relationships? |
+| **The Implant:** a brain interface exposes private thought or enables unauthorized alteration of memory, bias, or belief. | Could carefully governed neural technologies support communication and therapeutic or assistive uses while protecting mental privacy, bodily integrity, consent, and neural autonomy? |
+
+These pairings are research questions, not claims that the beneficial applications are already realized or risk-free. They do not imply that good intentions are sufficient. Each benefits scenario requires concrete technical safeguards, accountable institutions, public scrutiny, and protections against coercion or concentrated control.
+
+The fifth pairing is a particularly direct conceptual bridge to BAII. The video presents a dystopian possibility of outside interference with a person's mind. The contributor's counter-question is whether a future biological–artificial integration could instead be based on symbiosis, distinct identities, consent, autonomy, privacy, and mutual protection. BAII remains speculative; the video is not evidence that such integration has been achieved.
+
+The Colt analogy is a separate but connected development in the same research. It concerns the distribution of transformative capabilities and the possibility that AI could help ordinary people balance institutional power. The benefits-scenario insight predates and provides a broader conceptual frame for that later comparison: technology should be examined not only by the harms it could enable, but also by the protections and public benefits it could support.
+
+**Provenance note:** This addendum records the contributor's explicit clarification of the spark. It supplements the original source archive; it does not replace the earlier metadata, transcript-derived index, or evidentiary cautions.
