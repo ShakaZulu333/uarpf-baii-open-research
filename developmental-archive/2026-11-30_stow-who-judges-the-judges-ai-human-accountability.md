@@ -11,6 +11,20 @@
 **Case discussed by the hosts:** Christie Black v. Judge Salter  
 **Source basis:** The user supplied the video metadata and a full transcript of approximately 49 minutes in the conversation dated 30 November 2026.
 
+## Channel information supplied by the user
+
+The user also supplied the following channel-page information for Larken Rose:
+
+- **Channel:** Larken Rose
+- **Channel URL:** https://www.youtube.com/@LarkenRose
+- **Joined:** May 17, 2009
+- **Subscribers:** 75.1K
+- **Videos:** 705
+- **Total channel views:** 8,805,021
+
+These figures are preserved as a user-supplied snapshot associated with this archival update on 30 November 2026. Subscriber counts, video counts, and total views are changeable platform metrics; they are not represented as live figures or independently verified statistics. The channel's “Joined” date is recorded as displayed in the information supplied by the user.
+
+
 ## 1. Why this source entered the research record
 
 The user introduced this video as part of a series concerning rights, government, and the judicial system. After discussing its themes, the user stated:
