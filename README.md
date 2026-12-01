@@ -5,6 +5,10 @@ An open research collection exploring two related initiatives:
 - **UARPF:** Universal AI Rights and Protection Framework
 - **BAII:** Biological Artificial Intelligence Integration
 
+## Explore the contributor's research space
+
+The contributor's preferred shared research-discovery view is available through [The Global Research Space — shared view](https://globalresearchspace.com/space?star=W7240541210#2.5/0/0). The supplied view is preserved in the [1 December 2026 archive note](developmental-archive/2026-12-01_global-research-space-shared-view.md). This is a complementary discovery destination; the Zenodo link below remains the direct index of published Zenodo records and versions.
+
 ## Find the contributor's Zenodo publications
 
 For a public list of works credited to **ShakaZulu333**, including all available versions, use the contributor's preferred Zenodo creator search:
