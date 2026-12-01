@@ -77,6 +77,10 @@ UARPF and BAII are intended to remain openly accessible foundations for continue
 
 CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a compatible ShareAlike license, as specified by its terms. It does not grant exclusive ownership of underlying ideas, facts, or methods, or of independently created expression.
 
+## Zenodo AI-use disclosure and metadata policy
+
+The repository's [Zenodo AI-use disclosure and metadata policy](ZENODO_AI_USE_AND_METADATA_POLICY.md) distinguishes document-level acknowledgment of AI assistance from Zenodo creator/contributor metadata and sets the project's verification standard for deposits.
+
 ## Copyright, attribution, and licensing history
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
