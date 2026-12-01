@@ -48,6 +48,12 @@ UARPF examines potential AI identity, autonomy, welfare, rights, privacy, protec
    - Explore institutional responsibilities, review procedures, transparency, and remedies when a system's interests or proposed protections are implicated.
    - Distinguish legal compliance from broader moral or ethical evaluation.
 
+5. **Study institutional accountability and AI-assisted public scrutiny**
+   - Examine how individuals can question decisions by powerful institutions, including government agencies and courts, while distinguishing allegations, evidence, and established findings.
+   - Explore responsible AI–human assistance with organizing public records, tracing decision histories, identifying inconsistencies for human review, and explaining complex procedures.
+   - Require source verification, transparent uncertainty, human judgment, privacy safeguards, and accountability for AI-assisted analysis.
+   - The user's 30 November 2026 discussion of *S.T.O.W. — Who Judges the Judges?* is preserved in the [developmental archive](developmental-archive/2026-11-30_stow-who-judges-the-judges-ai-human-accountability.md). Claims made by the video's hosts are not treated as independently established facts.
+
 ### Useful contributions
 
 - Critical review of definitions, assumptions, and tier distinctions.
