@@ -87,6 +87,9 @@ This record does not claim that Spencer Ryan endorses BAII or UARPF, has partici
 - Further technical examination should distinguish the creator's actual implementation from benefits and possibilities inferred from the short description.
 - If a transcript, screenshots, or guide details are later supplied and reviewed, this entry may be expanded with clear source attribution and a dated revision.
 
+
+A related developmental source, the [Redwood Research discussion of AI beginning to build AI](2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md), examines how AI-assisted research and development could affect cumulative knowledge, oversight, provenance, and coordination. Shared persistent memory and AI-assisted R&D remain distinct topics; their relationship is exploratory.
+
 ---
 
 **Archive note:** This is a developmental source record and research prompt. It preserves why the contributor considers the source relevant: the potential benefits of developing shared, persistent AI memory further. It is not a formal BAII finding and does not establish consciousness, identity, or biological integration.
