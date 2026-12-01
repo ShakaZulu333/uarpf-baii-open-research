@@ -5,6 +5,12 @@
 **Evidence type:** User-authored public livestream chat comments, preserved in a screenshot  
 **Platform/context:** YouTube livestream, Trader Merlin — “Is Your Money Safe? — AI, Cyberattacks & the Growing Threat to Your Wealth! – 12/01/26”
 
+## Original screenshot evidence
+
+![YouTube livestream screenshot showing the two comments posted by @ShakaZulu333 in the right-hand Top chat panel.](./Livestream%20I%20had%20Chat%20GPT%20helped%20ensure%20the%20security%20of%20my%20GitHub%202fa.png)
+
+[Open the original screenshot in the repository](./Livestream%20I%20had%20Chat%20GPT%20helped%20ensure%20the%20security%20of%20my%20GitHub%202fa.png).
+
 ## What the screenshot shows
 
 The screenshot shows the YouTube livestream and its right-hand **Top chat** panel. Two consecutive messages are visibly posted by **@ShakaZulu333**. These are the user's own comments, not statements made by the livestream host or other viewers.
