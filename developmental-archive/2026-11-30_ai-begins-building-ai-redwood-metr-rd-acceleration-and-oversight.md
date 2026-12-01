@@ -27,8 +27,8 @@ The description includes the appeal: “If you’re a politician, a member of Co
 
 ## 2. Primary sources cited by the video
 
-- **METR, “Independent Assessment of AI R&D Acceleration at Anthropic in October 2026,” published November 5, 2026:** https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/
-- **METR report PDF:** https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf
+- **METR, “Independent Assessment of AI R&D Acceleration at Anthropic in October 2026,” published November 5, 2026 (report PDF):** https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf
+- **METR report web publication:** https://metr.substack.com/p/2026-11-05-anthropic-ai-rd-acceleration-assessment
 - **OpenAI, “Our first phase of embedded assessments,” published November 16, 2026:** https://openai.com/index/our-first-phase-of-embedded-assessments/
 - **Paul Christiano, “AI Alignment: What’s Working and What’s Not,” The Hinton Lectures 2026 (Night 1):** https://www.youtube.com/watch?v=-Ef0ocEoBCs
 - **Redwood Research:** https://www.redwoodresearch.org/
