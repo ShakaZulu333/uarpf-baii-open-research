@@ -24,3 +24,11 @@ This is a curated public navigation record. It does not reproduce private conver
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
 ChatGPT (GPT-6) — AI research, analysis, and drafting collaboration.
+
+## Contributor's confirmation of preferred link
+
+On 1 December 2026, the contributor reconfirmed that this exact all-versions search link works best and asked that it remain the preferred public Zenodo discovery link. Preserve the query string exactly, including `f=allversions%3Atrue`, which requests the all-versions view:
+
+https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch
+
+The ampersands shown in the URL are ordinary URL query separators; they are not preceded by backslashes in the actual link.
