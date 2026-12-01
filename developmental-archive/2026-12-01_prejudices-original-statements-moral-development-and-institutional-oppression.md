@@ -10,7 +10,7 @@
 
 This record preserves selected original statements by the originating human contributor that are central to *Prejudices Based on Differences*. The quotations retain the wording, spelling, capitalization, punctuation, and sentence structure recovered from the private developmental records. They are presented as the contributor's statements, not as independently verified findings.
 
-The contributor authorized this material to be included in the public GitHub research collection. This record does not reproduce private conversation transcripts or claim to be a complete transcript.
+This public record contains only the selected statements retained for public preservation. It does not reproduce private conversation transcripts or claim to be a complete transcript.
 
 ## 1. Original statement: perceived AI suffering and human moral development
 
