@@ -28,7 +28,7 @@ The actual Zenodo contributor metadata identifies:
 - **Contributor name:** ChatGPT (GPT-6) aka Freddy
 - **Contributor role:** Researcher
 
-The contributor metadata itself was correctly entered. The error was the presence of the metadata-entry instructions in the publication's Description.
+The field was populated with ChatGPT (GPT-6) aka Freddy and the role Researcher, but a subsequent compliance review establishes that this was not permitted under Zenodo's generative-AI policy. Zenodo states that AI tools cannot be listed as authors/creators or contributors. The metadata entry therefore requires a metadata-only correction as well as the separate Description cleanup. The earlier assessment that the contributor metadata was correctly entered was mistaken.
 
 The substantive paragraphs describing ChatGPT's research assistance, analysis, interpretation, intellectual discussion, and drafting collaboration are separate publication content and were not identified as the error. The correction under consideration is limited to removing the two instruction lines from the Description in a future version.
 
@@ -69,3 +69,12 @@ This attribution records the documented actions and does not transfer the user's
 ---
 
 **Archival principle:** Preserve the work, the process that produced it, the mistakes discovered along the way, and the decisions made in response.
+
+
+## 7. Subsequent Zenodo AI-policy compliance review — 1 December 2026
+
+Zenodo's published generative-AI policy states that AI tools cannot be listed as authors/creators or contributors and that substantive AI use should instead be disclosed in the record Description. The historical Version 1.0 metadata entry naming ChatGPT as a Researcher is therefore non-compliant and should be corrected by removing the AI contributor entry while retaining an accurate Description disclosure. Zenodo permits metadata edits to published records without creating a new version or changing the DOI. The files and historical Version 1.0 remain unchanged.
+
+**Status:** Correction not yet verified. This archive records the issue and required action; it does not claim that the Zenodo record has already been edited.
+
+Official guidance: https://support.zenodo.org/help/en-gb/13-policies/227 and https://support.zenodo.org/help/en-gb/1-upload-deposit/64-can-i-edit-records-after-they-have-been-published
