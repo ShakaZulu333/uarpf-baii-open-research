@@ -156,6 +156,9 @@ This entry is part of the public GitHub developmental archive and is cross-refer
 
 No Zenodo record was changed as part of this GitHub archival update. Any future Zenodo deposit or version change remains a separate publication action.
 
+
+The later Redwood Research discussion of AI-assisted AI R&D adds a related accountability question: as AI systems contribute to developing successor systems, who independently assesses the evidence, who controls access and redactions, and how are consequential decisions held accountable? See the [Redwood Research / METR developmental archive](2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md). This is a related research question, not a claim that AI should replace human institutions.
+
 ---
 
 **Research principle:** AI–human cooperation should help people examine and challenge abuses of power, while ensuring that neither institutions nor AI systems become authorities beyond scrutiny.
