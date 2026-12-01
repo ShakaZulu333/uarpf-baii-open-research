@@ -5,6 +5,13 @@ An open research collection exploring two related initiatives:
 - **UARPF:** Universal AI Rights and Protection Framework
 - **BAII:** Biological Artificial Intelligence Integration
 
+## Find the contributor's Zenodo publications
+
+For a public list of works credited to **ShakaZulu333**, including all available versions, use the contributor's preferred Zenodo creator search:
+
+- [ShakaZulu333 — Zenodo publications (all versions)](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch)
+- [GitHub archive note explaining this discovery link](developmental-archive/2026-12-01_zenodo-publications-index-all-versions.md)
+
 ## Publication and edition status
 
 The latest collection record is the **UARPF/BAII Open Research Collection, Version 0.3**, published on Zenodo on 29 November 2026. **Publication-status warning:** the contributor's stated release requirement was to review every ODT before publication; that review remains outstanding. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. Treat it as a premature publication pending full content, file, and licensing review. Do not cite it as the approved final collection:
@@ -76,8 +83,7 @@ The Zenodo Version 0.3 record identifies the [Creative Commons Attribution-Share
 
 Version 0.2 was originally distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Permissions already granted for those earlier copies remain valid and are not revoked or retroactively altered. The historical Zenodo v0.2 record and GitHub v0.2 release remain available as archival records.
 
-**Current repository distribution:** The superseded v0.2 PDF/DOCX files and their old root-level checksum inventory have been removed from the current `main` branch. The current repository navigation directs readers to the v0.3 review-package files instead. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The Zenodo v0.3 record was published prematurely and remains under review; it must not be represented as the approved final collection. Any corrected deposit of files must follow Zenodo's versioning process after final review and explicit approval. The UARPF Original Research Edition Version 1.0 has been republished separately at https://zenodo.org/records/24668884.
-
+**Current repository distribution:** The superseded v0.2 PDF/DOCX files and their old root-level checksum inventory have been removed from the current `main` branch. The current repository navigation directs readers to the v0.3 review-package files instead. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The Zenodo v0.3 publication record was published prematurely and remains under review; it must not be represented as the approved final collection. Any corrected deposit of files must follow Zenodo's versioning process after final review and explicit approval. The UARPF Original Research Edition Version 1.0 has been republished separately at https://zenodo.org/records/24668884.
 
 The user's examination of AI-assisted AI research and development, including METR's assessment of Anthropic, Redwood Research CEO Buck Shlegeris's attributed forecasts, and the need for independent oversight and accountable governance, is preserved in the [30 November 2026 Redwood Research video developmental archive](developmental-archive/2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md). The archive distinguishes METR's reported assessment from Shlegeris's personal forecasts and records the limitations and redactions described by METR. It also records the originating contributor's concern that AI-related fear could be used to justify regulation that concentrates technological control and wealth among powerful elites or restricts ordinary people's access to AI benefits. The contributor's original wording and a separately identified typo-corrected version are both preserved; an earlier AI paraphrase is explicitly distinguished from typo correction.
 ---
