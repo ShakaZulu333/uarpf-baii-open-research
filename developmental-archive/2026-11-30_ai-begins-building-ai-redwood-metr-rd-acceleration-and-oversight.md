@@ -116,6 +116,27 @@ The contrast is important to preserve in future UARPF / BAII analysis:
 
 The second is the originating contributor's proposed alternative, not a conclusion drawn by the video speakers.
 
+
+### 8.1 The originating contributor's concern — regulation, concentrated control, and public access
+
+The originating contributor raised a further concern about how public fear surrounding AI may shape the regulation of the technology. The contributor stated that they and many others believe AI-related fear may be used as a tactic to justify regulation which, if designed or controlled by technocrats and other powerful elites, could concentrate control of AI technology in their hands and increase their wealth and influence. The contributor also warned that regulation could hinder ordinary people from benefiting from AI in the near future.
+
+**Edited statement preserving the contributor's meaning:**
+
+> I, along with many others, believe that fear surrounding AI may be used as a tactic to justify regulation. If that regulation is shaped and controlled by technocrats and other powerful elites, it could make them the gatekeepers and masters of the technology, concentrating control and increasing their wealth. Regulation could also hinder the common person from benefiting from AI in the near future.
+
+This is recorded as the contributor's perspective and a concern to investigate, not as an established fact that all AI warnings are manufactured, that every form of AI regulation serves elite interests, or that all regulation will have harmful effects. The concern raises concrete questions for UARPF research:
+
+- Who writes AI regulations, who influences them, and whose interests are represented?
+- Do regulatory requirements unintentionally or deliberately entrench incumbent firms and institutions by making compliance prohibitively expensive for smaller developers, open research groups, and the public?
+- Who controls access to advanced AI systems, compute, data, and essential infrastructure?
+- Do proposed safeguards protect the public while preserving fair access, competition, independent research, and beneficial uses?
+- What transparency, anti-capture safeguards, public-interest oversight, and appeal mechanisms can prevent regulation from becoming a tool for concentrating technological and economic power?
+- How can society distinguish necessary protections against demonstrable harms from restrictions that unnecessarily deny ordinary people the benefits of AI?
+
+The archive should examine both sides of this issue: insufficient safeguards can expose the public to harm, while poorly designed or captured regulation can concentrate power and restrict access. The relevant UARPF question is not simply whether AI should or should not be regulated, but **who governs, who benefits, who bears the costs, and how the public can hold decision-makers accountable.**
+
+
 ## 9. Human and AI contributions
 
 **Human contribution:** The originating contributor supplied the YouTube video URL, channel link, title, publication date, visible metrics, description, named participants, cited links, and transcript material earlier in the discussion. The contributor selected the source for examination in relation to the UARPF / BAII research.
