@@ -19,7 +19,7 @@
 **Publisher description:** Redwood Research and Palisade Research  
 **Music metadata supplied:** “Club Supreme” by Eden Barel. This is video metadata, not a project endorsement or research source.
 
-The video description says that METR spent two and a half months embedded inside Anthropic and assessed the pace of AI model improvement. It presents METR's conclusion that Anthropic was likely improving its models about twice as fast as during the March 2024–October 2025 comparison period, and says METR considered AI-assisted AI research to be responsible for most of the observed acceleration.
+The video description characterizes METR's work as spending two and a half months embedded inside Anthropic. METR's own report more precisely describes a high-access evaluation conducted from August 12 to October 29, 2026, over eleven weeks. METR says the engagement was not employee-like access and that it did not receive access to sample non-public models. The assessment examined the pace of AI model improvement. It presents METR's conclusion that Anthropic was likely improving its models about twice as fast as during the March 2024–October 2025 comparison period, and says METR considered AI-assisted AI research to be responsible for most of the observed acceleration.
 
 The description reports Shlegeris's personal forecasts: a one-in-three chance of superintelligence by the end of 2027, and, conditional on superintelligence occurring, a 75% chance of AI takeover. These are Shlegeris's attributed estimates, not established facts, scientific consensus, or probabilities independently validated by this archive.
 
