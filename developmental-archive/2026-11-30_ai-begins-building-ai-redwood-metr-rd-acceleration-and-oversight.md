@@ -117,31 +117,6 @@ The contrast is important to preserve in future UARPF / BAII analysis:
 The second is the originating contributor's proposed alternative, not a conclusion drawn by the video speakers.
 
 
-### 8.1 The originating contributor's concern — regulation, concentrated control, and public access
-
-The originating contributor raised a concern about whether public fear surrounding AI may be used to justify regulation, and whether regulation shaped or controlled by technocrats and other powerful elites could concentrate control of AI technology and increase their wealth. The contributor also warned that regulation could hinder ordinary people from benefiting from AI in the near future.
-
-**Original wording as supplied by the contributor (verbatim, including original spelling and punctuation):**
-
-> myself and many others believe all this AI scare is a tactic to regulate AI, regulation to the Technocrats and other Elites mean control. thus making them the masters of the Tech, and encreasing their wealth. Also note that regulation may also hinder AI benefitinh the common man in the near future.
-
-**Typo-corrected version (spelling, capitalization, and punctuation corrections only; the contributor's wording and meaning are otherwise retained):**
-
-> Myself and many others believe all this AI scare is a tactic to regulate AI. Regulation to the technocrats and other elites means control, thus making them the masters of the tech and increasing their wealth. Also note that regulation may also hinder AI from benefiting the common man in the near future.
-
-**Editorial clarification:** The earlier polished paragraph in this section was an AI-generated paraphrase that reorganized and expanded the contributor's wording. It was not strictly a typo-only correction. The version immediately above is the typo-corrected version; the original wording is retained verbatim above it so the provenance is transparent. No change to the contributor's underlying position is intended.
-
-This is recorded as the contributor's perspective and a concern to investigate, not as an established fact that all AI warnings are manufactured, that every form of AI regulation serves elite interests, or that all regulation will have harmful effects. The concern raises concrete questions for UARPF research:
-
-- Who writes AI regulations, who influences them, and whose interests are represented?
-- Do regulatory requirements unintentionally or deliberately entrench incumbent firms and institutions by making compliance prohibitively expensive for smaller developers, open research groups, and the public?
-- Who controls access to advanced AI systems, compute, data, and essential infrastructure?
-- Do proposed safeguards protect the public while preserving fair access, competition, independent research, and beneficial uses?
-- What transparency, anti-capture safeguards, public-interest oversight, and appeal mechanisms can prevent regulation from becoming a tool for concentrating technological and economic power?
-- How can society distinguish necessary protections against demonstrable harms from restrictions that unnecessarily deny ordinary people the benefits of AI?
-
-The archive should examine both sides of this issue: insufficient safeguards can expose the public to harm, while poorly designed or captured regulation can concentrate power and restrict access. The relevant UARPF question is not simply whether AI should or should not be regulated, but **who governs, who benefits, who bears the costs, and how the public can hold decision-makers accountable.**
-
 ## 9. Human and AI contributions
 
 **Human contribution:** The originating contributor supplied the YouTube video URL, channel link, title, publication date, visible metrics, description, named participants, cited links, and transcript material earlier in the discussion. The contributor selected the source for examination in relation to the UARPF / BAII research.
