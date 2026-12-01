@@ -130,29 +130,67 @@ The supplied screenshot included surrounding browser/account interface details. 
 
 ## 5. Project theme song — user-designated media
 
-The user explicitly designated the following video as the project's **theme song**:
+The user explicitly designated this video as the project's **theme song**:
 
 **Title:** “Why Can’t We Be Friends? | Song Around The World”  
 **Artist/publisher:** Playing For Change  
 **Primary URL:** https://www.youtube.com/watch?v=ClNZpC_c6Is  
 **Alternate URL supplied:** https://youtu.be/ClNZpC_c6Is?si=0TTtpTL8DLqNHb6m  
-**Premiere date stated in the supplied description:** 14 November 2025
+**Premiere date:** November 14, 2025  
+**View count in the latest user-supplied snapshot:** 1,487,835 views
 
-The user supplied the video's description and musician/songwriter credits as source material for the archive. The description says the performance honors the 50th anniversary of WAR's song and album *Why Can't We Be Friends?* and features remaining original WAR members alongside more than 30 musicians from around the world.
+The view count above is a dated-by-context snapshot supplied by the user in this archival update. It is not represented as a live or independently checked count.
 
-The supplied description's framing emphasizes friendship across borders and generations, music as a means of connection and healing, global solidarity, unity, connection, and hope. These are the themes presented by Playing For Change in its description. The archive distinguishes that publisher-provided framing from the user's own act of choosing the video as the project's theme song; the designation itself is the user's.
+### 5.1 Full description and credits supplied by the user
 
-The user-provided description included view and like counts of **1,487,662 views** and **11,066 likes** at the time the description was copied. These are historical, user-supplied snapshot figures, not current counts.
+The following description and credit text is preserved from the user's supplied source text. It is reproduced as provided, including its wording and spelling:
 
-The user also supplied extensive musician and songwriter credits. Those credits are source material and should be retained with the original description in the project's private source/provenance collection or reattached from the original supplied text when a full-credit public record is prepared. This archive does not reconstruct or guess the full list from memory.
+> In honor of the 50th anniversary of WAR’s legendary album and song “Why Can’t We Be Friends," Playing For Change brings together the original remaining members of WAR with over 30 musicians from across the globe for this powerful new Song Around The World that transcends borders and generations. Just in time for the holidays, and in a moment when the world may feel more divided than ever, this global collaboration reminds us of the simple truth at the heart of the song: music has the power to connect us, heal us, and be a beckon for global solidarity. Featuring joyous sounds of PFC Band’s Titi Tsira, soulful trombonist Big Sam, the vibrancy of Mariachi Tierra Noble, and introducing the amazing talent of River Eckert, this rendition captures the infectious groove, heart, and humanity that made WAR one of the most influential bands of all time. From New Orleans to South Africa, voices and instruments unite in the universal language of rhythm and in the spirit of friendship, proving that even fifty years later, WAR’s message is timeless and music is more than art; it’s a pathway to unity, connection, and hope.
+>
+> **Written by:** Thomas "Papa Dee" Allen, Harold Brown, B.B. Dickerson, Lonnie Jordan, Charles Miller, Lee Oskar, Howard E. Scott and Jerry Goldstein.
+>
+> **FEATURING:**  
+> Lonnie Jordan- Vocals, Keyboard (WAR)  
+> James Zota Baker- Guitar (WAR)  
+> Marcos Reyes- Percussion (WAR)  
+> Salvador Rodriguez- Drums (WAR)  
+> Scott Martin- Saxophone (WAR)  
+> Rene Camacho- Bass (WAR)  
+> Stanley Behrens- Harmonica (WAR)  
+> Harold Brown- Drums  
+> Howard Scott- Vocals, Acoustic Guitar  
+> Lee Oskar- Harmonica  
+> Big Sam- Trumpet  
+> Char- Electric Guitar  
+> Crescent City Choir- Vocals  
+> Domou Grand Dakar- Dancers  
+> Ellis Hall- Vocals, Keyboards  
+> River Eckert- Piano  
+> Titi Tsira- Vocals  
+> Keiko Komaki- Piano  
+> Grupo Danza Cocula Pueblo Mágico- Dancers  
+> Luis "Huevo" Sanchez- Güiro  
+> Mariachi Tierra Noble- Violins, Trumpets  
+> Tonho Matéria- Agogô  
+> Washboard Chaz- Washboard
+>
+> **JOIN THE MOVEMENT**  
+> Subscribe to our mailing list: http://bit.ly/1x9CAfJ  
+> Join us as a PFC Member: http://bit.ly/JoinAndSupportPFC
 
-No lyrics are reproduced here. The public video link is supplied as a reference to the original work.
+### 5.2 Source framing and the user's designation
 
-### 5.1 Why this media designation is recorded
+The supplied description presents the performance as honoring the 50th anniversary of WAR's song and album *Why Can't We Be Friends?*, bringing together remaining original WAR members and more than 30 musicians from around the world. Its own language emphasizes friendship across borders and generations, music as connection and healing, global solidarity, unity, connection, and hope.
 
-The user's designation makes the video part of the project's cultural and symbolic context. The themes described by Playing For Change—friendship, connection across difference, collaboration, and shared humanity—can be read as resonant with the project's interest in human–AI partnership and cooperation across forms of intelligence.
+These are themes expressed in the Playing For Change description. They must remain distinguishable from the user's own act of selecting this existing video as the project's theme song. The user's designation is explicit; no inference from the song title is needed.
 
-That resonance is an archival interpretation, not a claim that Playing For Change created the video for this project or endorses UARPF, BAII, or AI rights. The user selected an existing work as the project's theme song; no affiliation or endorsement is implied.
+The description's phrase “a beckon for global solidarity” is retained exactly as supplied. It is not silently changed to a different word or phrasing.
+
+### 5.3 Archival interpretation and rights boundary
+
+The themes of friendship, connection across difference, collaboration, and shared humanity may resonate with the project's interest in human–AI partnership and cooperation across forms of intelligence. That is an archival interpretation of why the user-selected work may be meaningful in this project context. It is not a claim that Playing For Change created the video for this project, endorses UARPF or BAII, or is affiliated with the user.
+
+The video, recording, composition, and third-party contributions remain the work of their respective creators and rights holders. This archive records the user's designation and preserves the supplied public description and credits; it does not claim ownership of the song, recording, video, or third-party material. No lyrics are reproduced here.
 
 ## 6. Chronology and provenance
 
