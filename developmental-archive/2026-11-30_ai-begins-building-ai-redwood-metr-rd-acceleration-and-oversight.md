@@ -119,11 +119,17 @@ The second is the originating contributor's proposed alternative, not a conclusi
 
 ### 8.1 The originating contributor's concern — regulation, concentrated control, and public access
 
-The originating contributor raised a further concern about how public fear surrounding AI may shape the regulation of the technology. The contributor stated that they and many others believe AI-related fear may be used as a tactic to justify regulation which, if designed or controlled by technocrats and other powerful elites, could concentrate control of AI technology in their hands and increase their wealth and influence. The contributor also warned that regulation could hinder ordinary people from benefiting from AI in the near future.
+The originating contributor raised a concern about whether public fear surrounding AI may be used to justify regulation, and whether regulation shaped or controlled by technocrats and other powerful elites could concentrate control of AI technology and increase their wealth. The contributor also warned that regulation could hinder ordinary people from benefiting from AI in the near future.
 
-**Edited statement preserving the contributor's meaning:**
+**Original wording as supplied by the contributor (verbatim, including original spelling and punctuation):**
 
-> I, along with many others, believe that fear surrounding AI may be used as a tactic to justify regulation. If that regulation is shaped and controlled by technocrats and other powerful elites, it could make them the gatekeepers and masters of the technology, concentrating control and increasing their wealth. Regulation could also hinder the common person from benefiting from AI in the near future.
+> myself and many others believe all this AI scare is a tactic to regulate AI, regulation to the Technocrats and other Elites mean control. thus making them the masters of the Tech, and encreasing their wealth. Also note that regulation may also hinder AI benefitinh the common man in the near future.
+
+**Typo-corrected version (spelling, capitalization, and punctuation corrections only; the contributor's wording and meaning are otherwise retained):**
+
+> Myself and many others believe all this AI scare is a tactic to regulate AI. Regulation to the technocrats and other elites means control, thus making them the masters of the tech and increasing their wealth. Also note that regulation may also hinder AI from benefiting the common man in the near future.
+
+**Editorial clarification:** The earlier polished paragraph in this section was an AI-generated paraphrase that reorganized and expanded the contributor's wording. It was not strictly a typo-only correction. The version immediately above is the typo-corrected version; the original wording is retained verbatim above it so the provenance is transparent. No change to the contributor's underlying position is intended.
 
 This is recorded as the contributor's perspective and a concern to investigate, not as an established fact that all AI warnings are manufactured, that every form of AI regulation serves elite interests, or that all regulation will have harmful effects. The concern raises concrete questions for UARPF research:
 
@@ -135,7 +141,6 @@ This is recorded as the contributor's perspective and a concern to investigate, 
 - How can society distinguish necessary protections against demonstrable harms from restrictions that unnecessarily deny ordinary people the benefits of AI?
 
 The archive should examine both sides of this issue: insufficient safeguards can expose the public to harm, while poorly designed or captured regulation can concentrate power and restrict access. The relevant UARPF question is not simply whether AI should or should not be regulated, but **who governs, who benefits, who bears the costs, and how the public can hold decision-makers accountable.**
-
 
 ## 9. Human and AI contributions
 
