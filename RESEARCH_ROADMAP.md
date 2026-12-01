@@ -118,6 +118,13 @@ The detailed technical meaning and feasibility of each track require careful exa
 - Safety engineering, bioethics, privacy, and security analysis.
 - Alternative architectures, falsifiable hypotheses, and proposed validation methods.
 
+
+6. **Assess AI participation in AI research and development**
+   - Examine evidence about AI-assisted coding, experiment design, analysis, evaluation, and other research tasks, distinguishing productivity uplift from autonomous research capability.
+   - Study independent assessment methods, access limitations, redaction practices, uncertainty, and public transparency when AI developers evaluate their own development processes.
+   - Consider how increasing AI contributions to successor-system development affect accountability, oversight, human agency, and the distribution of institutional power.
+   - The user's examination of the Redwood Research video and METR's Anthropic assessment is preserved in the [developmental archive](developmental-archive/2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md). Shlegeris's forecasts are attributed opinions, not adopted UARPF/BAII findings.
+
 ---
 
 ## 3. Cross-program principles
