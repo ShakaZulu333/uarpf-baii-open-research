@@ -23,7 +23,7 @@ No reader should assume that a complete screen recording already exists for any 
 Not every conversation interaction or piece of developmental material is provided publicly. This is intentional and necessary. Reasons include, but are not limited to:
 
 - **Privacy:** Conversations may contain personal, private, or otherwise sensitive information that should not be made public.
-- **Accidental non-conversation saving:** Some material may be saved outside the intended conversation or research context. Such material is not automatically considered part of the research record or suitable for public release.
+- **Unsaved conversations:** Some conversations relevant to the development of the research were not saved or preserved. Their absence from the available archive does not mean those discussions never occurred. Where no contemporaneous record remains, their contents should not be reconstructed or presented as verified historical evidence.
 - **Protection of unrelated personal information:** Conversations and working materials may contain information unrelated to the research that should not be exposed simply because it appeared during the development process.
 - **Selective archival scope:** The public archive is curated to preserve relevant research origins, decisions, revisions, challenges, and milestones—not to reproduce every interaction verbatim.
 
