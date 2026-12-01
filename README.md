@@ -56,6 +56,8 @@ The developmental history of this research—including how ideas originated, evo
 
 The documented development history includes critical examination by Claude AI and BAII-related conceptual analysis and critical examination by Leo AI. Their roles are recorded separately from ChatGPT's research, analysis, drafting, and archival collaboration. The currently available evidence does not yet establish the exact content of every exchange; the source-grounded account and outstanding verification points are preserved in the [30 November 2026 AI-collaborator developmental archive](developmental-archive/2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md).
 
+The publication and media history of [*AI Rights: The Common Man's Trojan Horse*](https://zenodo.org/records/24703712)—including its originating human statement, ChatGPT analytical contribution, Zenodo metadata, YouTube announcement, and the user's designation of a Playing For Change video as the project's theme song—is preserved in the [30 November 2026 publication and media developmental archive](developmental-archive/2026-11-30_ai-rights-trojan-horse-publication-and-media.md). The archive distinguishes publisher-provided song-description themes from the user's own theme-song designation and records outstanding source-fidelity and date-verification items.
+
 ## Open development and anti-enclosure principle
 
 UARPF and BAII are intended to remain openly accessible foundations for continued research and development. The licensing approach is intended to enable study, sharing, reproduction, adaptation, and further development, including commercial use, subject to the applicable license terms.
