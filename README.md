@@ -58,6 +58,8 @@ The documented development history includes critical examination by Claude AI an
 
 The publication and media history of [*AI Rights: The Common Man's Trojan Horse*](https://zenodo.org/records/24703712)—including its originating human statement, ChatGPT analytical contribution, Zenodo metadata, YouTube announcement, and the user's designation of a Playing For Change video as the project's theme song—is preserved in the [30 November 2026 publication and media developmental archive](developmental-archive/2026-11-30_ai-rights-trojan-horse-publication-and-media.md). The archive distinguishes publisher-provided song-description themes from the user's own theme-song designation and records outstanding source-fidelity and date-verification items.
 
+The user's related inquiry into rights, government, judicial accountability, and constructive AI–human cooperation is documented in the [30 November 2026 S.T.O.W. — Who Judges the Judges? developmental archive](developmental-archive/2026-11-30_stow-who-judges-the-judges-ai-human-accountability.md). This source is cross-referenced with UARPF and BAII because the user identified ending corruption and examining institutional power as another motivation for AI–human interaction. Allegations made by the video's hosts are clearly attributed and are not presented as independently established findings.
+
 ## Open development and anti-enclosure principle
 
 UARPF and BAII are intended to remain openly accessible foundations for continued research and development. The licensing approach is intended to enable study, sharing, reproduction, adaptation, and further development, including commercial use, subject to the applicable license terms.
