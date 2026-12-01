@@ -1,4 +1,4 @@
-# Developmental Provenance, Screen Recordings, and the Limits of the Public Record
+# Developmental Provenance, Future Screen Recordings, and the Limits of the Public Record
 
 **Recorded:** 1 December 2026  
 **Scope:** UARPF, BAII, and related research and publications  
@@ -6,49 +6,47 @@
 
 ## Purpose
 
-This statement explains how to understand the developmental material made publicly available alongside this research.
+This statement explains the scope and limitations of the developmental material shared publicly alongside this research.
 
-The contributor shares substantial portions of the research and publication-development process. This includes selected developmental archives, source references, milestone records, publication materials, and, where created and retained, screen recordings documenting the preparation and publication of works.
+The contributor shares substantial portions of the research and publication-development process. The public archive includes selected developmental notes, source references, milestones, publication materials, and other records. However, it is not a complete transcript or exhaustive record of every conversation, interaction, draft, or activity that contributed to the work.
 
-The public archive is intended to provide meaningful transparency about how the research developed. It is not represented as a complete transcript or exhaustive record of every conversation, interaction, draft, or activity that contributed to the work.
+## Screen recordings are not yet available
 
-## Screen recordings and publication history
+At the time of this statement, screen recordings showing the complete preparation and publication processes for the research documents are **not yet available in the public archive**.
 
-Screen recordings may document the preparation, review, formatting, upload, metadata entry, and publication of an entire work or publication workflow. Where a recording covers the full process, it can provide a useful visual record of the steps shown in that recording.
+The intention is to create screen recordings covering entire publication workflows and make appropriate recordings available as part of the developmental record. These recordings are intended to provide a fuller visual account of the work involved in preparing and publishing the documents. Until such recordings have actually been created and published, they should be understood as a planned future addition—not as existing evidence that readers can currently access.
 
-A screen recording is evidence of the activity visible within its captured scope. It should not be taken to mean that every related conversation, thought, draft, external activity, or development decision is also included. Nor should the existence of a recording be assumed for every publication unless that recording is specifically identified and made available.
+No reader should assume that a complete screen recording already exists for any particular publication. When recordings become available, the archive should identify which work and process each recording covers and any limitations in its scope.
 
-The archive may therefore contain a combination of publication files, milestone descriptions, selected source material, screenshots, screen recordings, and retrospective explanations. Each item should be understood according to what it actually documents.
-
-## Why not every conversation or interaction is published
+## Why not every conversation or interaction is provided
 
 Not every conversation interaction or piece of developmental material is provided publicly. This is intentional and necessary. Reasons include, but are not limited to:
 
 - **Privacy:** Conversations may contain personal, private, or otherwise sensitive information that should not be made public.
-- **Accidental non-conversation saving or capture:** Material may be saved or captured outside the intended conversation or archival context. Such material is not automatically treated as an authorized or appropriate public research record.
-- **Protection of unrelated personal information:** A conversation or recording may include details that are not relevant to the research and should not be exposed merely because they appeared during the development process.
-- **Selective archival scope:** The public archive is curated to preserve research-relevant origins, decisions, revisions, challenges, and milestones rather than reproduce every interaction verbatim.
+- **Accidental non-conversation saving:** Some material may be saved outside the intended conversation or research context. Such material is not automatically considered part of the research record or suitable for public release.
+- **Protection of unrelated personal information:** Conversations and working materials may contain information unrelated to the research that should not be exposed simply because it appeared during the development process.
+- **Selective archival scope:** The public archive is curated to preserve relevant research origins, decisions, revisions, challenges, and milestones—not to reproduce every interaction verbatim.
 
-The omission of a conversation or interaction should not, by itself, be interpreted as evidence that it did not occur, that the research has no further developmental history, or that the published archive is exhaustive.
+The absence of a conversation or interaction from the public archive should not, by itself, be interpreted as evidence that it did not occur, that the research has no further developmental history, or that the available archive is exhaustive.
 
 ## How to interpret the public archive
 
-The archive aims to distinguish among:
+The archive may include different kinds of records, which should be distinguished:
 
-1. **Contemporaneous records** — such as dated screen recordings, screenshots, drafts, commits, and publication receipts.
+1. **Contemporaneous records** — dated notes, screenshots, drafts, repository commits, publication receipts, and, when created and released, screen recordings.
 2. **Retrospective accounts** — descriptions written later to explain the significance or sequence of events.
-3. **Published research outputs** — the documents and versions made available as formal publications.
+3. **Published research outputs** — documents and versions made available as formal publications.
 4. **Unpublished or private material** — material that may exist but is not included in the public archive.
 
-Where possible, records should identify their source, date, scope, and any known limitations. A summary or retrospective account is not a substitute for a missing primary recording, and a partial recording should not be described as complete.
+Each item should be understood according to what it actually documents. A retrospective summary is not a substitute for a primary recording. A planned recording is not an existing recording. A partial record should not be described as complete.
 
-## Transparency without surrendering privacy
+## Transparency while respecting privacy
 
 The contributor's approach is to make the developmental process visible to a meaningful extent while retaining the right to protect private conversations and personal information. Public availability is therefore selective by design, not a promise of unrestricted disclosure.
 
-The principle that the developmental process is part of the research does not require publishing every private exchange. It requires preserving and communicating relevant provenance responsibly, accurately distinguishing what is documented from what is summarized, and being candid about gaps and limitations.
+The principle that the developmental process is part of the research does not require publishing every private exchange or every item accidentally saved outside the intended conversation. It calls for responsible preservation and communication of relevant provenance, accurate distinctions between documented events and retrospective summaries, and candour about gaps and limitations.
 
-This statement is a description of the archive's scope and principles. It does not claim that every development step has been recorded, that every recording has been published, or that the currently available public materials form a complete history.
+This statement does not claim that every development step has been recorded, that complete publication screen recordings are currently available, or that the public materials form a complete history. It records the present limitation and the intention to add full-process publication recordings when they have been created and are ready for public release.
 
 ---
 
