@@ -100,6 +100,12 @@ The detailed technical meaning and feasibility of each track require careful exa
    - Consider risks to both biological participants and any artificial components.
    - Identify oversight and independent review requirements before any experimental pathway could be considered.
 
+4A. **Institutional power, autonomy, and accountability**
+   - Explore how future human–AI interaction or hypothetical biological integration could protect participants against coercion, exploitation, information control, and unreviewable institutional decisions.
+   - Examine independent oversight, informed consent, privacy, reversibility, evidence integrity, and accessible remedies.
+   - Treat AI-assisted scrutiny of public institutions as a possible support function requiring human verification, not as an authority or substitute for qualified human judgment.
+   - The user's discussion of *S.T.O.W. — Who Judges the Judges?* is preserved in the [developmental archive](developmental-archive/2026-11-30_stow-who-judges-the-judges-ai-human-accountability.md), which records the source's exploratory BAII relevance without claiming that any proposed biological integration has been achieved.
+
 5. **Research methods and validation**
    - Define what could be tested safely at each stage, beginning with non-invasive or non-human approaches where scientifically appropriate.
    - Establish measurable outcomes, stopping criteria, independent replication, and transparent reporting.
