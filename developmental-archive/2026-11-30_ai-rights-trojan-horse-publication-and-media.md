@@ -251,6 +251,18 @@ The archive follows these rules:
 - Keep the YouTube Short classified as an announcement, not as a substitute for the full developmental record.
 - Do not publish private conversation transcripts, account screenshots, or personal data merely because they relate to the project.
 
+## 9A. Related source — institutional and judicial accountability
+
+On 30 November 2026, the user supplied the metadata and transcript for *S.T.O.W. - Who Judges the Judges?*, *Smashing the Overton Window*, Episode #008, hosted by Alex Baker and Larken Rose. The user identified it as part of a series concerning rights, government, and the judicial system, and stated:
+
+> Ending corruption described in this video is another push for AI and Human interactions.
+
+The user directed that this source be archived throughout the research because it is relevant to UARPF and BAII. The source's developmental record, including its video URL, transcript-based themes, analytical boundaries, UARPF and BAII connections, and attribution, is maintained in the [30 November 2026 S.T.O.W. — Who Judges the Judges? archive entry](2026-11-30_stow-who-judges-the-judges-ai-human-accountability.md).
+
+The relevance to this publication is the shared question of whether rights principles, due process, transparency, and independent accountability can help ordinary people challenge abuses of institutional power. AI–human cooperation may assist with examining public records and organizing evidence, but AI conclusions require verification and AI systems must themselves remain accountable. The allegations made by the video's hosts are attributed to them and are not treated as independently established facts.
+
+This cross-reference records a related developmental influence. It does not alter the published Version 1.0, assert that the video hosts endorse this project, or change any Zenodo record.
+
 ## 10. Archive status
 
 This entry documents the public Version 1.0 publication, its actual displayed license and attribution, the related works, the user's decision concerning the outdated sentence, the YouTube announcement, the user's theme-song designation, and the project's provenance and privacy rules.
