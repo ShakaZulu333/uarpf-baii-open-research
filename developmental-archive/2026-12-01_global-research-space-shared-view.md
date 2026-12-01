@@ -17,3 +17,11 @@ This is a curated public navigation record, not a private conversation transcrip
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
 ChatGPT (GPT-6) — AI research, analysis, and drafting collaboration.
+
+## Main public share link — GitHub research collection
+
+The contributor confirmed that the following direct repository URL works and designated it as the general public share link for people who want to find the complete GitHub research collection:
+
+https://github.com/ShakaZulu333/uarpf-baii-open-research
+
+This is the primary GitHub entry point for browsing the UARPF and BAII research collection, including repository documents, publication navigation, and developmental archive records. It complements (rather than replaces) the Global Research Space shared view and the Zenodo all-versions publications index documented above.
