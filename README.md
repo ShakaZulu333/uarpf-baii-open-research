@@ -78,6 +78,8 @@ Version 0.2 was originally distributed under the Creative Commons Attribution 4.
 
 **Current repository distribution:** The superseded v0.2 PDF/DOCX files and their old root-level checksum inventory have been removed from the current `main` branch. The current repository navigation directs readers to the v0.3 review-package files instead. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The Zenodo v0.3 record was published prematurely and remains under review; it must not be represented as the approved final collection. Any corrected deposit of files must follow Zenodo's versioning process after final review and explicit approval. The UARPF Original Research Edition Version 1.0 has been republished separately at https://zenodo.org/records/24668884.
 
+
+The user's examination of AI-assisted AI research and development, including METR's assessment of Anthropic, Redwood Research CEO Buck Shlegeris's attributed forecasts, and the need for independent oversight and accountable governance, is preserved in the [30 November 2026 Redwood Research video developmental archive](developmental-archive/2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md). The archive distinguishes METR's reported assessment from Shlegeris's personal forecasts and records the limitations and redactions described by METR.
 ---
 
 **Open research. Independent scrutiny. Constructive collaboration.**
