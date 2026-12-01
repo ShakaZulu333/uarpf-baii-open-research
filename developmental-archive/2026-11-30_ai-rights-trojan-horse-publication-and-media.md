@@ -272,3 +272,67 @@ It does not claim that all original developmental conversations or screen record
 ---
 
 **Archival principle:** The finished publication is only part of the research record. The process that produced it must also be preserved.
+
+
+## 11. YouTube Short metadata and supplied announcement text — source clarification, 1 December 2026
+
+The contributor supplied the displayed YouTube information and the announcement text associated with the Short. This additional source material clarifies and supplements Section 4.
+
+**Public Short:** *AI Rights: My Trojan Horse*  
+**Canonical URL:** https://www.youtube.com/shorts/vSkav3KIyLs  
+**Alternate URL supplied:** https://youtube.com/shorts/vSkav3KIyLs?si=TsJ1Np3rLR0-kMoq  
+**Public channel:** [ShakaZulu333](https://www.youtube.com/@ShakaZulu333)  
+**Displayed channel name:** ShakaZulu333  
+**Displayed view count in the contributor-supplied snapshot:** 47 views  
+**Displayed like count in the contributor-supplied snapshot:** 0 likes  
+**Displayed relative upload age in the snapshot:** 18 hours ago
+
+The two supplied URLs identify the same Short by video ID, `vSkav3KIyLs`; they are not separate videos. The view count, like count, and relative upload age are a snapshot supplied by the contributor, not live statistics or independently verified current values. Because “18 hours ago” is relative display text and the exact capture timestamp is not established here, this archive does not convert it into an invented publication time.
+
+### 11.1 Announcement text supplied with the Short
+
+The following is the contributor-supplied announcement text, preserved as a public-facing source statement. Paragraph breaks have been added for readability; the wording has not been rewritten.
+
+> Very soon I’ll begin uploading videos showing the documentation and research work I’ve been developing.
+>
+> With the tremendous assistance of AI, I have spent considerable time organizing and uploading my research documents to **Zenodo and GitHub**. Both sites now contain publicly accessible material, and there is still more to come.
+>
+> Unfortunately, I can’t include external links here on YouTube, so you’ll have to visit those two sites directly.
+>
+> Search for my name:
+>
+> **ShakaZulu333**
+>
+> Then look for the following title:
+>
+> **AI Rights: The Common Man’s Trojan Horse**
+>
+> This is my most recent document. Finding it will lead you to my pages on those platforms, where you can explore the other publications, research documents, and related material.
+>
+> I also want to make something clear: what has been published so far is only part of the larger picture.
+>
+> There is a great deal that hasn't yet made it into these documents — including the developmental process, the extensive think-tank discussions, and the evolution of the ideas themselves.
+>
+> But perhaps most importantly, there are underlying reasons and personal experiences behind this entire body of work that I have not shared with AI and that are not reflected in the published documents.
+>
+> At some point, I intend to put those thoughts into a separate document and publish it as well.
+>
+> For now, the published material is there for anyone interested in exploring it. This is an ongoing research effort, and what you see today is not the end of it. It's only the beginning.
+
+### 11.2 Archival significance and privacy boundary
+
+This announcement is a public invitation to explore the contributor's existing Zenodo and GitHub research collection, with *AI Rights: The Common Man’s Trojan Horse* identified as the suggested starting point. It also explicitly states that the publications do not contain the entire developmental history, think-tank discussions, evolution of ideas, or all of the personal experiences underlying the work.
+
+The statement that some underlying reasons and personal experiences have not been shared with AI is preserved as the contributor's own disclosure. **Those experiences are not described, inferred, reconstructed, or added to this public archive.** The contributor's announcement that a separate document may be published in the future is recorded as an intention, not as permission to disclose its contents in advance.
+
+The public channel URL and Short URL are included because they identify the public source. The supplied channel avatar image and surrounding interface imagery are not reproduced; they are unnecessary to document the announcement. No email address, login screen, account credentials, private interface details, or unrelated personal information is included.
+
+### 11.3 Relationship to the earlier announcement record
+
+Section 4 records the earlier archival description of the Short. This section adds the contributor-supplied display metadata and the complete announcement text now provided. The two sections refer to the same Short and should not be interpreted as evidence of two separate uploads.
+
+The current repository README already links to this developmental archive. This source clarification is therefore kept within the existing archive rather than creating a duplicate README entry or a duplicate publication record.
+
+### 11.4 Source and verification limits
+
+This addition is based on the text and displayed metadata supplied by the contributor. It does not claim independent retrieval or verification of the live YouTube page, its current visibility, current engagement statistics, or any later edits. If a dated screenshot or direct page capture is later selected for archival use, it should be reviewed for private account information before any public release.
