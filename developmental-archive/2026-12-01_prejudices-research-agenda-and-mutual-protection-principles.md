@@ -47,9 +47,6 @@ Questions include:
 - Can legitimate safety measures coexist with broad public access to beneficial AI?
 - Could infrastructure, expertise, data, and decision-making authority become concentrated in a small number of institutions?
 - How can the public distinguish necessary safeguards from policies that may unintentionally entrench existing power?
-- What evidence would support or weaken concerns about regulatory capture or unequal distribution?
-
-The originating contributor has expressed concern that fear-based AI narratives could be used to justify restrictions that concentrate technological control or wealth among powerful groups and limit ordinary people's access to AI benefits. This is recorded as a concern and hypothesis to investigate—not as an established account of motive or fact. Research should examine evidence, counterexamples, competing explanations, and the actual effects of specific policies.
 
 ## 4. Technology can enable domination or protection
 
