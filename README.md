@@ -83,3 +83,6 @@ The user's examination of AI-assisted AI research and development, including MET
 ---
 
 **Open research. Independent scrutiny. Constructive collaboration.**
+
+
+The research thread on **fear, perceived difference, and emerging intelligence** also preserves the contributor-identified source video [“15 Ways AI Ends the World You Need To See | The Shoggoth Is at the Door”](https://youtu.be/npaaU-a6BBA). The [1 December 2026 developmental source archive](developmental-archive/2026-12-01_ai-risk-narratives-shoggoth-at-the-door-and-the-weaponization-of-difference.md) records its metadata, chapter structure, transcript-derived thematic index, evidentiary limitations, and connections to UARPF, BAII, and *Prejudices Based on Differences*. The archive distinguishes the video's expert commentary, reported research, forecasts, and hypothetical scenarios; it does not endorse every claim as established fact or reproduce the full transcript.
