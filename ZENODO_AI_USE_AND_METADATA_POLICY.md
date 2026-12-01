@@ -34,16 +34,18 @@ This is an acknowledgment of the documented development process. It does not rep
 
 ## 4. Existing record metadata review
 
-The following published records were previously reported to list ChatGPT in Zenodo contributor metadata and require metadata-only correction, subject to the depositor's review:
+The following published records were specifically reported to list ChatGPT in Zenodo contributor metadata and are known correction candidates:
 
 - **AI Rights: The Common Man's Trojan Horse**, Version 1.0 — https://zenodo.org/records/24703712
 - **Prejudices Based on Differences**, Version 1.1 — https://zenodo.org/records/24730497
+
+This is a known-issues list, not a complete audit of every published project record or every version. The UARPF, BAII, Open Research Index, collection, and mission-statement records must also be checked for any AI tool entered in creator or contributor metadata before the inventory can be considered complete.
 
 The historical metadata state is retained in the developmental archive as a record of what was published. The project should not describe those AI contributor entries as compliant with Zenodo's current policy.
 
 Zenodo's documentation states that published record metadata can be edited at any time. A metadata-only correction does not require creating a new version or changing the record's DOI. The deposited files remain unchanged.
 
-**Correction status:** Pending direct review and metadata update in the depositor's Zenodo account. Do not claim that either record has been corrected until the updated public metadata is verified.
+**Correction status:** Pending direct review and metadata update in the depositor's Zenodo account. Do not claim that either known record, or any other record, has been corrected until the updated public metadata is verified.
 
 ## 5. Verification checklist for each deposit
 
