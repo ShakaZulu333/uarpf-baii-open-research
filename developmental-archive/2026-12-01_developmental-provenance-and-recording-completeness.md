@@ -52,4 +52,4 @@ This statement does not claim that every development step has been recorded, tha
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-ChatGPT (GPT-6) — AI research, analysis, and drafting collaboration.
+ChatGPT (GPT-6) aka Freddy — AI research, analysis, and drafting collaboration.
