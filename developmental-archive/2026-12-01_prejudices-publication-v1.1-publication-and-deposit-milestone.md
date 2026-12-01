@@ -20,6 +20,8 @@ The publication was successfully deposited with Zenodo on 1 December 2026.
 
 The Zenodo record identifies M.K.E. (ShakaZulu333) as the originating human creator and ChatGPT (GPT-6) aka Freddy as a researcher/contributor for research, analysis, and drafting collaboration. The publication's copyright and licensing statement identifies the same collaboration and CC BY-SA 4.0 license.
 
+This is the metadata state recorded at publication. A subsequent compliance review found that Zenodo's generative-AI policy prohibits AI tools from being listed as creators or contributors. The ChatGPT contributor entry therefore requires a metadata-only correction. The document-level acknowledgment of AI research, analysis, and drafting assistance is separate and may remain in the publication. The correction has not yet been verified.
+
 ## 2. Published files and integrity information
 
 The published Zenodo record lists two files:
@@ -77,6 +79,8 @@ The published record contains the four intended related-work DOI references:
 - Unified Open Research Index Version 0.2 — https://doi.org/10.5281/zenodo.24637837
 
 The published record currently displays all four under the relation label **“Is supplement to.”** That is the state shown in the record at the time this milestone was prepared. It does not reflect the differentiated relationship choices originally intended during metadata preparation. This is recorded as a metadata-review item, not as a defect in the publication files or a reason to question the publication's DOI. Any correction should be made through Zenodo's supported metadata/versioning process and documented separately.
+
+A review of the earlier development record recovered the contributor's intended distinction that UARPF and BAII are related research initiatives, while the Unified Open Research Index documents the publication. The exact relationship type selected for each identifier was not preserved, and the intended label for the *AI Rights: The Common Man's Trojan Horse* relation is not established. Do not invent or silently assign those missing labels. The relation types should be corrected only after confirming the direction and meaning of each relationship against Zenodo's supported vocabulary.
 
 The record also includes the seven bibliography entries prepared for the publication, the project's keywords and subjects, the open-access setting, and the CC BY-SA 4.0 license.
 
