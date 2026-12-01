@@ -80,6 +80,8 @@ The publication's copyright and attribution statement reads:
 
 This records the published attribution language. It does not assign independent legal authorship or copyright ownership to an AI system.
 
+This records the metadata as it appeared when the archive was prepared. A subsequent compliance review found that Zenodo's generative-AI policy does not permit AI tools to be listed as authors/creators or contributors. The ChatGPT contributor entry is therefore a metadata issue requiring correction; the document-level acknowledgment remains distinct and may continue to disclose AI assistance. The record's historical state is preserved here, and no claim is made that the Zenodo metadata has been corrected.
+
 ### 3.2 Related works as recorded in Zenodo
 
 The Zenodo record lists these three related works with the relationship **“Is supplement to”**:
