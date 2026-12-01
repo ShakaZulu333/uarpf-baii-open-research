@@ -85,7 +85,7 @@ The record also includes the seven bibliography entries prepared for the publica
 This milestone supplements, and does not replace, the existing public records:
 
 - [Origin, benefits-scenario insight, and developmental chronology](2026-12-01_prejudices-project-origin-and-developmental-chronology.md)
-- [Original contributor statements on moral development and regulatory capture](2026-12-01_prejudices-original-statements-moral-development-and-regulatory-capture.md)
+- [Original contributor statements on moral development and institutional oppression](2026-12-01_prejudices-original-statements-moral-development-and-institutional-oppression.md)
 - [Research agenda and mutual-protection principles](2026-12-01_prejudices-research-agenda-and-mutual-protection-principles.md)
 - [Shoggoth source-video and thematic archive](2026-12-01_ai-risk-narratives-shoggoth-at-the-door-and-the-weaponization-of-difference.md)
 
@@ -106,8 +106,6 @@ Throughout this project, the following distinctions remain important:
 - historical analogy versus historical proof;
 - speculative BAII concepts versus demonstrated technical capability;
 - the published paper versus its separate developmental record.
-
-The contributor's concern about institutional power, regulation, and unequal access is recorded as a concern and hypothesis to investigate, not as proof that all AI safety concerns are fabricated or that every regulation effort is designed for elite control.
 
 ## Attribution and license
 
