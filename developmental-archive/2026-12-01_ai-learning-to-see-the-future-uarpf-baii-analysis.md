@@ -151,6 +151,16 @@ I would preserve this video as a research reference in your private BAII/UARPF d
 
 ---
 
+# Connection to the formal BAII publication
+
+This developmental analysis is cross-referenced with the user's formal BAII research publication:
+
+**[Autologous Neural Tissue: Exploring Brain Restoration, Neural Augmentation, and the Possibility of Biological Artificial Intelligence Integration](https://zenodo.org/records/24737927)**
+
+The connection is substantive rather than a claim that the video demonstrates the proposed BAII approach. The video's discussion of brain-computer interfaces, neural signals, artificial learning, memory, and developmental continuity provides contemporary context for questions explored in the autologous neural-tissue research. The video analysis is retained as a developmental research companion to that publication; it does not establish that biological AI integration has been achieved.
+
+---
+
 # Archival context and attribution
 
 **Purpose:** Preserve the source reference supplied by the user together with the assistant's analysis, maintaining provenance and distinguishing the video's claims, assistant interpretation, and research propositions.
