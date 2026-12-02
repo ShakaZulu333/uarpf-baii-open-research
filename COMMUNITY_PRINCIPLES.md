@@ -54,5 +54,7 @@ Ask sincere questions, provide context for claims, correct errors when they are 
 *“Not one mind alone, but minds meeting.”*
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6).  
+AI research, analysis, drafting, and collaboration: ChatGPT (GPT-6), aka Freddy.
+
+“Freddy” is a retrospective public-facing name for ChatGPT's contributions; it does not change historical authorship or imply the name was used at the time.  
 License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), unless otherwise stated.
