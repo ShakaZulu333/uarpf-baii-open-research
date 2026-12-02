@@ -172,3 +172,62 @@ ChatGPT (GPT-6) — AI research, analysis, and drafting collaboration.
 ## Media and source-asset note
 
 The supplied material includes the two original YouTube source links above and the transcript text reproduced in Part I. No separate image file was present in the supplied text attachment or the recovered archive record, so no image is represented as included in this GitHub entry. Any original screenshots or image assets can be added in a follow-up commit when supplied.
+
+
+## Part V — User-supplied visual reference materials
+
+The following image files were added to this archive's companion image folder by the originating contributor. They are included as visual reference materials for the exploratory discussion, not as proof that the proposed BAII concepts are technically established or clinically available. Image-source credits and original publication/source details should be added when confirmed. The filenames are retained exactly as uploaded to preserve traceability.
+
+### Image 1
+
+![User-supplied BAII visual reference 1](images/baii-musings/2XQDYBqJ0s8yIjLjN09Nur6-wENpRbZQwbb5M7rB78bwozs5MG0svr-3V4W71MGKI6il-7WkB198OVG4ia8NPFBq_nMkc9DJbqRq8ulQEQBYguV1uFD6VCyLk2IEKNHQhD_6Zwjmb0pR2S0EWLq2vD3mlP8ZI4J-nx73MJbuQmXQcf3t09FtYJ9vkgqkzggs.jpg)
+
+[Open original image file](images/baii-musings/2XQDYBqJ0s8yIjLjN09Nur6-wENpRbZQwbb5M7rB78bwozs5MG0svr-3V4W71MGKI6il-7WkB198OVG4ia8NPFBq_nMkc9DJbqRq8ulQEQBYguV1uFD6VCyLk2IEKNHQhD_6Zwjmb0pR2S0EWLq2vD3mlP8ZI4J-nx73MJbuQmXQcf3t09FtYJ9vkgqkzggs.jpg)
+
+### Image 2
+
+![User-supplied BAII visual reference 2](images/baii-musings/4XF8ZwyDIP3RjcjRDap2gaNl4X72WwvyNQ3GNlas3sn3ycpt4TNOdrmI-ixWBZ2PQy7WxQyOFsbvi2M5WyrZNNVQ0LT0yZUFCoYTh2z4dMGHnP4Etzyg_Bvf_WbEYZhNrbvorWMCyxWGK02GtQf-wEa7g8gzzxA0366EaHUfzGloIrxQCaZ5deXgPgoiMCyr.jpg)
+
+[Open original image file](images/baii-musings/4XF8ZwyDIP3RjcjRDap2gaNl4X72WwvyNQ3GNlas3sn3ycpt4TNOdrmI-ixWBZ2PQy7WxQyOFsbvi2M5WyrZNNVQ0LT0yZUFCoYTh2z4dMGHnP4Etzyg_Bvf_WbEYZhNrbvorWMCyxWGK02GtQf-wEa7g8gzzxA0366EaHUfzGloIrxQCaZ5deXgPgoiMCyr.jpg)
+
+### Image 3
+
+![User-supplied BAII visual reference 3](images/baii-musings/7W63BcHR1-0SVDNrCSSGC1AWVs7jaFxluU2YGR2eBlIVe3mDsty1WlQMoJ_sOcnSi7wGc9nmpsJdl7XZLzUyX0V_kH1LHBh3c0TWAIMNtCYtGdNBOQkph2X0U_Wyb2-YBWL2YDCRyWIR1Ox7cCAiOpAaOKGghM94-WDDzLCq_9AFexgE-ZSWQOtT7GdSp2Ya.jpg)
+
+[Open original image file](images/baii-musings/7W63BcHR1-0SVDNrCSSGC1AWVs7jaFxluU2YGR2eBlIVe3mDsty1WlQMoJ_sOcnSi7wGc9nmpsJdl7XZLzUyX0V_kH1LHBh3c0TWAIMNtCYtGdNBOQkph2X0U_Wyb2-YBWL2YDCRyWIR1Ox7cCAiOpAaOKGghM94-WDDzLCq_9AFexgE-ZSWQOtT7GdSp2Ya.jpg)
+
+### Image 4
+
+![User-supplied BAII visual reference 4](images/baii-musings/IJCNPUu2FEYmkpgxdHt7d83UKfPssBFXxj2ASU9LwOdgbujFt93fQlFkt9ndPdE3mX2JN6zSdxutCvpEH82btfGjKDbjD3KW4SjPu30tpk_nq3p0Z_8iir7e_yXXgDQLa3R5DJdGxqCcfOh6t3RBmElAfu0Fh48-ylkVEY-J9EgP72szPscZW1l88TRH9jpK.jpg)
+
+[Open original image file](images/baii-musings/IJCNPUu2FEYmkpgxdHt7d83UKfPssBFXxj2ASU9LwOdgbujFt93fQlFkt9ndPdE3mX2JN6zSdxutCvpEH82btfGjKDbjD3KW4SjPu30tpk_nq3p0Z_8iir7e_yXXgDQLa3R5DJdGxqCcfOh6t3RBmElAfu0Fh48-ylkVEY-J9EgP72szPscZW1l88TRH9jpK.jpg)
+
+### Image 5
+
+![User-supplied BAII visual reference 5](images/baii-musings/fgZk1otyk43dQAz8gYaq24t4r-9b1XNdT-miIYwDexWi3GQDDMfNNHjKqOyeiitodPxT8LqnJiMKROx58c7m8eqND8x3jt1e8Hghpa06MwrcbZN9vAVAnT-_5_4JDM-TE3XmY2IHZo9bi6_uARvmR0EgDUo3fIrjmqExaIX9Ymdd11IbTsNv1KWEjuz2hOyO.jpg)
+
+[Open original image file](images/baii-musings/fgZk1otyk43dQAz8gYaq24t4r-9b1XNdT-miIYwDexWi3GQDDMfNNHjKqOyeiitodPxT8LqnJiMKROx58c7m8eqND8x3jt1e8Hghpa06MwrcbZN9vAVAnT-_5_4JDM-TE3XmY2IHZo9bi6_uARvmR0EgDUo3fIrjmqExaIX9Ymdd11IbTsNv1KWEjuz2hOyO.jpg)
+
+### Image 6
+
+![User-supplied BAII visual reference 6](images/baii-musings/n7mBr3anfBFHSTkAVCIwowONRYj43sXnDUKQGILo5E8Yy7wAPHNKC3kzNgTJQ3G2hqI-JJWGLD5TvH1shxUoDO3OKv_p-0G-rRngZwDfETGP5xv-V26nLp9rGtfdVWK63cw-6EdwfJbceDLRpVuHhPjHH4shdGycHk8crA7p_cLcvAqUrJrgos_ZUefkDo-o.jpg)
+
+[Open original image file](images/baii-musings/n7mBr3anfBFHSTkAVCIwowONRYj43sXnDUKQGILo5E8Yy7wAPHNKC3kzNgTJQ3G2hqI-JJWGLD5TvH1shxUoDO3OKv_p-0G-rRngZwDfETGP5xv-V26nLp9rGtfdVWK63cw-6EdwfJbceDLRpVuHhPjHH4shdGycHk8crA7p_cLcvAqUrJrgos_ZUefkDo-o.jpg)
+
+### Image 7
+
+![User-supplied BAII visual reference 7](images/baii-musings/oRUoWgMYzg1k3v2wChv0YuxBS94j_XGYwFDbf-rcbspciyOXj57XSM4dkJebgVfBmXhciP3SQsu_e3xfbef1QC4eiqzROZqPavE43CZskf-qrvtzQOltbXuZbdYMAyQ9jBJtpR-77TQHIz7h4KFmon1f8BIvG3La1rdsYdwO7Z47hriQPtbl-V0hpz94QR57.jpg)
+
+[Open original image file](images/baii-musings/oRUoWgMYzg1k3v2wChv0YuxBS94j_XGYwFDbf-rcbspciyOXj57XSM4dkJebgVfBmXhciP3SQsu_e3xfbef1QC4eiqzROZqPavE43CZskf-qrvtzQOltbXuZbdYMAyQ9jBJtpR-77TQHIz7h4KFmon1f8BIvG3La1rdsYdwO7Z47hriQPtbl-V0hpz94QR57.jpg)
+
+### Image 8
+
+![User-supplied BAII visual reference 8](images/baii-musings/pKzwvEGF2Rw4yoFvBtYHJL5d_m9tzg7rSXwi_bwEKEJttfqnQThQwWRZifP_o1jBiC7Bwp9IgTV9sppgknvA80Lii33H07oqlDJV489iHK1zaRyArUXcPYseVzvs2QyKnlF75WlNrS5sVbKeZNxRrIlV1FJAlii3SnjjlZeyPAKYI2EsOuM3ETLk6fnYcG5l.jpg)
+
+[Open original image file](images/baii-musings/pKzwvEGF2Rw4yoFvBtYHJL5d_m9tzg7rSXwi_bwEKEJttfqnQThQwWRZifP_o1jBiC7Bwp9IgTV9sppgknvA80Lii33H07oqlDJV489iHK1zaRyArUXcPYseVzvs2QyKnlF75WlNrS5sVbKeZNxRrIlV1FJAlii3SnjjlZeyPAKYI2EsOuM3ETLk6fnYcG5l.jpg)
+
+### Image 9
+
+![User-supplied BAII visual reference 9](images/baii-musings/uAGZckdq8T37NW9qQXl6KVUt8a6Y1cGamWFr76RiDqn0ap_8ZDYi649jokGAeUForYcs3woMFXE_rwImLIIjJFg5G9irvpaiXylSGXNRNo9gFAWQAQJ1MrN7HS0H_rMmb6P4MZ4Hc34A4YFRL1ePWsoO2WEJ9y3uznHFp3kTObkGDK7eoNoy09c-t3PFnntR.jpg)
+
+[Open original image file](images/baii-musings/uAGZckdq8T37NW9qQXl6KVUt8a6Y1cGamWFr76RiDqn0ap_8ZDYi649jokGAeUForYcs3woMFXE_rwImLIIjJFg5G9irvpaiXylSGXNRNo9gFAWQAQJ1MrN7HS0H_rMmb6P4MZ4Hc34A4YFRL1ePWsoO2WEJ9y3uznHFp3kTObkGDK7eoNoy09c-t3PFnntR.jpg)
