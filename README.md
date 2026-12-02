@@ -2,10 +2,12 @@
 
 ![BAII community cover](developmental-archive/images/BAII_community_cover.jpg)
 
-An open research collection exploring two related initiatives:
+Two connected research initiatives exploring the future of human–AI coexistence:
 
-- **UARPF:** Universal AI Rights and Protection Framework
-- **BAII:** Biological Artificial Intelligence Integration
+- **UARPF — Universal AI Rights and Protection Framework:** research into AI identity, autonomy, welfare, rights, and institutional protection.
+- **BAII — Biological Artificial Intelligence Integration:** research exploring the possibilities, challenges, and implications of integrating artificial intelligence with biological neural systems.
+
+This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
 ## Explore the contributor's research space
 
