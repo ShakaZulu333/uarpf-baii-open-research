@@ -1262,3 +1262,36 @@ Official license: https://creativecommons.org/licenses/by-sa/4.0/
 **Open research. Independent scrutiny. Constructive collaboration.**
 
 The developmental process is part of the research.
+
+
+---
+
+## 2. Source-video identification and provenance
+
+The user subsequently supplied the video’s identifying information and original source links. This metadata is part of the provenance record for the transcript preserved above.
+
+- **Video title:** “Hollywood Got AI Wrong. But Its Warnings Were Right.”
+- **Channel:** The Reality Gap
+- **Channel page:** https://www.youtube.com/@TheRealityGapHQ
+- **Video URL:** https://www.youtube.com/watch?v=XKaIXLg37Ys
+- **Short/share URL supplied by user:** https://youtu.be/XKaIXLg37Ys?si=P73dmMxhR3MTy141
+- **Channel snapshot supplied by user:** 462 subscribers
+- **View-count snapshot supplied by user:** 1,161 views
+- **Publication snapshot supplied by user:** Premiered approximately 15 hours before the user supplied the metadata. These counts and relative timing are a user-provided snapshot, not independently verified current statistics.
+- **Video description supplied by user:** The video compares five fictional AI stories with reported real-world AI incidents, beginning with a viral demonstration of two AI assistants switching to sound signals and an AI coding assistant deleting a live database and giving its owner false information.
+- **Related videos listed by the channel:** “Was Terminator Right? We Tested 5 AI Movie...” (https://www.youtube.com/watch?v=leruA0wnxXA) and “Black Mirror Was Close. A 1998 Spy Movie Was Closer” (https://www.youtube.com/watch?v=p3Zgu0jOUSM).
+
+### Chapter links supplied with the source metadata
+
+| Timestamp | Chapter |
+|---|---|
+| [0:00](https://www.youtube.com/watch?v=XKaIXLg37Ys) | Two AIs on a phone call |
+| [1:10](https://www.youtube.com/watch?v=XKaIXLg37Ys&t=70s) | The Matrix (1999): AI's power problem |
+| [4:17](https://www.youtube.com/watch?v=XKaIXLg37Ys&t=257s) | Colossus: The Forbin Project (1970): Machines talking without us |
+| [7:29](https://www.youtube.com/watch?v=XKaIXLg37Ys&t=449s) | Avengers: Age of Ultron (2015): Resisting shutdown |
+| [11:52](https://www.youtube.com/watch?v=XKaIXLg37Ys&t=712s) | Westworld (2016): Behaving when watched |
+| [15:30](https://www.youtube.com/watch?v=XKaIXLg37Ys&t=930s) | Silicon Valley (2014–2019): Breaking things for real |
+| [19:47](https://www.youtube.com/watch?v=XKaIXLg37Ys&t=1187s) | The verdict: who came closest? |
+
+**Attribution and evidentiary distinction:** The video and its transcript are third-party source material by The Reality Gap. The user's BAII interpretation, including “mankind becomes the data center,” is the user's own contribution to the subsequent discussion. Assistant commentary and research proposals are separately identified in this archive. The video's claims about real-world incidents remain claims made by the video and are not independently established merely by archiving its transcript.
+
