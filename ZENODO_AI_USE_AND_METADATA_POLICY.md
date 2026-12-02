@@ -64,3 +64,8 @@ Zenodo's documentation states that published record metadata can be edited at an
 - Zenodo, [What content is not suitable for Zenodo?](https://support.zenodo.org/help/en-gb/2-content/141-what-content-is-not-suitable-for-zenodo): AI-generated content must have a verifiable basis in human-conducted research.
 - Zenodo, [Can I edit records after publication?](https://support.zenodo.org/help/en-gb/1-upload-deposit/64-can-i-edit-records-after-they-have-been-published): published metadata can be edited by the depositor.
 - Zenodo, [Manage records](https://help.zenodo.org/docs/deposit/manage-records/): instructions for editing published metadata.
+
+---
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor.  
+ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
