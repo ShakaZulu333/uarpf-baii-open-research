@@ -19,3 +19,8 @@ Biological Artificial Intelligence Integration (BAII) is exploratory research. T
 ## Research standard
 
 Separate current demonstrated capabilities from long-term speculation. Identify technical barriers and ethical risks plainly. Strong criticism and alternative models are welcome.
+
+---
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor.  
+ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
