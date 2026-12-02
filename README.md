@@ -66,6 +66,10 @@ Supporting files: [Version 0.3 README](collection-v0.3-draft/README_UARPF_BAII_O
 
 The 12 manifest-listed files in the prepared v0.3 package passed local SHA-256 verification. This verifies the local package against its manifest; it is not a claim that GitHub's binary objects were independently downloaded and byte-compared. The Zenodo v0.3 publication record lists 13 deposited files.
 
+## Supporting research presentation
+
+The contributor-supplied **AI Consciousness & Energy Consumption** presentation has been reviewed as a working educational resource. The repository now includes [editorial review notes and a verification checklist](research-presentations/AI_Consciousness_Energy_Analysis_REVIEW_NOTES.md). The notes identify which distinctions are worth retaining and which numerical, neuroscience, AI-emergence, and living-neuron claims still require primary-source verification. The presentation itself should not be treated as proof of AI consciousness or as a peer-reviewed research paper.
+
 ## About the research
 
 **UARPF** examines potential AI identity, autonomy, welfare, rights, privacy, protection, institutional accountability, and safeguards.
