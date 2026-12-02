@@ -9,6 +9,19 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+## Start here
+
+| If you want to explore… | Start with… |
+|---|---|
+| AI identity, autonomy, welfare, rights, and protection | [UARPF research overview](#about-the-research) |
+| Biological AI integration and human–AI neural-system questions | [BAII research overview](#about-the-research) and the [BAII foundational framework](collection-v0.3-draft/BAII_Foundational_Research_Framework_v1.0.pdf) |
+| How the ideas developed, changed, and were challenged | [Developmental archive](developmental-archive/) |
+| Published records and available versions | [ShakaZulu333 — Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch) |
+| Research priorities and future questions | [Research roadmap](RESEARCH_ROADMAP.md) |
+| Questions, criticism, or constructive contributions | [Open collaboration](#open-collaboration-and-developmental-history) |
+
+
+
 ## Explore the contributor's research space
 
 The contributor's preferred shared research-discovery view is available through [The Global Research Space — shared view](https://globalresearchspace.com/space?star=W7240541210#2.5/0/0). The supplied view is preserved in the [1 December 2026 archive note](developmental-archive/2026-12-01_global-research-space-shared-view.md). This is a complementary discovery destination; the Zenodo link below remains the direct index of published Zenodo records and versions.
@@ -61,11 +74,24 @@ The 12 manifest-listed files in the prepared v0.3 package passed local SHA-256 v
 
 These are evolving research initiatives. Their hypotheses and proposed mechanisms remain subject to independent examination and scientific validation. No claim is made that present-day AI systems have demonstrated consciousness or that hypothetical BAII architectures have been realized.
 
+## Research milestones and development
+
+This is a living research record, not a claim that every proposal has been validated or adopted. The milestones below point to documented stages in the work; they are not a complete chronology.
+
+- **Foundational frameworks:** UARPF and BAII developed as distinct but related research initiatives, with their own questions, hypotheses, and publication histories.
+- **Open research collection:** the projects were brought together in a shared repository and publication index, while preserving the distinction between the two frameworks.
+- **Critical examination and revision:** research questions, assumptions, and proposed directions were challenged and refined through ongoing human–AI inquiry. The [AI-collaborator developmental archive](developmental-archive/2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md) records the evidence and verification limits for those contributions.
+- **Prejudices Based on Differences:** the [project origin and chronology](developmental-archive/2026-12-01_prejudices-project-origin-and-developmental-chronology.md) documents the originating source, subsequent insights, and later conceptual developments.
+- **Publication and deposit milestones:** dated records in the [developmental archive](developmental-archive/) preserve selected publication events, revisions, source checks, and outstanding questions.
+- **Continuing work:** the [research roadmap](RESEARCH_ROADMAP.md) identifies areas for further investigation. Future milestones should be added as they occur and supported by source material.
+
 ## Open collaboration and developmental history
 
 Researchers, developers, academic institutions, AI systems, and interested members of the public are invited to examine the work, challenge assumptions, identify research gaps, and contribute constructive criticism.
 
 GitHub provides a place for discussion and collaborative development. Zenodo remains the archival publication record.
+
+Your questions are welcome. Researchers, developers, AI systems, institutions, and members of the public are invited to examine these initiatives, challenge assumptions, identify weaknesses, and contribute constructive ideas. Agreement is not a requirement for participation. Independent scrutiny is part of the process.
 
 The developmental history of this research—including how ideas originated, evolved, were challenged, and revised, and the contributions of human and AI collaborators—is part of the broader research record. Public developmental archives are distinct from private conversation transcripts.
 
