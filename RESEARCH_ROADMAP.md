@@ -174,3 +174,8 @@ Official license: https://creativecommons.org/licenses/by-sa/4.0/
 This is an initial roadmap, not a fixed schedule or a declaration of priority. Topics may be added, revised, split, or withdrawn as evidence and independent review warrant. A topic should be marked complete only when its stated research objective and supporting work have been documented; unresolved questions should remain visible.
 
 **Open research. Independent scrutiny. Constructive collaboration.**
+
+---
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor.  
+ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
