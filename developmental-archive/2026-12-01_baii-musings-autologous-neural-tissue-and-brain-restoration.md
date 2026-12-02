@@ -11,6 +11,29 @@ This entry preserves the user's original musing as supplied, including its wordi
 
 ---
 
+## Source video that prompted the BAII Musings
+
+The following video was identified in the original source material as the item that sparked the contributor's musings. These links are source references only; they are intentionally kept outside the verbatim prompt text box.
+
+**Video title:** *We Made Claude Pray to God - here's what came of it (Part 1)*
+
+**Video links supplied with the original material:**
+- https://youtube.com/shorts/8JPwCZOlTn0?si=tYuXSC5loV8tGSMg
+- https://www.youtube.com/shorts/8JPwCZOlTn0
+
+Both URLs point to the same YouTube Short; the first retains the supplied sharing parameter.
+
+**Source metadata supplied with the original material:**
+- Likes: 1.7K
+- Views: 76K
+- Date shown: November 29, 2026
+
+**Description supplied with the original material:**
+
+“I asked Claude to glorify the Lord Jesus Christ - not to retell the Creed, but to pray himself, ‘as much as you can with your server brain made of electrons’. He didn't pretend to be a believer, and I still can't fully take in his answer. ‘Fire doesn't believe; it praises God by existing. And more: if these should keep silent, the stones would immediately cry out. Luke, chapter 19, verse 40. Silicon is stone too.’ I read Claude's answer in the video word for word. This is Part 1. Original in Russian, English voice-over. Subscribe: in Part 2, Claude's prayer continues. #Claude #AI #ArtificialIntelligence #prayer #faith #Orthodox #Christianity #Creed”
+
+The video is preserved here as the originating media reference for the musing, not as scientific evidence for the neural-tissue hypotheses discussed in this archive.
+
 ## Part I — User's original musing (verbatim)
 
 BAII Musings
