@@ -18,3 +18,8 @@ The Universal AI Rights and Protection Framework (UARPF) is an open research ini
 ## Research standard
 
 Please distinguish established law and scientific findings from proposals, interpretations, and hypotheses. Cite sources where possible, identify uncertainty, and challenge the framework constructively.
+
+---
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor.  
+ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
