@@ -1,5 +1,7 @@
 # README Presentation and Research Navigation Recommendations
 
+![BAII community cover](images/BAII_community_cover.jpg)
+
 **Date:** 1 December 2026  
 **Record type:** Developmental proposal / assistant-generated recommendations  
 **Project:** UARPF & BAII — Open Research  
