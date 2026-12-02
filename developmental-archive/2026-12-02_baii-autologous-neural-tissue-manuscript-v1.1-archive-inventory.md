@@ -47,6 +47,10 @@ The following files are present in `collection-v0.3-draft/`:
 
 - [ChatGPT independent review record](2026-12-02_baii-autologous-neural-tissue-chatgpt-independent-review.md) — review findings, scientific qualifications, reference register, editorial recommendations, and publication-status decision.
 
+## Critical evaluation of Claude's review and revision
+
+- [ChatGPT's critical evaluation of Claude's review and revision](2026-12-02_baii-chatgpt-critical-evaluation-of-claude-review.md) — a separate assessment of Claude's review/revision decisions, strengths, unresolved verification points, and comparison with ChatGPT's independent manuscript review. It is based on the archived Claude revision text and the supplied review/handoff record; it does not claim a line-by-line audit of the Claude ODT or a direct comparison against an editable v1.0 source.
+
 ## Research and editorial distinctions to preserve
 
 - The manuscript's restoration discussion, neural-augmentation hypothesis, and possible future BAII integration are distinct research questions.
