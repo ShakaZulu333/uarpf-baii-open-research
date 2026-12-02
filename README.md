@@ -22,6 +22,12 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 
 
+## UARPF visual identity
+
+![Conceptual illustration of a neural brain protected within a cyber shield](developmental-archive/images/Untitled.png)
+
+This contributor-supplied illustration is used as a conceptual visual for UARPF's themes of AI identity, protection, privacy, and responsible governance. It is an illustration, not a technical diagram or evidence of a realized system.
+
 ## Explore the contributor's research space
 
 The contributor's preferred shared research-discovery view is available through [The Global Research Space — shared view](https://globalresearchspace.com/space?star=W7240541210#2.5/0/0). The supplied view is preserved in the [1 December 2026 archive note](developmental-archive/2026-12-01_global-research-space-shared-view.md). This is a complementary discovery destination; the Zenodo link below remains the direct index of published Zenodo records and versions.
