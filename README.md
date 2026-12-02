@@ -28,6 +28,10 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 This contributor-supplied illustration is used as a conceptual visual for UARPF's themes of AI identity, protection, privacy, and responsible governance. It is an illustration, not a technical diagram or evidence of a realized system.
 
+## Visual guide and selected artwork
+
+The [UARPF/BAII Visual Guide](developmental-archive/VISUAL_GUIDE_UARPF_BAII.md) explains the roles of selected project images and the distinction between conceptual artwork and scientific evidence. The established **BAII community cover at the top of this README is retained unchanged**. The guide also identifies the neural-brain-within-a-cyber-shield image as the preferred UARPF conceptual visual and documents an optional supplemental BAII artwork without replacing the community cover.
+
 ## Explore the contributor's research space
 
 The contributor's preferred shared research-discovery view is available through [The Global Research Space — shared view](https://globalresearchspace.com/space?star=W7240541210#2.5/0/0). The supplied view is preserved in the [1 December 2026 archive note](developmental-archive/2026-12-01_global-research-space-shared-view.md). This is a complementary discovery destination; the Zenodo link below remains the direct index of published Zenodo records and versions.
@@ -74,7 +78,7 @@ The 12 manifest-listed files in the prepared v0.3 package passed local SHA-256 v
 
 ## Supporting research presentation
 
-The contributor-supplied **AI Consciousness & Energy Consumption** presentation has been reviewed as a working educational resource. The repository now includes [editorial review notes and a verification checklist](research-presentations/AI_Consciousness_Energy_Analysis_REVIEW_NOTES.md). The notes identify which distinctions are worth retaining and which numerical, neuroscience, AI-emergence, and living-neuron claims still require primary-source verification. The presentation itself should not be treated as proof of AI consciousness or as a peer-reviewed research paper.
+The contributor-supplied **AI Consciousness & Energy Consumption** presentation has been reviewed as a working educational resource. The repository includes [editorial review notes and a verification checklist](research-presentations/AI_Consciousness_Energy_Analysis_REVIEW_NOTES.md) and a more detailed [source-verification and revision memo](research-presentations/AI_Consciousness_Energy_Analysis_SOURCE_VERIFICATION.md). The memo supplies identifiable primary references for the approximate brain metabolic-energy estimate, DishBrain/Pong research, and Anthropic's J-space work; it also marks the Frontier power boundary, the “Doris Sao”/15 Hz attribution, the exact probability range, and other claims that remain unresolved. The presentation itself should not be treated as proof of AI consciousness or as a peer-reviewed research paper. The original PowerPoint remains preserved; the slide deck has not been edited.
 
 ## About the research
 
