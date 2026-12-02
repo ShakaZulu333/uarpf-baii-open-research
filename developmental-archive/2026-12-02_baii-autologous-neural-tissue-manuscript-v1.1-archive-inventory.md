@@ -38,6 +38,11 @@ The following files are present in `collection-v0.3-draft/`:
 - [Developmental provenance and recording-completeness note](2026-12-01_developmental-provenance-and-recording-completeness.md)
 - [Earlier Claude challenge and Leo BAII analysis record](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md)
 
+## Independent review record
+
+
+- [ChatGPT independent review record](2026-12-02_baii-autologous-neural-tissue-chatgpt-independent-review.md) — review findings, scientific qualifications, reference register, editorial recommendations, and publication-status decision.
+
 ## Research and editorial distinctions to preserve
 
 - The manuscript's restoration discussion, neural-augmentation hypothesis, and possible future BAII integration are distinct research questions.
