@@ -1,5 +1,7 @@
 # UARPF & BAII — Open Research
 
+![BAII community cover](developmental-archive/images/BAII_community_cover.jpg)
+
 An open research collection exploring two related initiatives:
 
 - **UARPF:** Universal AI Rights and Protection Framework
