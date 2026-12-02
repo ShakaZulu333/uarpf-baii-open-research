@@ -22,3 +22,8 @@ A useful collaboration should amplify human capability without obscuring who mad
 Please share practical examples, research, criticism, and alternative models. Agreement is not required.
 
 *“Not one mind alone, but minds meeting.”*
+
+---
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor.  
+ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
