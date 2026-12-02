@@ -131,7 +131,9 @@ The repository's [Zenodo AI-use disclosure and metadata policy](ZENODO_AI_USE_AN
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-**AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6).
+**AI research, analysis, drafting, and collaboration:** ChatGPT (GPT-6), aka Freddy.
+
+“Freddy” is the retrospective public-facing name used for ChatGPT's research and collaboration contributions. This naming does not change the historical origin of ideas or imply that the name was used in earlier exchanges.
 
 The Zenodo Version 0.3 record identifies the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) as its current license, subject to third-party rights and any specific notices in individual documents. This records the deposited metadata; it does not mean the contributor approved the prematurely published collection as final.
 
