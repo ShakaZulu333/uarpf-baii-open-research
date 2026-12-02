@@ -101,7 +101,7 @@ A useful conceptual distinction is:
 
 Research on transplanted neural cells and cerebral organoids has shown, particularly in animal models, that transplanted neural tissue can survive, mature, extend projections, and form synaptic connections with host neural circuits. Some animal studies have investigated grafts in injured brain regions and reported responses linked to host sensory input.
 
-These findings support the narrower proposition that neural grafts can sometimes integrate structurally and functionally with host tissue. They do **not** demonstrate that an extra neural graft can act as general-purpose additional memory, increase intelligence, or reliably restore complex abilities in human patients.
+These findings support the narrower proposition that neural grafts can sometimes integrate structurally and functionally with host tissue. They do **not** demonstrate that an extra neural graft can act as general-purpose additional memory, increase intelligence, or reliably restore complex abilities in human patients. [R1–R4]
 
 Neural graft development faces major challenges, including:
 
@@ -123,7 +123,7 @@ The user specifically requested examples of verifiable procedures in which mater
 - **Autologous limbal stem-cell therapy (for example, Holoclar in the EU):** cells from healthy tissue of the patient's eye are expanded and returned to repair the ocular surface.
 - **Autologous hematopoietic stem-cell transplantation:** a patient's own blood-forming stem cells are collected and later reinfused after treatment.
 
-These are examples of the broader collect–process/expand–return pattern. They are not all equivalent to growing an organized organ or neural tissue. Some involve cell expansion and implantation; others involve collection, storage, and reinfusion.
+These are examples of the broader collect–process/expand–return pattern. They are not all equivalent to growing an organized organ or neural tissue. Some involve cell expansion and implantation; others involve collection, storage, and reinfusion. MACI uses a porcine-derived collagen membrane, and its manufacturing information also identifies bovine-derived material in the culture medium; “autologous” describes the patient's cells, not every component used in manufacture. [R5]
 
 **Associated visual references:** [Image 10 — patient-derived limbal tissue collection and culture](images/baii-musings/0h4ESX1LweGsQs4-_Ht58n8pr4zf2BK-itiMmpVrZ_NE3rnbrDXkbDnqKtHjZ7NV7BoQXrMqFIsoYf6z793dnondZUT1G9NBTJXj8s5md1XhJGqac8MXtDsdPHFloNlyzFMik4XWR2eTfTbXvDmHuA4r_rU65mM_Yv-s3WZzbH1a4u3OA1FaDe-d8Ggr8KV-.jpg), [Image 11 — knee cartilage repair / cell-therapy illustration](images/baii-musings/LGJNT1doATusyG5X8NJF50bTRQ2gpPU36yIe_FU8Oa1L8lBSpoyJ0IScHp82XcP8-sxfv16FqH3DcVBXUNVCT-st5_vSuRE6Nv1c7M9Uv-u6NSvJbLHXe-sErJCVKd5nsWE-dkPhehdkIUzlm7zE-M568T0uqS4YZmHcs8MDQ_OD0Q1OHDaDdkoASECgScKw.jpg), and [Image 12 — cultured tissue sheet (exact product/source not identified)](images/baii-musings/l8wv8rovLpnHsFcNYRB_2W4TwZ5TMa8LCzL14VhO5UqXUoAAFS-ITmNUSn87iHu6agp-tItFl3qYqZ-GhFgc5ibCL6KR5IRX2gNNaHhQ8g-P740e0ijTsrZNAPWK8ud1qRWdBE46vz10k9dAa0wre36IQeBwcXstBuwxyGYzXkWdCSS12eoEZHBrtuc5TgDU.jpg). These are visual illustrations only; they do not establish the efficacy or clinical status of any therapy.
 
@@ -208,11 +208,25 @@ This public developmental archive entry preserves the user's originating musing 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
 ChatGPT (GPT-6) — AI research, analysis, and drafting collaboration.
 
+**License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Earlier versions or copies distributed under a different license retain the permissions granted under that earlier license; this notice applies to this version.
+
+## References and verification sources
+
+The following sources support the factual research examples and scientific framing. Animal-model findings are identified as preclinical and must not be interpreted as evidence of an available human neural-tissue augmentation procedure.
+
+1. Revah, O. et al. (2022). “Maturation and circuit integration of transplanted human cortical organoids.” *Nature*, 610, 319–326. https://doi.org/10.1038/s41586-022-05277-w. Human stem-cell-derived cortical organoids were transplanted into newborn rats; the study reported maturation and integration into sensory and motivation-related circuits. [R1]
+2. Jgamadze, D. et al. (2023). “Cerebral organoids transplantation repairs infarcted cortex and restores impaired function after stroke.” *Stem Cell Reports*. https://www.nature.com/articles/s41536-023-00301-7. Preclinical stroke-model research in mice; not a human treatment demonstration. [R2]
+3. Kelley, K. W. et al. (2024). “Host circuit engagement of human cortical organoids transplanted in rodents.” *Nature Protocols*, 19, 3542–3567. https://doi.org/10.1038/s41596-024-01029-4. [R3]
+4. Svendsen, S. P. & Svendsen, C. N. (2024). “Cell therapy for neurological disorders.” *Nature Medicine*, 30, 2756–2770. https://doi.org/10.1038/s41591-024-03281-3. Review of the developing clinical and translational field. [R4]
+5. U.S. Food and Drug Administration. “MACI (autologous cultured chondrocytes on porcine collagen membrane).” https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/maci-autologous-cultured-chondrocytes-porcine-collagen-membrane. See also the prescribing information for manufacturing details. [R5]
+6. European Medicines Agency. “Holoclar: EPAR — medicine overview.” https://www.ema.europa.eu/en/medicines/human/EPAR/holoclar. [R6]
+7. U.S. Food and Drug Administration. “Epicel (cultured epidermal autografts).” https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/epicel-cultured-epidermal-autografts. [R7]
+
 **Archive status:** Public developmental archive record. This is not a formal BAII specification or a claim that the proposed technology currently exists.
 
 ## Media and source-asset note
 
-The supplied material includes the two original YouTube source links above and the transcript text reproduced in Part I. No separate image file was present in the supplied text attachment or the recovered archive record, so no image is represented as included in this GitHub entry. Any original screenshots or image assets can be added in a follow-up commit when supplied.
+The supplied material includes the two original YouTube source links above and the transcript text reproduced in Part I. Thirteen visual assets are referenced in Part V and are stored in the companion folder `images/baii-musings/`. The original filenames are retained. Images 1–9 are the previously archived references; Images 10–13 were added in the subsequent archival update. The images are illustrative materials, not evidence for the scientific claims. Where original image-source details are not known, that uncertainty is stated rather than guessed.
 
 
 ## Part V — User-supplied visual reference materials
