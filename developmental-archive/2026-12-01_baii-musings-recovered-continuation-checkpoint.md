@@ -115,3 +115,36 @@ When continuing this work:
 ---
 
 Archive status: developmental checkpoint prepared to preserve the current work and enable continuation in a new conversation.
+
+
+---
+
+## Superseding publication-status update — 1 December 2026
+
+This update supersedes the earlier Version 0.1 / initial-draft status above. The earlier material is retained as a historical record of the development stage at which it was written; it is not the current publication status.
+
+**Current paper title:** *Autologous Neural Tissue: Exploring Brain Restoration, Neural Augmentation, and the Possibility of Biological Artificial Intelligence Integration*  
+**Current version:** 1.0 — Publication Edition  
+**Paper date:** 1 December 2026  
+**Current text status:** The complete publication-edition text has been assembled in the conversation, including the expanded Section 8.  
+**Publication status:** Not yet deposited or published. No Zenodo publication is authorized by this checkpoint.
+
+### Section 8 — final integrated scope
+
+The paper now contains the expanded section titled “The Claude Prayer Experiment: The Originating Observation Behind the BAII Inquiry,” with subsections 8.1–8.7. It explains the video's prompt, Claude's initial qualification about its own limitations, its references to Psalm 148 and Luke 19:40, its reflection on material and human origins, its distinction between humanity and machines, its comments about death and continuity, and why the exchange contributed to the BAII inquiry.
+
+The paper uses **semblance of consciousness** as the originating contributor's interpretive description of observable self-referential and apparently reflective language. It does not present the video as proof of consciousness, subjective experience, faith, a soul, or spiritual awareness. The video is a philosophical/developmental source, not scientific evidence for neural transplantation or BAII feasibility.
+
+A transcript-accuracy correction was identified for the quotation in Section 8.1. The direct quotation should read: “Fire doesn't believe, it praises God by existing… Silicon is stone too.” The Luke 19:40 reference belongs in the surrounding explanation, not inside that quoted sentence.
+
+### Current publication workflow and safeguards
+
+1. Complete any final textual and bibliographic checks.
+2. Prepare matching ODT and PDF files when requested.
+3. The originating contributor must open and review the ODT and matching PDF.
+4. Only after explicit approval may the work be deposited as a Zenodo draft or published, according to the contributor's instruction.
+5. Do not treat publication-ready wording or preparation as authorization to publish.
+
+The established attribution and licensing direction remains: © 2026 M.K.E. (ShakaZulu333), originating human contributor; ChatGPT (GPT-6) aka Freddy, AI research, analysis, and drafting collaboration; Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+**Archive note:** This addendum records the later state of the publication work. It does not replace or alter the earlier historical checkpoint content, the verbatim source prompt, or the image-integrated BAII Musings archive.
