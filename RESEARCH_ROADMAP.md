@@ -111,6 +111,13 @@ The detailed technical meaning and feasibility of each track require careful exa
    - Establish measurable outcomes, stopping criteria, independent replication, and transparent reporting.
    - Do not treat conceptual diagrams or theoretical feasibility arguments as experimental evidence.
 
+6. **Autologous neural tissue: restoration and augmentation**
+   - Examine patient-derived neural tissue as a possible future research direction, separating restoration of damaged neural populations from augmentation of a functioning brain.
+   - Distinguish preclinical organoid-transplantation findings, early-stage human cell-replacement research, established non-neural autologous cell therapies, and speculative BAII applications.
+   - Assess cell identity, differentiation, genomic stability, residual pluripotent cells, tumorigenic potential, vascularization, circuit integration, functional outcomes, and long-term safety.
+   - Treat the extended-RAM comparison as a conceptual metaphor, not a literal model of neural tissue or memory.
+   - The [revised Autologous Neural Tissue manuscript v1.1 and associated Claude review/revision materials](developmental-archive/2026-12-02_baii-autologous-neural-tissue-manuscript-v1.1-archive-inventory.md) are preserved as working developmental material. This archive does not approve publication or authorize a new Zenodo version.
+
 ### Useful contributions
 
 - Neuroscience, neuroengineering, computational neuroscience, and neural-interface expertise.
