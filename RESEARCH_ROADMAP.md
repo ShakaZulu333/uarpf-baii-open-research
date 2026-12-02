@@ -94,6 +94,7 @@ The detailed technical meaning and feasibility of each track require careful exa
    - Investigate questions concerning memory access, preservation, modification, and continuity.
    - Distinguish functional information processing from claims about personal identity or subjective experience.
    - Identify what evidence would be needed to evaluate claims about continuity.
+   - Related developmental source: [AI, Neural Integration, and the Future of Human–AI Symbiosis](developmental-archive/2026-12-01_ai-learning-to-see-the-future-uarpf-baii-analysis.md), which examines neural interfaces, neural privacy, predictive learning, AI memory and simulated learning, and the importance of developmental history. Its analysis is contextual research, not evidence that current AI is conscious or that BAII integration has been achieved.
 
 4. **Safety, ethics, and governance**
    - Examine informed consent, autonomy, privacy, bodily integrity, security, reversibility, and long-term welfare.
