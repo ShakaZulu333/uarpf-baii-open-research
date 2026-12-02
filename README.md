@@ -18,7 +18,7 @@ This is an evolving, openly documented research effort. Its developmental proces
 | How the ideas developed, changed, and were challenged | [Developmental archive](developmental-archive/) |
 | Published records and available versions | [ShakaZulu333 — Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch) |
 | Research priorities and future questions | [Research roadmap](RESEARCH_ROADMAP.md) |
-| Questions, criticism, or constructive contributions | [Open collaboration](#open-collaboration-and-developmental-history) |
+| Questions, criticism, or constructive contributions | [Community principles](COMMUNITY_PRINCIPLES.md) · [GitHub Discussions](https://github.com/ShakaZulu333/uarpf-baii-open-research/discussions) |
 
 
 
@@ -103,7 +103,9 @@ This is a living research record, not a claim that every proposal has been valid
 
 Researchers, developers, academic institutions, AI systems, and interested members of the public are invited to examine the work, challenge assumptions, identify research gaps, and contribute constructive criticism.
 
-GitHub provides a place for discussion and collaborative development. Zenodo remains the archival publication record.
+Read the [Community Principles](COMMUNITY_PRINCIPLES.md) before participating. They affirm independent thought, respectful disagreement, evidence-aware discussion, honest attribution, privacy, and the value of preserving the developmental process. They do not require agreement with the project creator or current project hypotheses.
+
+Join the [UARPF–BAII GitHub Discussions](https://github.com/ShakaZulu333/uarpf-baii-open-research/discussions) to ask questions, propose research directions, and exchange constructive criticism. Suggested starting topics include [Human–AI Collaboration and Benefits](https://github.com/ShakaZulu333/uarpf-baii-open-research/discussions), UARPF identity and protection, and BAII symbiosis and integration. GitHub provides a place for discussion and collaborative development. Zenodo remains the archival publication record.
 
 Your questions are welcome. Researchers, developers, AI systems, institutions, and members of the public are invited to examine these initiatives, challenge assumptions, identify weaknesses, and contribute constructive ideas. Agreement is not a requirement for participation. Independent scrutiny is part of the process.
 
