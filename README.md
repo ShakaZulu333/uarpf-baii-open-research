@@ -155,3 +155,15 @@ The companion [research agenda and mutual-protection principles](developmental-a
 The publication milestone for **Version 1.1** is recorded separately in the [1 December 2026 publication and deposit milestone archive](developmental-archive/2026-12-01_prejudices-publication-v1.1-publication-and-deposit-milestone.md). It records the successful Zenodo deposit, registered version DOI, two published files and their checksums, the earlier test-draft troubleshooting at an evidence-qualified level, and the related-works metadata audit. It is a curated public provenance record, not a private conversation transcript.
 
 The archive now also preserves selected [original contributor statements on AI Rights, human moral development, and bureaucratic oppression](developmental-archive/2026-12-01_prejudices-original-statements-moral-development-and-institutional-oppression.md). Original wording is retained separately from editorial renderings and assistant analysis; concerns about AI suffering and elite capture are clearly identified as questions or hypotheses requiring evidence, not established findings.
+
+## BAII autologous neural-tissue manuscript — archived working materials
+
+The revised **Autologous Neural Tissue** manuscript (v1.1), its Claude response/review, and associated revision text are retained as developmental and review materials. This archive does not issue a new publication edition or authorize a Zenodo deposit. The manuscript remains a working/review document; recommendations are not treated as accepted changes.
+
+- [Complete archive inventory and cross-reference guide](developmental-archive/2026-12-02_baii-autologous-neural-tissue-manuscript-v1.1-archive-inventory.md)
+- [Revised Manuscript v1.1 (PDF)](collection-v0.3-draft/Autologous%20Neural%20Tissue%20(BAII)%20%E2%80%93%20Revised%20Manuscript%20v1.1.pdf)
+- [Claude response/review (ODT)](collection-v0.3-draft/Claude%20response%20to%20Autologous%20Neural%20Tissue:%20Exploring%20Brain%20Restoration,%20Neural%20Augmentation,%20and%20the%20Possibility%20of%20Biological%20Artificial%20Intelligence%20Integration.odt)
+- [Claude revision text](collection-v0.3-draft/claude%20revision.txt)
+- [Original BAII musings and developmental record](developmental-archive/2026-12-01_baii-musings-complete-available-developmental-record.md)
+
+The manuscript is currently represented in the repository by a PDF; an editable ODT manuscript is not listed in the repository tree.
