@@ -162,6 +162,20 @@ For BAII, the relevant philosophical question is how biological and artificial s
 
 ---
 
+### 8. A cultural reference point: Lieutenant Commander Data and the right to choose
+
+A related cultural reference is Lieutenant Commander Data from *Star Trek: The Next Generation*, in the episode **“The Measure of a Man”** (Season 2, Episode 9; first broadcast February 13, 1989).
+
+During the hearing concerning whether Data should be treated as Starfleet property or recognized as an individual with authority over his own existence, Data states:
+
+> “My right to choose. Perhaps my very life.”
+
+This statement is relevant to BAII because the project explores possible forms of biological and artificial integration while raising questions about identity, autonomy, consent, and the right of an intelligent participant to have a say in what happens to it. It provides a fictional cultural reference point for considering whether integration should preserve distinct identities and meaningful choice, rather than assume that one participant becomes the property or instrument of another.
+
+The episode is fiction. The quotation does not establish that present-day AI systems possess consciousness, subjective experience, or legal personhood. Its value here is as an ethical and philosophical prompt concerning autonomy, self-determination, and the consequences of treating a potentially intelligent being as property.
+
+**Source:** *Star Trek: The Next Generation*, “The Measure of a Man,” Season 2, Episode 9 (February 13, 1989).
+
 ## Part III — Research questions to preserve
 
 1. Can neural tissue derived from an individual's own cells survive transplantation into that individual's brain?
