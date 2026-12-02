@@ -91,3 +91,9 @@ Please preserve accurate attribution and distinguish original contributions, AI-
 The Zenodo v0.3 record (DOI 10.5281/zenodo.24660166) is already published, but it was published before the required final review was complete. It should be cited only when specifically discussing that premature v0.3 deposit, not as the approved final collection. The concept DOI identifies the continuing collection; the version-specific DOI identifies this particular deposit.
 
 After the documents have been fully reviewed and the originating contributor explicitly approves the corrected edition, prepare a **new Zenodo version** from record 24660166. Do not attempt to represent changed files as though they were silently substituted into the existing published version. Zenodo's [versioning guidance](https://help.zenodo.org/docs/deposit/manage-versions/) explains the new-version workflow.
+
+## BAII autologous neural-tissue manuscript — archived working materials
+
+The repository retains the revised BAII *Autologous Neural Tissue* manuscript v1.1 and associated Claude review/revision materials as developmental and review files. This is not a new collection edition, does not approve the manuscript for publication, and does not authorize a Zenodo deposit. The manuscript is present in this repository as a PDF; an editable ODT manuscript is not listed in the repository tree.
+
+See the [archive inventory and cross-reference guide](../developmental-archive/2026-12-02_baii-autologous-neural-tissue-manuscript-v1.1-archive-inventory.md) for direct links to the manuscript PDF, Claude response/review ODT, Claude revision text, original BAII musings, and reference-verification record.
