@@ -38,6 +38,10 @@ The following files are present in `collection-v0.3-draft/`:
 - [Developmental provenance and recording-completeness note](2026-12-01_developmental-provenance-and-recording-completeness.md)
 - [Earlier Claude challenge and Leo BAII analysis record](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md)
 
+## Verbatim review conversation
+
+- [Verbatim ChatGPT review conversation supplied on 2 December 2026](2026-12-02_baii-autologous-neural-tissue-verbatim-review-conversation.md) — preserves the supplied review exchange in sequence, including the initial assessment, reference/trial checks, proposed manuscript changes, and the final v1.1 artifact handoff. The supplied opening included the paper's title and metadata followed by “PASTED”; it did not include the full body of the Version 1.0 paper. This transcript therefore preserves the conversation text actually supplied, not missing paper content or any unsupplied messages.
+
 ## Independent review record
 
 
