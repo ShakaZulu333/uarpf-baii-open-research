@@ -231,3 +231,12 @@ The following image files were added to this archive's companion image folder by
 ![User-supplied BAII visual reference 9](images/baii-musings/uAGZckdq8T37NW9qQXl6KVUt8a6Y1cGamWFr76RiDqn0ap_8ZDYi649jokGAeUForYcs3woMFXE_rwImLIIjJFg5G9irvpaiXylSGXNRNo9gFAWQAQJ1MrN7HS0H_rMmb6P4MZ4Hc34A4YFRL1ePWsoO2WEJ9y3uznHFp3kTObkGDK7eoNoy09c-t3PFnntR.jpg)
 
 [Open original image file](images/baii-musings/uAGZckdq8T37NW9qQXl6KVUt8a6Y1cGamWFr76RiDqn0ap_8ZDYi649jokGAeUForYcs3woMFXE_rwImLIIjJFg5G9irvpaiXylSGXNRNo9gFAWQAQJ1MrN7HS0H_rMmb6P4MZ4Hc34A4YFRL1ePWsoO2WEJ9y3uznHFp3kTObkGDK7eoNoy09c-t3PFnntR.jpg)
+
+
+## Verbatim source prompt
+
+The complete user-supplied BAII Musings source text, including its original repetitions, wording, spelling, punctuation, line breaks, YouTube links, and supplied Claude transcript, is preserved as a separate plain-text companion file without editorial alteration:
+
+[Open the complete original prompt — verbatim](2026-12-01_baii-musings-original-prompt-verbatim.txt)
+
+This companion file is the preservation copy of the supplied source text. It is separate from the assistant-generated research framing above. The nine image assets in `images/baii-musings/` remain associated visual references; their original in-conversation order and placement have not been reconstructed or asserted.
