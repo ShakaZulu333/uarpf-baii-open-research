@@ -186,3 +186,13 @@ This is an initial roadmap, not a fixed schedule or a declaration of priority. T
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
 ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
+
+
+## 6. Biological–artificial computational symbiosis and energy demand
+
+A 2 December 2026 developmental discussion introduced the user's hypothesis that BAII integration could change the conventional AI data-center energy model. The user's phrase was **“mankind becomes the data center.”** In context, this means a possible symbiotic architecture in which humans continue living functioning lives and biological and artificial components might share selected computational or information-processing functions. It does **not** mean humans are batteries, captive infrastructure, or resources to be exploited.
+
+This is a speculative research direction, not a demonstrated architecture or established energy-saving claim. Any evaluation must compare total-system energy and lifecycle costs, including biological support, neural interfaces, artificial processors, memory, networking, cooling, maintenance, and equivalent useful workloads. Biological neural tissue is not assumed to be a drop-in replacement for digital processors.
+
+The proposed **Biological–Artificial Computational Symbiosis Principle** remains discussion-stage and requires the originating contributor's approval before adoption into a formal framework document. The full prompt-and-response provenance, video transcript, critical examination, scientific qualifications, and research questions are preserved in the [2 December 2026 developmental archive](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md).
+
