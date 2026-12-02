@@ -240,3 +240,10 @@ The complete user-supplied BAII Musings source text, including its original repe
 [Open the complete original prompt — verbatim](2026-12-01_baii-musings-original-prompt-verbatim.txt)
 
 This companion file is the preservation copy of the supplied source text. It is separate from the assistant-generated research framing above. The nine image assets in `images/baii-musings/` remain associated visual references; their original in-conversation order and placement have not been reconstructed or asserted.
+
+
+## Complete available developmental record
+
+The complete available source-and-research record, including the verbatim original prompt, separately reproduced assistant research response, associated image references, and a clearly labeled summary of subsequent archival decisions, is preserved here:
+
+[BAII Musings — Complete Available Developmental Record](2026-12-01_baii-musings-complete-available-developmental-record.md)
