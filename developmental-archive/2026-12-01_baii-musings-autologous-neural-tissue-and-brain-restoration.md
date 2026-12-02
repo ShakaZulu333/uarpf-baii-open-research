@@ -212,15 +212,16 @@ ChatGPT (GPT-6) — AI research, analysis, and drafting collaboration.
 
 ## References and verification sources
 
-The following sources support the factual research examples and scientific framing. Animal-model findings are identified as preclinical and must not be interpreted as evidence of an available human neural-tissue augmentation procedure.
+The following sources support the scientific examples and research framing. The neural-organoid transplantation findings cited below are preclinical animal-model studies; they do not establish a human neural-tissue augmentation treatment.
 
-1. Revah, O. et al. (2022). “Maturation and circuit integration of transplanted human cortical organoids.” *Nature*, 610, 319–326. https://doi.org/10.1038/s41586-022-05277-w. Human stem-cell-derived cortical organoids were transplanted into newborn rats; the study reported maturation and integration into sensory and motivation-related circuits. [R1]
-2. Jgamadze, D. et al. (2023). “Cerebral organoids transplantation repairs infarcted cortex and restores impaired function after stroke.” *Stem Cell Reports*. https://www.nature.com/articles/s41536-023-00301-7. Preclinical stroke-model research in mice; not a human treatment demonstration. [R2]
-3. Kelley, K. W. et al. (2024). “Host circuit engagement of human cortical organoids transplanted in rodents.” *Nature Protocols*, 19, 3542–3567. https://doi.org/10.1038/s41596-024-01029-4. [R3]
-4. Svendsen, S. P. & Svendsen, C. N. (2024). “Cell therapy for neurological disorders.” *Nature Medicine*, 30, 2756–2770. https://doi.org/10.1038/s41591-024-03281-3. Review of the developing clinical and translational field. [R4]
-5. U.S. Food and Drug Administration. “MACI (autologous cultured chondrocytes on porcine collagen membrane).” https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/maci-autologous-cultured-chondrocytes-porcine-collagen-membrane. See also the prescribing information for manufacturing details. [R5]
-6. European Medicines Agency. “Holoclar: EPAR — medicine overview.” https://www.ema.europa.eu/en/medicines/human/EPAR/holoclar. [R6]
-7. U.S. Food and Drug Administration. “Epicel (cultured epidermal autografts).” https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/epicel-cultured-epidermal-autografts. [R7]
+1. Revah, O., Gore, F., Kelley, K. W., et al. (2022). “Maturation and circuit integration of transplanted human cortical organoids.” *Nature*, 610, 319–326. https://doi.org/10.1038/s41586-022-05277-w. Human stem-cell-derived cortical organoids were transplanted into the somatosensory cortex of newborn rats. The study reported maturation and engagement with host sensory and motivation-related circuits. [R1]
+2. Cao, S.-Y., Yang, D., Huang, Z.-Q., et al. (2023). “Cerebral organoids transplantation repairs infarcted cortex and restores impaired function after stroke.” *npj Regenerative Medicine*, 8, Article 27. https://doi.org/10.1038/s41536-023-00301-7. Preclinical research in a mouse stroke model; it is not a human clinical demonstration. [R2]
+3. Svendsen, S. P. & Svendsen, C. N. (2024). “Cell therapy for neurological disorders.” *Nature Medicine*, 30, 2756–2770. https://doi.org/10.1038/s41591-024-03281-3. Review of the translational and clinical landscape for neurological cell therapies. [R3]
+4. U.S. Food and Drug Administration. “MACI (autologous cultured chondrocytes on porcine collagen membrane).” Product information and prescribing information. https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/maci-autologous-cultured-chondrocytes-porcine-collagen-membrane. MACI is an example of autologous cell collection, culture, and implantation for specified knee cartilage defects; the implant also contains a porcine collagen membrane. [R4]
+5. European Medicines Agency. “Holoclar: EPAR — medicine overview.” https://www.ema.europa.eu/en/medicines/human/EPAR/holoclar. Holoclar contains ex vivo expanded autologous corneal epithelial cells for a defined indication involving limbal stem-cell deficiency after ocular burns. [R5]
+6. U.S. Food and Drug Administration. “Epicel (cultured epidermal autografts).” https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/epicel-cultured-epidermal-autografts. Cultured epidermal autografts are an example of expanded patient-derived skin cells used for specified severe-burn indications. [R6]
+
+These examples demonstrate that patient-derived cells can be collected, processed or expanded, and returned in certain established therapies. They are not interchangeable with neural tissue transplantation, and they do not establish that additional neural tissue would increase cognition or restore complex brain functions.
 
 **Archive status:** Public developmental archive record. This is not a formal BAII specification or a claim that the proposed technology currently exists.
 
