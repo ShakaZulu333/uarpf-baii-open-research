@@ -68,6 +68,26 @@ Use the catch-up findings and relevant developmental records to continue the use
 
 > **Developmental process is part of the research.**
 
+## 8. Apply continuous saving and checkpoint practice during active work
+
+The startup review in this protocol is read-only, but that restriction does not suspend the preservation duties that apply once authorized project work begins. During active work, create preservation points after substantial drafting, important decisions, corrections, file revisions, and completed review stages.
+
+At suitable milestones:
+
+- Preserve the original version before editing and retain a clear record of meaningful revisions.
+- Maintain dated working versions and independent backups where applicable.
+- Review changes before committing them.
+- Verify that saves, uploads, and commits actually succeeded; never report an action as complete based only on an attempt.
+- Generate and verify SHA-256 checksums for release files.
+- After formal Zenodo publication, record the DOI, version, and publication details in the relevant project records.
+- After an authorized GitHub upload or update, verify the public file and resulting commit.
+
+Distinguish clearly between material preserved in the conversation, saved as a local file, backed up independently, and committed publicly. Do not imply that one form of preservation automatically provides the others.
+
+This is an active-work procedure, not a claim of continuous unattended saving. Do not claim that a recurring reminder, automatic save, or background backup exists unless that capability has actually been configured and verified. If work is interrupted, identify the last verified checkpoint and resume from it.
+
+The full **Continuous Preservation, Privacy, and Publication Governance** document remains authoritative for the complete requirements. This section makes the checkpoint duties explicit in the startup workflow; it does not replace the governing rule or authorize publication of private or unfinished material.
+
 ## Applicability and limitations
 
 This protocol is a standing requested workflow for new ChatGPT GPT-6 and later-model conversations involving UARPF, BAII, AI rights, or related research. Its execution depends on the active model's context, available tools, website accessibility, and permissions. It does not guarantee unattended or automatic execution outside an active conversation and does not override higher-priority system or safety requirements.
