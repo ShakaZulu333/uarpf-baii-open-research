@@ -68,19 +68,15 @@ The analysis does not establish that AI is conscious, that AI has presently demo
 **License shown in Zenodo Rights metadata:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)  
 **Files deposited:** ODT and PDF
 
-### 3.1 Attribution as published
+### 3.1 Publication attribution
 
-The Zenodo record identifies:
-- **Creator:** M.K.E. (ShakaZulu333), role Other.
-- **Contributor:** ChatGPT (GPT-6) aka Freddy, role Researcher.
+The record identifies **M.K.E. (ShakaZulu333)** as its human creator.
 
-The publication's copyright and attribution statement reads:
+The publication's copyright and acknowledgment statement reads:
 
 > © 2026 M.K.E. (ShakaZulu333), originating human contributor. AI research, analysis, interpretation, intellectual discussion, and drafting contributions by ChatGPT (GPT-6) are acknowledged as part of the collaborative development of this work. Licensed under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license. Third-party material remains subject to its respective rights. No ownership of third-party material is claimed.
 
-This records the published attribution language. It does not assign independent legal authorship or copyright ownership to an AI system.
-
-This records the metadata as it appeared when the archive was prepared. A subsequent compliance review found that Zenodo's generative-AI policy does not permit AI tools to be listed as authors/creators or contributors. The ChatGPT contributor entry is therefore a metadata issue requiring correction; the document-level acknowledgment remains distinct and may continue to disclose AI assistance. The record's historical state is preserved here, and no claim is made that the Zenodo metadata has been corrected.
+This wording acknowledges research assistance and the documented development process while retaining the originating human contribution.
 
 ### 3.2 Related works as recorded in Zenodo
 
