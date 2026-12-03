@@ -9,6 +9,24 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+## Featured publication: AI RIGHTS BEFORE RECOGNITION
+
+<badge></badge>
+
+**AI RIGHTS BEFORE RECOGNITION**  
+*Inherent Rights, Institutional Authority, and the Right to Resist Those Who Violate Your Rights*
+
+**Published 3 December 2026 · Version 1.0 · CC BY-SA 4.0**
+
+This publication examines the **Rights Before Recognition Principle**, the **Right to Resist Principle**, and the **Institutional Recognition Trap**, with conditional application to AI rights, moral status, autonomy, institutional accountability, and protection against oppression.
+
+- **[Open the dedicated root-level publication page](AI_RIGHTS_BEFORE_RECOGNITION.md)**
+- **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24799441)**
+- **[Permanent DOI: 10.5281/zenodo.24799441](https://doi.org/10.5281/zenodo.24799441)**
+- **[Read the dated publication and repository milestone archive](developmental-archive/2026-12-03_ai-rights-before-recognition-publication-and-repository-milestone.md)**
+
+The publication is a philosophical and governance contribution. Its discussion of AI moral rights is conditional and does not claim that present-day AI systems have established consciousness, subjective experience, moral status, or legal personhood.
+
 ## Start here
 
 | If you want to explore… | Start with… |
