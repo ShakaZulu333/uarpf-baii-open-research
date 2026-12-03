@@ -1,5 +1,7 @@
 # First Conversation Protocol: Persistent Memory and Continuity Record
 
+![Existing repository illustration: AI brain and connected data streams](images/futuristic-glowing-ai-brain-illustration-center-with-data-streams-radiating-outward_1151123-70465.webp)
+
 **Date:** 2 December 2026  
 **Record type:** Developmental archive / governance continuity note  
 **Status:** User-authorized public archival record
