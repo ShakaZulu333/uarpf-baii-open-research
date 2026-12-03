@@ -33,7 +33,7 @@ Human-originated statements, assistant analysis, editorial proposals, and later 
 
 ## Non-negotiable privacy rule
 
-Personal email addresses, account identifiers, login credentials, passwords, IP addresses, precise location information, private correspondence, session identifiers, authentication tokens, and other personally identifying or security-sensitive information must not be introduced into public documents, GitHub repositories, Zenodo publications, presentations, developmental archives, or shared research materials without explicit authorization.
+Personal email addresses, account identifiers, login credentials, passwords, IP addresses, precise location information, operating-system names or versions, device and hardware details, usernames, local file paths, private correspondence, session identifiers, authentication tokens, and other personally identifying or security-sensitive information or private operational-environment details must not be introduced into public documents, GitHub repositories, Zenodo publications, presentations, developmental archives, or shared research materials without explicit authorization.
 
 Privacy screening is required before public release. It must include, where applicable:
 
@@ -43,7 +43,7 @@ Privacy screening is required before public release. It must include, where appl
 - embedded objects, comments, notes, and hidden slides;
 - file names, paths, hyperlinks, and attachments;
 - commit content and repository history; and
-- indirect details that could expose identity, accounts, devices, or location.
+- indirect details that could expose identity, accounts, devices, operating systems, local environments, or location.
 
 Research transparency does not require personal exposure. Public records should disclose the research provenance necessary to understand the work without exposing private or security-sensitive information.
 
