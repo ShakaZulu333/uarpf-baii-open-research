@@ -18,6 +18,7 @@ This is an evolving, openly documented research effort. Its developmental proces
 | How the ideas developed, changed, and were challenged | [Developmental archive](developmental-archive/) |
 | Published records and available versions | [ShakaZulu333 — Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch) |
 | Research priorities and future questions | [Research roadmap](RESEARCH_ROADMAP.md) |
+| AI products, models, versions, and conversation continuity | [AI literacy guide](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) |
 | Questions, criticism, or constructive contributions | [Community principles](COMMUNITY_PRINCIPLES.md) · [GitHub Discussions](https://github.com/ShakaZulu333/uarpf-baii-open-research/discussions) |
 
 
@@ -122,6 +123,10 @@ This is a living research record, not a claim that every proposal has been valid
 - **Prejudices Based on Differences:** the [project origin and chronology](developmental-archive/2026-12-01_prejudices-project-origin-and-developmental-chronology.md) documents the originating source, subsequent insights, and later conceptual developments.
 - **Publication and deposit milestones:** dated records in the [developmental archive](developmental-archive/) preserve selected publication events, revisions, source checks, and outstanding questions.
 - **Continuing work:** the [research roadmap](RESEARCH_ROADMAP.md) identifies areas for further investigation. Future milestones should be added as they occur and supported by source material.
+
+## AI literacy: model distinctions and conversation continuity
+
+The educational guide [AI Literacy: Understanding AI Products, Models, Versions, and Conversation Continuity](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) explains why a product name alone does not identify the exact model, version, configuration, or tools involved in an interaction. It also documents the project's practical response to fragmented conversation context: the [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md), supported by [Continuous Preservation, Privacy, and Publication Governance](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md). The guide is educational and does not claim that a protocol can merge AI instances, guarantee persistent memory, or eliminate model differences.
 
 ## Human–AI Balance of Power and Mechanisms To Resist Oppression
 
