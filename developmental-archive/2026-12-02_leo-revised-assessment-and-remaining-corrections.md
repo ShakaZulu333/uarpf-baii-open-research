@@ -256,3 +256,7 @@ No private conversation exports, credentials, personal contact details, private 
 ---
 
 **Archival principle:** Preserve the assessment and its corrections together. A revised answer is evidence of development, not automatic proof that every corrected claim is accurate. The record remains open to further source verification and correction.
+
+## Conversation-link privacy practice
+
+For privacy and to avoid exposing access-bearing shared-session URLs, this public archive preserves the relevant research substance, assessments, criticisms, corrections, and provenance without publishing direct links to the underlying private or shared AI conversation sessions. Conversation links are not included in public archival records. This does not prevent appropriate attribution or citation of public research sources, repository documents, or separately published artifacts where relevant. The absence of a conversation URL should not be interpreted as evidence that the interaction did not occur; its archival substance is preserved here in the form described above.
