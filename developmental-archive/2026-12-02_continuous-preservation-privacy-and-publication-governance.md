@@ -74,3 +74,15 @@ Accordingly, unpublished work should remain private until its release is approve
 > Our research must never depend upon the continued existence of a single document, conversation, platform, or account. Every significant contribution must have a verifiable preservation path.
 
 **Research transparency does not require personal exposure. Preservation, provenance, privacy, and informed publication approval are continuing obligations throughout the project.**
+
+## Rule 11 — Universal GitHub Attribution and Project Link
+
+All future project documents must include the originating contributor's official GitHub profile link:
+
+**Project and Research Repository:** https://github.com/ShakaZulu333
+
+Unless the document's structure makes another placement more appropriate, place this link immediately before the Copyright and Licensing section. Apply this consistently to future UARPF, BAII, AI Rights, research indexes, presentations, developmental archives, and related project materials.
+
+The link identifies the public project-owner profile and provides readers with a route to the broader research collection. It does not replace the document's authorship attribution, copyright notice, license statement, Zenodo DOI, or any required source citations.
+
+This rule applies to future documents and to revisions or new releases of existing documents when they are next prepared for publication. It does not by itself authorize retroactive modification or republication of already established Zenodo records; those changes still require the appropriate review and approval.
