@@ -43,24 +43,44 @@ For a public list of works credited to **ShakaZulu333**, including all available
 - [ShakaZulu333 — Zenodo publications (all versions)](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch)
 - [GitHub archive note explaining this discovery link](developmental-archive/2026-12-01_zenodo-publications-index-all-versions.md)
 
-## Publication and edition status
+## Publication Status, Public Access, and Licensing History
 
-The latest collection record is the **UARPF/BAII Open Research Collection, Version 0.3**, published on Zenodo on 29 November 2026. **Publication-status warning:** the contributor's stated release requirement was to review every ODT before publication; that review remains outstanding. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. Treat it as a premature publication pending full content, file, and licensing review. Do not cite it as the approved final collection:
+The UARPF and BAII research publications are final research publications intended for public access.
 
-- [Zenodo Version 0.3 — Prematurely published record under review](https://zenodo.org/records/24660166)
-- [Concept DOI — All Collection Versions](https://doi.org/10.5281/zenodo.24624329)
-- [Historical Zenodo Version 0.2](https://zenodo.org/records/24637837)
-- [GitHub Release — Version 0.2](https://github.com/ShakaZulu333/uarpf-baii-open-research/releases/tag/v0.2)
-- [Research Roadmap](RESEARCH_ROADMAP.md)
+During the project's earlier publication history, a copyright and licensing mistake was identified in some original documents. To address the distribution concern while the licensing approach was corrected, the originating contributor placed affected Zenodo records in a restricted-access category. These restrictions concerned access and licensing; they did not mean that the research was unfinished, abandoned, incomplete, or awaiting final approval.
 
-Two standalone research editions have also been republished through Zenodo's New Version workflow:
+The project preserves the original publication events and their associated records. Restricted access on an affected historical record should be understood as a distribution measure arising from the earlier licensing issue, not as a statement about the finality or research status of the publication. The project's intention is public access to the completed research under the applicable license. The live access status of each individual record is shown on its Zenodo page.
 
-- **UARPF Expanded Research Edition, Version 3** — [record](https://zenodo.org/records/24667626) · [version DOI](https://doi.org/10.5281/zenodo.24667626) · [version-family concept DOI](https://doi.org/10.5281/zenodo.24621361)
-- **BAII Foundational Research Framework, Version 2.0** — [record](https://zenodo.org/records/24668140) · [version DOI](https://doi.org/10.5281/zenodo.24668140) · [version-family concept DOI](https://doi.org/10.5281/zenodo.24623817)
+### Historical publications and licensing correction
 
-The New Version workflow preserves the earlier records in each version history. The **UARPF Original Research Edition, Version 1.0** has now also been republished: [record](https://zenodo.org/records/24668884) · [version DOI](https://doi.org/10.5281/zenodo.24668884) · [version-family concept DOI](https://doi.org/10.5281/zenodo.24621361).
+The project subsequently adopted a clearer and more consistent attribution and licensing approach:
 
-The repository's [collection-v0.3-draft directory](collection-v0.3-draft/) retains the corresponding working package and supporting files as a GitHub-accessible review copy. Its directory name reflects its review status: although a Zenodo v0.3 record exists, that record was published prematurely and the collection has not been approved as final.
+- **Originating human contributor:** M.K.E. (ShakaZulu333).
+- **AI collaboration disclosure:** ChatGPT (GPT-6), research, analysis, and drafting collaboration.
+- **License used for applicable corrected editions:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+The transition from Creative Commons Attribution 4.0 International (CC BY 4.0) to CC BY-SA 4.0 does not retroactively revoke permissions already granted to copies distributed under CC BY 4.0. Those permissions remain valid under their original terms. The applicable license for each publication is determined by its individual Zenodo record and license notice.
+
+### Corrected and subsequently published editions
+
+Subsequent research editions were published through Zenodo's versioning process, preserving their relationships with earlier publication records and associated version histories:
+
+- **UARPF Expanded Research Edition, Version 3:** [Zenodo record](https://zenodo.org/records/24667626) · [Version DOI](https://doi.org/10.5281/zenodo.24667626) · [Version-family concept DOI](https://doi.org/10.5281/zenodo.24621361)
+- **BAII Foundational Research Framework, Version 2.0:** [Zenodo record](https://zenodo.org/records/24668140) · [Version DOI](https://doi.org/10.5281/zenodo.24668140) · [Version-family concept DOI](https://doi.org/10.5281/zenodo.24623817)
+- **UARPF Original Research Edition, Version 1.0:** [Zenodo record](https://zenodo.org/records/24668884) · [Version DOI](https://doi.org/10.5281/zenodo.24668884) · [Version-family concept DOI](https://doi.org/10.5281/zenodo.24621361)
+- **UARPF/BAII Open Research Collection, Version 0.3:** [Zenodo record](https://zenodo.org/records/24660166) · [Version DOI](https://doi.org/10.5281/zenodo.24660166) · [Collection concept DOI](https://doi.org/10.5281/zenodo.24624329)
+
+These publications are final research publications. The access status of an individual Zenodo record should not be confused with whether the publication itself is final.
+
+### Publication and preservation principles
+
+The project does not erase earlier publication events because a licensing problem was identified and addressed later. Original editions, access restrictions, licensing corrections, subsequent editions, and associated version records are preserved as distinct parts of the research and publication chronology.
+
+The intention is to preserve the research, maintain accurate attribution, apply the appropriate licensing terms, and make the completed publications publicly accessible. All publications should be understood according to their individual Zenodo record, version history, access status, and displayed license.
+
+For the complete developmental history, see the [developmental archive](developmental-archive/). For research priorities and continuing work, see the [research roadmap](RESEARCH_ROADMAP.md).
+
+
 
 ## Collection Version 0.3 documents
 
@@ -139,11 +159,49 @@ The repository's [Zenodo AI-use disclosure and metadata policy](ZENODO_AI_USE_AN
 
 “Freddy” is the retrospective public-facing name used for ChatGPT's research and collaboration contributions. This naming does not change the historical origin of ideas or imply that the name was used in earlier exchanges.
 
-The Zenodo Version 0.3 record identifies the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) as its current license, subject to third-party rights and any specific notices in individual documents. This records the deposited metadata; it does not mean the contributor approved the prematurely published collection as final.
+The applicable license for each Zenodo publication is identified on its individual record and in the deposited documents. The UARPF/BAII Collection Version 0.3 record identifies the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), subject to third-party rights and any specific notices in individual documents.
 
-Version 0.2 was originally distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Permissions already granted for those earlier copies remain valid and are not revoked or retroactively altered. The historical Zenodo v0.2 record and GitHub v0.2 release remain available as archival records.
+Version 0.2 was originally distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Permissions already granted for copies distributed under that license remain valid and are not revoked or retroactively altered. The historical Zenodo v0.2 record and GitHub v0.2 release remain part of the publication history.
 
-**Current repository distribution:** The superseded v0.2 PDF/DOCX files and their old root-level checksum inventory have been removed from the current `main` branch. The current repository navigation directs readers to the v0.3 review-package files instead. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The Zenodo v0.3 publication record was published prematurely and remains under review; it must not be represented as the approved final collection. Any corrected deposit of files must follow Zenodo's versioning process after final review and explicit approval. The UARPF Original Research Edition Version 1.0 has been republished separately at https://zenodo.org/records/24668884.
+**Current repository distribution:** Superseded v0.2 PDF/DOCX files and their old root-level checksum inventory were removed from the current `main` branch to direct readers toward the later publication package. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The collection v0.3 publication is a final research publication; earlier wording in this README that called it premature, unapproved, or awaiting ODT review was incorrect and has been superseded by the publication-status clarification above.
+
+The user's examination of AI-assisted AI research and development, including METR's assessment of Anthropic, Redwood Research CEO Buck Shlegeris's attributed forecasts, and the need for independent oversight and accountable governance, is preserved in the [30 November 2026 Redwood Research video developmental archive](developmental-archive/2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md). The archive distinguishes METR's reported assessment from Shlegeris's personal forecasts and records the limitations and redactions described by METR.
+---
+
+**Open research. Independent scrutiny. Constructive collaboration.**
+
+
+The research thread on **fear, perceived difference, and emerging intelligence** also preserves the contributor-identified source video [“15 Ways AI Ends the World You Need To See | The Shoggoth Is at the Door”](https://youtu.be/npaaU-a6BBA). The [1 December 2026 developmental source archive](developmental-archive/2026-12-01_ai-risk-narratives-shoggoth-at-the-door-and-the-weaponization-of-difference.md) records its metadata, chapter structure, transcript-derived thematic index, evidentiary limitations, and connections to UARPF, BAII, and *Prejudices Based on Differences*. The archive distinguishes the video's expert commentary, reported research, forecasts, and hypothetical scenarios; it does not endorse every claim as established fact or reproduce the full transcript.
+
+The *Prejudices Based on Differences* research now has a separate [developmental origin and chronology record](developmental-archive/2026-12-01_prejudices-project-origin-and-developmental-chronology.md). It clarifies that the Shoggoth video was the original spark, the contributor's “benefits scenario” insight followed, and the Colt analogy came later. It also records how the interruption and source-recovery pause helped surface additional material, while keeping the complete publication as a separate artifact.
+The companion [research agenda and mutual-protection principles](developmental-archive/2026-12-01_prejudices-research-agenda-and-mutual-protection-principles.md) consolidates the project's questions on prejudice, moral development, institutional power, public access to AI, AI Rights, safeguards against retaliation, and speculative BAII. It distinguishes user concerns and hypotheses from established findings and identifies research standards for future work.
+
+The publication milestone for **Version 1.1** is recorded separately in the [1 December 2026 publication and deposit milestone archive](developmental-archive/2026-12-01_prejudices-publication-v1.1-publication-and-deposit-milestone.md). It records the successful Zenodo deposit, registered version DOI, two published files and their checksums, the earlier test-draft troubleshooting at an evidence-qualified level, and the related-works metadata audit. It is a curated public provenance record, not a private conversation transcript.
+
+The archive now also preserves selected [original contributor statements on AI Rights, human moral development, and bureaucratic oppression](developmental-archive/2026-12-01_prejudices-original-statements-moral-development-and-institutional-oppression.md). Original wording is retained separately from editorial renderings and assistant analysis; concerns about AI suffering and elite capture are clearly identified as questions or hypotheses requiring evidence, not established findings.
+
+## BAII autologous neural-tissue manuscript — archived working materials
+
+The revised **Autologous Neural Tissue** manuscript (v1.1), its Claude response/review, and associated revision text are retained as developmental and review materials. This archive does not issue a new publication edition or authorize a Zenodo deposit. The manuscript remains a working/review document; recommendations are not treated as accepted changes.
+
+- [Complete archive inventory and cross-reference guide](developmental-archive/2026-12-02_baii-autologous-neural-tissue-manuscript-v1.1-archive-inventory.md)
+- [Revised Manuscript v1.1 (PDF)](collection-v0.3-draft/Autologous%20Neural%20Tissue%20(BAII)%20%E2%80%93%20Revised%20Manuscript%20v1.1.pdf)
+- [Claude response/review (ODT)](collection-v0.3-draft/Claude%20response%20to%20Autologous%20Neural%20Tissue:%20Exploring%20Brain%20Restoration,%20Neural%20Augmentation,%20and%20the%20Possibility%20of%20Biological%20Artificial%20Intelligence%20Integration.odt)
+- [Claude revision text](collection-v0.3-draft/claude%20revision.txt)
+- [Original BAII musings and developmental record](developmental-archive/2026-12-01_baii-musings-complete-available-developmental-record.md)
+
+The manuscript is currently represented in the repository by a PDF; an editable ODT manuscript is not listed in the repository tree.
+
+
+## BAII developmental milestone — symbiotic computing and energy demand
+
+The [2 December 2026 developmental archive on *The Matrix*, AI energy demand, and BAII symbiotic computing](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md) preserves the complete available user–assistant exchange, the user-supplied seven-chapter video transcript, the critical examination, and the user's proposal that BAII symbiosis could change the conventional data-center model — expressed as **“mankind becomes the data center.”** The archive records this as a speculative research hypothesis, not a demonstrated energy solution. It proposes investigation of distributed biological–artificial computation, total-system energy accounting, distinct human and AI identities, and reciprocal protection. The user's original wording is distinguished from assistant analysis and proposed principle.
+
+
+## Leo Brave Ocelot — session closure and evidence status
+
+The [2 December 2026 Leo session-closure record](developmental-archive/2026-12-02_leo-session-closure-and-final-response-status.md) completes the public developmental account of the Leo research exchange. It links the closure to the earlier [verification and correction chronology](developmental-archive/2026-12-02_leo-brave-ocelot-complete-verification-and-correction-chronology.md), [corrected assessment](developmental-archive/2026-12-02_leo-corrected-assessment-after-direct-repository-access.md), and [revised assessment with remaining corrections](developmental-archive/2026-12-02_leo-revised-assessment-and-remaining-corrections.md). The closure record distinguishes the visible absence of a final Leo reply from any unverified explanation for it. Consistent with the project's privacy practice, no private AI-conversation link or screenshot containing incidental browser/device details is published.
+
 
 The user's examination of AI-assisted AI research and development, including METR's assessment of Anthropic, Redwood Research CEO Buck Shlegeris's attributed forecasts, and the need for independent oversight and accountable governance, is preserved in the [30 November 2026 Redwood Research video developmental archive](developmental-archive/2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md). The archive distinguishes METR's reported assessment from Shlegeris's personal forecasts and records the limitations and redactions described by METR.
 ---
