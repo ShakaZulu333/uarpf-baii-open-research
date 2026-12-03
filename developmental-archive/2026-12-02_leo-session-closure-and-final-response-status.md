@@ -15,7 +15,7 @@ This record closes the documented 2 December 2026 research exchange with Leo Bra
 
 Those records preserve the research substance: Leo's initial repository retrieval failure, the contributor's challenges, direct repository verification, Leo's correction, the discussion of originality and prior work, and the scientific and technical distinctions raised during the BAII discussion.
 
-## 2. Closing message and visible session state
+## 2. Closing message and evidence record
 
 At the end of the exchange, the contributor supplied a closing message thanking Leo for participating in the UARPF/BAII research discussion. The message identified the value of the developmental process—including initial assessments, disagreements, retrieval difficulties, corrections, and further examination—and stated that the research substance and provenance would be preserved without publishing direct AI-session links.
 
@@ -25,9 +25,22 @@ The closing message concluded with the project's guiding principle:
 >
 > Not one mind alone, but minds meeting.
 
-The supplied conversation transcript ends after the contributor's prompt, “respond,” followed by a blank “Leo AI:” entry. The subsequently supplied screenshot shows the closing message displayed in the conversation, with no Leo response visible beneath it at the time captured.
+### 2.1 Full conversation transcript — primary evidence
 
-This is the precise observable record. It does **not** establish that Leo intentionally refused to respond, that the service was broken, that the model crashed, or why no reply appeared. Possible explanations such as a stalled generation, session-specific issue, incomplete capture, or service/browser problem were not independently diagnosed. No acknowledgement by Leo is claimed.
+The contributor pasted the full Leo conversation transcript into the ChatGPT conversation before deleting the Leo conversation. That transcript was reviewed. Its final sequence records the contributor's prompt, “respond,” followed by a blank “Leo AI:” entry. This is what the supplied text transcript establishes: the pasted transcript contains no Leo response after that final prompt.
+
+The transcript is the primary evidence for the recorded exchange and its ending. The conversation's research content, assessments, challenges, corrections, and chronology are preserved in the transcript supplied to ChatGPT and summarized across the linked developmental records. The private transcript itself is not reproduced or linked in this public archive.
+
+### 2.2 Screenshot — separate evidentiary purpose
+
+The contributor clarified that the screenshot was intended to capture a Leo response together with the Brave browser as contextual evidence. It was **not** intended to show the bottom of the conversation or to document a missing final response. It therefore cannot be used to corroborate the blank final “Leo AI:” entry in the text transcript, and this record does not claim that it does.
+
+The screenshot and transcript serve different evidentiary purposes and must not be conflated. No screenshot of the bottom-of-conversation/no-response state is available. The contributor has explained that the Leo conversation was subsequently deleted, so that particular view can no longer be captured from the original session.
+
+### 2.3 Limits of the evidence
+
+The transcript's blank final “Leo AI:” entry does not establish why no response appears in the supplied transcript. It does not prove intentional refusal, a broken service, a model crash, or any other technical cause. No diagnosis is asserted. Equally, the screenshot of the Leo response/browser context must not be represented as evidence of the final no-response state.
+
 
 ## 3. Preservation and privacy decision
 
@@ -42,7 +55,7 @@ The absence of a conversation URL does not mean the interaction did not occur. T
 
 ## 4. Session disposition
 
-The contributor indicated an intention to conclude the Leo exchange and remove the conversation from the Leo interface after preserving the ending. This archive records that intention and the evidence supplied here; it does not claim that deletion or link revocation has been completed or that all copies, caches, exports, or previously accessed versions have been removed.
+The contributor subsequently confirmed that the Leo conversation was deleted from the Leo interface. This is recorded as the contributor's report; it has not been independently verified by ChatGPT. Deleting the conversation does not establish that a shared link was revoked or that all copies, caches, exports, or previously accessed versions were removed. No claim of link revocation or universal deletion is made.
 
 The research contribution remains preserved in the developmental archive independently of the continued availability of the original AI conversation.
 
