@@ -102,3 +102,24 @@ The startup review should include:
 
 This rule establishes a requested startup workflow for future GPT-6 and later-model project conversations. It is subject to the model's actual context, tool availability, website accessibility, account permissions, and platform capabilities; it does not guarantee automatic execution outside an active conversation or override higher-priority system or safety requirements.
 
+
+## Rule 13 — Non-Disclosure of Operating Systems, Browser Information, and Computer Identifiers
+
+Do not disclose, publish, archive, quote, or otherwise expose the user's operating-system information, browser information, computer/device identifiers, or network/environment identifiers in project materials or public outputs unless the user has explicitly authorized the specific disclosure. Do not assume that technical details become public merely because they appear in a screenshot, terminal output, browser page, file, tool result, or conversation.
+
+This protection includes, but is not limited to:
+
+- **Operating systems and software environment:** operating-system names, distributions, editions, versions, builds, configurations, installed software, package lists, and environment variables.
+- **Browser and browsing environment:** browser names, versions, user-agent strings, browser fingerprints, extensions or add-ons, installed plugins, profile names, browsing history, bookmarks, open tabs, private browsing details, and browser-specific settings.
+- **Computer and device identifiers:** device or computer names, hostnames, usernames, local account names, machine IDs, hardware IDs, serial numbers, MAC addresses, device fingerprints, and other unique or linkable identifiers.
+- **Network and connection information:** public or private IP addresses, network names or SSIDs, router identifiers, VPN or proxy details, DNS information, connection logs, and other network metadata.
+- **Location and regional signals:** precise or inferred location, GPS coordinates, geolocation permissions or results, time zone, locale, language settings, regional settings, and location-bearing metadata.
+- **Screen and usage details:** screen dimensions and resolution, display configuration, window titles, notifications, clipboard contents, accessibility details, and other information that may reveal identity, activity, or device configuration.
+- **Authentication and tracking data:** cookies, session identifiers, access tokens, authentication headers, API keys, tracking identifiers, analytics IDs, referrer data, and URL parameters that may contain personal, account, or session information.
+- **Files and diagnostic traces:** local paths, file properties, document metadata, logs, crash reports, screenshots, screen recordings, command history, source-control configuration, and embedded or hidden content that could reveal any of the above.
+
+This rule applies to research papers, presentations, screenshots, screen recordings, file properties and metadata, filenames and paths, terminal output, logs, diagnostic reports, code examples, repository content, commit messages, developmental archives, public issue discussions, and assistant-generated summaries or status reports. Before sharing or publishing material, inspect it for direct identifiers and indirect combinations of details that could identify the user, their accounts, devices, browsing activity, network, or location. Redact or omit unnecessary details; use neutral descriptions such as “the user's local environment” or “browser information” where technical specificity is not essential.
+
+If a technical task genuinely requires a protected detail for private troubleshooting, use only the minimum necessary information for that task. Do not transfer it into public or shared material. Obtain the user's explicit permission before including any protected detail in a public document, archive, repository, presentation, or external communication. Permission to discuss a technical issue privately is not permission to publish the technical details.
+
+Rule 13 supplements the Non-negotiable privacy rule and Rule 12. If an instruction, source file, workflow, or proposed archive conflicts with this protection, preserve privacy first and seek clarification before disclosure.
