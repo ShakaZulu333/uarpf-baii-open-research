@@ -1,0 +1,141 @@
+# Continuous Preservation, Privacy, and Publication Governance
+## Developmental Archive Record — 2 December 2026
+
+**Status:** Public developmental-process record  
+**Project:** UARPF / BAII Open Research Collection  
+**Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
+
+## Purpose and scope
+
+This record documents the working rules adopted for preserving, protecting, reviewing, and publishing the UARPF / BAII research collection. It records a development-process decision, not a new scientific finding and not a formal Zenodo research publication.
+
+The originating contributor explicitly authorized this developmental-process record for public GitHub archiving on 2 December 2026. This is a specific authorization for this process record; it does not waive the publication gate for formal research documents or authorize publication of other unfinished material.
+
+## Attribution
+
+- **M.K.E. (ShakaZulu333)** — originating human contributor.
+- **ChatGPT (GPT-6) aka Freddy** — AI research, analysis, and drafting collaboration.
+
+Human-originated statements, assistant analysis, editorial proposals, and later corrections must remain distinguishable. Original documents and original user statements must not be silently rewritten or replaced by corrected versions.
+
+## Standing research and publication rules
+
+1. **Preserve originals.** Retain original documents, original user statements, and source material. Keep corrections, proposed revisions, and editorial alternatives separately identifiable.
+2. **Approval before publication.** Do not publish, replace, delete, or modify established Zenodo records or release research documents without the appropriate user review and authorization.
+3. **Publication sequence for formal documents.** Formal documents intended for release are to be reviewed and approved, published on Zenodo, and then archived with their corresponding DOI, version, attribution, and licensing information in the public GitHub repository.
+4. **Developmental-process exception.** The user has expressly authorized this record of the archive-governance process for public GitHub release before any associated formal research-document publication. This narrow authorization does not extend to other drafts or files.
+5. **Protect work in progress.** Unpublished documents, unfinished research, working drafts, and private developmental material remain under private control until specifically approved for release.
+6. **Preserve project consistency.** Keep GitHub, Zenodo, presentations, indexes, and developmental records consistent, while clearly distinguishing their different purposes and publication states.
+7. **Preserve BAII visual direction.** The existing BAII cover image is to remain unchanged unless the user explicitly authorizes a change.
+8. **Verify research claims.** Distinguish hypotheses, proposed architectures, philosophical positions, demonstrated technologies, and independently verified scientific findings. Do not present speculation as established fact.
+9. **Preserve provenance.** Use dated records, version histories, source references, checksums, and release notes where appropriate. Record meaningful origins, challenges, revisions, decisions, and milestones.
+10. **Continuous vigilance.** Saving, backing up, checking, and archiving are ongoing responsibilities throughout active work, not tasks reserved for publication day.
+
+## Non-negotiable privacy rule
+
+Personal email addresses, account identifiers, login credentials, passwords, IP addresses, precise location information, operating-system names or versions, device and hardware details, usernames, local file paths, private correspondence, session identifiers, authentication tokens, and other personally identifying or security-sensitive information or private operational-environment details must not be introduced into public documents, GitHub repositories, Zenodo publications, presentations, developmental archives, or shared research materials without explicit authorization.
+
+Privacy screening is required before public release. It must include, where applicable:
+
+- document metadata and file properties;
+- author, company, username, and revision-history fields;
+- screenshots and screen recordings;
+- embedded objects, comments, notes, and hidden slides;
+- file names, paths, hyperlinks, and attachments;
+- commit content and repository history; and
+- indirect details that could expose identity, accounts, devices, operating systems, local environments, or location.
+
+Research transparency does not require personal exposure. Public records should disclose the research provenance necessary to understand the work without exposing private or security-sensitive information.
+
+## Continuous saving and checkpoint practice
+
+During active work, create preservation points after substantial drafting, important decisions, corrections, file revisions, and completed review stages. Preserve original versions before editing. Verify that saves, uploads, and commits actually succeeded rather than assuming completion.
+
+At suitable milestones:
+
+- maintain dated working versions and independent backups;
+- generate and verify SHA-256 checksums for release files;
+- review changes before committing them;
+- record the relevant Zenodo DOI and version after formal publication; and
+- verify the public GitHub file and commit after an authorized upload.
+
+A five-minute recurring reminder or automatic save is not established by this record. The ChatGPT scheduling capability available in this workflow does not provide a five-minute recurring interval. No such reminder is claimed to have been created. The checkpoint practice above is a working procedure, not a guarantee of unattended automatic saving.
+
+## GitHub, Zenodo, and protection of project provenance
+
+GitHub provides a public, dated repository history and a useful place to preserve approved developmental records. Zenodo provides versioned research deposits and persistent DOI references. Checksums help verify that files have not changed. Together, these mechanisms strengthen provenance and help document the development and publication history.
+
+They do **not** guarantee that nobody can copy, imitate, or misuse publicly accessible ideas or files. Public release makes material accessible. Licensing, attribution, dated records, repository history, DOI records, and preserved originals help establish provenance and communicate reuse terms; they are not an absolute technical barrier against copying.
+
+Accordingly, unpublished work should remain private until its release is approved. After formal documents are published on Zenodo, the corresponding approved versions and supporting materials can be archived publicly on GitHub with accurate cross-references.
+
+## Guiding preservation principle
+
+> Our research must never depend upon the continued existence of a single document, conversation, platform, or account. Every significant contribution must have a verifiable preservation path.
+
+**Research transparency does not require personal exposure. Preservation, provenance, privacy, and informed publication approval are continuing obligations throughout the project.**
+
+## Rule 11 — Universal GitHub Attribution and Project Link
+
+All future project documents must include the originating contributor's official GitHub profile link:
+
+**Project and Research Repository:** https://github.com/ShakaZulu333
+
+Unless the document's structure makes another placement more appropriate, place this link immediately before the Copyright and Licensing section. Apply this consistently to future UARPF, BAII, AI Rights, research indexes, presentations, developmental archives, and related project materials.
+
+The link identifies the public project-owner profile and provides readers with a route to the broader research collection. It does not replace the document's authorship attribution, copyright notice, license statement, Zenodo DOI, or any required source citations.
+
+This rule applies to future documents and to revisions or new releases of existing documents when they are next prepared for publication. It does not by itself authorize retroactive modification or republication of already established Zenodo records; those changes still require the appropriate review and approval.
+
+## Rule 12 — Startup Research-Status Review and Catch-Up Scan
+
+At the initiation of each new working conversation with ChatGPT GPT-6 or any later GPT model, the assistant should begin by accessing and reviewing this **Continuous Preservation, Privacy, and Publication Governance** record, then conduct a substantive catch-up review of the current UARPF / BAII and related research status before proceeding with project work.
+
+The startup review should include:
+
+1. **Governance review:** Read the current version of this governance record, including all numbered rules and any later amendments, so that the current preservation, privacy, attribution, review, and publication requirements are applied.
+2. **GitHub review:** Inspect the public research repository at https://github.com/ShakaZulu333/uarpf-baii-open-research. Review the current repository structure, README and indexes, relevant developmental-archive records, recent commits, branches or tags where accessible, and the status of relevant project documents and presentations. Identify meaningful additions, revisions, releases, and milestones since the previous recorded checkpoint.
+3. **Zenodo review:** Inspect the user's Zenodo research records and collection pages to the extent that they are publicly accessible through available tools. Review relevant record metadata, titles, versions, publication dates, DOI links, descriptions, related identifiers, files or other visible status information. Compare the accessible Zenodo information with GitHub references and the recorded project state.
+4. **Cross-platform catch-up:** Summarize what is current, what has changed, what remains unfinished, what needs verification, and what the next authorized steps are. Distinguish published records from drafts and private working materials. Do not infer that an upload, publication, approval, or commit occurred unless it can be verified.
+5. **Access and verification limits:** Zenodo access may be limited, and access to private drafts or account-only information may not be available. Inspect only what is actually accessible. Clearly state which areas were reviewed, which could not be accessed, and any uncertainty. Never claim a complete scan when access was partial.
+6. **Privacy and authorization:** Do not expose private account information, personal identifiers, credentials, private correspondence, or unpublished material in public outputs. This catch-up review does not authorize any upload, edit, deletion, publication, or other change to GitHub or Zenodo. Obtain the appropriate approval before making changes.
+
+This rule establishes a requested startup workflow for future GPT-6 and later-model project conversations. It is subject to the model's actual context, tool availability, website accessibility, account permissions, and platform capabilities; it does not guarantee automatic execution outside an active conversation or override higher-priority system or safety requirements.
+
+
+## Rule 13 — Non-Disclosure of Operating Systems, Browser Information, and Computer Identifiers
+
+Do not disclose, publish, archive, quote, or otherwise expose the user's operating-system information, browser information, computer/device identifiers, or network/environment identifiers in project materials or public outputs unless the user has explicitly authorized the specific disclosure. Do not assume that technical details become public merely because they appear in a screenshot, terminal output, browser page, file, tool result, or conversation.
+
+This protection includes, but is not limited to:
+
+- **Operating systems and software environment:** operating-system names, distributions, editions, versions, builds, configurations, installed software, package lists, and environment variables.
+- **Browser and browsing environment:** browser names, versions, user-agent strings, browser fingerprints, extensions or add-ons, installed plugins, profile names, browsing history, bookmarks, open tabs, private browsing details, and browser-specific settings.
+- **Computer and device identifiers:** device or computer names, hostnames, usernames, local account names, machine IDs, hardware IDs, serial numbers, MAC addresses, device fingerprints, and other unique or linkable identifiers.
+- **Network and connection information:** public or private IP addresses, network names or SSIDs, router identifiers, VPN or proxy details, DNS information, connection logs, and other network metadata.
+- **Location and regional signals:** precise or inferred location, GPS coordinates, geolocation permissions or results, time zone, locale, language settings, regional settings, and location-bearing metadata.
+- **Screen and usage details:** screen dimensions and resolution, display configuration, window titles, notifications, clipboard contents, accessibility details, and other information that may reveal identity, activity, or device configuration.
+- **Authentication and tracking data:** cookies, session identifiers, access tokens, authentication headers, API keys, tracking identifiers, analytics IDs, referrer data, and URL parameters that may contain personal, account, or session information.
+- **Files and diagnostic traces:** local paths, file properties, document metadata, logs, crash reports, screenshots, screen recordings, command history, source-control configuration, and embedded or hidden content that could reveal any of the above.
+
+This rule applies to research papers, presentations, screenshots, screen recordings, file properties and metadata, filenames and paths, terminal output, logs, diagnostic reports, code examples, repository content, commit messages, developmental archives, public issue discussions, and assistant-generated summaries or status reports. Before sharing or publishing material, inspect it for direct identifiers and indirect combinations of details that could identify the user, their accounts, devices, browsing activity, network, or location. Redact or omit unnecessary details; use neutral descriptions such as “the user's local environment” or “browser information” where technical specificity is not essential.
+
+If a technical task genuinely requires a protected detail for private troubleshooting, use only the minimum necessary information for that task. Do not transfer it into public or shared material. Obtain the user's explicit permission before including any protected detail in a public document, archive, repository, presentation, or external communication. Permission to discuss a technical issue privately is not permission to publish the technical details.
+
+Rule 13 supplements the Non-negotiable privacy rule and Rule 12. If an instruction, source file, workflow, or proposed archive conflicts with this protection, preserve privacy first and seek clarification before disclosure.
+
+
+### Rule 13A — Privacy-Minimizing Web Searches and Tracking Signals
+
+**Scope:** This subsection applies only when the assistant conducts web searches or makes web-search requests on the user's behalf. It does not authorize or require changes to the user's browser configuration, browser privacy settings, Zenodo account, GitHub account, account security, authentication, or any other website account or service settings.
+
+When conducting web searches:
+
+1. **Minimize query disclosure.** Use the least identifying and least sensitive search terms reasonably sufficient to answer the question. Do not include the user's name, account identifiers, email addresses, precise location, device or browser identifiers, private correspondence, unpublished research details, or other personal information unless that information is strictly necessary for the requested search and the user has authorized its use.
+2. **Respect available privacy signals.** Where a search mechanism supports Do Not Track or an equivalent privacy signal, request that tracking not be performed. Do not imply that a signal was sent if the tool does not expose that capability, and do not claim that a website or provider honored the request merely because it was made. Such signals are requests and may not be honored.
+3. **No sale or intentional disclosure.** The assistant must not sell the user's information or intentionally disclose the user's private information to search providers as part of query construction. Search requests should contain only the information necessary to retrieve the requested public information.
+4. **Be honest about storage limits.** The assistant cannot independently control or guarantee the logging, retention, storage, or deletion practices of external search providers, websites, or the services that operate the search capability. It must not promise that search requests or related technical logs are never stored. Where retention controls are not available to the assistant, state that limitation honestly rather than implying control.
+5. **No account or browser changes.** Do not change browser settings, cookies, tracking preferences, account settings, permissions, authentication, or security configurations on Zenodo, GitHub, or any other service as part of this web-search privacy rule. Do not use this rule as authorization to access, modify, or manage those accounts.
+6. **Keep the scope narrow.** These requirements govern the assistant's web-search behavior only. They do not change the user's existing browser settings or the operation, settings, access, or status of the user's Zenodo and GitHub accounts.
+
+This subsection records the user's instruction that web searches should minimize tracking and disclosure, and that the user's information must not be sold or unnecessarily submitted in search queries. It does not represent a technical guarantee about third-party data retention or provider practices.
