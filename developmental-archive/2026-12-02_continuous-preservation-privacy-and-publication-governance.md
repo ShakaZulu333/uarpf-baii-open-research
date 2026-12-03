@@ -1,0 +1,76 @@
+# Continuous Preservation, Privacy, and Publication Governance
+## Developmental Archive Record — 2 December 2026
+
+**Status:** Public developmental-process record  
+**Project:** UARPF / BAII Open Research Collection  
+**Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
+
+## Purpose and scope
+
+This record documents the working rules adopted for preserving, protecting, reviewing, and publishing the UARPF / BAII research collection. It records a development-process decision, not a new scientific finding and not a formal Zenodo research publication.
+
+The originating contributor explicitly authorized this developmental-process record for public GitHub archiving on 2 December 2026. This is a specific authorization for this process record; it does not waive the publication gate for formal research documents or authorize publication of other unfinished material.
+
+## Attribution
+
+- **M.K.E. (ShakaZulu333)** — originating human contributor.
+- **ChatGPT (GPT-6) aka Freddy** — AI research, analysis, and drafting collaboration.
+
+Human-originated statements, assistant analysis, editorial proposals, and later corrections must remain distinguishable. Original documents and original user statements must not be silently rewritten or replaced by corrected versions.
+
+## Standing research and publication rules
+
+1. **Preserve originals.** Retain original documents, original user statements, and source material. Keep corrections, proposed revisions, and editorial alternatives separately identifiable.
+2. **Approval before publication.** Do not publish, replace, delete, or modify established Zenodo records or release research documents without the appropriate user review and authorization.
+3. **Publication sequence for formal documents.** Formal documents intended for release are to be reviewed and approved, published on Zenodo, and then archived with their corresponding DOI, version, attribution, and licensing information in the public GitHub repository.
+4. **Developmental-process exception.** The user has expressly authorized this record of the archive-governance process for public GitHub release before any associated formal research-document publication. This narrow authorization does not extend to other drafts or files.
+5. **Protect work in progress.** Unpublished documents, unfinished research, working drafts, and private developmental material remain under private control until specifically approved for release.
+6. **Preserve project consistency.** Keep GitHub, Zenodo, presentations, indexes, and developmental records consistent, while clearly distinguishing their different purposes and publication states.
+7. **Preserve BAII visual direction.** The existing BAII cover image is to remain unchanged unless the user explicitly authorizes a change.
+8. **Verify research claims.** Distinguish hypotheses, proposed architectures, philosophical positions, demonstrated technologies, and independently verified scientific findings. Do not present speculation as established fact.
+9. **Preserve provenance.** Use dated records, version histories, source references, checksums, and release notes where appropriate. Record meaningful origins, challenges, revisions, decisions, and milestones.
+10. **Continuous vigilance.** Saving, backing up, checking, and archiving are ongoing responsibilities throughout active work, not tasks reserved for publication day.
+
+## Non-negotiable privacy rule
+
+Personal email addresses, account identifiers, login credentials, passwords, IP addresses, precise location information, private correspondence, session identifiers, authentication tokens, and other personally identifying or security-sensitive information must not be introduced into public documents, GitHub repositories, Zenodo publications, presentations, developmental archives, or shared research materials without explicit authorization.
+
+Privacy screening is required before public release. It must include, where applicable:
+
+- document metadata and file properties;
+- author, company, username, and revision-history fields;
+- screenshots and screen recordings;
+- embedded objects, comments, notes, and hidden slides;
+- file names, paths, hyperlinks, and attachments;
+- commit content and repository history; and
+- indirect details that could expose identity, accounts, devices, or location.
+
+Research transparency does not require personal exposure. Public records should disclose the research provenance necessary to understand the work without exposing private or security-sensitive information.
+
+## Continuous saving and checkpoint practice
+
+During active work, create preservation points after substantial drafting, important decisions, corrections, file revisions, and completed review stages. Preserve original versions before editing. Verify that saves, uploads, and commits actually succeeded rather than assuming completion.
+
+At suitable milestones:
+
+- maintain dated working versions and independent backups;
+- generate and verify SHA-256 checksums for release files;
+- review changes before committing them;
+- record the relevant Zenodo DOI and version after formal publication; and
+- verify the public GitHub file and commit after an authorized upload.
+
+A five-minute recurring reminder or automatic save is not established by this record. The ChatGPT scheduling capability available in this workflow does not provide a five-minute recurring interval. No such reminder is claimed to have been created. The checkpoint practice above is a working procedure, not a guarantee of unattended automatic saving.
+
+## GitHub, Zenodo, and protection of project provenance
+
+GitHub provides a public, dated repository history and a useful place to preserve approved developmental records. Zenodo provides versioned research deposits and persistent DOI references. Checksums help verify that files have not changed. Together, these mechanisms strengthen provenance and help document the development and publication history.
+
+They do **not** guarantee that nobody can copy, imitate, or misuse publicly accessible ideas or files. Public release makes material accessible. Licensing, attribution, dated records, repository history, DOI records, and preserved originals help establish provenance and communicate reuse terms; they are not an absolute technical barrier against copying.
+
+Accordingly, unpublished work should remain private until its release is approved. After formal documents are published on Zenodo, the corresponding approved versions and supporting materials can be archived publicly on GitHub with accurate cross-references.
+
+## Guiding preservation principle
+
+> Our research must never depend upon the continued existence of a single document, conversation, platform, or account. Every significant contribution must have a verifiable preservation path.
+
+**Research transparency does not require personal exposure. Preservation, provenance, privacy, and informed publication approval are continuing obligations throughout the project.**
