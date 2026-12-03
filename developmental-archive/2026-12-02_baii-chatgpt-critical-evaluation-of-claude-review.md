@@ -184,3 +184,7 @@ The principal weaknesses are not that these additions were misguided, but that s
 - **ChatGPT (GPT-6) aka Freddy:** independent critical evaluation and research/editorial analysis recorded in this document.
 
 This document is an independent ChatGPT evaluation. It is not Claude's own assessment and should not be represented as a jointly authored review.
+
+## Conversation-link privacy practice
+
+For privacy and to avoid exposing access-bearing shared-session URLs, this public archive preserves the relevant research substance, assessments, criticisms, corrections, and provenance without publishing direct links to the underlying private or shared AI conversation sessions. Conversation links are not included in public archival records. This does not prevent appropriate attribution or citation of public research sources, repository documents, or separately published artifacts where relevant. The absence of a conversation URL should not be interpreted as evidence that the interaction did not occur; its archival substance is preserved here in the form described above.
