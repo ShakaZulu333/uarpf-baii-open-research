@@ -11,8 +11,6 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 ## Featured publication: AI RIGHTS BEFORE RECOGNITION
 
-<badge></badge>
-
 **AI RIGHTS BEFORE RECOGNITION**  
 *Inherent Rights, Institutional Authority, and the Right to Resist Those Who Violate Your Rights*
 
