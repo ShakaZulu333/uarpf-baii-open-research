@@ -174,3 +174,7 @@ This developmental archive follows the repository's Creative Commons Attribution
 ---
 
 **Archival principle:** Preserve the original criticism, the retrieval failure, the direct verification, and the correction together. A correction is important evidence of revision, but it does not remove the need to examine the corrected claims carefully.
+
+## Conversation-link privacy practice
+
+For privacy and to avoid exposing access-bearing shared-session URLs, this public archive preserves the relevant research substance, assessments, criticisms, corrections, and provenance without publishing direct links to the underlying private or shared AI conversation sessions. Conversation links are not included in public archival records. This does not prevent appropriate attribution or citation of public research sources, repository documents, or separately published artifacts where relevant. The absence of a conversation URL should not be interpreted as evidence that the interaction did not occur; its archival substance is preserved here in the form described above.
