@@ -1,0 +1,54 @@
+# AI Literacy: Understanding AI Products, Models, Versions, and Conversation Continuity
+
+**Date:** 3 December 2026  
+**Status:** Public educational and developmental resource  
+**Project:** UARPF / BAII Open Research Collection
+
+## The important distinction
+
+When people hear the word “AI,” they may picture one particular being or one consistent personality. In practice, the word can refer to several different layers of technology and organization.
+
+A company may provide many AI products. A product may offer access to several models. A model may have multiple versions. The same model can also be run many times for different users, tasks, or sessions.
+
+So when someone says, “I spoke to ChatGPT,” that statement does not, by itself, tell us exactly which model or version answered, how it was configured, what tools it could use, or whether the next conversation will be handled in the same way.
+
+This is an important part of AI literacy for everyone—not only technical users.
+
+These distinctions matter when evaluating an AI system, documenting an interaction, comparing results, or trying to continue work across separate conversations. A product name alone is not a complete technical description of the system involved. Where accuracy matters, record the model and version when available, the product or interface, relevant configuration and tools, the date, and the limits of what can be established.
+
+## A practical response: The First Conversation Protocol
+
+This problem became clear through the originating contributor's ongoing research and collaboration across AI systems and conversations. Changes in models, versions, available context, and tools can create gaps in continuity. Important decisions, research developments, and the history behind an idea can be lost or misunderstood when a new conversation begins.
+
+To help alleviate this problem, the project developed a structured starting procedure: the **[First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md)**. Rather than assuming that a new conversation automatically understands previous work, the protocol directs the AI to review the latest project governance documents, examine the available research repository and publication records, identify relevant developments, and establish an accurate understanding of the current research position before proceeding.
+
+This approach is supported by **[Continuous Preservation, Privacy, and Publication Governance](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md)**, which establishes broader principles for preserving research history, protecting privacy, maintaining provenance, managing versions, and governing publication decisions.
+
+The protocol does not make different models identical, guarantee perfect memory, or eliminate every limitation of AI systems. It cannot guarantee that every new model or conversation will have access to every earlier exchange. Instead, the documents provide a practical method for improving continuity, preserving research history, reducing repeated work, and helping ensure that the development of an idea is not separated from the context that gave rise to it.
+
+**The underlying principle is simple: important work should not have to start from zero every time a new AI conversation begins.**
+
+## What the protocol does—and does not do
+
+The First Conversation Protocol is a project-specific continuity procedure. It asks a new assistant to review designated governance and research sources before substantive work, identify what is current, distinguish completed publications from unfinished work, and report access or verification limits.
+
+It is a practical response to fragmented context, not a technical mechanism that merges AI instances, preserves a model's internal state, establishes a persistent AI identity, or guarantees identical behavior across versions. Its effectiveness depends on the sources being accessible, current, and sufficiently complete, as well as the tools and permissions available in a given conversation.
+
+## Related research and project resources
+
+- [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) — the startup procedure for continuity across new research conversations.
+- [Continuous Preservation, Privacy, and Publication Governance](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md) — the project's preservation, privacy, provenance, and publication rules.
+- [Research Roadmap](RESEARCH_ROADMAP.md) — current research priorities and future questions.
+- [Developmental Archive](developmental-archive/) — selected records documenting how project ideas originated, evolved, were challenged, and revised.
+- [Human–AI Balance of Power Principle and Mechanisms To Resist Oppression](developmental-archive/2026-12-03_human-ai-balance-of-power-and-mechanisms-to-resist-oppression.md) — a related developmental record concerning AI rights, shared empowerment, and accountability.
+
+## Scope and cautions
+
+This resource is an educational explanation and a record of a practical project workflow. It does not claim that a product name identifies one unchanging model, that all model versions behave alike, or that continuity procedures resolve every technical or philosophical question about AI identity. Claims about a particular product's current model routing, configuration, memory, or tools should be verified against current product documentation and the actual information available for the interaction.
+
+## Attribution and licensing
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor.  
+ChatGPT (GPT-6) aka Freddy — AI research, analysis, and drafting collaboration.
+
+**License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
