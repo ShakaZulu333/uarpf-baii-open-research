@@ -149,6 +149,8 @@ This is a public developmental archive created from the discussion of 3 December
 - **Zenodo status:** No Zenodo deposit or DOI is claimed for this developmental archive.
 - It does not supersede any existing UARPF, BAII, or movement publication.
 - Future revisions should preserve the prior version in repository history and document the reason for changes.
+- **Continuous saving and checkpoints:** Significant decisions, substantive drafting, corrections, and completed review stages should be captured as dated preservation points. Original wording and source material should be retained before revision; working versions and independent backups should be maintained where applicable. Saves and repository commits must be verified rather than assumed. SHA-256 checksums should be generated and verified for release files where applicable.
+- This practice is a deliberate preservation workflow, not a claim that every conversational exchange is automatically saved or that unattended continuous backups occur.
 - This public release is limited to this archive and does not authorize publication of other private or unfinished materials.
 
 ## 13. Related public research and developmental records
