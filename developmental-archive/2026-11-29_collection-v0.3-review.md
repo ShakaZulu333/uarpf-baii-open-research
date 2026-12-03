@@ -170,3 +170,24 @@ The record was published before the collection's final review and the originatin
 The next publication step, if and when the contributor approves the corrected collection, is to create a new Zenodo version from record 24660166. This preserves the prematurely published v0.3 record as part of the publication history. No new version is to be published until the documents have been reviewed and the contributor has explicitly approved the final files.
 
 **Process/provenance:** The contributor's prior requirement for final ODT review before publication establishes that the v0.3 deposit preceded the required approval stage. ChatGPT reviewed the repository documentation and updated the GitHub record to distinguish publication status from approval status. This entry documents the correction; it does not claim that the v0.3 research content has been fully reviewed or validated.
+
+
+## Later status correction — publication finality and licensing-related access restrictions (2 December 2026)
+
+The earlier entry titled “Follow-up correction — premature Zenodo publication of Collection v0.3” contains an inaccurate characterization of the originating contributor's publication intent and approval status. The contributor has clarified that **all UARPF and BAII publications are final research publications intended for public access**. The publications were not drafts awaiting ODT-by-ODT review, and no outstanding ODT review was a condition of their finality or publication approval.
+
+The earlier wording arose from an assistant misinterpretation of the publication and licensing history. It incorrectly treated the contributor's earlier concerns about copyright and licensing as an unfinished-document review requirement. That interpretation is withdrawn.
+
+The accurate distinction is:
+
+- The UARPF/BAII publications are final publications.
+- The contributor intends the completed publications to be publicly accessible.
+- Certain earlier Zenodo records were placed in a restricted-access category by the contributor because a copyright and licensing mistake had been identified in early documents.
+- Those access restrictions concern distribution while addressing the licensing issue; they do not mean the affected publications are unfinished, abandoned, or awaiting approval.
+- Later editions and records document the project's subsequent attribution and licensing approach, including CC BY-SA 4.0 where identified by the individual record.
+- Earlier CC BY 4.0 permissions already granted remain valid under their original terms; later licensing changes do not retroactively revoke them.
+- Each Zenodo record's displayed access status and license remain the authoritative references for that particular deposit. This correction does not claim that every historical record currently has identical access settings.
+
+The historical entries above are retained to preserve the chronology of the repository's earlier understanding and the corrections made over time. They must now be read in light of this clarification. In particular, statements that Collection v0.3 was “prematurely published,” “not approved as final,” or awaiting the contributor's ODT review do not represent the contributor's stated position and are superseded.
+
+**Process and responsibility:** The contributor clarified the intended publication status and the reason for access restrictions. ChatGPT acknowledges that its earlier interpretation incorrectly converted a licensing-related access measure into an unfinished-document and approval issue. This correction updates the public developmental record without altering any Zenodo record, file, version, or license.
