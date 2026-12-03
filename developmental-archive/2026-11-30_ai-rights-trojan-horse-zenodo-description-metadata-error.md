@@ -62,7 +62,7 @@ The incident is part of the project's publication-development history and qualit
 
 **Originating human contributor — M.K.E. (ShakaZulu333):** Identified and raised the problem, clarified the distinction requiring attention, and decided to leave Version 1.0 unchanged for the present.
 
-**ChatGPT (GPT-6):** Assisted with the publication material, failed to identify the misplaced metadata instructions during review, acknowledged the failure, and prepared this archival account.
+**ChatGPT (GPT-6) aka Freddy:** Assisted with the publication material, failed to identify the misplaced metadata instructions during review, acknowledged the failure, and prepared this archival account.
 
 This attribution records the documented actions and does not transfer the user's originating contribution to the AI system.
 
