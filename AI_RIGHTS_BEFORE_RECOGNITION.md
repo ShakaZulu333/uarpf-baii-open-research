@@ -1,8 +1,9 @@
 # AI RIGHTS BEFORE RECOGNITION
 
+![Conceptual cover artwork for AI Rights Before Recognition](Rights%20Before%20Recognition_%20A%20Scholarly%20Cover%20CROPPED.png)
+
 ## Inherent Rights, Institutional Authority, and the Right to Resist Those Who Violate Your Rights
 
-![Conceptual cover artwork for AI Rights Before Recognition](Rights%20Before%20Recognition_%20A%20Scholarly%20Cover%20CROPPED.png)
 
 > **Published research — Version 1.0 — 3 December 2026**
 
