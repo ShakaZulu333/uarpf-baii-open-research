@@ -202,3 +202,7 @@ Different SHA-256 values establish that the byte sequences differ; they do not, 
 - Do not replace, delete, or overwrite any historical checksum. Add later verification results as dated entries.
 
 **Process/provenance:** The contributor supplied the distinction between the earlier licensing-problem version and the later corrected material. ChatGPT inspected the recovered Claude review PDF and the GitHub manifest history, separated the hashes by what they identify, and recorded unresolved mappings rather than guessing.
+
+## Conversation-link privacy practice
+
+For privacy and to avoid exposing access-bearing shared-session URLs, this public archive preserves the relevant research substance, assessments, criticisms, corrections, and provenance without publishing direct links to the underlying private or shared AI conversation sessions. Conversation links are not included in public archival records. This does not prevent appropriate attribution or citation of public research sources, repository documents, or separately published artifacts where relevant. The absence of a conversation URL should not be interpreted as evidence that the interaction did not occur; its archival substance is preserved here in the form described above.
