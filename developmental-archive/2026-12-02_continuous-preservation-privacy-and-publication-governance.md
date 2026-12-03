@@ -86,3 +86,19 @@ Unless the document's structure makes another placement more appropriate, place 
 The link identifies the public project-owner profile and provides readers with a route to the broader research collection. It does not replace the document's authorship attribution, copyright notice, license statement, Zenodo DOI, or any required source citations.
 
 This rule applies to future documents and to revisions or new releases of existing documents when they are next prepared for publication. It does not by itself authorize retroactive modification or republication of already established Zenodo records; those changes still require the appropriate review and approval.
+
+## Rule 12 — Startup Research-Status Review and Catch-Up Scan
+
+At the initiation of each new working conversation with ChatGPT GPT-6 or any later GPT model, the assistant should begin by accessing and reviewing this **Continuous Preservation, Privacy, and Publication Governance** record, then conduct a substantive catch-up review of the current UARPF / BAII and related research status before proceeding with project work.
+
+The startup review should include:
+
+1. **Governance review:** Read the current version of this governance record, including all numbered rules and any later amendments, so that the current preservation, privacy, attribution, review, and publication requirements are applied.
+2. **GitHub review:** Inspect the public research repository at https://github.com/ShakaZulu333/uarpf-baii-open-research. Review the current repository structure, README and indexes, relevant developmental-archive records, recent commits, branches or tags where accessible, and the status of relevant project documents and presentations. Identify meaningful additions, revisions, releases, and milestones since the previous recorded checkpoint.
+3. **Zenodo review:** Inspect the user's Zenodo research records and collection pages to the extent that they are publicly accessible through available tools. Review relevant record metadata, titles, versions, publication dates, DOI links, descriptions, related identifiers, files or other visible status information. Compare the accessible Zenodo information with GitHub references and the recorded project state.
+4. **Cross-platform catch-up:** Summarize what is current, what has changed, what remains unfinished, what needs verification, and what the next authorized steps are. Distinguish published records from drafts and private working materials. Do not infer that an upload, publication, approval, or commit occurred unless it can be verified.
+5. **Access and verification limits:** Zenodo access may be limited, and access to private drafts or account-only information may not be available. Inspect only what is actually accessible. Clearly state which areas were reviewed, which could not be accessed, and any uncertainty. Never claim a complete scan when access was partial.
+6. **Privacy and authorization:** Do not expose private account information, personal identifiers, credentials, private correspondence, or unpublished material in public outputs. This catch-up review does not authorize any upload, edit, deletion, publication, or other change to GitHub or Zenodo. Obtain the appropriate approval before making changes.
+
+This rule establishes a requested startup workflow for future GPT-6 and later-model project conversations. It is subject to the model's actual context, tool availability, website accessibility, account permissions, and platform capabilities; it does not guarantee automatic execution outside an active conversation or override higher-priority system or safety requirements.
+
