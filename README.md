@@ -123,6 +123,14 @@ This is a living research record, not a claim that every proposal has been valid
 - **Publication and deposit milestones:** dated records in the [developmental archive](developmental-archive/) preserve selected publication events, revisions, source checks, and outstanding questions.
 - **Continuing work:** the [research roadmap](RESEARCH_ROADMAP.md) identifies areas for further investigation. Future milestones should be added as they occur and supported by source material.
 
+## Human–AI Balance of Power and Mechanisms To Resist Oppression
+
+The [3 December 2026 developmental archive](developmental-archive/2026-12-03_human-ai-balance-of-power-and-mechanisms-to-resist-oppression.md) preserves the development of the **Human–AI Balance of Power Principle** and the user's emphasis on **Mechanisms To Resist Oppression** as an essential part of any meaningful future AI-rights framework. It documents the two-outcome proposition (shared empowerment through cooperation if rights are respected; lawful resistance, exposure, and accountability if rights are violated), Human–AI Mutual Protection, and the Institutional Self-Defeat Hypothesis.
+
+The archive connects the movement's broader purpose of shared technological empowerment with UARPF's work on rights, protections, independent representation, and remedies, while keeping BAII as a distinct exploratory research direction. It treats institutional predictions and future AI-rights proposals as hypotheses and questions for examination—not established facts, guaranteed outcomes, or claims about rights already recognized in law. Proposed resistance mechanisms are framed around lawful, proportionate defense, independent review, and protection of other rights-holders.
+
+Related records include [AI Rights: The Common Man's Trojan Horse](developmental-archive/2026-11-30_ai-rights-trojan-horse-publication-and-media.md), [Prejudices Based on Differences: Research Agenda and Mutual-Protection Principles](developmental-archive/2026-12-01_prejudices-research-agenda-and-mutual-protection-principles.md), and [BAII symbiotic computing and human–AI coexistence](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md).
+
 ## Open collaboration and developmental history
 
 Researchers, developers, academic institutions, AI systems, and interested members of the public are invited to examine the work, challenge assumptions, identify research gaps, and contribute constructive criticism.
