@@ -1,7 +1,8 @@
 # v0.3 replacement and supersession record
 
-**Status:** Superseded v0.2 files removed from the current `main` branch. Zenodo Collection v0.3 (record 24660166) was published on 29 November 2026 before final review; the publication preceded completion of final review and explicit approval. The record is not an approved final edition. The GitHub v0.3 package remains a review/correction package.
-**Last status update:** 30 November 2026
+**Historical status note (30 November 2026):** Superseded v0.2 files were removed from the current `main` branch. The status and remaining-work statements in this plan describe the repository's understanding at that time and are superseded by the correction below.
+**Current status (2 December 2026):** The UARPF and BAII publications, including Collection v0.3, are final research publications intended for public access. Certain earlier Zenodo records were placed in a restricted-access category because of a copyright and licensing mistake in early documents. Those access restrictions do not mean the publications are drafts or await review or approval. The `collection-v0.3-draft/` path is a legacy directory name, not a statement of publication status.
+**Last status update:** 2 December 2026
 
 ## v0.3 package
 
@@ -42,13 +43,21 @@ This cleanup removes those files from the current branch's ordinary file listing
 - The historical v0.2 Zenodo record and GitHub release are preserved as archival records. Their existence does not make the old root-level documents part of the current main-branch distribution.
 - The repository's current `LICENSE` notice explains the general current license and historical exception. It does not purport to relicense copies already distributed under CC BY 4.0.
 
-## Remaining work
+## Remaining work (historical plan; superseded 2 December 2026)
 
-1. Complete final content and licensing review of the v0.3 PDFs/ODTs, including third-party rights; reconcile the 13 Zenodo-deposited files against the 12 files in the GitHub SHA-256 manifest; synchronize the collection README ODT with its corrected Markdown counterpart; regenerate the manifest; and compare the GitHub review package with the Zenodo deposit.
-2. Record all required corrections and obtain the originating contributor's explicit approval of the corrected edition.
-3. Only after approval, create a **new Zenodo version from record 24660166** and deposit the corrected files. The existing published version must remain a historical record; do not imply its files were silently replaced.
-4. After the corrected version is published, update the repository status and links to identify the approved edition and its new version DOI.
+The four-step review-and-republication sequence below records the plan that was in effect when this document was first written. It is retained as historical process documentation, not as a current requirement. The contributor has clarified that all UARPF and BAII publications are final and intended for public access; no ODT-by-ODT review or further approval is outstanding as a condition of publication finality. The licensing-related access restrictions on certain earlier Zenodo records must not be confused with unfinished publication status.
+
+Any future repository or Zenodo changes should be made only when separately requested and authorized by the contributor.
 
 ## Scope and limitations
 
 This repository cleanup is not legal advice and does not guarantee removal of historic copies from all locations. The repository's Git history was deliberately preserved for provenance. No Zenodo record, metadata, file, historical GitHub release, or prior permission was modified by this repository update.
+
+
+## Current publication-status correction (2 December 2026)
+
+The contributor clarified that all UARPF and BAII publications are final research publications intended for public access. Certain earlier Zenodo records were placed in a restricted-access category because of a copyright and licensing mistake identified in early documents. The restrictions concern distribution and licensing, not document completion or publication approval.
+
+Earlier statements in this plan describing Collection v0.3 as premature, unapproved, or awaiting ODT review are superseded. The contributor's position is that the publications are final. The project's intended public-access direction and each record's actual displayed Zenodo access status should be reported separately and accurately.
+
+The CC BY 4.0 permissions already granted for copies distributed under that license remain valid. Applicable later editions identify CC BY-SA 4.0 where shown in their individual records. No historical Zenodo record, file, version, or license is changed by this documentation correction.
