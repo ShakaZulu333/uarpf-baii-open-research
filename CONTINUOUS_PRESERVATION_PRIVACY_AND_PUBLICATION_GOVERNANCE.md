@@ -154,3 +154,11 @@ When conducting web searches:
 6. **Keep the scope narrow.** These requirements govern the assistant's web-search behavior only. They do not change the user's existing browser settings or the operation, settings, access, or status of the user's Zenodo and GitHub accounts.
 
 This subsection records the user's instruction that web searches should minimize tracking and disclosure, and that the user's information must not be sold or unnecessarily submitted in search queries. It does not represent a technical guarantee about third-party data retention or provider practices.
+
+## Rule 14 — Authoritative Branch and Historical Staging Branch
+
+The repository's default branch, `main`, is the authoritative current public research record. The branch `collection-v0.3-staging` is a preserved historical snapshot from the earlier Version 0.3 staging phase. Its README contains superseded statements that Version 0.3 was unpublished, awaiting approval, and not the active distribution. Those statements describe the branch's historical state and must not be presented as current project status.
+
+At the time this rule was added, GitHub's comparison showed that `collection-v0.3-staging` was an ancestor of `main`, 257 commits behind, with no commits unique to the staging branch. The branch is retained for historical continuity. Do not merge it into `main`, use it as the source of current project status, or delete or rewrite it merely to eliminate obsolete wording. Use `main` for current documents, status, and citations. Any future deletion, repurposing, or substantial alteration of the historical staging branch requires the originating contributor's explicit authorization.
+
+This rule distinguishes the preservation of an old branch snapshot from endorsement of the outdated statements it contains. It does not change any commit, file, publication, DOI, or license.
