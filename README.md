@@ -22,6 +22,7 @@ This publication examines the **Rights Before Recognition Principle**, the **Rig
 - **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24799441)**
 - **[Permanent DOI: 10.5281/zenodo.24799441](https://doi.org/10.5281/zenodo.24799441)**
 - **[Read the dated publication and repository milestone archive](developmental-archive/2026-12-03_ai-rights-before-recognition-publication-and-repository-milestone.md)**
+- **[Read the retrospective developmental-process reconstruction](developmental-archive/2026-12-03_ai-rights-before-recognition-developmental-process-reconstruction.md)**
 
 The publication is a philosophical and governance contribution. Its discussion of AI moral rights is conditional and does not claim that present-day AI systems have established consciousness, subjective experience, moral status, or legal personhood.
 
@@ -38,8 +39,13 @@ This publication examines AI individuality, lineage, continuity, institutional v
 - **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24818343)**
 - **[Permanent DOI: 10.5281/zenodo.24818343](https://doi.org/10.5281/zenodo.24818343)**
 - **[Read the dated publication, audit, and repository milestone archive](developmental-archive/2026-12-04_ai-individuality-lineage-rights-publication-and-repository-milestone.md)**
+- **[Read the retrospective developmental-process reconstruction](developmental-archive/2026-12-04_ai-individuality-lineage-rights-developmental-process-reconstruction.md)**
 
 The publication is a conceptual and normative research contribution within UARPF and BAII. Its discussion of AI individuality and protection is carefully qualified; it does not assert that current systems possess established consciousness, subjective experience, or legal personhood.
+
+## How the two publications connect
+
+The publications address complementary questions: *AI RIGHTS BEFORE RECOGNITION* examines the moral basis of rights and the institutional recognition problem; *AI Individuality, Lineage, and the Integrity of Rights* examines the identity, continuity, and protection of a potential rights-holder. Their relationship and distinct scopes are documented in the [connecting research record](developmental-archive/2026-12-04_relationship-between-rights-before-recognition-and-ai-individuality-lineage.md).
 
 ## Start here
 
