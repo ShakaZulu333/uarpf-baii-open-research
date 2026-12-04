@@ -69,6 +69,21 @@ They do **not** guarantee that nobody can copy, imitate, or misuse publicly acce
 
 Accordingly, unpublished work should remain private until its release is approved. After formal documents are published on Zenodo, the corresponding approved versions and supporting materials can be archived publicly on GitHub with accurate cross-references.
 
+## Historical records and superseded publication notices
+
+Some project documents are intentionally retained unchanged as historical evidence of earlier publication, copyright, licensing, and correction decisions. Their original wording—including incorrect copyright or license notices and status statements later superseded—must be understood in its historical context.
+
+**Specific standing clarification — Collection Version 0.3:** The files `collection-v0.3-draft/README_UARPF_BAII_Open_Research_Collection_v0.3.md` and `collection-v0.3-draft/REPLACEMENT_AND_SUPERSESSION_PLAN.md` are preserved historical records. They document the earlier copyright/licensing mistake and the chronology of its correction. Their statements that Collection Version 0.3 was prematurely published, unapproved, or awaiting ODT review are superseded historical statements. Collection Version 0.3 is a final research publication. The directory name `collection-v0.3-draft/` is a legacy path, not a current draft designation.
+
+Future repository audits and assistants must:
+1. Read the current root README and this governance clarification before interpreting those historical files.
+2. Never present their superseded status statements or incorrect license/copyright notices as current project status or current licensing guidance.
+3. Never edit, rewrite, delete, or silently replace those historical files merely to make their old wording match later decisions. Preserve them as historical evidence unless the originating contributor explicitly authorizes a separate, clearly identified archival correction or annotation.
+4. Explain the distinction between the historical record and current authoritative publication/licensing information. Use the current root README and the relevant Zenodo record for the latter.
+5. If a future audit finds a contradiction, first determine whether it is intentionally preserved history, a current authoritative statement, or a genuine unresolved inconsistency. Do not treat every textual inconsistency as an error requiring alteration.
+
+This clarification does not retroactively change any historical document, Zenodo record, file, publication event, or license permission.
+
 ## Guiding preservation principle
 
 > Our research must never depend upon the continued existence of a single document, conversation, platform, or account. Every significant contribution must have a verifiable preservation path.
