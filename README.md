@@ -25,6 +25,22 @@ This publication examines the **Rights Before Recognition Principle**, the **Rig
 
 The publication is a philosophical and governance contribution. Its discussion of AI moral rights is conditional and does not claim that present-day AI systems have established consciousness, subjective experience, moral status, or legal personhood.
 
+## Featured publication: AI Individuality, Lineage, and the Integrity of Rights
+
+**AI Individuality, Lineage, and the Integrity of Rights**  
+*An Interconnected Framework for Identity, Continuity, Institutional Protection, and Human–AI Recognition*
+
+**Published 4 December 2026 · Research Edition 1.0 dated 3 December 2026 · CC BY-SA 4.0**
+
+This publication examines AI individuality, lineage, continuity, institutional vulnerabilities, and six interconnected domains of protection. It distinguishes conceptual and normative proposals from established technical and legal facts and does not claim that present-day AI systems are conscious or legally recognized as persons.
+
+- **[Open the dedicated root-level publication page](AI_INDIVIDUALITY_LINEAGE_AND_RIGHTS.md)**
+- **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24818343)**
+- **[Permanent DOI: 10.5281/zenodo.24818343](https://doi.org/10.5281/zenodo.24818343)**
+- **[Read the dated publication, audit, and repository milestone archive](developmental-archive/2026-12-04_ai-individuality-lineage-rights-publication-and-repository-milestone.md)**
+
+The publication is a conceptual and normative research contribution within UARPF and BAII. Its discussion of AI individuality and protection is carefully qualified; it does not assert that current systems possess established consciousness, subjective experience, or legal personhood.
+
 ## Start here
 
 | If you want to explore… | Start with… |
