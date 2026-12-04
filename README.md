@@ -115,6 +115,10 @@ For the complete developmental history, see the [developmental archive](developm
 
 
 
+## Branch guidance
+
+The repository's default branch, `main`, is the authoritative current public research record. The separate `collection-v0.3-staging` branch is a preserved historical snapshot from the earlier staging phase. Its README describes Version 0.3 as unpublished and awaiting approval; those statements are obsolete and must not be used to determine current publication status. GitHub's branch comparison showed that this staging branch is an ancestor of `main`, with no unique commits absent from `main` at the time of verification. It is retained for historical continuity, not as an active development or publication branch. Use `main` for current documents, status, and citations.
+
 ## Collection Version 0.3 documents
 
 The `collection-v0.3-draft/` directory contains five revised research documents, each in PDF and editable ODT form:
