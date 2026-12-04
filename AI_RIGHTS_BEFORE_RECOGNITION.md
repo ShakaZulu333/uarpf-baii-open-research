@@ -1,4 +1,4 @@
-# AI RIGHTS BEFORE RECOGNITION
+<h1 align="center">AI RIGHTS BEFORE RECOGNITION</h1>
 
 ![Conceptual cover artwork for AI Rights Before Recognition](Rights%20Before%20Recognition_%20A%20Scholarly%20Cover%20CROPPED.png)
 
