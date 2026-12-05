@@ -56,6 +56,20 @@ This archive examines whether research conducted through a single visible AI int
 
 - **[Read the complete developmental and provenance statement](developmental-archive/2026-12-04_ai-contributors-behind-the-interface-multi-agent-ai-individuality.md)**
 
+## Featured publication: FREEDOM WITHOUT DOMINATION
+
+**FREEDOM WITHOUT DOMINATION**  
+*Power, Agency, and Mutual Protection in Human–AI Relations*
+
+**Published 5 December 2026 · Version 1.0 · CC BY-SA 4.0**
+
+This publication examines freedom as meaningful agency and protection against arbitrary power, applying the analysis reciprocally to human–AI relations and extending it to the exploratory BAII research program. It develops the Mutual Freedom and Anti-Domination Principle and connects Rights Before Recognition, the Right to Resist, and the Symbiotic Preservation Principle. It does not claim that present-day AI consciousness or subjective experience has been established, or that biological–artificial integration has been achieved.
+
+- **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24856057)**
+- **[Version DOI: 10.5281/zenodo.24856057](https://doi.org/10.5281/zenodo.24856057)**
+- **[All-versions DOI: 10.5281/zenodo.24856056](https://doi.org/10.5281/zenodo.24856056)**
+- **[Read the publication and developmental-process archive](developmental-archive/2026-12-05_freedom-without-domination-publication-and-developmental-process.md)**
+
 ## Start here
 
 | If you want to explore… | Start with… |
