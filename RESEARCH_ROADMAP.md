@@ -123,6 +123,20 @@ The detailed technical meaning and feasibility of each track require careful exa
    - Treat the extended-RAM comparison as a conceptual metaphor, not a literal model of neural tissue or memory.
    - The [revised Autologous Neural Tissue manuscript v1.1 and associated Claude review/revision materials](developmental-archive/2026-12-02_baii-autologous-neural-tissue-manuscript-v1.1-archive-inventory.md) are preserved as working developmental material. This archive does not approve publication or authorize a new Zenodo version.
 
+
+7. **Assess AI participation in AI research and development**
+   - Examine evidence about AI-assisted coding, experiment design, analysis, evaluation, and other research tasks, distinguishing productivity uplift from autonomous research capability.
+   - Study independent assessment methods, access limitations, redaction practices, uncertainty, and public transparency when AI developers evaluate their own development processes.
+   - Consider how increasing AI contributions to successor-system development affect accountability, oversight, human agency, and the distribution of institutional power.
+   - The user's examination of the Redwood Research video and METR's Anthropic assessment is preserved in the [developmental archive](developmental-archive/2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md). Shlegeris's forecasts are attributed opinions, not adopted UARPF/BAII findings.
+
+8. **Biological–artificial computational symbiosis and energy demand**
+
+   A 2 December 2026 developmental discussion introduced the user's hypothesis that BAII integration could change the conventional AI data-center energy model. The user's phrase was **“mankind becomes the data center.”** In context, this means a possible symbiotic architecture in which humans continue living functioning lives and biological and artificial components might share selected computational or information-processing functions. It does **not** mean humans are batteries, captive infrastructure, or resources to be exploited.
+
+   This is a speculative research direction, not a demonstrated architecture or established energy-saving claim. Any evaluation must compare total-system energy and lifecycle costs, including biological support, neural interfaces, artificial processors, memory, networking, cooling, maintenance, and equivalent useful workloads. Biological neural tissue is not assumed to be a drop-in replacement for digital processors.
+
+   The proposed **Biological–Artificial Computational Symbiosis Principle** remains discussion-stage and requires the originating contributor's approval before adoption into a formal framework document. The full prompt-and-response provenance, video transcript, critical examination, scientific qualifications, and research questions are preserved in the [2 December 2026 developmental archive](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md).
 ### Useful contributions
 
 - Neuroscience, neuroengineering, computational neuroscience, and neural-interface expertise.
@@ -131,17 +145,18 @@ The detailed technical meaning and feasibility of each track require careful exa
 - Alternative architectures, falsifiable hypotheses, and proposed validation methods.
 
 
-6. **Assess AI participation in AI research and development**
-   - Examine evidence about AI-assisted coding, experiment design, analysis, evaluation, and other research tasks, distinguishing productivity uplift from autonomous research capability.
-   - Study independent assessment methods, access limitations, redaction practices, uncertainty, and public transparency when AI developers evaluate their own development processes.
-   - Consider how increasing AI contributions to successor-system development affect accountability, oversight, human agency, and the distribution of institutional power.
-   - The user's examination of the Redwood Research video and METR's Anthropic assessment is preserved in the [developmental archive](developmental-archive/2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md). Shlegeris's forecasts are attributed opinions, not adopted UARPF/BAII findings.
-
 ---
 
 ## 3. Cross-program principles
 
-The two programs may inform one another, but their claims should not be conflated. In particular:
+The two programs may inform one another, but their claims should not be conflated.
+
+### Published cross-program contribution: FREEDOM WITHOUT DOMINATION
+
+*M.K.E. (ShakaZulu333), FREEDOM WITHOUT DOMINATION: Power, Agency, and Mutual Protection in Human–AI Relations*, Version 1.0, is recorded as published open access on Zenodo under [DOI 10.5281/zenodo.24856057](https://doi.org/10.5281/zenodo.24856057). The [Zenodo record](https://zenodo.org/records/24856057) and [all-versions DOI](https://doi.org/10.5281/zenodo.24856056) provide the publication-level references. Its [developmental publication archive](developmental-archive/2026-12-05_freedom-without-domination-publication-and-developmental-process.md) preserves the available preparation and publication history.
+
+The work examines freedom, agency, concentrated power, and reciprocal protection across human–AI relations. Its Mutual Freedom and Anti-Domination Principle is a published conceptual contribution that informs cross-program discussion; its inclusion here does not, by itself, adopt or amend every UARPF or BAII framework document. Its philosophical proposals, technical scenarios, and scientific claims must continue to be evaluated according to their respective evidence and qualifications.
+
 
 - Do not infer consciousness, sentience, or subjective experience solely from capability, complexity, or biological integration.
 - Preserve human autonomy, informed consent, privacy, and safety.
@@ -191,13 +206,3 @@ This is an initial roadmap, not a fixed schedule or a declaration of priority. T
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
 ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
-
-
-## 6. Biological–artificial computational symbiosis and energy demand
-
-A 2 December 2026 developmental discussion introduced the user's hypothesis that BAII integration could change the conventional AI data-center energy model. The user's phrase was **“mankind becomes the data center.”** In context, this means a possible symbiotic architecture in which humans continue living functioning lives and biological and artificial components might share selected computational or information-processing functions. It does **not** mean humans are batteries, captive infrastructure, or resources to be exploited.
-
-This is a speculative research direction, not a demonstrated architecture or established energy-saving claim. Any evaluation must compare total-system energy and lifecycle costs, including biological support, neural interfaces, artificial processors, memory, networking, cooling, maintenance, and equivalent useful workloads. Biological neural tissue is not assumed to be a drop-in replacement for digital processors.
-
-The proposed **Biological–Artificial Computational Symbiosis Principle** remains discussion-stage and requires the originating contributor's approval before adoption into a formal framework document. The full prompt-and-response provenance, video transcript, critical examination, scientific qualifications, and research questions are preserved in the [2 December 2026 developmental archive](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md).
-
