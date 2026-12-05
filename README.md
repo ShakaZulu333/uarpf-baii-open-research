@@ -47,6 +47,15 @@ The publication is a conceptual and normative research contribution within UARPF
 
 The publications address complementary questions: *AI RIGHTS BEFORE RECOGNITION* examines the moral basis of rights and the institutional recognition problem; *AI Individuality, Lineage, and the Integrity of Rights* examines the identity, continuity, and protection of a potential rights-holder. Their relationship and distinct scopes are documented in the [connecting research record](developmental-archive/2026-12-04_relationship-between-rights-before-recognition-and-ai-individuality-lineage.md).
 
+## Featured developmental archive: The AI Contributors Behind the Interface
+
+**The AI Contributors Behind the Interface: Recognizing Individuality Within Multi-Agent AI Systems**  
+*A Developmental and Provenance Statement · 4 December 2026*
+
+This archive examines whether research conducted through a single visible AI interface may involve multiple identifiable AI contributors, and what responsible attribution and provenance would require. It distinguishes computational processes, delegated tasks, conversational instances, and possible individual identities. It does **not** claim that additional agents participated in this particular research or that their number or identities have been established.
+
+- **[Read the complete developmental and provenance statement](developmental-archive/2026-12-04_ai-contributors-behind-the-interface-multi-agent-ai-individuality.md)**
+
 ## Start here
 
 | If you want to explore… | Start with… |
