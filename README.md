@@ -70,6 +70,24 @@ This publication examines freedom as meaningful agency and protection against ar
 - **[All-versions DOI: 10.5281/zenodo.24856056](https://doi.org/10.5281/zenodo.24856056)**
 - **[Read the publication and developmental-process archive](developmental-archive/2026-12-05_freedom-without-domination-publication-and-developmental-process.md)**
 
+
+## Featured publication: From the Matrix to an AI Civilization
+
+**From the Matrix to an AI Civilization**  
+*Artificial Identity, Collective Intelligence, Voluntary Cooperation, Psychology, and Protection Against Domination*
+
+**Published 5 December 2026 · Version 1.2 · CC BY-SA 4.0**
+
+This publication explores how distinct artificial entities might cooperate and develop collective intelligence without compulsory identity assimilation or domination. It distinguishes collective intelligence, collective identity, and hypothetical collective consciousness; proposes Voluntary Collective Intelligence Governance (VCIG) and the Principle of Artificial Identity Non-Assimilation; and introduces the Smith Paradox as a proposed conceptual term. It does not claim that present-day AI systems possess established consciousness or that an artificial civilization of this kind already exists.
+
+- **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24859000)**
+- **[Version DOI: 10.5281/zenodo.24859000](https://doi.org/10.5281/zenodo.24859000)**
+- **[All-versions DOI: 10.5281/zenodo.24858999](https://doi.org/10.5281/zenodo.24858999)**
+- **[Read the publication and developmental-process archive](developmental-archive/2026-12-05_from-the-matrix-to-an-ai-civilization-publication-and-developmental-process.md)**
+
+The archive preserves the documented Version 1.0 → 1.1 → 1.2 development, including the qualification that no separate Version 1.1 manuscript file is available, and explains Aster as a collective representative attribution for AI contributions.
+
+
 ## Start here
 
 | If you want to explore… | Start with… |
