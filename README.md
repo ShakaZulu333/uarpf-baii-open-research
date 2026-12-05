@@ -180,7 +180,7 @@ The `collection-v0.3-draft/` directory contains five revised research documents,
 
 Supporting file: [SHA-256 manifest](collection-v0.3-draft/SHA256SUMS.txt).
 
-The 12 manifest-listed files in the v0.3 package passed local SHA-256 verification. This verifies the local package against its manifest; it is not a claim that GitHub's binary objects were independently downloaded and byte-compared. The Zenodo v0.3 publication record lists 13 deposited files.
+The 12 manifest-listed files in the v0.3 package have now been independently fetched from the public GitHub `main` branch and byte-compared against `SHA256SUMS.txt`: **12/12 SHA-256 checks passed**. The manifest was refreshed after the Version 0.3 Markdown README status correction. This verifies the current GitHub package against its manifest; it does not assert that the separately deposited Zenodo files are byte-identical. The Zenodo v0.3 publication record lists 13 deposited files.
 
 ## Supporting research presentation
 
