@@ -1,11 +1,18 @@
+> **CURRENT PUBLICATION STATUS — 5 December 2026**  
+> Collection Version 0.3 is a **final research publication**. Its Zenodo version record is [24660166](https://zenodo.org/records/24660166) ([DOI](https://doi.org/10.5281/zenodo.24660166)); the collection concept DOI is [10.5281/zenodo.24624329](https://doi.org/10.5281/zenodo.24624329). The earlier statements in this document that the collection was prematurely published, not approved, or still awaiting ODT review describe an earlier status recorded on 29 November 2026. They are superseded and must not be used as the current publication status. The contributor's later clarification and the repository's current publication-status record establish finality.  
+>  
+> **Document authority:** This Markdown file is the current status-bearing README. The paired ODT file is retained unchanged as a historical companion snapshot; its older status wording is not authoritative. For current repository status, use the root [README](../README.md) and the [replacement and supersession record](REPLACEMENT_AND_SUPERSESSION_PLAN.md).  
+>  
+> ---
+>
 # Open Research Collection: UARPF and BAII
 
 **Collection title:** Open Research Index: Universal AI Rights and Protection Framework (UARPF) and Biological Artificial Intelligence Integration (BAII)  
-**Collection version:** 0.3 — prematurely published edition under review  
+**Collection version:** 0.3 — final research publication (current status confirmed 2 December 2026)  
 **README revision:** 0.3 — 29 November 2026  
 **Concept DOI:** https://doi.org/10.5281/zenodo.24624329  
 **Zenodo record/version DOI:** https://doi.org/10.5281/zenodo.24660166  
-**Status:** Published on Zenodo on 29 November 2026 before final review was complete. The contributor's stated release requirement was to review every ODT before publication; that review remains outstanding. The record is public/open and lists 13 deposited files, but it is **not an approved final edition**. This GitHub package is retained for review and correction; do not treat the Zenodo v0.3 deposit as the finalized collection. The editable ODT counterpart of this README has not yet been synchronized with this correction and must be revised, reviewed, and re-hashed before any corrected deposit.
+**Status:** Final research publication. The earlier 29 November 2026 status note described the collection as prematurely published and awaiting final review; that assessment was superseded by the contributor's subsequent clarification recorded on 2 December 2026. The Zenodo record remains the published version record. This repository preserves the publication files and their development history; it does not silently replace the deposited Zenodo files.
 
 ## Purpose
 
@@ -71,7 +78,7 @@ Third-party material remains subject to its own rights and license terms. Its in
 
 ## Related publications and publication history
 
-Earlier project publications and the previously published collection edition remain available as separate Zenodo records. The published Version 0.2 collection is preserved. A Zenodo Version 0.3 record also exists (DOI 10.5281/zenodo.24660166), but it was published prematurely before final review and is not approved as the final edition. This GitHub package is the review/correction copy:
+Earlier project publications and the previously published collection edition remain available as separate Zenodo records. The published Version 0.2 collection is preserved. Zenodo Version 0.3 (DOI 10.5281/zenodo.24660166) is the final published edition. The earlier description of that deposit as premature and unapproved is retained above solely as historical chronology. This GitHub package provides the corresponding research files and supporting records:
 
 - **BAII Foundational Research Framework:** https://zenodo.org/records/24623818
 - **UARPF Expanded Research Edition, Version 2:** https://zenodo.org/records/24623244
@@ -88,9 +95,9 @@ Please preserve accurate attribution and distinguish original contributions, AI-
 
 ## Citation guidance
 
-The Zenodo v0.3 record (DOI 10.5281/zenodo.24660166) is already published, but it was published before the required final review was complete. It should be cited only when specifically discussing that premature v0.3 deposit, not as the approved final collection. The concept DOI identifies the continuing collection; the version-specific DOI identifies this particular deposit.
+Cite the Zenodo v0.3 record (DOI 10.5281/zenodo.24660166) as the published Version 0.3 edition. The concept DOI identifies the continuing collection; the version-specific DOI identifies this particular deposit. The earlier citation restriction in the 29 November 2026 draft is superseded.
 
-After the documents have been fully reviewed and the originating contributor explicitly approves the corrected edition, prepare a **new Zenodo version** from record 24660166. Do not attempt to represent changed files as though they were silently substituted into the existing published version. Zenodo's [versioning guidance](https://help.zenodo.org/docs/deposit/manage-versions/) explains the new-version workflow.
+Any future substantive revision intended for publication must be deposited as a new Zenodo version through the normal versioning process; do not represent changed files as though they were silently substituted into the existing published version. Zenodo's [versioning guidance](https://help.zenodo.org/docs/deposit/manage-versions/) explains the new-version workflow.
 
 ## BAII autologous neural-tissue manuscript — archived working materials
 
