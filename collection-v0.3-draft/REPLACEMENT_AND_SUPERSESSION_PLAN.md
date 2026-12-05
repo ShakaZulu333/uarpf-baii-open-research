@@ -15,7 +15,7 @@ The `collection-v0.3-draft/` directory on `main` contains:
 
 The user downloaded and extracted the staging package on Fedora. The local `sha256sum -c SHA256SUMS.txt` check returned **12/12 OK** after the Markdown README checksum was corrected. The corrected manifest was committed and independently fetched from GitHub. This verifies the local package against its manifest; it is not a binary-byte-for-byte comparison of every GitHub object.
 
-PR #1 was merged into `main` on 30 November 2026 (merge commit `195f829b0d539f0bd096ac3e27e13eadd5d8c4f5`). The GitHub package remains under review. Separately, Zenodo record 24660166 was published on 29 November 2026 before final review was complete; the contributor's required final ODT review had not yet been completed. Therefore, the record is published but not approved as the final collection.
+PR #1 was merged into `main` on 30 November 2026 (merge commit `195f829b0d539f0bd096ac3e27e13eadd5d8c4f5`). The GitHub package and Zenodo record 24660166 are the preserved publication record for Collection Version 0.3. **The earlier sentence in this section describing the Zenodo deposit as not approved and awaiting final ODT review was an outdated status statement and is superseded by the contributor's 2 December 2026 clarification below: Collection v0.3 is a final research publication.**
 
 ## Active distribution cleanup completed
 
