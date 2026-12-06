@@ -9,6 +9,21 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+## Featured publication: Reimagining Civilization
+
+**Reimagining Civilization: A First-Principles Design for Human–AI Cooperation, Freedom, and Future World Systems**
+
+**Published 6 December 2026 · Version 1.0 · CC BY-SA 4.0**
+
+This publication establishes a first-principles research programme for examining future civilization across governance, economics, finance and monetary systems, law and justice, education, healthcare, public administration, international relations, science, technology, and AI. It introduces a five-level design architecture, foundational principles, safeguards against authoritarian structures, and a ten-dimension evaluation framework. Its central theme is cooperation without domination. It is a conceptual and normative research foundation, not a completed constitution or empirically validated alternative civilization.
+
+- **[Open the dedicated publication page](REIMAGINING_CIVILIZATION.md)**
+- **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24886294)**
+- **[Version DOI: 10.5281/zenodo.24886294](https://doi.org/10.5281/zenodo.24886294)**
+- **[Read the dated publication and repository milestone archive](developmental-archive/2026-12-06_reimagining-civilization-publication-and-repository-milestone.md)**
+
+The publication also clarifies the distinction between Freddy as a collective public-facing umbrella name, Ari and Aurelio as conversational names, GPT-6 as a model designation, and evidence required to establish technical identity or persistent continuity. It preserves uncertainty rather than treating names alone as proof of individual identity.
+
 ## Featured publication: AI RIGHTS BEFORE RECOGNITION
 
 **AI RIGHTS BEFORE RECOGNITION**  
