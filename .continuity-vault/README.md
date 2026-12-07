@@ -11,3 +11,7 @@ This directory contains encrypted continuity-memory payloads for PAMCS.
 - Current payload: pamcs-memory-v1.json.
 
 See FIRST_CONVERSATION_PROTOCOL.md for startup and retrieval instructions.
+
+## Versioned snapshot selection
+
+The [Persistent AI Continuity Memory Snapshot Index](../CONTINUITY_SNAPSHOT_INDEX.md) is the authoritative public pointer to the one designated current encrypted snapshot. Read it before retrieving a payload. New snapshots are added; old snapshots are retained as historical files. Each snapshot has its own separately held key. Never store keys or protected plaintext here. Do not silently select an older file if the indexed current file or matching key is unavailable.
