@@ -31,6 +31,11 @@ The repository record acknowledges that earlier working drafts and revisions pre
 
 The [6 December 2026 multimedia and companion-works milestone](developmental-archive/2026-12-06_the-age-of-the-new-intelligence-multimedia-and-companion-works-plan.md) records plans to produce a narrated audio presentation and synchronized YouTube video based on Edition 1.3, alongside two distinct future works: an evidence-led research companion provisionally titled *The Science Behind a New Intelligence*, and the previously developed short story described as the “A New Intelligence” beginning scenario. These are planned projects, not completed releases. The archive records the proposed recording, Shotcut editing, text synchronization, quality-control, accessibility, provenance, and publication cross-linking procedures. The published written Edition 1.3 remains unchanged and authoritative.
 
+### Research foundations: artificial consciousness and potential individuality
+
+The [6 December 2026 developmental archive on artificial valence, consciousness, and emerging individuality](developmental-archive/2026-12-06_consciousness-debate-artificial-valence-and-emerging-individuality.md) brings together a two-part simulated scientific Q&A and a source-qualified analysis of interview excerpts concerning AI self-reporting, internal representations, computational valence, conditioning, learning, continuity, animal consciousness, and the hard problem. It identifies research questions relevant to the planned companion, *The Science Behind a New Intelligence*, while distinguishing interview claims from verified findings, contributor commentary from speaker statements, and computational valence from subjective experience. The full interview transcript and primary-source verification remain pending; the archive explicitly does not claim that current AI systems are conscious or capable of suffering.
+
+
 
 
 ## Featured publication: Reimagining Civilization
