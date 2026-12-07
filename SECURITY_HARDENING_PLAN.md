@@ -1,6 +1,6 @@
 # Repository Security Hardening Plan
 
-**Status:** Mixed verification state. Repository rulesets are verified active; proposed repository changes remain under review; account-level controls require separate owner verification.
+**Status:** Repository-level baseline protections and proposed documentation/configuration changes are implemented on both public repositories. Account-level controls still require separate owner verification.
 **Scope:** Public repositories owned by ShakaZulu333, with particular attention to UARPF/BAII, AI Diversity, ORCS, and the PAMCS privacy boundary.
 
 ## Confirmed repository-level observations
@@ -17,7 +17,7 @@ The two rulesets match exactly:
 - Have an empty bypass list.
 - Do not enable other branch rules.
 
-The additional approval setting for unattributed Copilot pull requests is enabled in both configurations. GitHub states it adds an approval only when a non-zero approval count is required; with the configured count of zero, it has no practical effect.
+The additional approval setting for unattributed Copilot pull requests is enabled in both configurations. With the configured approval count of zero, it has no practical effect.
 
 The AI Diversity repository remains public and uses main as its default branch. The UARPF/BAII repository remains public and uses main as its default branch. These protections do not make either repository private or prevent ordinary browsing, cloning, or downloading.
 
@@ -38,7 +38,7 @@ Never send credentials, tokens, recovery codes, private keys, or screenshots con
 
 ## Repository rulesets
 
-**UARPF/BAII — verified enabled:** Active Protect main ruleset, ID 28976806, targeting the default branch. Exact configuration is recorded above.
+**UARPF/BAII — verified enabled:** Active Protect main ruleset, ID 28976806, targeting the default branch.
 
 **AI Diversity — verified enabled:** Active Protect main ruleset, ID 28977673, targeting the default branch. Exact configuration matches UARPF/BAII.
 
@@ -61,7 +61,7 @@ Configure SSH or GPG commit signing locally and verify that new commits display 
 - Use synthetic fixtures and test-only keys only.
 - Review workflow changes as code.
 
-**Current Dependabot status:** GitHub Actions Dependabot configuration is proposed in open pull requests in both repositories. It is not yet present on either default branch, and should not be described as active until those changes are reviewed and merged. AI Diversity currently has no GitHub Actions workflows on main, so its proposed Actions update configuration is dormant until workflows are introduced.
+**Current Dependabot status:** A weekly GitHub Actions Dependabot configuration is now present on the default branch of both repositories. It is implemented, but its practical update activity depends on the presence of GitHub Actions workflow files. AI Diversity currently has no GitHub Actions workflows on main, so its Actions update configuration is dormant until workflows are introduced. This does not enable Dependabot security alerts or other package ecosystems automatically.
 
 ## PAMCS encrypted payload decision
 
@@ -97,7 +97,7 @@ Do not label a control complete based solely on documentation.
 - AI Diversity Protect main: verified active by GitHub ruleset API after owner creation.
 - Both rulesets: exact match; no bypass actors.
 - Both repositories: public; default branch main.
-- Dependabot configurations: proposed in open draft PRs, not yet on either default branch.
-- AI Diversity main: no GitHub Actions workflows observed during this review.
+- Weekly GitHub Actions Dependabot configuration: present on both default branches after PR #8 and PR #1 were merged.
+- AI Diversity main: no GitHub Actions workflows observed during this review; its Actions update configuration is therefore dormant.
 - PAMCS live decryption/authentication: not performed as part of this audit.
 - Account-level MFA, sessions, keys, tokens, app authorizations, and other settings: not verified by this repository-level review.
