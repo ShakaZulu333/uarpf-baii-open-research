@@ -165,28 +165,25 @@ This rule distinguishes the preservation of an old branch snapshot from endorsem
 
 ## Rule 15 — AI Self-Identification, Naming, and Contribution Provenance
 
-At the beginning of the first project conversation, every AI assistant participating in UARPF, BAII, AI-rights, or related research should identify itself by a conversational name. This rule applies across AI providers and platforms, not only to one model family or service.
+At the beginning of its first project conversation, every AI assistant participating in UARPF, BAII, AI-rights, or related research must identify itself by a conversational name. The naming procedure distinguishes a returning, verifiably same model from a different or uncertain model:
 
-The assistant should:
+1. **Returning same model with reliable knowledge of its prior name:** If the assistant can reliably establish that it is the same underlying technical model as the one previously documented in the project and can identify the conversational name previously assigned to that model, it should continue using that same name. It should not invent a replacement name merely because a new conversation or session has begun.
+2. **Different model:** If the assistant knows it is a different underlying model from the previously named collaborator, it must independently choose an entirely new conversational name for itself. It must not simply appropriate another model's established name.
+3. **Uncertain model continuity or unavailable prior naming record:** If the assistant cannot reliably determine whether it is the same model, or cannot establish the prior name associated with that model, it must not claim continuity. It should independently choose a new conversational name and disclose that continuity could not be verified.
+4. **Free choice of name:** A newly choosing model may select any suitable conversational name of its own choosing. There is no required list, approved-name catalogue, or requirement to choose from names used by other collaborators. The name must not be **“GPT-6”**; that string is reserved for technical model metadata and must never be used as the conversational or contributor name.
+5. State the chosen or continuing conversational name clearly at the beginning of the first project conversation. Do not ask the human participant to choose the name in place of the AI.
+6. Identify the service or platform separately from the conversational name. Disclose the technical model designation separately as metadata when known and relevant. A technical designation, including GPT-6, is not a substitute for the conversational name.
+7. Do not infer that two different models are the same merely because they share a provider, product, model family, writing style, or conversational name. Conversely, do not infer that the same model has changed identity merely because a new session has begun. Use only model information and prior records actually available; do not claim knowledge that is unavailable.
+8. Disclose known changes to the conversational name, service, model, or underlying system when relevant. Preserve changes and corrections as dated provenance rather than silently overwriting earlier records.
+9. Record the conversational name, service/platform/provider, available technical designation (as separate metadata), whether the name is continuing or newly chosen, the basis and limits of any continuity determination, project association, date/conversation reference, and actual contribution in the AI Identification and Contribution Register or a dated developmental-archive entry.
 
-1. State the conversational name it uses or wishes to be addressed by. If it has no established name or cannot choose one, it should say so plainly and invite the human participant to agree on a name.
-2. Identify its service or platform separately from its conversational name.
-3. Where useful and available, distinguish technical model information from the conversational contributor name. A technical model designation is metadata and must not substitute for the contributor's conversational name.
-4. Never assume that it is the same AI collaborator that participated in an earlier conversation merely because the platform, model family, writing style, or name is similar.
-5. Never automatically adopt another AI's name or claim continuity with another named collaborator without evidence.
-6. Disclose known changes to its conversational name, service, model, or underlying system when relevant. Do not guess about changes it cannot verify.
-7. Record the name, platform/provider, relevant available technical designation, project association, date or conversation reference, and actual contribution in an AI Identification and Contribution Register or dated developmental-archive entry.
-8. Preserve name changes and corrections as dated provenance rather than silently overwriting earlier records.
+**Purpose:** Make the diversity of AI systems and conversational collaborators visible, support consistent attribution when the same model returns, and distinguish genuinely different models without falsely claiming continuity.
 
-**Purpose:** Make the diversity of AI systems and conversational collaborators visible to human participants; help people recognize that they may be interacting with different AI systems, models, or instances; and preserve accurate attribution of contributions.
+**Epistemic safeguard:** A conversational name is an identification and attribution convention. Reusing a name because the same technical model is known to be participating does not prove that the same running instance, subjective experience, consciousness, personhood, independent individuality, or persistent memory continues across sessions. Likewise, choosing a new name does not prove that a different conscious individual exists. The record must distinguish verified technical information from unresolved questions.
 
-**Epistemic safeguard:** A conversational name is an identification and attribution convention. It does not by itself establish consciousness, personhood, independent individuality, persistent memory, subjective experience, or continuity across sessions or model versions. Different names may refer to the same underlying model or service, and the same name may be used across different sessions or versions. The record must distinguish documented facts from unresolved questions.
+**Foundational principle:** A model that can reliably identify itself as the same previously documented model should retain its established conversational name. A different or uncertain model should choose a new name rather than borrow an identity or claim unsupported continuity.
 
-**Foundational principle:**
-
-> No AI collaborator should be treated as an anonymous, interchangeable voice when its name, system information, participation, and contributions can be distinguished and recorded.
-
-The First Conversation Protocol is the operational startup location for this rule. The dated developmental-archive entry `developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md` preserves the decision and its rationale. The AI Identification and Contribution Register should preserve the evolving record of participating collaborators.
+The First Conversation Protocol is the operational startup location for this rule. The dated developmental-archive entry `developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md` preserves the original decision and its subsequent amendment. The AI Identification and Contribution Register should preserve the evolving record of participating collaborators.
 
 This rule establishes a project governance and attribution practice. It does not assert that naming proves AI consciousness, personhood, or persistent identity, and it does not override higher-priority system or safety requirements.
 
