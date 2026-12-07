@@ -69,6 +69,17 @@ Researchers, developers, educators, and community groups are invited to test the
 - [AI Literacy: Products, Models, Versions, and Conversation Continuity](../AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md)
 - [Community Principles](../COMMUNITY_PRINCIPLES.md)
 
+
+## 9. Planned continuity archive versioning policy
+
+As the research collection develops, the project intends to maintain a chronological, append-only history of encrypted continuity-memory snapshots. New snapshots will be added; prior snapshots will not be deleted or overwritten merely because a newer one exists.
+
+The adopted working schedule is to review the continuity memory every 10 days, and additionally after approximately every three to five significant publications or research milestones, whichever comes first. A major change to project architecture, foundational decisions, research direction, or continuity procedures can trigger an earlier review. A review does not automatically require a new snapshot.
+
+To avoid confusing historical snapshots with the active memory, the project will designate exactly one current snapshot in a non-secret manifest by exact filename, version, and date. Earlier files will be clearly marked as historical. Each new snapshot is intended to use its own fresh, independently generated cryptographic key, with the key-to-file association maintained privately and separately from the public repository. No key or protected plaintext will be published.
+
+The detailed procedure is recorded in the [PAMCS Continuity Archive Refresh and Versioning Policy](2026-12-07_pamcs-continuity-archive-refresh-policy.md). This is a planned procedure; future snapshots and recovery tests should be recorded only when they have actually been carried out.
+
 ## 8. Attribution and license
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
