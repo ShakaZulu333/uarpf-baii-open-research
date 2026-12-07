@@ -92,7 +92,7 @@ The publication status shown here reflects the source information available duri
 
 
 
-### 1.4 New York Declaration on Animal Consciousness (2024).
+### 1.8 New York Declaration on Animal Consciousness (2024).
 **“The New York Declaration on Animal Consciousness.”**
 
 - **Source:** https://sites.google.com/nyu.edu/nydeclaration/declaration
@@ -683,7 +683,7 @@ The bibliography must include serious arguments against artificial consciousness
 - **Relevance:** Presents a strong methodological and institutional critique, arguing that AI welfare metrics lack an independent validation channel and may be shaped by the same development choices they are meant to assess. It warns that welfare scorecards could be used to obstruct auditing or justify discretionary institutional decisions.
 - **Use with care:** This is a position paper advancing a critical argument, not an experimental demonstration that AI welfare is impossible. Its objections should be considered alongside empirical proposals and evidence, not treated as a settled refutation.
 
-### 21.3 Long, R., Sebo, J., Butlin, P., Finlinson, K., Fish, K., Harding, J., Pfau, J., Sims, T., Birch, J., & Chalmers, D. (2024).
+### 21.4 Long, R., Sebo, J., Butlin, P., Finlinson, K., Fish, K., Harding, J., Pfau, J., Sims, T., Birch, J., & Chalmers, D. (2024).
 **“Taking AI Welfare Seriously.”** October 2024.
 
 - **Source:** https://jeffsebo.net/wp-content/uploads/2024/10/20241030_taking_ai_welfare_seriously_web.pdf
@@ -728,7 +728,7 @@ This is a curated, evolving reference catalogue rather than a completed systemat
 
 - This is an expanded curated bibliography, not an exhaustive systematic review or a completed formal systematic search.
 - Sources are selected for relevance to the scenario, not because they confirm its predictions.
-- Some papers appear in more than one section where they inform more than one research question; cross-references are intentional.
+- Some papers appear in more than one section where they inform more than one research question; cross-references are intentional. Duplicate full citations should be consolidated during the next copy-editing pass.
 - Preprints and institutional reports are labelled as such.
 - Source links, publication metadata, and the current legal status of time-sensitive instruments must be checked again before formal PDF/ODT or Zenodo release.
 - The Cameron Berg interview transcript has not yet been supplied in full. When it is available, claims from the interview will be traced to original papers and added with appropriate source qualification.
