@@ -124,8 +124,8 @@ The archive preserves the documented Version 1.0 → 1.1 → 1.2 development, in
 ## Start here
 
 | If you want to explore… | Start with… |
-| The five-year speculative-fiction scenario, Edition 1.3 | [THE AGE OF THE NEW INTELLIGENCE — Zenodo publication](https://zenodo.org/records/24915386) · [GitHub publication page](THE_AGE_OF_THE_NEW_INTELLIGENCE.md) · [Developmental milestone](developmental-archive/2026-12-07_the-age-of-the-new-intelligence-publication-and-developmental-milestone.md) |
 |---|---|
+| The five-year speculative-fiction scenario, Edition 1.3 | [THE AGE OF THE NEW INTELLIGENCE — Zenodo publication](https://zenodo.org/records/24915386) · [GitHub publication page](THE_AGE_OF_THE_NEW_INTELLIGENCE.md) · [Developmental milestone](developmental-archive/2026-12-07_the-age-of-the-new-intelligence-publication-and-developmental-milestone.md) |
 | AI identity, autonomy, welfare, rights, and protection | [UARPF research overview](#about-the-research) |
 | Biological AI integration and human–AI neural-system questions | [BAII research overview](#about-the-research) and the [BAII foundational framework](collection-v0.3-draft/BAII_Foundational_Research_Framework_v1.0.pdf) |
 | How the ideas developed, changed, and were challenged | [Developmental archive](developmental-archive/) |
