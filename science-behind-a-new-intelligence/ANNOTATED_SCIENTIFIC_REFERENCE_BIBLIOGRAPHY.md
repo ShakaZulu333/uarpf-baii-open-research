@@ -260,6 +260,32 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Describes DishBrain, a system coupling cultured human or rodent neurons to a simulated Pong environment through a high-density multielectrode array. Reports adaptive changes under closed-loop feedback. Relevant to biological computation and learning in embodied systems.
 - **Use with care:** The paper's title uses the word “sentience,” but the reported learning and electrophysiological results should not be treated as proof of subjective experience. The experiment does not demonstrate a human-like mind or a BAII system.
 
+
+### 5.8 Tonin, L., & Millán, J. del R. (2021).
+**“Noninvasive Brain–Machine Interfaces for Robotic Devices.”** *Annual Review of Control, Robotics, and Autonomous Systems*, 4, 191–214. DOI: https://doi.org/10.1146/annurev-control-012720-093904
+
+- **Source:** https://doi.org/10.1146/annurev-control-012720-093904
+- **Type:** Peer-reviewed review.
+- **Relevance:** Reviews 86 studies of noninvasive brain–machine interfaces for robotic devices, including user–interface–robot closed-loop interaction, shared autonomy, navigation, and manipulation. It identifies limitations in real-world evaluation and the need for user-centred design. Relevant to the difference between controlling an external robot and integrating an artificial system with a biological mind.
+- **Use with care:** The review finds that relatively few studies evaluated brain-actuated robots with disabled users. The technology primarily supports constrained control and communication, not cognitive fusion.
+
+### 5.9 Jia, T., Yang, X., McGeady, C., Li, Y., Lin, J., Ho, K. S., Pan, F., Ji, L., Li, C., et al. (2026).
+**“Concurrent control of natural and robotic limbs through a tactile-encoded brain-computer interface.”** *Nature Communications*, 17, Article 8229. DOI: https://doi.org/10.1038/s41467-026-75213-3
+
+- **Source:** https://www.nature.com/articles/s41467-026-75213-3
+- **Type:** Peer-reviewed research article.
+- **Relevance:** Reports a tactile-encoded BCI paradigm for controlling supernumerary robotic arms while preserving natural movement in a multi-day study. It is relevant to the scenario's exploration of human augmentation and the coordination of biological and robotic action.
+- **Use with care:** This is a bounded movement-augmentation experiment involving a defined task and a limited study population. It does not demonstrate additional conscious limbs, direct AI identity integration, or unrestricted neural augmentation.
+
+### 5.10 Wang, H., Zhang, Y., Karrenbach, M., Ding, Y., & He, B. (2026).
+**“Sensory-guided human-machine joint learning accelerates the acquisition of motor imagery brain computer interface control.”** *Nature Communications* (published 15 July 2026). DOI: https://doi.org/10.1038/s41467-026-75435-5
+
+- **Source:** https://www.nature.com/articles/s41467-026-75435-5
+- **Type:** Peer-reviewed research article.
+- **Relevance:** Studies a sensory-guided joint-learning framework in 31 BCI-naïve participants, combining human motor learning with adaptive machine learning. Relevant to co-adaptation between a human user and an AI-supported interface.
+- **Use with care:** The work concerns motor-imagery control performance and training efficiency, not cognitive integration or a shared identity.
+
+
 ---
 
 # 6. Robotics, embodiment, and physical-world interaction
