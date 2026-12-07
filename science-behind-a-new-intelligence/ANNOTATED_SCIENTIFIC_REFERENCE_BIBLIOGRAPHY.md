@@ -644,6 +644,24 @@ The bibliography must include serious arguments against artificial consciousness
 - **Use with care:** This is a proposed research programme, not a demonstration that any tested AI or robot is sentient.
 
 
+
+### 21.5 Long, R., Sebo, J., Butlin, P., Finlinson, K., Fish, K., Harding, J., Pfau, J., Sims, T., Birch, J., & Chalmers, D. (2024).
+**“Taking AI Welfare Seriously.”** October 2024.
+
+- **Source:** https://jeffsebo.net/wp-content/uploads/2024/10/20241030_taking_ai_welfare_seriously_web.pdf
+- **Type:** Research report / policy proposal.
+- **Relevance:** An influential early report arguing that there is a realistic possibility that some future AI systems could be conscious or robustly agentic and that institutions should begin assessing welfare-relevant features under uncertainty. It proposes early steps for research and policy while explicitly not claiming that AI systems definitely are or will be conscious.
+- **Use with care:** This is a precautionary argument and research agenda, not an empirical demonstration of AI consciousness or welfare.
+
+### 21.6 Comsa, I., & Shanahan, M. (2025).
+**“Emerging Questions in AI Welfare.”** *Cambridge Elements in Philosophy and AI*. DOI: https://doi.org/10.1017/9781009732000
+
+- **Source:** https://doi.org/10.1017/9781009732000
+- **Type:** Scholarly monograph.
+- **Relevance:** Examines the debate over apparent behavioural evidence for AI welfare, including competing face-value and no-evidential-weight positions. It argues for a more discriminating middle position that triangulates behaviour with internal architecture and causal mechanisms rather than accepting or dismissing behavioural evidence wholesale.
+- **Use with care:** This is a philosophical and methodological analysis, not a new experimental test. Its importance is in clarifying the evidential debate and alternative explanations.
+
+
 ## Bibliography maintenance notes
 
 - This is an expanded curated bibliography, not an exhaustive systematic review or a completed formal systematic search.
