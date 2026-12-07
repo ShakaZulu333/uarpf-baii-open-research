@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Locally verify and summarize a PAMCS AES-256-GCM + zlib snapshot.
+"""Locally verify a PAMCS AES-256-GCM + zlib snapshot without displaying archive content.
 
 No network access. The key is requested through getpass (not argv or shell history).
 The script never writes plaintext and never modifies the input snapshot.
@@ -26,15 +26,10 @@ def fail(message: str, code: int = 1) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Authenticate, decompress, validate, and summarize a PAMCS snapshot."
+        description="Authenticate, decompress, and validate a PAMCS snapshot without displaying archive content."
     )
     parser.add_argument("snapshot", type=Path, help="Path to the encrypted PAMCS JSON file")
     args = parser.parse_args()
-
-    try:
-        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-    except ImportError:
-        fail("Python package 'cryptography' is missing. Do not enter the key; use an approved environment with this package.")
 
     try:
         wrapper = json.loads(args.snapshot.read_text(encoding="utf-8"))
@@ -60,6 +55,11 @@ def main() -> None:
 
     if len(nonce) != 12:
         fail("AES-GCM nonce must be exactly 12 bytes for this archive format.")
+
+    try:
+        from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    except ImportError:
+        fail("Python package 'cryptography' is missing. Do not enter the key; use an approved environment with this package.")
 
     key_hex = getpass.getpass("PAMCS 256-bit key (hidden input): ").strip()
     try:
@@ -98,7 +98,6 @@ def main() -> None:
     print("SUCCESS: zlib decompression passed.")
     print("SUCCESS: UTF-8 and JSON validation passed.")
     print(f"Decompressed bytes: {len(plaintext)}")
-    print(f"Top-level sections: {len(payload)}")
     print("Archive content summary: disabled to prevent accidental disclosure.")
     print("No plaintext file was written; no network or repository changes were made.")
 
