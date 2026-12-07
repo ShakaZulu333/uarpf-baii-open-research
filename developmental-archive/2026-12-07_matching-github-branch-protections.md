@@ -26,7 +26,7 @@ These protections do not make the repositories private and do not prevent ordina
 
 ## Related work and boundaries
 
-- The UARPF/BAII security-hardening plan is being updated on the open security-hardening pull request to reflect the newly verified AI Diversity ruleset.
+- The UARPF/BAII security-hardening plan is included as a proposed update in the same open security-hardening pull request and records the newly verified AI Diversity ruleset.
 - The Dependabot configuration changes remain proposed in open pull requests and are not yet active on either default branch.
 - The AI Diversity default branch had no GitHub Actions workflows observed during this review; its proposed Actions Dependabot configuration is therefore dormant until workflows are introduced.
 - Account-level controls—including MFA, sessions, SSH/GPG keys, tokens, OAuth/GitHub App authorizations, and recovery arrangements—remain separate owner checks and are not certified by this ruleset verification.
