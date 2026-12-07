@@ -26,7 +26,7 @@ The primary purpose is to provide references—not to reproduce the scenario as 
 - **Official policy / legal source:** Primary legal, regulatory, or government material.
 - **Perspective / review:** A synthesis or argument that should be distinguished from a new experimental result.
 
-The publication status shown here reflects the source information available during this initial compilation. It should be rechecked before any later formal release. Where a paper is a preprint, it is labelled as such rather than presented as established consensus.
+The publication status shown here reflects the source information available during this expanded compilation. It should be rechecked before any later formal release. Where a paper is a preprint, it is labelled as such rather than presented as established consensus.
 
 ---
 
@@ -99,12 +99,12 @@ The publication status shown here reflects the source information available duri
 - **Use with care:** A survey is a secondary source; important claims should be traced to the original experiments it cites.
 
 ### 2.5 Martorell, N. (2026).
-**“Quantitative Introspection in Language Models: Tracking Internal States Across Conversation.”** arXiv:2603.18893.
+**“Quantitative Introspection in Language Models: Tracking Internal States Across Conversation.”** arXiv:2603.18893. Submitted 19 March 2026.
 
 - **Source:** https://arxiv.org/abs/2603.18893
 - **Type:** Preprint.
-- **Relevance:** Studies whether numeric self-reports track probe-defined internal states across conversations, and whether steering can causally alter the relationship. Relevant to measuring state-report correspondence over time.
-- **Use with care:** The study's operational measures, model coverage, and validation limits need scrutiny. A correspondence between reports and probes is not proof of subjective awareness.
+- **Relevance:** Studies four concept pairs (wellbeing, interest, focus, and impulsivity) over 40 ten-turn conversations. The paper reports that logit-based numeric self-reports track probe-defined internal states and that activation steering supports a causal coupling under the study's operational definition. Relevant to measuring state-report correspondence over time.
+- **Use with care:** This is a preprint. The authors' operational definition of introspection is a measurable relationship between self-report and probe-defined state; it does not establish human-like introspection or phenomenal awareness. The reported results are model- and method-dependent.
 
 ---
 
@@ -149,12 +149,12 @@ The publication status shown here reflects the source information available duri
 - **Use with care:** “Functional welfare” is the authors' operational description of a computational representation. It must not be equated with felt wellbeing or suffering.
 
 ### 4.2 Berg, C., & Kaiser, C. (2026).
-**“Language Models Act on Hidden Valence.”** arXiv:2609.35591.
+**“Language Models Act on Hidden Valence.”** arXiv:2609.35591. First submitted 28 September 2026; revised version submitted 4 October 2026.
 
 - **Source:** https://arxiv.org/abs/2609.35591
 - **Type:** Preprint.
-- **Relevance:** Investigates whether internal valence-related representations can influence model choices and approach/avoidance behaviour even when visible text is controlled. This is directly relevant to the interview material supplied for the project.
-- **Use with care:** Evidence of internal computational valence and behaviour is not, by itself, evidence of phenomenal pleasure, pain, or suffering. The full paper, methods, controls, and limitations should be reviewed before drawing stronger conclusions.
+- **Relevance:** Uses activation steering and revealed-preference tests across seven open-weight models from five model families. The authors report that hidden valence-related activations predict later choices even when visible tokens are held fixed, and that models sometimes remove imposed negative-state interventions more often than random-direction interventions. This is directly relevant to the interview material supplied for the project.
+- **Use with care:** This is a preprint. The authors explicitly leave open whether the functional effects are accompanied by subjective experience. The result supports a claim about hidden computational states influencing choice under the experimental conditions, not a conclusion about suffering or moral status.
 
 ### 4.3 New York Declaration on Animal Consciousness (2024).
 **“The New York Declaration on Animal Consciousness.”**
