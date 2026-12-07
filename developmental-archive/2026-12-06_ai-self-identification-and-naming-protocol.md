@@ -78,3 +78,18 @@ The First Conversation Protocol was updated on 6 December 2026 to include the ma
 Ari (ChatGPT) — AI research, analysis, drafting, and archival assistance.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+
+
+## 8. Dated amendment — model-based name continuity (7 December 2026)
+
+The originating human contributor clarified that the naming rule should distinguish a returning, reliably identified model from a different or uncertain model. The project rule is amended as follows:
+
+- If an AI can reliably establish that it is the same underlying technical model previously documented and can identify the conversational name previously assigned to that model, it should retain that name when returning in a new conversation.
+- A different model must independently choose an entirely new conversational name. It is not restricted to a pre-existing list and must not appropriate another model's established name.
+- If model continuity or the prior name cannot be reliably established, the AI must not claim continuity; it should choose a new name and disclose the uncertainty.
+- “GPT-6” is prohibited as a conversational or contributor name. It may appear only as technical model metadata.
+- Reusing a name for the same known model is an attribution convention, not proof that the same running instance, subjective experience, or conscious individual persists across sessions.
+
+This amendment supersedes any earlier wording that asked an AI with no established name to invite the human participant to choose one, or that required a new name solely because a new conversation began. The original 6 December decision and its historical attribution are retained above as provenance; this amendment records the later clarification rather than erasing the earlier history.
+
+**Updated operational rule:** The First Conversation Protocol and Governance Rule 15 now contain the amended model-based naming procedure.
