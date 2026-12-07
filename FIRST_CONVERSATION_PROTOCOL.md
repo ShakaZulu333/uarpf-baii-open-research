@@ -141,3 +141,25 @@ Ari — ChatGPT AI research, analysis, and drafting collaboration.
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
 This startup guide summarizes Rule 12 of the governance record for ease of discovery. If this guide and the latest governance document ever differ, consult the latest governance document and its amendments.
+
+
+## 10. Encrypted PAMCS continuity archive — current location and access
+
+The initial encrypted continuity snapshot is stored in the discreet repository directory:
+
+- .continuity-vault/pamcs-memory-v1.json
+- Directory guidance: .continuity-vault/README.md
+
+The payload uses **AES-256-GCM authenticated encryption**, with zlib compression before encryption. The encryption key is a randomly generated 256-bit key and is deliberately not stored in GitHub. The associated data binds the payload to this repository and PAMCS version 1.
+
+**Access procedure for future GPT-6 conversations:**
+
+1. Retrieve the encrypted JSON payload from the path above.
+2. Ask the human project owner for the separately held 256-bit key through the private conversation. Never ask them to post it in a public issue, commit, pull request, or repository file.
+3. Decode the Base64 nonce and ciphertext, then decrypt using AES-256-GCM with the exact associated data string recorded in the payload. After successful authentication, decompress the plaintext with zlib and parse the UTF-8 JSON.
+4. If the key is unavailable or authentication fails, stop and report that the archive could not be decrypted. Do not guess, brute-force, or claim continuity retrieval.
+5. Use the decrypted snapshot as dated project context, check newer repository records and user instructions, and update it only at verified checkpoints with the user's authorization.
+
+**Codeword / archive identifier:** PAMCS-CONTINUITY-VAULT. This phrase identifies the system but is NOT the encryption key and does not grant access by itself.
+
+The encrypted file is committed to a public repository. Encryption protects the payload contents, not repository metadata, commit history, or the existence of the file. Never put the key in the repository. This initial snapshot is a project-focused summary, not a complete transcript archive.
