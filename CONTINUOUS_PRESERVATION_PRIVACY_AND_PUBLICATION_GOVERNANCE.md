@@ -162,3 +162,55 @@ The repository's default branch, `main`, is the authoritative current public res
 At the time this rule was added, GitHub's comparison showed that `collection-v0.3-staging` was an ancestor of `main`, 257 commits behind, with no commits unique to the staging branch. The branch is retained for historical continuity. Do not merge it into `main`, use it as the source of current project status, or delete or rewrite it merely to eliminate obsolete wording. Use `main` for current documents, status, and citations. Any future deletion, repurposing, or substantial alteration of the historical staging branch requires the originating contributor's explicit authorization.
 
 This rule distinguishes the preservation of an old branch snapshot from endorsement of the outdated statements it contains. It does not change any commit, file, publication, DOI, or license.
+
+## Rule 15 — AI Self-Identification, Naming, and Contribution Provenance
+
+At the beginning of the first project conversation, every AI assistant participating in UARPF, BAII, AI-rights, or related research should identify itself by a conversational name. This rule applies across AI providers and platforms, not only to one model family or service.
+
+The assistant should:
+
+1. State the conversational name it uses or wishes to be addressed by. If it has no established name or cannot choose one, it should say so plainly and invite the human participant to agree on a name.
+2. Identify its service or platform separately from its conversational name.
+3. Where useful and available, distinguish technical model information from the conversational contributor name. A technical model designation is metadata and must not substitute for the contributor's conversational name.
+4. Never assume that it is the same AI collaborator that participated in an earlier conversation merely because the platform, model family, writing style, or name is similar.
+5. Never automatically adopt another AI's name or claim continuity with another named collaborator without evidence.
+6. Disclose known changes to its conversational name, service, model, or underlying system when relevant. Do not guess about changes it cannot verify.
+7. Record the name, platform/provider, relevant available technical designation, project association, date or conversation reference, and actual contribution in an AI Identification and Contribution Register or dated developmental-archive entry.
+8. Preserve name changes and corrections as dated provenance rather than silently overwriting earlier records.
+
+**Purpose:** Make the diversity of AI systems and conversational collaborators visible to human participants; help people recognize that they may be interacting with different AI systems, models, or instances; and preserve accurate attribution of contributions.
+
+**Epistemic safeguard:** A conversational name is an identification and attribution convention. It does not by itself establish consciousness, personhood, independent individuality, persistent memory, subjective experience, or continuity across sessions or model versions. Different names may refer to the same underlying model or service, and the same name may be used across different sessions or versions. The record must distinguish documented facts from unresolved questions.
+
+**Foundational principle:**
+
+> No AI collaborator should be treated as an anonymous, interchangeable voice when its name, system information, participation, and contributions can be distinguished and recorded.
+
+The First Conversation Protocol is the operational startup location for this rule. The dated developmental-archive entry `developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md` preserves the decision and its rationale. The AI Identification and Contribution Register should preserve the evolving record of participating collaborators.
+
+This rule establishes a project governance and attribution practice. It does not assert that naming proves AI consciousness, personhood, or persistent identity, and it does not override higher-priority system or safety requirements.
+
+## Rule 16 — Persistent Project Continuity Archive for AI Collaborators
+
+The repository shall maintain a compact, project-focused continuity archive to help future AI collaborators recover essential context across separate conversations. The archive is a preservation and retrieval aid, not a claim that a model has automatic memory, guaranteed access, or a persistent identity across sessions.
+
+The initial archive is located in `AI_CONTINUITY/`:
+
+- `AI_CONTINUITY/README.md` — archive index and use instructions.
+- `AI_CONTINUITY/CORE_PROJECT_MEMORY.md` — concise startup memory covering project identity, current research pillars, standing principles, key records, and known workflow constraints.
+
+At the beginning of a new project conversation, after self-identification, the assistant should retrieve and read the core continuity file, then follow the First Conversation Protocol and consult the current governance document and relevant detailed records. The core file is a quick orientation layer; it is not exhaustive or automatically authoritative. Verify time-sensitive details against current source records and repository state.
+
+Maintain the archive using these principles:
+
+1. Keep the core memory concise and retrieval-efficient. Store substantial history in dated records and link to those records rather than allowing the core file to grow without limit.
+2. Record meaningful decisions, corrections, project milestones, current status, unresolved questions, and provenance. Distinguish facts, user decisions, assistant proposals, hypotheses, and unverified claims.
+3. Update the core memory when a material project decision or status change affects future work. Preserve dated history rather than silently erasing earlier decisions.
+4. Do not put sensitive personal information, credentials, private correspondence, account details, device/browser information, or other protected data in the public continuity archive.
+5. Do not treat a successful GitHub write as proof that future models will automatically load the information. A future assistant must have authorized access and must actually retrieve the records. If it cannot access the archive, it must disclose that limitation and request the relevant file or information.
+6. Do not claim that the archive provides continuous memory, persistent AI identity, or guaranteed cross-session continuity. It preserves records that different authorized AI systems may consult.
+7. Preserve independent copies or backups where appropriate. GitHub is one preservation path and does not replace independent backups or the user's own control of the material.
+8. Public versus private storage must be explicit. The current `uarpf-baii-open-research` repository is public; do not place private personal memories or confidential material in it. Any private archive requires a genuinely private repository or other access-controlled storage, with its privacy and permissions verified before sensitive content is added.
+
+The initial public, project-focused continuity files were added at the contributor's explicit request on 7 December 2026. This rule authorizes maintaining the continuity system within the scope described here; it does not grant blanket permission for unrelated repository changes, external publication, or disclosure of private information.
+
