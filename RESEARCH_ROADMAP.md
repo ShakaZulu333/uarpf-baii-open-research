@@ -149,6 +149,18 @@ The detailed technical meaning and feasibility of each track require careful exa
 
 ## 3. Cross-program principles
 
+### Published narrative companion: THE AGE OF THE NEW INTELLIGENCE
+
+**THE AGE OF THE NEW INTELLIGENCE: A Cinematic Five-Year Scenario, December 2026 – December 2031**, Edition 1.3, was published on Zenodo on 7 December 2026. It is a speculative-fiction work connected to UARPF, BAII, and the broader investigation of future human–AI cooperation and civilization.
+
+- [Zenodo publication record and files](https://zenodo.org/records/24915386)
+- [Version DOI](https://doi.org/10.5281/zenodo.24915386)
+- [Dedicated GitHub publication page](THE_AGE_OF_THE_NEW_INTELLIGENCE.md)
+- [Dated developmental and publication milestone](developmental-archive/2026-12-07_the-age-of-the-new-intelligence-publication-and-developmental-milestone.md)
+
+The scenario's fictional events and technologies are not presented as established research findings. Its fictional-status notice and evidentiary qualifications are recorded on the [publication page](THE_AGE_OF_THE_NEW_INTELLIGENCE.md) and in the Zenodo record. The companion work is a narrative exploration, not a replacement for the distinct research scopes or evidence standards of UARPF and BAII.
+
+
 The two programs may inform one another, but their claims should not be conflated.
 
 ### Published cross-program contribution: FREEDOM WITHOUT DOMINATION
