@@ -10,7 +10,7 @@ The volume of information may initially appear overwhelming. You are not expecte
 
 ## Fast operational route
 
-For a concise, repeatable startup and checkpoint procedure, see **[PAMCS and Research Continuity — Quick Start](PAMCS_QUICK_START.md)**. It points to the authoritative snapshot index, explains the local verification utility, and summarizes the safe handoff sequence. The full protocol and governance documents remain authoritative.
+For the concise startup fast path, see **[PAMCS and Research Continuity — Quick Start](PAMCS_QUICK_START.md)**. It explains assistant-side retrieval and decryption when authorized, the authoritative snapshot index, and the safe handoff sequence. Local verification is an optional fallback, not the default. The full protocol and governance documents remain authoritative.
 
 ## Foundational research-continuity principle
 
