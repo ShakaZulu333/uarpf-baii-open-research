@@ -26,6 +26,11 @@ A five-year speculative-fiction scenario exploring a possible future relationshi
 
 The repository record acknowledges that earlier working drafts and revisions preceded Edition 1.3, while making clear that unavailable draft files have not been reconstructed or represented as preserved.
 
+### Planned multimedia and companion works
+
+The [6 December 2026 multimedia and companion-works milestone](developmental-archive/2026-12-06_the-age-of-the-new-intelligence-multimedia-and-companion-works-plan.md) records plans to produce a narrated audio presentation and synchronized YouTube video based on Edition 1.3, alongside two distinct future works: an evidence-led research companion provisionally titled *The Science Behind a New Intelligence*, and the previously developed short story described as the “A New Intelligence” beginning scenario. These are planned projects, not completed releases. The archive records the proposed recording, Shotcut editing, text synchronization, quality-control, accessibility, provenance, and publication cross-linking procedures. The published written Edition 1.3 remains unchanged and authoritative.
+
+
 
 ## Featured publication: Reimagining Civilization
 
