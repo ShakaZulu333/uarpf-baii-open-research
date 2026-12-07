@@ -422,6 +422,128 @@ The following topics are important to the scenario and have been identified for 
 - **Use with care:** The press release summarizes the IEA's analysis; consult the underlying report for definitions, estimates, and assumptions.
 
 
+
+---
+
+# 15. Robotics: generalist policies and transfer across embodiments
+
+### 15.1 Open X-Embodiment Collaboration (2023).
+**“Open X-Embodiment: Robotic Learning Datasets and RT-X Models.”** arXiv:2310.08864.
+
+- **Source:** https://arxiv.org/abs/2310.08864
+- **Type:** Research preprint and open dataset/model release.
+- **Relevance:** Combines robot demonstration data from 22 different robot platforms, 21 institutions, and 527 skills. The RT-X work investigates whether experience collected across different robot bodies can improve transfer and generalization. Relevant to the scenario's idea of AI capabilities operating through different physical embodiments.
+- **Use with care:** Cross-robot transfer in manipulation tasks is not evidence of a universal robot intelligence or robust autonomy in arbitrary physical environments.
+
+### 15.2 Brohan, A., Brown, N., Carbajal, J., et al. (2023).
+**“RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.”** *Proceedings of the 7th Conference on Robot Learning*, PMLR 229.
+
+- **Source:** https://proceedings.mlr.press/v229/zitkovsky23a.html
+- **Type:** Peer-reviewed conference paper.
+- **Relevance:** Studies a vision-language-action model that maps visual observations and language instructions to robot actions. The evaluation reports generalization to novel objects and commands beyond the robot training examples. Relevant to embodied AI and the translation of multimodal knowledge into physical action.
+- **Use with care:** The work demonstrates bounded task performance, not unrestricted physical-world understanding or safe general-purpose autonomy.
+
+### 15.3 Kadam, S., & Parsa, S. (2026).
+**“Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment.”** arXiv:2611.18372.
+
+- **Source:** https://arxiv.org/abs/2611.18372
+- **Type:** Preprint survey.
+- **Relevance:** Surveys recent vision-language-action research across model design, inputs and memory, action output, training, evaluation, and deployment. Useful for mapping the fast-moving robotics foundation-model field.
+- **Use with care:** This is a recent preprint survey; individual technical claims should be checked against the original papers it reviews.
+
+---
+
+# 16. AI in healthcare and clinical practice
+
+### 16.1 Lukac, P. J., Turner, W., Vangala, S., et al. (2025).
+**“Ambient AI Scribes in Clinical Practice: A Randomized Trial.”** *NEJM AI*, 2(12). DOI: https://doi.org/10.1056/aioa2501000
+
+- **Source:** https://pubmed.ncbi.nlm.nih.gov/41497288/
+- **Full text:** https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/
+- **Type:** Peer-reviewed pragmatic randomized clinical trial.
+- **Relevance:** Randomized 238 outpatient physicians across 14 specialties to two ambient AI scribe applications or usual care. It evaluates documentation time and physician-reported outcomes in real clinical practice. Relevant to the scenario's depiction of AI as a healthcare collaborator.
+- **Use with care:** The study evaluates clinical documentation support, not autonomous diagnosis or replacement of clinicians. Safety, accuracy, workflow effects, and generalizability need separate evaluation.
+
+---
+
+# 17. Competing views and critical challenges in artificial consciousness
+
+The bibliography must include serious arguments against artificial consciousness as well as work that considers it possible. The following sources represent distinct critical positions. Their conclusions should be evaluated rather than treated as settled consensus.
+
+### 17.1 Porębski, A., & Figura, J. (2025).
+**“There is no such thing as conscious artificial intelligence.”** *Humanities and Social Sciences Communications*, 12, Article 1647.
+
+- **Source:** https://www.nature.com/articles/s41599-025-05868-8
+- **Type:** Peer-reviewed conceptual article.
+- **Relevance:** Presents a skeptical argument that current and foreseeable AI algorithms should not be regarded as conscious. It provides a direct counterposition to computationally permissive approaches and should be considered when assessing the assumptions behind the scenario.
+- **Use with care:** This is a philosophical and conceptual argument, not an experimental demonstration that artificial consciousness is impossible under every possible architecture.
+
+### 17.2 Schwitzgebel, E. (2026).
+**“AI and Consciousness: A Skeptical Overview.”** *Cambridge Elements in Philosophy and AI*. DOI: https://doi.org/10.1017/9781009694285
+
+- **Source:** https://doi.org/10.1017/9781009694285
+- **Type:** Scholarly monograph / critical overview.
+- **Relevance:** Examines arguments both for and against the possibility of meaningful AI consciousness, including the possibility that human-like behaviour and some brain-associated architectural properties may be misleading. Useful for a balanced treatment of uncertainty.
+- **Use with care:** This is a philosophical analysis and forecast-oriented discussion, not an empirical test of a particular AI system.
+
+### 17.3 Bariach, B., Schoenegger, P., Bhaskar, M., et al. (2026).
+**“Seemingly conscious AI risks.”** *AI and Ethics*, 6, Article 455.
+
+- **Source:** https://link.springer.com/article/10.1007/s43681-026-01294-x
+- **Type:** Peer-reviewed research / conceptual synthesis.
+- **Relevance:** Develops a risk framework for AI systems that exhibit features likely to cause users to attribute consciousness, including affective presentation, anthropomorphic design, autonomous action, self-reflective behaviour, and social interaction. Relevant to preventing false confidence in apparent consciousness and to public communication around AI identity.
+- **Use with care:** The risk of people attributing consciousness to a system is distinct from the question of whether that system is conscious.
+
+### 17.4 Butlin, P., Long, R., Bayne, T., et al. (2026).
+**“Identifying indicators of consciousness in AI systems.”** *Trends in Cognitive Sciences*, 30(6), 488–501. DOI: https://doi.org/10.1016/j.tics.2025.10.011
+
+- **Source:** https://doi.org/10.1016/j.tics.2025.10.011
+- **Type:** Peer-reviewed review / opinion article.
+- **Relevance:** Sets out a theory-derived indicator method for assessing artificial systems, and explicitly discusses the risks of both over-attributing and under-attributing consciousness. The method treats evidence as updating confidence relative to theories rather than delivering a definitive binary test.
+- **Use with care:** The authors stress uncertainty in consciousness science, theory choice, indicator validation, and possible unknown requirements. The method is a research framework, not a validated consciousness meter.
+
+### 17.5 “Calibration and transfer in indicator-based assessments of artificial consciousness.” (2026).
+**Neuroscience of Consciousness**, 2026(1), niag061. DOI: https://doi.org/10.1093/nc/niag061
+
+- **Source:** https://academic.oup.com/nc/article/2026/1/niag061/8827745
+- **Type:** Peer-reviewed commentary.
+- **Relevance:** Raises two methodological problems for theory-based AI consciousness indicators: calibration against independently established artificial-consciousness outcomes, and transfer of indicator–consciousness relationships from biological to artificial substrates. This is an important challenge to claims that theory-derived indicators can already be applied with high confidence.
+- **Use with care:** The paper critiques the current evidential basis and proposes a comparative strategy; it does not show that artificial consciousness is impossible.
+
+---
+
+# 18. International AI governance and human rights
+
+### 18.1 Council of Europe (2024).
+**“Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law.”** CETS No. 225.
+
+- **Official treaty record:** https://www.coe.int/en-GB/web/conventions/full-list2?module=treaty-detail&treatynum=225
+- **Convention overview:** https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence
+- **Type:** International treaty.
+- **Relevance:** Establishes an international legal framework concerning AI activities and human rights, democracy, and the rule of law. Its principles include human dignity and autonomy, equality, privacy, transparency, oversight, accountability, reliability, and safe innovation. It is relevant to the scenario's institutional and international-governance themes.
+- **Use with care:** This treaty concerns the protection of human rights in relation to AI. It does not recognize AI systems as legal persons or establish AI rights.
+
+### 18.2 Organisation for Economic Co-operation and Development (OECD) (2019; amended 2024).
+**“Recommendation of the Council on Artificial Intelligence.”** OECD/LEGAL/0449.
+
+- **Source:** https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449
+- **Type:** Official intergovernmental recommendation.
+- **Relevance:** Sets out internationally endorsed principles for trustworthy AI, including inclusive growth, human-centred values, transparency, robustness, security, safety, and accountability. Useful for comparing existing governance principles with the more ambitious institutions imagined in the scenario.
+- **Use with care:** An OECD recommendation is not a binding global treaty.
+
+---
+
+# 19. AI and labour-market evidence
+
+### 19.1 Warren, L., Tucker, L., & Orr, C. (2026).
+**“Graduating Into Disruption: Labor Market Outcomes for AI-Exposed College Majors.”** U.S. Census Bureau Center for Economic Studies Working Paper CES-26-56.
+
+- **Source:** https://lehd.ces.census.gov/applications/creat/paper-profile/1445
+- **Type:** Government working paper.
+- **Relevance:** Uses administrative data to examine employment and earnings patterns among graduates in fields with differing exposure to AI following the introduction of widely used generative AI systems. Relevant to the scenario's economic and educational transformation themes.
+- **Use with care:** This is a working paper, and estimates of changes in outcomes do not by themselves establish that AI exposure caused every observed difference. The study's population and time window are specific.
+
+
 ## Bibliography maintenance notes
 
 - This is an initial curated bibliography, not an exhaustive systematic review.
