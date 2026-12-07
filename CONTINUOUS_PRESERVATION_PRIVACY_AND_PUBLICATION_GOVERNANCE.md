@@ -226,3 +226,18 @@ Maintain the archive using these principles:
 
 The initial public, project-focused continuity files were added at the contributor's explicit request on 7 December 2026. This rule authorizes maintaining the continuity system within the scope described here; it does not grant blanket permission for unrelated repository changes, external publication, or disclosure of private information.
 
+
+
+## Dated clarification to Rule 12 — Task-proportionate startup review (7 December 2026)
+
+This clarification preserves the purpose and historical wording of Rule 12 while defining how its catch-up review is applied in ordinary operation. It is an operational clarification, not a deletion or rewriting of the original rule.
+
+1. **Ordinary continuation:** When continuing an established task, retrieve the current snapshot index and exact designated snapshot as available and authorized, then consult only governance, HARKT, and project records materially relevant to the task. A full repository and Zenodo audit or lengthy status report is not required.
+2. **Initial onboarding:** A new collaborator without reliable project context should perform a substantive orientation review of the repository, governing documents, key research records, and accessible publication records. Identify inaccessible sources and distinguish verified facts from reports or assumptions.
+3. **Requested current-status review:** When the user asks for current project or publication status, perform a current cross-platform review of accessible GitHub and Zenodo records relevant to the request.
+4. **Major project transition:** After a material change to project architecture, governance, publication strategy, or research direction, perform a proportionate cross-platform review sufficient to reconcile the transition and identify affected records.
+5. **Task dependent on current external status:** If correctness depends on the latest repository, release, branch, DOI, Zenodo record, or publication status, verify the relevant source before acting. Do not rely solely on a snapshot or prior conversation.
+6. **Honest access reporting:** In every category, report what was actually accessed and any material limitation. Never claim a complete review when only selected sources were inspected.
+7. **Read-only boundary:** Review does not authorize edits, uploads, deletions, publication, merging, or account changes. Obtain the appropriate authorization for those actions.
+
+For routine continuation, the PAMCS Quick Start and First Conversation Protocol define the concise operational path. This dated clarification controls the interpretation of Rule 12 where its original broad startup wording could otherwise be read as requiring a full GitHub/Zenodo audit in every ordinary conversation. The original Rule 12 remains preserved above as the historical governing decision.
