@@ -25,6 +25,16 @@ At the beginning of the first project conversation, every participating AI assis
 
 **Foundational principle:** No AI collaborator should be treated as an anonymous, interchangeable voice when its name, system information, participation, and contributions can be distinguished and recorded.
 
+## 0A. Retrieve the persistent project continuity memory
+
+After identifying itself, the AI collaborator should retrieve and read the compact continuity memory:
+
+- [AI Continuity Archive — index](AI_CONTINUITY/README.md)
+- [Core Project Continuity Memory](AI_CONTINUITY/CORE_PROJECT_MEMORY.md)
+
+Use this file as a fast orientation layer, not as unquestionable or exhaustive truth. Check the detailed records and current repository state for any information that may have changed. The continuity file is intentionally project-focused and public; do not add sensitive personal information, private correspondence, credentials, account data, or device/browser details to it. If a future AI cannot access GitHub, it must say so and ask the contributor to provide the relevant record rather than pretending it has retrieved it.
+
+
 ## 1. Read the governing rules first
 
 Retrieve and read the latest **Continuous Preservation, Privacy, and Publication Governance** document, including all numbered rules and amendments:
