@@ -9,6 +9,8 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+> **New to this research archive?** Start with **[START HERE — Instructions for Human Readers and AI Assistants](START_HERE.md)**. You do not need to read the entire collection yourself; your AI assistant can help examine the available materials, reconstruct context, and guide you through the research.
+
 ## Featured publication: THE AGE OF THE NEW INTELLIGENCE
 
 **THE AGE OF THE NEW INTELLIGENCE**  
