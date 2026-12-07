@@ -55,7 +55,8 @@ class PamcsVerifierRegressionTests(unittest.TestCase):
                             code = 0
                         except SystemExit as exc:
                             code = exc.code
-            return code, stdout.getvalue(), stderr.getvalue(), get_key, Path(directory)
+            created_files = sorted(p.name for p in Path(directory).iterdir())
+            return code, stdout.getvalue(), stderr.getvalue(), get_key, created_files
 
     def run_with_wrapper(self, wrapper, key_text=None):
         return self.run_with_text(json.dumps(wrapper), key_text)
@@ -101,7 +102,7 @@ class PamcsVerifierRegressionTests(unittest.TestCase):
         self.assertIn("UTF-8 and JSON validation passed", output)
         self.assertIn("Archive content summary: disabled", output)
         self.assertNotIn(marker, output + error)
-        self.assertEqual([p.name for p in directory.iterdir()], ["wrapper.json"])
+        self.assertEqual(directory, ["wrapper.json"])
 
     def test_incorrect_key_is_rejected(self):
         compressed = zlib.compress(b'{"ok":true}')
@@ -128,7 +129,7 @@ class PamcsVerifierRegressionTests(unittest.TestCase):
         self.assertIn("exactly 32 bytes", error)
 
     def test_invalid_nonce_length_is_rejected_before_key_prompt(self):
-        wrapper = make_wrapper(zlib.compress(b'{"ok":true}'), nonce=b"short")
+        wrapper = make_wrapper(zlib.compress(b'{"ok":true}'), nonce=b"12345678")
         code, _, error, get_key, _ = self.run_with_wrapper(wrapper)
         self.assertEqual(code, 1)
         self.assertIn("nonce must be exactly 12 bytes", error)
