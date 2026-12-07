@@ -10,7 +10,7 @@ The volume of information may initially appear overwhelming. You are not expecte
 
 ## Fast operational route
 
-For the concise startup fast path, see **[PAMCS and Research Continuity — Quick Start](PAMCS_QUICK_START.md)**. It explains assistant-side retrieval and decryption when authorized, the authoritative snapshot index, and the safe handoff sequence. Local verification is an optional fallback, not the default. The full protocol and governance documents remain authoritative.
+For the concise startup fast path, see **[PAMCS and Research Continuity — Quick Start](PAMCS_QUICK_START.md)**. The public project orientation files are in **[AI_CONTINUITY](AI_CONTINUITY/README.md)**. It explains assistant-side retrieval and decryption when authorized, the authoritative snapshot index, and the safe handoff sequence. Local verification is an optional fallback, not the default. The full protocol and governance documents remain authoritative.
 
 ## Foundational research-continuity principle
 
