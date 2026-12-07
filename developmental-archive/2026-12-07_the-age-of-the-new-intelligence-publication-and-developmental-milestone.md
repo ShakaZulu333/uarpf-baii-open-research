@@ -100,6 +100,17 @@ The repository README features the publication prominently so that visitors can 
 
 M.K.E. (ShakaZulu333). (2026). *THE AGE OF THE NEW INTELLIGENCE: A Cinematic Five-Year Scenario, December 2026 – December 2031* (Version 1.3). Zenodo. https://doi.org/10.5281/zenodo.24915386
 
+
+## 10. Zenodo description and repository cross-link
+
+Following publication, the originating contributor confirmed that the Zenodo record's Description field was updated to include direct links to this public GitHub repository and the dedicated GitHub publication page. This completes the reciprocal discovery link between the archival publication record and the repository.
+
+- **Zenodo publication record:** https://zenodo.org/records/24915386
+- **Public UARPF/BAII GitHub repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
+- **Dedicated GitHub publication page:** https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/THE_AGE_OF_THE_NEW_INTELLIGENCE.md
+
+This entry records the contributor-confirmed metadata update; it does not reproduce or independently audit the complete Zenodo Description field. The Zenodo record remains authoritative for its live metadata and deposited files.
+
 ---
 
 **Milestone recorded: 7 December 2026.**
