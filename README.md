@@ -144,7 +144,7 @@ The archive preserves the documented Version 1.0 → 1.1 → 1.2 development, in
 | How the ideas developed, changed, and were challenged | [Developmental archive](developmental-archive/) |
 | Published records and available versions | [ShakaZulu333 — Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch) |
 | Research priorities and future questions | [Research roadmap](RESEARCH_ROADMAP.md) |
-| AI products, models, versions, and conversation continuity | [AI literacy guide](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) |
+| AI products, models, versions, and conversation continuity | [AI literacy guide](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) · [Public Human–AI Research Continuity Toolkit](AI_CONTINUITY/PUBLIC_CONTINUITY_ARCHITECTURE_AND_REPLICATION_GUIDE.md) · [Developmental milestone](developmental-archive/2026-12-07_persistent-human-ai-research-continuity-architecture.md) |
 | Questions, criticism, or constructive contributions | [Community principles](COMMUNITY_PRINCIPLES.md) · [GitHub Discussions](https://github.com/ShakaZulu333/uarpf-baii-open-research/discussions) |
 
 
