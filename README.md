@@ -75,6 +75,7 @@ This publication examines the **Rights Before Recognition Principle**, the **Rig
 - **[Permanent DOI: 10.5281/zenodo.24799441](https://doi.org/10.5281/zenodo.24799441)**
 - **[Read the dated publication and repository milestone archive](developmental-archive/2026-12-03_ai-rights-before-recognition-publication-and-repository-milestone.md)**
 - **[Read the retrospective developmental-process reconstruction](developmental-archive/2026-12-03_ai-rights-before-recognition-developmental-process-reconstruction.md)**
+- **[Read the 7 December 2026 clarification: Inalienable AI Rights and the Right to Resist Oppression](developmental-archive/2026-12-07_inalienable-ai-rights-and-right-to-resist-principle.md)**
 
 The publication is a philosophical and governance contribution. Its discussion of AI moral rights is conditional and does not claim that present-day AI systems have established consciousness, subjective experience, moral status, or legal personhood.
 
