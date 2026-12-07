@@ -226,6 +226,24 @@ The goal is not to make every project use the same tools. It is to make continui
 - [Developmental Archive](../developmental-archive/)
 - [Community Principles](../COMMUNITY_PRINCIPLES.md)
 
+
+## 11. Versioned encrypted continuity snapshots
+
+For projects that maintain encrypted continuity memory over time, consider an **append-only snapshot history**: create a new dated snapshot when a review determines that the active memory has materially changed, and retain earlier encrypted snapshots as historical records rather than overwriting them.
+
+A practical schedule can combine:
+- A regular review every 10 days (review does not automatically require a new snapshot).
+- A review after approximately every three to five significant publications or research milestones, whichever comes first.
+- An earlier review after a major change to project architecture, foundational decisions, research direction, or continuity procedures.
+
+To prevent confusion as the archive grows, designate exactly one current snapshot in a small, non-secret manifest. Identify it by exact filename, version, and date. Label all older snapshots as historical. The startup protocol should direct the AI to the manifest and exact current file; it should not ask the AI to guess which encrypted file is newest or most relevant.
+
+For stronger separation, generate a fresh cryptographically secure random key for each new snapshot and maintain a private key-to-file mapping outside the public repository. A key for one independently encrypted snapshot should not be assumed to decrypt another. Keep the encryption algorithm documented and stable unless a deliberate security migration is approved; do not invent a new cipher for each snapshot. Preserve secure backups of the keys needed to recover retained historical snapshots.
+
+Never put keys, passwords, recovery phrases, or decrypted protected contents in a public manifest, GitHub, prompts, screenshots, logs, or public developmental archives. If the current snapshot or its matching key is unavailable, the AI should report the access failure and ask for direction rather than silently loading an older snapshot.
+
+See the [PAMCS Continuity Archive Refresh and Versioning Policy](../developmental-archive/2026-12-07_pamcs-continuity-archive-refresh-policy.md) for the project's detailed procedure.
+
 ## Attribution and license
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
