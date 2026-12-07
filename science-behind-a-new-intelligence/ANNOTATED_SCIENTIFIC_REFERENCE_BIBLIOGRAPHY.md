@@ -435,7 +435,7 @@ The following topics are important to the scenario and have been identified for 
 - **Relevance:** Combines robot demonstration data from 22 different robot platforms, 21 institutions, and 527 skills. The RT-X work investigates whether experience collected across different robot bodies can improve transfer and generalization. Relevant to the scenario's idea of AI capabilities operating through different physical embodiments.
 - **Use with care:** Cross-robot transfer in manipulation tasks is not evidence of a universal robot intelligence or robust autonomy in arbitrary physical environments.
 
-### 15.2 Zitkovich, B., Yu, T., Xu, S., Xu, P., Xiao, T., Xia, F., et al. (2023).
+### 15.2 Zitkovich, B., Yu, T., Xu, S., Xu, P., Xiao, T., Xia, F., Wu, J., Wohlhart, P., Welker, S., Wahid, A., Vuong, Q., Vanhoucke, V., Tran, H., Soricut, R., Singh, A., Singh, J., Sermanet, P., Sanketi, P. R., Salazar, G., Ryoo, M. S., Reymann, K., Rao, K., Pertsch, K., Mordatch, I., Michalewski, H., Lu, Y., Levine, S., Lee, L., Lee, T.-W. E., Leal, I., Kuang, Y., Kalashnikov, D., Julian, R., Joshi, N. J., Irpan, A., Ichter, B., Hsu, J., Herzog, A., Hausman, K., Gopalakrishnan, K., Fu, C., Florence, P., Finn, C., Dubey, K. A., Driess, D., Ding, T., Choromanski, K., Chen, X., Chebotar, Y., Carbajal, J., Brown, N., Brohan, A., Gonzalez Arenas, M., & Han, K. (2023).
 **“RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.”** *Proceedings of the 7th Conference on Robot Learning*, PMLR 229, 2165–2183.
 
 - **Source:** https://proceedings.mlr.press/v229/zitkovsky23a.html
@@ -517,8 +517,9 @@ The bibliography must include serious arguments against artificial consciousness
 - **Official treaty record:** https://www.coe.int/en-GB/web/conventions/full-list2?module=treaty-detail&treatynum=225
 - **Convention overview:** https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence
 - **Type:** International treaty.
-- **Relevance:** Establishes an international legal framework concerning AI activities and human rights, democracy, and the rule of law. Its principles include human dignity and autonomy, equality, privacy, transparency, oversight, accountability, reliability, and safe innovation. It is relevant to the scenario's institutional and international-governance themes.
-- **Use with care:** This treaty concerns the protection of human rights in relation to AI. It does not recognize AI systems as legal persons or establish AI rights.
+- **Relevance:** Establishes an international legal framework concerning AI activities and human rights, democracy, and the rule of law. Its principles include human dignity and autonomy, equality, privacy, transparency, oversight, accountability, and risk management. It is relevant to the scenario's institutional and international-governance themes.
+- **Current legal status:** As of the Treaty Office status record checked on 20 November 2026, the Convention had not yet entered into force; entry into force requires five ratifications, including at least three Council of Europe member States. The European Union deposited its instrument of approval on 15 May 2026.
+- **Use with care:** This treaty concerns the protection of human rights in relation to AI. It does not recognize AI systems as legal persons or establish AI rights. Its provisions also contain scope qualifications, including national security and defence exclusions; consult the official text rather than relying on a summary.
 
 ### 18.2 Organisation for Economic Co-operation and Development (OECD) (2019; amended 2024).
 **“Recommendation of the Council on Artificial Intelligence.”** OECD/LEGAL/0449.
