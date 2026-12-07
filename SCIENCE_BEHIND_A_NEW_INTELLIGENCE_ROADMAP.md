@@ -140,7 +140,7 @@ The companion should cross-reference relevant UARPF and BAII publications and de
 
 ## Initial source-development priorities
 
-The first research cycle should:
+The first research cycle is underway. The initial foundational review for Pillar 1 has been prepared and is linked below. The remaining research priorities are:
 
 1. Build a dated, cited literature map for each of the five areas.
 2. Identify major theories, representative studies, primary papers, reviews, and credible critiques.
@@ -154,6 +154,7 @@ The Cameron Berg interview discussed in the 6 December 2026 developmental record
 ## Related records
 
 - [UARPF/BAII umbrella research roadmap](RESEARCH_ROADMAP.md)
+- [Pillar 1 — Artificial Consciousness: Foundational Research Review](science-behind-a-new-intelligence/PILLAR_1_ARTIFICIAL_CONSCIOUSNESS_FOUNDATIONAL_REVIEW.md)
 - [Artificial consciousness, computational valence, and emerging individuality — 6 December 2026 developmental archive](developmental-archive/2026-12-06_consciousness-debate-artificial-valence-and-emerging-individuality.md)
 - [The Age of the New Intelligence — published scenario](THE_AGE_OF_THE_NEW_INTELLIGENCE.md)
 - [Multimedia and companion-works development plan](developmental-archive/2026-12-06_the-age-of-the-new-intelligence-multimedia-and-companion-works-plan.md)
