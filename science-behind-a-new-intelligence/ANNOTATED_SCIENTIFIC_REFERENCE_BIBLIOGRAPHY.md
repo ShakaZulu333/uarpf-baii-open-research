@@ -40,8 +40,8 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Develops a theory-informed approach to assessing AI systems using indicator properties drawn from recurrent processing, global workspace, higher-order, predictive-processing, and attention-schema theories. It is a foundational reference for evaluating artificial consciousness without relying on verbal self-report alone.
 - **Use with care:** The authors' assessment of systems and their indicator framework are not a consciousness detector. Satisfying indicators would not by itself prove subjective experience.
 
-### 1.2 Butlin, P. (2025).
-**“Identifying indicators of consciousness in AI systems.”** *Trends in Cognitive Sciences*. DOI: https://doi.org/10.1016/j.tics.2025.10.011
+### 1.2 Butlin, P., Long, R., Bayne, T., Bengio, Y., Birch, J., Chalmers, D., et al. (2026).
+**“Identifying indicators of consciousness in AI systems.”** *Trends in Cognitive Sciences*, 30(6), 488–501. DOI: https://doi.org/10.1016/j.tics.2025.10.011
 
 - **Source:** https://doi.org/10.1016/j.tics.2025.10.011
 - **Type:** Peer-reviewed review / perspective article.
@@ -435,8 +435,8 @@ The following topics are important to the scenario and have been identified for 
 - **Relevance:** Combines robot demonstration data from 22 different robot platforms, 21 institutions, and 527 skills. The RT-X work investigates whether experience collected across different robot bodies can improve transfer and generalization. Relevant to the scenario's idea of AI capabilities operating through different physical embodiments.
 - **Use with care:** Cross-robot transfer in manipulation tasks is not evidence of a universal robot intelligence or robust autonomy in arbitrary physical environments.
 
-### 15.2 Brohan, A., Brown, N., Carbajal, J., et al. (2023).
-**“RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.”** *Proceedings of the 7th Conference on Robot Learning*, PMLR 229.
+### 15.2 Zitkovich, B., Yu, T., Xu, S., Xu, P., Xiao, T., Xia, F., et al. (2023).
+**“RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.”** *Proceedings of the 7th Conference on Robot Learning*, PMLR 229, 2165–2183.
 
 - **Source:** https://proceedings.mlr.press/v229/zitkovsky23a.html
 - **Type:** Peer-reviewed conference paper.
@@ -494,13 +494,10 @@ The bibliography must include serious arguments against artificial consciousness
 - **Relevance:** Develops a risk framework for AI systems that exhibit features likely to cause users to attribute consciousness, including affective presentation, anthropomorphic design, autonomous action, self-reflective behaviour, and social interaction. Relevant to preventing false confidence in apparent consciousness and to public communication around AI identity.
 - **Use with care:** The risk of people attributing consciousness to a system is distinct from the question of whether that system is conscious.
 
-### 17.4 Butlin, P., Long, R., Bayne, T., et al. (2026).
-**“Identifying indicators of consciousness in AI systems.”** *Trends in Cognitive Sciences*, 30(6), 488–501. DOI: https://doi.org/10.1016/j.tics.2025.10.011
-
-- **Source:** https://doi.org/10.1016/j.tics.2025.10.011
-- **Type:** Peer-reviewed review / opinion article.
-- **Relevance:** Sets out a theory-derived indicator method for assessing artificial systems, and explicitly discusses the risks of both over-attributing and under-attributing consciousness. The method treats evidence as updating confidence relative to theories rather than delivering a definitive binary test.
-- **Use with care:** The authors stress uncertainty in consciousness science, theory choice, indicator validation, and possible unknown requirements. The method is a research framework, not a validated consciousness meter.
+### 17.4 Cross-reference: Butlin et al. (2026), “Identifying indicators of consciousness in AI systems.”
+- **Full citation:** See Section 1.2.
+- **Critical relevance:** This paper argues for theory-derived indicators while explicitly recognizing uncertainty and risks of both over-attribution and under-attribution. Its approach should be considered alongside the critiques in Sections 17.1–17.3 and the calibration/transfer challenge in Section 17.5.
+- **Use with care:** The method is a research framework, not a validated consciousness meter.
 
 ### 17.5 “Calibration and transfer in indicator-based assessments of artificial consciousness.” (2026).
 **Neuroscience of Consciousness**, 2026(1), niag061. DOI: https://doi.org/10.1093/nc/niag061
