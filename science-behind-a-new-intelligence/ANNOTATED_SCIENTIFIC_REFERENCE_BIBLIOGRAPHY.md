@@ -301,7 +301,7 @@ The following topics are important to the scenario and have been identified for 
 
 # 10. Persistent agents, memory, and long-horizon operation
 
-### 10.1 Zhao, Y., Yuan, B., Huang, J., et al. (2026).
+### 10.1 Zhao, Y., Yuan, B., Huang, J., Yuan, H., Yu, Z., Xu, H., Hu, L., Shankarampeta, A., Huang, Z., Ni, W., Tian, Y., & Zhao, J. (2026).
 **“AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications.”** *Proceedings of the 43rd International Conference on Machine Learning*, PMLR 306, 162781–162809.
 
 - **Source:** https://proceedings.mlr.press/v306/zhao26bs.html
@@ -350,7 +350,7 @@ The following topics are important to the scenario and have been identified for 
 # 12. Neural organoids and functional biological neural systems
 
 ### 12.1 Lo, C., Kiral, F. R., & Park, I.-H. (2026).
-**“Functional readouts of neural organoids.”** *Nature Reviews Bioengineering* (published 2 November 2026).
+**“Functional readouts of neural organoids.”** *Nature Reviews Bioengineering*. Published 2 November 2026. DOI: https://doi.org/10.1038/s44222-026-00507-6.
 
 - **Source:** https://www.nature.com/articles/s44222-026-00507-6
 - **Type:** Peer-reviewed review article.
@@ -422,11 +422,11 @@ The following topics are important to the scenario and have been identified for 
 - **Use with care:** The AI Index synthesizes many sources and measures; inspect the original studies, data definitions, benchmark limitations, and uncertainty behind individual claims. It reports rapid capability gains while also documenting evaluation gaps and limitations in real-world agent performance.
 
 ### 14.3 Merola, R., Ernst, E., Samaan, D., del Rio-Chanona, M., & Teutloff, O. (2026).
-**“The impact of GenAI on jobs, productivity and work organization: a review of the empirical evidence.”** International Labour Organization research brief, 1 June 2026. DOI: https://doi.org/10.54394/00034628
+**“The impact of GenAI on jobs, productivity and work organization: a review of the empirical evidence.”** International Labour Organization Research Brief, June 2026. DOI: https://doi.org/10.54394/00034628
 
 - **Source:** https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical
 - **Type:** Intergovernmental research brief reviewing empirical evidence.
-- **Relevance:** Synthesizes experiments, firm-level data, platform studies, and worker surveys across multiple countries. It finds productivity effects that are real but uneven, while large-scale job displacement remains limited in the evidence reviewed; it also identifies risks to younger workers, inequality, autonomy, and job quality. Relevant to the scenario's economic and workplace transformation themes.
+- **Relevance:** Synthesizes experiments, firm-level data, platform studies, and representative worker and firm surveys across Australia, Denmark, Germany, Korea, Kuwait, the United Kingdom, and the United States. It finds productivity effects that are real but uneven; task-level time savings have not consistently translated into higher measured output, earnings, or employment. It also identifies risks to younger workers, inequality, autonomy, and job quality. Relevant to the scenario's economic and workplace transformation themes.
 - **Use with care:** This is an evidence review with a defined publication date and data window. Exposure to AI is not equivalent to inevitable job loss, and early productivity effects should not be treated as settled long-run macroeconomic outcomes.
 
 ### 14.4 International Energy Agency (2026).
