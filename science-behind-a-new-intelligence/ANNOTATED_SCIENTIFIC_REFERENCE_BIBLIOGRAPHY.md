@@ -2,7 +2,7 @@
 ## Annotated Scientific and Technical Reference Bibliography
 
 **Document type:** Curated research bibliography  
-**Status:** Expanded research compilation — Version 0.3 · 6 December 2026  
+**Status:** Expanded research compilation — Version 0.4 · 6 December 2026  
 **Companion to:** *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*  
 **Research programs:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
@@ -545,7 +545,7 @@ The following topics are important to the scenario and have been identified for 
 - **Type:** Peer-reviewed conference paper.
 - **Relevance:** Studies a vision-language-action model that maps visual observations and language instructions to robot actions. The evaluation reports generalization to novel objects and commands beyond the robot training examples. Relevant to embodied AI and the translation of multimodal knowledge into physical action.
 - **Use with care:** The work demonstrates bounded task performance, not unrestricted physical-world understanding or safe general-purpose autonomy.
-- **Cross-reference:** The complete PMLR proceedings citation and author list are provided in Section 15.2; this entry identifies the same RT-2 work and should be merged into one full citation in a later consolidated edition.
+- **Cross-reference:** See Section 6.1 for the short thematic description and Section 15.2 for the full proceedings citation. The two entries refer to the same RT-2 study.
 
 ### 15.3 Kadam, S., & Parsa, S. (2026).
 **“Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment.”** arXiv:2611.18372.
@@ -691,6 +691,38 @@ The bibliography must include serious arguments against artificial consciousness
 - **Relevance:** An influential early report arguing that there is a realistic possibility that some future AI systems could be conscious or robustly agentic and that institutions should begin assessing welfare-relevant features under uncertainty. It proposes early steps for research and policy while explicitly not claiming that AI systems definitely are or will be conscious.
 - **Use with care:** This is a precautionary argument and research agenda, not an empirical demonstration of AI consciousness or welfare.
 
+
+
+## Scenario-specific boundary note
+
+The cinematic scenario may include the fictional premise that a highly advanced superintelligence had already emerged and remained concealed before the narrative's opening events. That is a narrative premise belonging to the speculative-fiction work. This bibliography does not claim that such a system exists, has existed, or has secretly operated in the real world. Scientific sources on advanced AI capabilities, agentic operation, interpretability, and risk are included because they illuminate relevant research questions—not because they verify the fictional premise.
+
+## Research-to-scenario cross-reference
+
+| Scenario theme | Most relevant bibliography sections |
+|---|---|
+| Artificial consciousness and possible individuality | 1, 2, 3, 4, 17, 21 |
+| Internal architecture, self-monitoring, and interpretability | 2, 3, 20 |
+| Persistent memory, agents, and continuity | 3, 10, 20 |
+| Functional valence, welfare, and precaution | 4, 17, 21 |
+| Human–AI neural integration and BAII | 5, 12 |
+| Robotic embodiment and physical agency | 6, 15 |
+| Scientific discovery and technological acceleration | 11, 20 |
+| Compute, energy, and infrastructure | 7, 14 |
+| Healthcare, labour, education, and social change | 14, 16, 19, 20 |
+| AI governance, rights, accountability, and international law | 8, 13, 18, 21 |
+
+## Research limitations and next verification cycle
+
+This is a curated, evolving reference catalogue rather than a completed systematic review. Before a formal release, the next editorial pass should:
+
+1. Verify every DOI, stable URL, author list, publication date, and publication status against the publisher, repository, or issuing institution.
+2. Check corrections, retractions, updated preprint versions, and treaty or regulatory status as of the publication date.
+3. Review original methods, sample sizes, controls, limitations, and alternative explanations for empirical studies used to support substantive claims.
+4. Separate primary experimental papers from reviews, institutional summaries, position papers, and policy recommendations.
+5. Expand the currently thinner coverage of AI finance, education, public administration, international relations, autonomous weapons, and long-term robotic reliability.
+6. Incorporate the full Cameron Berg interview transcript when supplied, tracing each scientific claim to its original source rather than citing the interview as scientific evidence.
+7. Preserve negative findings, conflicting evidence, and open questions alongside positive results.
 
 ## Bibliography maintenance notes
 
