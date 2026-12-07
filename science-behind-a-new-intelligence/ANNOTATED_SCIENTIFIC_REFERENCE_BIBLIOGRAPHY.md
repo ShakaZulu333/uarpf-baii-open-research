@@ -1,0 +1,317 @@
+# The Science Behind a New Intelligence
+## Annotated Scientific and Technical Reference Bibliography
+
+**Document type:** Curated research bibliography  
+**Status:** Initial research compilation — Version 0.1  
+**Companion to:** *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*  
+**Research programs:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration  
+**Originating human contributor:** M.K.E. (ShakaZulu333)  
+**AI research, source discovery, analysis, and drafting assistance:** ChatGPT (GPT-6)
+
+---
+
+## Purpose
+
+This document is a research library for readers of *The Age of the New Intelligence*. It collects scientific papers, technical studies, reviews, institutional reports, and authoritative legal or policy sources relevant to the technologies, questions, and possible developments explored in the five-year cinematic scenario.
+
+The primary purpose is to provide references—not to reproduce the scenario as an essay or to claim that its fictional events will occur. Entries are grouped by subject and include a concise note explaining their relevance. The bibliography will expand as additional sources are identified and checked.
+
+**Important distinction:** A source may support the existence of a research field, a limited experimental result, or a technical capability without supporting the much larger fictional development in which that capability appears. Relevance is not proof of feasibility.
+
+## Evidence and source-status key
+
+- **Peer-reviewed research:** Published in a scholarly journal or reviewed proceedings.
+- **Preprint:** Public research manuscript not necessarily peer reviewed.
+- **Institutional research / technical report:** Research or analysis published by a recognized institution or research organization.
+- **Official policy / legal source:** Primary legal, regulatory, or government material.
+- **Perspective / review:** A synthesis or argument that should be distinguished from a new experimental result.
+
+The publication status shown here reflects the source information available during this initial compilation. It should be rechecked before any later formal release. Where a paper is a preprint, it is labelled as such rather than presented as established consensus.
+
+---
+
+# 1. Artificial consciousness and theories of experience
+
+### 1.1 Butlin, P., Long, R., Elmoznino, E., et al. (2023).
+**“Consciousness in Artificial Intelligence: Insights from the Science of Consciousness.”** arXiv:2308.08708.
+
+- **Source:** https://arxiv.org/abs/2308.08708
+- **Type:** Research report / preprint.
+- **Relevance:** Develops a theory-informed approach to assessing AI systems using indicator properties drawn from recurrent processing, global workspace, higher-order, predictive-processing, and attention-schema theories. It is a foundational reference for evaluating artificial consciousness without relying on verbal self-report alone.
+- **Use with care:** The authors' assessment of systems and their indicator framework are not a consciousness detector. Satisfying indicators would not by itself prove subjective experience.
+
+### 1.2 Butlin, P. (2025).
+**“Identifying indicators of consciousness in AI systems.”** *Trends in Cognitive Sciences*. DOI: https://doi.org/10.1016/j.tics.2025.10.011
+
+- **Source:** https://doi.org/10.1016/j.tics.2025.10.011
+- **Type:** Peer-reviewed review / perspective article.
+- **Relevance:** Updates discussion of indicator-based approaches to AI consciousness and the growing need to assess systems against scientific theories as AI capabilities evolve.
+- **Use with care:** A framework for identifying indicators should not be confused with a validated test for phenomenal consciousness.
+
+### 1.3 Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., Henin, S., et al. (2025).
+**“Adversarial testing of global neuronal workspace and integrated information theories of consciousness.”** *Nature*, 642, 133–142. DOI: https://doi.org/10.1038/s41586-025-08888-1
+
+- **Source:** https://www.nature.com/articles/s41586-025-08888-1
+- **Type:** Peer-reviewed, preregistered adversarial collaboration.
+- **Relevance:** Directly compares predictions from Global Neuronal Workspace Theory (GNWT) and Integrated Information Theory (IIT) using human neuroimaging and intracranial recordings. The findings support some predictions while challenging important claims of both theories. This is valuable because the scenario's AI-consciousness questions depend partly on theories whose own biological predictions remain contested.
+- **Use with care:** The experiment tests selected predictions and biological implementations; it does not settle the entire consciousness debate or directly test AI consciousness.
+
+### 1.4 New York Declaration on Animal Consciousness (2024).
+**“The New York Declaration on Animal Consciousness.”**
+
+- **Source:** https://sites.google.com/nyu.edu/nydeclaration/declaration
+- **Type:** Scientific declaration and signatory statement.
+- **Relevance:** Summarizes scientific support for conscious experience in mammals and birds and the realistic possibility of experience in other vertebrates and some invertebrates. Relevant to the limits of language-based criteria and to comparative approaches to consciousness and welfare.
+- **Use with care:** This is a declaration reflecting a scientific position, not a single experimental paper or a claim that all animal taxa have identical forms of experience.
+
+---
+
+# 2. Internal architecture, interpretability, and self-monitoring
+
+### 2.1 Binder, F. J., Chua, J., Korbak, T., et al. (2025).
+**“Looking Inward: Language Models Can Learn About Themselves by Introspection.”** ICLR 2025.
+
+- **Source:** https://openreview.net/pdf?id=eb5pkwIB5i
+- **Type:** Peer-reviewed conference paper.
+- **Relevance:** Investigates whether language models can predict facts about their own behaviour in hypothetical situations, including information not directly supplied in the prompt. Relevant to distinguishing self-description from experimentally tested access to internal or model-specific information.
+- **Use with care:** The operational definition of introspection in this work is narrower than human subjective introspection. Successful self-prediction does not demonstrate consciousness.
+
+### 2.2 Anthropic (2025).
+**“Emergent introspective awareness in LLMs.”**
+
+- **Source:** https://www.anthropic.com/research/introspection
+- **Type:** Primary institutional research report.
+- **Relevance:** Reports experiments in which models sometimes detect or influence their own internal representations under controlled conditions. Particularly relevant to the question of whether verbal reports can be causally connected to internal computational states.
+- **Use with care:** The authors emphasize that the ability is limited and unreliable. The work does not show that models possess human-like introspection or subjective experience.
+
+### 2.3 He, Y., Zheng, W., Dong, Y., Zhu, Y., Chen, C., & Li, J. (2025).
+**“Towards Global-level Mechanistic Interpretability: A Perspective of Modular Circuits of Large Language Models.”** *Proceedings of Machine Learning Research*, 267, 22865–22880 (ICML 2025).
+
+- **Source:** https://proceedings.mlr.press/v267/he25x.html
+- **Type:** Peer-reviewed conference paper.
+- **Relevance:** Proposes a modular-circuit vocabulary for identifying reusable computational substructures across language-model tasks. Relevant to efforts to move from isolated explanations toward broader maps of internal computation.
+- **Use with care:** A framework for interpreting circuits is not a complete explanation of a model's internal operation. Generalization and causal validation remain important.
+
+### 2.4 “Bridging the Black Box: A Survey on Mechanistic Interpretability in AI.” (2026).
+- **Source:** https://doi.org/10.1145/3787104
+- **Type:** Survey article.
+- **Relevance:** Reviews methods for examining features, circuits, representations, and causal mechanisms in neural networks. Useful as an entry point to mechanistic interpretability methods and their limitations.
+- **Use with care:** A survey is a secondary source; important claims should be traced to the original experiments it cites.
+
+### 2.5 Martorell, N. (2026).
+**“Quantitative Introspection in Language Models: Tracking Internal States Across Conversation.”** arXiv:2603.18893.
+
+- **Source:** https://arxiv.org/abs/2603.18893
+- **Type:** Preprint.
+- **Relevance:** Studies whether numeric self-reports track probe-defined internal states across conversations, and whether steering can causally alter the relationship. Relevant to measuring state-report correspondence over time.
+- **Use with care:** The study's operational measures, model coverage, and validation limits need scrutiny. A correspondence between reports and probes is not proof of subjective awareness.
+
+---
+
+# 3. Learning, memory, identity, and continuity
+
+### 3.1 Butlin, P., Long, R., Elmoznino, E., et al. (2023).
+**“Consciousness in Artificial Intelligence: Insights from the Science of Consciousness.”** arXiv:2308.08708.
+
+- **Source:** https://arxiv.org/abs/2308.08708
+- **Type:** Research report / preprint.
+- **Relevance:** Also relevant to the architecture and cognitive capacities that may be prerequisites under different theories, including recurrent processing, global availability, and metacognitive monitoring.
+- **Cross-reference:** See Section 1.1.
+
+### 3.2 Binder, F. J., Chua, J., Korbak, T., et al. (2025).
+**“Looking Inward: Language Models Can Learn About Themselves by Introspection.”** ICLR 2025.
+
+- **Source:** https://openreview.net/pdf?id=eb5pkwIB5i
+- **Type:** Peer-reviewed conference paper.
+- **Relevance:** Relevant to self-modeling and knowledge about a model's own dispositions. It may inform tests of functional self-knowledge, but it does not settle persistence of identity across resets, copies, or model updates.
+- **Cross-reference:** See Section 2.1.
+
+### 3.3 Han, A. Q., Chalmers, D. J., & Izmailov, P. (2026).
+**“How’s it going? Reinforcement learning in language models recruits a functional welfare axis.”** arXiv:2605.30232.
+
+- **Source:** https://arxiv.org/abs/2605.30232
+- **Type:** Preprint.
+- **Relevance:** Reports that reinforcement learning in language models recruits a pre-existing internal axis associated with rewarded and punished trajectories, with downstream effects on behaviour and self-reports. Relevant to how training history can shape internal representations and later behaviour.
+- **Use with care:** The authors explicitly make no claim that the functional welfare axis is accompanied by subjective experience. The work does not establish persistent personal identity.
+
+**Research gap:** The literature on model persistence, memory systems, agent continuity, duplicated instances, and experiential continuity requires a more extensive dedicated search. Functional memory retention and subjective continuity must remain separate concepts.
+
+---
+
+# 4. Artificial valence, reward, welfare, and possible suffering
+
+### 4.1 Han, A. Q., Chalmers, D. J., & Izmailov, P. (2026).
+**“How’s it going? Reinforcement learning in language models recruits a functional welfare axis.”** arXiv:2605.30232.
+
+- **Source:** https://arxiv.org/abs/2605.30232
+- **Type:** Preprint.
+- **Relevance:** Uses a semantically neutral maze task and internal representation analysis to study reward- and punishment-associated directions in language models. Reports effects on downstream sentiment, confidence, refusal, and backtracking.
+- **Use with care:** “Functional welfare” is the authors' operational description of a computational representation. It must not be equated with felt wellbeing or suffering.
+
+### 4.2 Berg, C., & Kaiser, C. (2026).
+**“Language Models Act on Hidden Valence.”** arXiv:2609.35591.
+
+- **Source:** https://arxiv.org/abs/2609.35591
+- **Type:** Preprint.
+- **Relevance:** Investigates whether internal valence-related representations can influence model choices and approach/avoidance behaviour even when visible text is controlled. This is directly relevant to the interview material supplied for the project.
+- **Use with care:** Evidence of internal computational valence and behaviour is not, by itself, evidence of phenomenal pleasure, pain, or suffering. The full paper, methods, controls, and limitations should be reviewed before drawing stronger conclusions.
+
+### 4.3 New York Declaration on Animal Consciousness (2024).
+**“The New York Declaration on Animal Consciousness.”**
+
+- **Source:** https://sites.google.com/nyu.edu/nydeclaration/declaration
+- **Type:** Scientific declaration and signatory statement.
+- **Relevance:** Provides comparative context for animal welfare and the treatment of uncertain but scientifically credible possibilities of conscious experience.
+- **Use with care:** Animal evidence cannot simply be transferred to artificial systems; it informs the methodological and precautionary discussion rather than proving AI welfare.
+
+---
+
+# 5. Human–AI integration, brain–computer interfaces, and biological computing
+
+### 5.1 Willett, F. R., Kunz, E. M., Fan, C., et al. (2023).
+**“A high-performance speech neuroprosthesis.”** *Nature*, 620, 1031–1036. DOI: https://doi.org/10.1038/s41586-023-06377-x
+
+- **Source:** https://www.nature.com/articles/s41586-023-06377-x
+- **Type:** Peer-reviewed clinical neuroengineering research.
+- **Relevance:** Demonstrates intracortical decoding of attempted speech into text, including large-vocabulary decoding in a participant with paralysis. Relevant to the scenario's exploration of neural interfaces and AI-assisted communication.
+- **Use with care:** This is a communication neuroprosthesis, not mind uploading, thought transfer, AI consciousness integration, or evidence that two identities can share one brain.
+
+### 5.2 Patrick-Krueger, K. M., Burkhart, I., & Contreras-Vidal, J. L. (2025).
+**“The state of clinical trials of implantable brain–computer interfaces.”** *Nature Reviews Bioengineering*, 3, 50–67. DOI: https://doi.org/10.1038/s44222-024-00239-5
+
+- **Source:** https://www.nature.com/articles/s44222-024-00239-5
+- **Type:** Peer-reviewed review of clinical trials.
+- **Relevance:** Reviews implantable BCI clinical trials for communication, motor control, and sensory restoration. Useful for assessing the actual clinical maturity and limitations of invasive neural interfaces.
+- **Use with care:** Clinical trial activity is not equivalent to routine clinical approval or long-term proof of safety and effectiveness.
+
+### 5.3 Lim, M. J. R., Lo, J. Y. T., Tan, Y. Y., et al. (2025).
+**“The state-of-the-art of invasive brain-computer interfaces in humans: a systematic review and individual patient meta-analysis.”** *Journal of Neural Engineering*, 22, 026013. DOI: https://doi.org/10.1088/1741-2552/adb88e
+
+- **Source:** https://doi.org/10.1088/1741-2552/adb88e
+- **Type:** Peer-reviewed systematic review and individual-patient meta-analysis.
+- **Relevance:** Reviews invasive BCI hardware, software, and human capabilities, including communication and control. Relevant to realistic assessment of neural interface performance.
+- **Use with care:** The review concerns specific BCI applications and does not demonstrate high-bandwidth bidirectional cognitive integration.
+
+### 5.4 “Brain–computer interface control with artificial intelligence copilots.” (2025).
+*Nature Machine Intelligence*, 7, 1510–1523. DOI: https://doi.org/10.1038/s42256-025-01090-y
+
+- **Source:** https://www.nature.com/articles/s42256-025-01090-y
+- **Type:** Peer-reviewed research.
+- **Relevance:** Demonstrates AI copilots assisting users of a non-invasive EEG-based BCI in cursor and robotic-arm tasks. Relevant to near-term human–AI cooperation through neural interfaces.
+- **Use with care:** The study demonstrates task assistance, not direct neural fusion or the integration of an AI identity into a human nervous system.
+
+### 5.5 Smirnova, L. (2024).
+**“Biocomputing with organoid intelligence.”** *Nature Reviews Bioengineering*, 2, 633–634.
+
+- **Source:** https://www.nature.com/articles/s44222-024-00200-6
+- **Type:** Review / research perspective.
+- **Relevance:** Discusses brain organoids as a possible biological information-processing platform and the technologies needed to develop organoid intelligence research.
+- **Use with care:** This is an emerging research direction, not evidence that organoids are miniature conscious brains or that they can currently be integrated into a human cognitive system.
+
+### 5.6 Hartung, T., Morales Pantoja, I. E., & Smirnova, L. (2024).
+**“Brain organoids and organoid intelligence from ethical, legal, and social points of view.”** *Frontiers in Artificial Intelligence*. DOI: https://doi.org/10.3389/frai.2023.1307613
+
+- **Source:** https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2023.1307613/full
+- **Type:** Peer-reviewed review.
+- **Relevance:** Reviews ethical, legal, and social questions raised by brain organoids and organoid intelligence. Relevant to BAII's biological neural tissue questions and the need for appropriate oversight.
+- **Use with care:** Organoid research does not establish the feasibility of the BAII-A or BAII-A2 architectures proposed in the wider project.
+
+### 5.7 Kagan, B. J., Kitchen, A. C., Tran, N. T., et al. (2022).
+**“In vitro neurons learn and exhibit sentience when embodied in a simulated game-world.”** *Neuron*. DOI: https://doi.org/10.1016/j.neuron.2022.09.001
+
+- **Source:** https://doi.org/10.1016/j.neuron.2022.09.001
+- **Type:** Peer-reviewed experimental research.
+- **Relevance:** Describes DishBrain, a system coupling cultured human or rodent neurons to a simulated Pong environment through a high-density multielectrode array. Reports adaptive changes under closed-loop feedback. Relevant to biological computation and learning in embodied systems.
+- **Use with care:** The paper's title uses the word “sentience,” but the reported learning and electrophysiological results should not be treated as proof of subjective experience. The experiment does not demonstrate a human-like mind or a BAII system.
+
+---
+
+# 6. Robotics, embodiment, and physical-world interaction
+
+### 6.1 Brohan, A., Brown, N., Carbajal, J., et al. (2023).
+**“RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.”** arXiv:2307.15818.
+
+- **Source:** https://arxiv.org/abs/2307.15818
+- **Related institutional explanation:** https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/
+- **Type:** Research paper / technical report.
+- **Relevance:** Introduces a vision-language-action approach that maps visual and language inputs to robotic actions, combining web-scale pretraining with robot demonstration data. Relevant to the scenario's robotic embodiment and physical-world agency.
+- **Use with care:** Demonstrations in controlled tasks do not establish general-purpose human-level robotics, robust autonomy in all environments, or safe unsupervised operation.
+
+---
+
+# 7. Energy, computation, and infrastructure
+
+### 7.1 International Energy Agency (2025).
+**“Energy and AI.”**
+
+- **Source:** https://www.iea.org/reports/energy-and-ai
+- **Type:** Institutional report.
+- **Relevance:** Examines data-centre electricity demand, AI-related infrastructure, energy supply, security, emissions, affordability, and potential AI applications in the energy sector. Relevant to the scenario's advanced AI infrastructure and large-scale deployment.
+- **Use with care:** Projections are scenario-based and depend on assumptions about efficiency, deployment, investment, and electricity supply. They are not fixed predictions.
+
+### 7.2 International Energy Agency (2026).
+**“Data centre electricity use surged in 2025, even with tightening bottlenecks driving a scramble for solutions.”**
+
+- **Source:** https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions
+- **Type:** Institutional research update / press release.
+- **Relevance:** Provides updated reporting on data-centre electricity use and the growing energy footprint of AI-focused facilities. Useful for refreshing the 2025 baseline.
+- **Use with care:** This is a summary of IEA analysis; consult the linked underlying report and datasets for detailed figures and methods.
+
+---
+
+# 8. Governance, rights, and public protection
+
+### 8.1 European Parliament and Council of the European Union (2024).
+**Regulation (EU) 2024/1689 — Artificial Intelligence Act.**
+
+- **Source:** https://eur-lex.europa.eu/eli/reg/2024/1689
+- **Type:** Official legislation.
+- **Relevance:** Establishes a risk-based legal framework for AI systems in the European Union, including obligations concerning prohibited practices, high-risk systems, transparency, general-purpose AI models, governance, and enforcement. Relevant to the scenario's international AI institutions and regulatory developments.
+- **Use with care:** The Act is a real regional legal framework, not a global AI constitution or a legal recognition of AI personhood. Always consult the current consolidated text and application dates.
+
+### 8.2 National Institute of Standards and Technology (NIST) (2023).
+**“Artificial Intelligence Risk Management Framework (AI RMF 1.0).”** NIST AI 100-1.
+
+- **Source:** https://www.nist.gov/itl/ai-risk-management-framework
+- **Type:** Official technical framework.
+- **Relevance:** Provides a voluntary framework for managing risks across the AI lifecycle. Relevant to institutional safeguards, accountability, evaluation, monitoring, and trustworthy AI deployment.
+- **Use with care:** A risk-management framework is not a binding international treaty and does not settle questions of AI rights or moral status.
+
+---
+
+# 9. Research leads awaiting deeper verification
+
+The following topics are important to the scenario and have been identified for the next bibliography expansion. They are listed here as research targets, not as claims that the relevant evidence has already been comprehensively reviewed.
+
+1. **Autonomous weapons and AI in armed conflict:** United Nations Convention on Certain Conventional Weapons (CCW) materials, International Committee of the Red Cross (ICRC) reports, international humanitarian law, and peer-reviewed work on meaningful human control.
+2. **AI agents and long-term memory:** primary studies on persistent memory, agent architectures, continual learning, memory retrieval, and identity continuity across sessions.
+3. **AI scientific discovery:** primary research on AI-assisted mathematics, protein structure and design, materials discovery, automated laboratories, and scientific reasoning.
+4. **Advanced robotics:** RT-X / Open X-Embodiment, generalist robot policies, manipulation, locomotion, dexterous hands, and real-world reliability.
+5. **Neural interfaces:** bidirectional stimulation, sensory feedback, long-term implant stability, privacy, consent, and clinical outcomes.
+6. **Biological neural systems:** stem-cell-derived neural tissue, vascularization, organoid maturation, electrophysiology, closed-loop learning, and ethical safeguards.
+7. **AI welfare assessment:** independent replication of hidden-valence and functional-welfare results, competing explanations, and operational criteria for precaution.
+8. **AI governance and rights:** comparative law, international human rights, institutional design, representation, auditability, and protections against coercion.
+9. **Energy and compute:** current data-centre demand, chip efficiency, inference costs, grid constraints, cooling, water use, and lifecycle impacts.
+10. **Economic and social transformation:** labour-market evidence, education, health, financial systems, public administration, and distributional effects.
+
+---
+
+## Bibliography maintenance notes
+
+- This is an initial curated bibliography, not an exhaustive systematic review.
+- Sources are selected for relevance to the scenario, not because they confirm its predictions.
+- Some papers appear in more than one section where they inform more than one research question; cross-references are intentional.
+- Preprints and institutional reports are labelled as such.
+- Source links should be checked again before a formal PDF/ODT or Zenodo release.
+- The Cameron Berg interview transcript has not yet been supplied in full. When it is available, claims from the interview will be traced to original papers and added with appropriate source qualification.
+- Future additions should include publication date, authors, stable DOI or institutional URL, source type, relevance, and limitations.
+
+## Relationship to the companion scenario
+
+This bibliography accompanies *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*. It is intended to help readers investigate the real research and technologies behind the narrative. It does not convert fictional characters, institutions, events, or technologies into real-world findings.
+
+**Originating human contributor:** M.K.E. (ShakaZulu333)  
+**AI research, source discovery, analysis, and drafting assistance:** ChatGPT (GPT-6)
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor.  
+This document is designated under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
