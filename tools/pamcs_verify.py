@@ -24,24 +24,6 @@ def fail(message: str, code: int = 1) -> None:
     raise SystemExit(code)
 
 
-def safe_summary(payload: dict) -> dict:
-    # Deliberately excludes identity/contact fields, private paths, codewords,
-    # key material, and the full raw archive.
-    summary = {
-        "archive": payload.get("archive"),
-        "version": payload.get("version"),
-        "created": payload.get("created"),
-        "purpose": payload.get("purpose"),
-        "guiding_principle": payload.get("guiding_principle"),
-        "projects": payload.get("projects"),
-        "methodology": payload.get("methodology"),
-        "foundational_protocols": payload.get("foundational_protocols"),
-        "working_preferences": payload.get("working_preferences"),
-        "limitations": payload.get("limitations"),
-    }
-    return {k: v for k, v in summary.items() if v is not None}
-
-
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Authenticate, decompress, validate, and summarize a PAMCS snapshot."
@@ -56,8 +38,11 @@ def main() -> None:
 
     try:
         wrapper = json.loads(args.snapshot.read_text(encoding="utf-8"))
-    except Exception as exc:
-        fail(f"Could not read/parse snapshot wrapper: {type(exc).__name__}: {exc}")
+    except Exception:
+        fail("Could not read or parse the snapshot wrapper.")
+
+    if not isinstance(wrapper, dict):
+        fail("Snapshot wrapper JSON root must be an object.")
 
     if wrapper.get("format") != EXPECTED_FORMAT:
         fail("Unexpected or unsupported PAMCS format.")
@@ -70,8 +55,8 @@ def main() -> None:
         nonce = base64.b64decode(wrapper["nonce_b64"], validate=True)
         ciphertext = base64.b64decode(wrapper["ciphertext_b64"], validate=True)
         aad = wrapper["aad"].encode("utf-8")
-    except Exception as exc:
-        fail(f"Invalid base64 or metadata: {type(exc).__name__}: {exc}")
+    except Exception:
+        fail("Invalid Base64 data or required snapshot metadata.")
 
     if len(nonce) != 12:
         fail("AES-GCM nonce must be exactly 12 bytes for this archive format.")
@@ -99,13 +84,13 @@ def main() -> None:
             fail("Decompressed payload exceeds the 10 MiB safety limit.")
         if not decompressor.eof or decompressor.unused_data:
             fail("Compressed stream is incomplete or contains unexpected trailing data.")
-    except zlib.error as exc:
-        fail(f"zlib decompression failed: {exc}")
+    except zlib.error:
+        fail("zlib decompression failed; no plaintext was accepted.")
 
     try:
         payload = json.loads(plaintext.decode("utf-8"))
-    except Exception as exc:
-        fail(f"Decrypted payload is not valid UTF-8 JSON: {type(exc).__name__}: {exc}")
+    except Exception:
+        fail("Decrypted payload is not valid UTF-8 JSON.")
     if not isinstance(payload, dict):
         fail("Decrypted JSON root must be an object.")
 
@@ -114,9 +99,7 @@ def main() -> None:
     print("SUCCESS: UTF-8 and JSON validation passed.")
     print(f"Decompressed bytes: {len(plaintext)}")
     print(f"Top-level sections: {len(payload)}")
-    print("\n--- LIMITED PROJECT-CONTEXT SUMMARY ---")
-    print(json.dumps(safe_summary(payload), ensure_ascii=False, indent=2))
-    print("\nReview this summary before sharing it with an AI assistant.")
+    print("Archive content summary: disabled to prevent accidental disclosure.")
     print("No plaintext file was written; no network or repository changes were made.")
 
 
