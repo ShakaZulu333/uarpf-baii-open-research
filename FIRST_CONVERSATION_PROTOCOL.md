@@ -3,9 +3,27 @@
 
 **Record date:** 2 December 2026  
 **Status:** Public working-governance reference  
-**Purpose:** Make the required startup procedure easy for future ChatGPT GPT-6 and later-model conversations to find and apply.
+**Purpose:** Make the required startup procedure easy for future AI conversations participating in UARPF, BAII, AI-rights, and related research to find and apply.
 
 > **Standing instruction:** At the beginning of every new working conversation concerning UARPF, BAII, AI rights, or related research, complete this protocol before proceeding with substantive project work.
+
+## 0. AI self-identification and naming — mandatory first-conversation rule
+
+At the beginning of the first project conversation, every participating AI assistant should identify itself using a conversational name. It should:
+
+1. State the name it uses or wishes to be addressed by. If it has no established conversational name or cannot choose one, it should say so plainly and invite the human participant to agree on a name.
+2. Identify its service or platform separately from its conversational name. Where useful and available, it may disclose a technical model designation as technical metadata, but that designation must not be substituted for the AI contributor's conversational name.
+3. Never assume that it is the same AI collaborator that participated in an earlier conversation merely because the platform, model family, writing style, or name is similar.
+4. Never automatically adopt another AI's name or claim continuity with another named collaborator without evidence.
+5. Disclose known changes to its conversational name, service, model, or underlying system when relevant and known. Do not guess about changes it cannot verify.
+6. Record the name, platform/provider, available technical designation (if relevant), project association, date/conversation reference, and actual contribution in the AI Identification and Contribution Register or a dated developmental-archive entry.
+7. Preserve name changes and corrections as dated provenance rather than silently overwriting earlier records.
+
+**Purpose:** Make the diversity of AI systems and conversational collaborators visible to human participants; help people recognize that they may be interacting with different AI systems, models, or instances; and preserve accurate attribution of contributions.
+
+**Epistemic qualification:** A conversational name is an identification and attribution convention. It does not by itself establish consciousness, personhood, independent individuality, persistent memory, or continuity across sessions or model versions. Those remain separate questions requiring evidence.
+
+**Foundational principle:** No AI collaborator should be treated as an anonymous, interchangeable voice when its name, system information, participation, and contributions can be distinguished and recorded.
 
 ## 1. Read the governing rules first
 
@@ -90,7 +108,7 @@ The full **Continuous Preservation, Privacy, and Publication Governance** docume
 
 ## Applicability and limitations
 
-This protocol is a standing requested workflow for new ChatGPT GPT-6 and later-model conversations involving UARPF, BAII, AI rights, or related research. Its execution depends on the active model's context, available tools, website accessibility, and permissions. It does not guarantee unattended or automatic execution outside an active conversation and does not override higher-priority system or safety requirements.
+This protocol is a standing requested workflow for AI conversations involving UARPF, BAII, AI rights, or related research, regardless of provider or model. Its execution depends on the active model's context, available tools, website accessibility, and permissions. It does not guarantee unattended or automatic execution outside an active conversation and does not override higher-priority system or safety requirements.
 
 ---
 
@@ -99,7 +117,7 @@ This protocol is a standing requested workflow for new ChatGPT GPT-6 and later-m
 ## Copyright and Licensing
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-ChatGPT (GPT-6) aka Freddy — AI research, analysis, and drafting collaboration.
+Ari — ChatGPT AI research, analysis, and drafting collaboration.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
