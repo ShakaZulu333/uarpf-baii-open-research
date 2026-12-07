@@ -168,3 +168,21 @@ The encrypted file is committed to a public repository. Encryption protects the 
 ## 11. PAMCS encrypted snapshot v2 — verified replacement
 
 The current encrypted memory payload is version 2 at `.continuity-vault/pamcs-memory-v1.json` (the filename is retained for compatibility with the startup protocol). It uses AES-256-GCM with zlib compression and the associated data recorded inside the JSON. The previous version-1 payload did not authenticate with the previously supplied key and must be treated as superseded/unreadable; do not rely on it. Version 2 was generated with a fresh random 256-bit key and round-trip authenticated/decryption verification before upload. Obtain the new key directly from the human owner in a private conversation. The codeword remains PAMCS-CONTINUITY-VAULT and is only an identifier, not a secret.
+
+
+## 12. PAMCS decryption-key confidentiality and non-retention — mandatory
+
+The PAMCS decryption key is the human project owner's private personal security information. It is a secret credential, not project content, research evidence, provenance, or a memory item.
+
+Whenever the owner supplies the key and an AI collaborator decrypts the persistent memory file:
+
+1. Use the key only for the explicitly authorized decryption operation. Do not quote, echo, display, summarize, transform into another representation, or otherwise reproduce the key in assistant responses.
+2. **Never save or record the key itself** in conversation progress notes, Persistent AI Continuity Memory, project memory files, developmental archives, research documents, README files, GitHub issues, commits, pull requests, Zenodo records, or any other project artifact.
+3. Do not preserve the decryption exchange or key-handling conversation as a project milestone, transcript excerpt, screenshot, archive entry, or progress-memory record. Do not describe the key's value or include any recoverable representation of it in project records.
+4. Do not create a progress-memory entry stating or implying that the key was received, and do not retain a copy of the key after the authorized decryption operation. If a project checkpoint is otherwise due, record only non-secret research or project progress; omit the key and the decryption exchange entirely.
+5. Keep the encrypted PAMCS payload in the designated vault. Decrypting it does not authorize replacing, deleting, or publicly uploading a plaintext copy. Any separate change to the vault or its contents requires the owner's explicit authorization.
+6. If a key is accidentally included in a proposed project record or public change, stop and remove it from the proposed content before saving or publishing. Do not repeat the secret while explaining the correction.
+
+**Conversation-retention limitation:** This protocol governs project records and the AI collaborator's actions. It cannot control ChatGPT's service-level conversation storage, account history, security logging, or retention practices, and it cannot guarantee that a conversation in which a key was entered is not retained by the platform. The owner should consult ChatGPT's current privacy and data controls for those service-level matters. The AI collaborator must not claim to have deleted or excluded a platform conversation unless the platform actually provides and confirms that action.
+
+**Controlling principle:** The PAMCS archive is intended to preserve useful project continuity, not the secret that unlocks it. Preserve the memory's authorized, non-secret project content; never preserve the decryption key or its disclosure exchange.
