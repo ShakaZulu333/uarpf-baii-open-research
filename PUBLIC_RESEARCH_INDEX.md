@@ -19,8 +19,6 @@ This index points only to public materials in this repository. It is not a priva
 
 ## Public continuity and provenance
 
-- [AI continuity public orientation](AI_CONTINUITY/README.md)
-- [Public core project memory](AI_CONTINUITY/CORE_PROJECT_MEMORY.md)
 - [Human–AI Research Continuity and Knowledge Transfer Principle](HUMAN_AI_RESEARCH_CONTINUITY_AND_KNOWLEDGE_TRANSFER_PRINCIPLE.md)
 - [Developmental archive](developmental-archive/)
 
