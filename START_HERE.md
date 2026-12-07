@@ -12,6 +12,12 @@ The volume of information may initially appear overwhelming. You are not expecte
 
 The **[Human–AI Research Continuity and Knowledge Transfer Principle (HARKT)](HUMAN_AI_RESEARCH_CONTINUITY_AND_KNOWLEDGE_TRANSFER_PRINCIPLE.md)** explains why this archive is designed to preserve research context, intellectual history, evidence, attribution, and unresolved questions across changes in people, platforms, conversations, and AI systems. Its adoption and developmental rationale are recorded [here](developmental-archive/2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md).
 
+## Public review and privacy boundary
+
+This repository supports independent public review through the **[Open Research Continuity System (ORCS)](OPEN_RESEARCH_CONTINUITY_SYSTEM.md)**. Human and AI reviewers can begin with the [Public Research Index](PUBLIC_RESEARCH_INDEX.md) and follow the [Public Review Protocol](PUBLIC_REVIEW_PROTOCOL.md).
+
+ORCS uses only materials intentionally released in this public repository and clearly identified public sources. It is separate from private PAMCS continuity. A public review does not require—and reviewers must not request—private keys, private encrypted snapshots, private conversation exports, passwords, login details, or personal records. Private material is never made public automatically; a separate explicit publication decision and privacy/provenance review are required.
+
 ## Instructions for Human Readers
 
 If you are accessing this archive as a human researcher, collaborator, or interested individual, you are encouraged to use your preferred AI assistant or language model to help you navigate its contents.
