@@ -2,7 +2,7 @@
 ## Annotated Scientific and Technical Reference Bibliography
 
 **Document type:** Curated research bibliography  
-**Status:** Expanded research compilation — Version 0.4 · 6 December 2026  
+**Status:** Expanded research compilation — Version 0.5 · 6 December 2026  
 **Companion to:** *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*  
 **Research programs:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
