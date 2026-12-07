@@ -163,3 +163,8 @@ The payload uses **AES-256-GCM authenticated encryption**, with zlib compression
 **Codeword / archive identifier:** PAMCS-CONTINUITY-VAULT. This phrase identifies the system but is NOT the encryption key and does not grant access by itself.
 
 The encrypted file is committed to a public repository. Encryption protects the payload contents, not repository metadata, commit history, or the existence of the file. Never put the key in the repository. This initial snapshot is a project-focused summary, not a complete transcript archive.
+
+
+## 11. PAMCS encrypted snapshot v2 — verified replacement
+
+The current encrypted memory payload is version 2 at `.continuity-vault/pamcs-memory-v1.json` (the filename is retained for compatibility with the startup protocol). It uses AES-256-GCM with zlib compression and the associated data recorded inside the JSON. The previous version-1 payload did not authenticate with the previously supplied key and must be treated as superseded/unreadable; do not rely on it. Version 2 was generated with a fresh random 256-bit key and round-trip authenticated/decryption verification before upload. Obtain the new key directly from the human owner in a private conversation. The codeword remains PAMCS-CONTINUITY-VAULT and is only an identifier, not a secret.
