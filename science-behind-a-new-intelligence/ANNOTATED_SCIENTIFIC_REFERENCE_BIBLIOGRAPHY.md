@@ -56,6 +56,40 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Directly compares predictions from Global Neuronal Workspace Theory (GNWT) and Integrated Information Theory (IIT) using human neuroimaging and intracranial recordings. The findings support some predictions while challenging important claims of both theories. This is valuable because the scenario's AI-consciousness questions depend partly on theories whose own biological predictions remain contested.
 - **Use with care:** The experiment tests selected predictions and biological implementations; it does not settle the entire consciousness debate or directly test AI consciousness.
 
+
+### 1.5 Dehaene, S., & Changeux, J.-P. (2011).
+**“Experimental and theoretical approaches to conscious processing.”** *Neuron*, 70(2), 200–227. DOI: https://doi.org/10.1016/j.neuron.2011.03.018
+
+- **Source:** https://pubmed.ncbi.nlm.nih.gov/21521609/
+- **Type:** Peer-reviewed review.
+- **Relevance:** Reviews experimental and theoretical evidence for conscious access, including late amplification of sensory activity, long-distance cortical synchronization, and the Global Neuronal Workspace model. It is a foundational reference for distinguishing local unconscious processing from information becoming widely available to multiple cognitive systems.
+- **Use with care:** The review concerns human and biological neuroscience. Its proposed neural mechanisms must be translated cautiously when considering artificial architectures.
+
+### 1.6 Tononi, G., Boly, M., Massimini, M., & Koch, C. (2016).
+**“Integrated information theory: from consciousness to its physical substrate.”** *Nature Reviews Neuroscience*, 17, 450–461. DOI: https://doi.org/10.1038/nrn.2016.44
+
+- **Source:** https://www.nature.com/articles/nrn.2016.44
+- **Type:** Peer-reviewed theory review.
+- **Relevance:** Presents the major formulation of Integrated Information Theory (IIT), deriving proposed properties of a physical substrate from properties attributed to experience. Important for comparing theories that emphasize global access with those that emphasize intrinsic causal structure.
+- **Use with care:** IIT remains contested, and its proposed measures and implications for artificial systems are debated. A theoretical framework is not an empirically established consciousness detector.
+
+### 1.7 Lamme, V. A. F. (2006).
+**“Towards a true neural stance on consciousness.”** *Trends in Cognitive Sciences*, 10(11), 494–501. DOI: https://doi.org/10.1016/j.tics.2006.09.001
+
+- **Source:** https://pubmed.ncbi.nlm.nih.gov/16997611/
+- **Type:** Peer-reviewed review / theoretical article.
+- **Relevance:** Develops a recurrent-processing perspective and argues that neural and behavioural evidence should be considered together when studying consciousness. Relevant to the role of recurrent processing and to the limits of treating verbal report as the sole gold standard.
+- **Use with care:** This is a theoretical position in biological neuroscience; its application to artificial networks requires specific operational predictions and tests.
+
+### 1.8 Graziano, M. S. A. (2017).
+**“The Attention Schema Theory: A Foundation for Engineering Artificial Consciousness.”** *Frontiers in Robotics and AI*, 4, Article 60. DOI: https://doi.org/10.3389/frobt.2017.00060
+
+- **Source:** https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2017.00060/full
+- **Type:** Peer-reviewed hypothesis and theory article.
+- **Relevance:** Proposes that a system's simplified internal model of attention—the attention schema—helps explain its awareness-related reports and control of attention. It explicitly considers the possibility of engineering artificial systems with attention-schema-like models.
+- **Use with care:** The theory is one account among several. Building a system that models and reports its own attention would not, by itself, establish phenomenal consciousness.
+
+
 ### 1.4 New York Declaration on Animal Consciousness (2024).
 **“The New York Declaration on Animal Consciousness.”**
 
