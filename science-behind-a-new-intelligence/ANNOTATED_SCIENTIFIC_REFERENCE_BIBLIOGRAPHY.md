@@ -341,22 +341,19 @@ The publication status shown here reflects the source information available duri
 
 # 9. Research leads awaiting deeper verification
 
-The following topics are important to the scenario and have been identified for the next bibliography expansion. They are listed here as research targets, not as claims that the relevant evidence has already been comprehensively reviewed.
+The bibliography now contains initial references in most of the major research areas. The following subjects remain priorities for deeper, more systematic coverage. They are research targets, not claims that the evidence has already been comprehensively reviewed.
 
-1. **Autonomous weapons and AI in armed conflict:** United Nations Convention on Certain Conventional Weapons (CCW) materials, International Committee of the Red Cross (ICRC) reports, international humanitarian law, and peer-reviewed work on meaningful human control.
-2. **AI agents and long-term memory:** primary studies on persistent memory, agent architectures, continual learning, memory retrieval, and identity continuity across sessions.
-3. **AI scientific discovery:** primary research on AI-assisted mathematics, protein structure and design, materials discovery, automated laboratories, and scientific reasoning.
-4. **Advanced robotics:** RT-X / Open X-Embodiment, generalist robot policies, manipulation, locomotion, dexterous hands, and real-world reliability.
-5. **Neural interfaces:** bidirectional stimulation, sensory feedback, long-term implant stability, privacy, consent, and clinical outcomes.
-6. **Biological neural systems:** stem-cell-derived neural tissue, vascularization, organoid maturation, electrophysiology, closed-loop learning, and ethical safeguards.
-7. **AI welfare assessment:** independent replication of hidden-valence and functional-welfare results, competing explanations, and operational criteria for precaution.
-8. **AI governance and rights:** comparative law, international human rights, institutional design, representation, auditability, and protections against coercion.
-9. **Energy and compute:** current data-centre demand, chip efficiency, inference costs, grid constraints, cooling, water use, and lifecycle impacts.
-10. **Economic and social transformation:** labour-market evidence, education, health, financial systems, public administration, and distributional effects.
+1. **Autonomous weapons and AI in armed conflict:** expand the primary legal and diplomatic record, including CCW negotiations, state positions, and peer-reviewed work on meaningful human control.
+2. **Persistent AI identity and continuity:** expand primary studies of memory editing, long-term agent operation, model duplication, branching histories, state restoration, and the distinction between functional and experiential continuity.
+3. **Robotic reliability:** add systematic evaluations of dexterous manipulation, locomotion, long-duration autonomy, real-world failure rates, and safety under distribution shift.
+4. **Biological neural integration:** expand evidence on stem-cell-derived neural tissue, vascularization, immune response, long-term electrophysiology, bidirectional interfaces, and reversibility. BAII-A and BAII-A2 remain speculative architectures.
+5. **AI welfare:** prioritize independent replication, alternative explanations, operational measures, and the relationship—if any—between computational valence and phenomenal valence.
+6. **International relations and institutional design:** add primary sources on AI diplomacy, international cooperation, treaty design, accountability, and representation.
+7. **Economics and financial systems:** expand evidence on productivity, market structure, monetary systems, systemic risk, distributional effects, and public-sector finance.
+8. **Education and healthcare:** expand controlled evaluations of learning outcomes, clinical effectiveness, safety, privacy, and effects on professional practice.
+9. **Compute and environmental impacts:** add primary data on accelerator efficiency, inference costs, cooling, water use, grid capacity, supply chains, and lifecycle impacts.
 
 ---
-
-
 ---
 
 # 10. Persistent agents, memory, and long-horizon operation
@@ -691,6 +688,45 @@ The bibliography must include serious arguments against artificial consciousness
 - **Relevance:** An influential early report arguing that there is a realistic possibility that some future AI systems could be conscious or robustly agentic and that institutions should begin assessing welfare-relevant features under uncertainty. It proposes early steps for research and policy while explicitly not claiming that AI systems definitely are or will be conscious.
 - **Use with care:** This is a precautionary argument and research agenda, not an empirical demonstration of AI consciousness or welfare.
 
+
+
+
+---
+
+# 22. Education, finance, and public administration
+
+### 22.1 Miao, F., & Holmes, W. (2023).
+**“Guidance for Generative AI in Education and Research.”** UNESCO.
+
+- **Source:** https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research
+- **Full publication:** https://unesdoc.unesco.org/ark:/48223/pf0000386693
+- **Type:** Official intergovernmental guidance.
+- **Relevance:** Provides a human-centred policy framework for the use of generative AI in education and research, including learner agency, privacy, age-appropriate use, validation, human accountability, and the risk that automation may undermine opportunities to develop independent cognitive skills. Relevant to the scenario's education system and human–AI learning partnerships.
+- **Use with care:** This is policy guidance, not a controlled evaluation of learning outcomes. Its recommendations should be distinguished from binding law.
+
+### 22.2 OECD (2026).
+**“OECD Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education.”**
+
+- **Source:** https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_940e0dd8-en.html
+- **Type:** Intergovernmental research synthesis and policy report.
+- **Relevance:** Reviews emerging evidence on generative AI in teaching and learning, including personalised support, feedback, assessment, teacher workflows, and education-system management. It highlights the risk that direct answer provision can improve task performance while reducing the metacognitive effort needed for durable learning.
+- **Use with care:** The report synthesizes a rapidly developing evidence base. Effects depend on tool design, pedagogical context, learner age, task, and degree of scaffolding; AI use should not be treated as uniformly beneficial or harmful.
+
+### 22.3 Financial Stability Board (2024).
+**“The Financial Stability Implications of Artificial Intelligence.”** 14 November 2024.
+
+- **Source:** https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/
+- **Type:** International financial-policy report.
+- **Relevance:** Reviews AI adoption in financial services and potential benefits and vulnerabilities, including third-party concentration, market correlations, cyber risk, model risk, data quality, governance, fraud, and disinformation. Relevant to the scenario's financial institutions, banking systems, and systemic-risk themes.
+- **Use with care:** The report assesses risks and possible vulnerabilities; it does not establish that AI has already caused a systemic financial crisis.
+
+### 22.4 OECD (2025).
+**“Governing with Artificial Intelligence: The State of Play and Way Forward in Core Government Functions.”** OECD Publishing. DOI: https://doi.org/10.1787/795de142-en
+
+- **Source:** https://www.oecd.org/en/publications/governing-with-artificial-intelligence_795de142-en.html
+- **Type:** Intergovernmental research report.
+- **Relevance:** Analyses 200 government AI use cases and policy initiatives across core government functions. It reviews opportunities in public services, forecasting, fraud detection, decision support, and administrative work, alongside barriers involving data, legacy systems, skills, privacy, transparency, and accountability. Relevant to the scenario's public administration and institutional redesign.
+- **Use with care:** Many government initiatives remain pilots; the existence of a use case does not prove large-scale effectiveness or public legitimacy.
 
 
 ## Scenario-specific boundary note
