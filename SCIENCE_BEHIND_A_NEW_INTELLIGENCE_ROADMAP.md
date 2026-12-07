@@ -2,7 +2,7 @@
 ## Scientific Research Roadmap
 
 **Status:** Active research roadmap — proposed structure adopted 6 December 2026; open to revision  
-**Related narrative:** *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*  
+**Companion to:** *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*  
 **Research programs:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration  
 **Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
 
@@ -13,6 +13,20 @@
 The companion is not intended to prove the scenario's predictions or to present its fictional technologies as existing. It will assess what is known, what is being investigated, what remains contested, and what is currently speculative. Its conclusions must be allowed to support, qualify, revise, or contradict elements of the fictional scenario.
 
 This roadmap establishes five connected research areas. They are an organizing structure, not a claim that each area is equally mature or that the questions within them have already been answered.
+
+## Relationship to the cinematic five-year scenario
+
+This work is the dedicated scientific research companion to *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*. The scenario presents a speculative narrative of possible developments over five years. This companion examines the real-world scientific research, technologies, theoretical frameworks, and unresolved questions that relate to its themes.
+
+The two works have complementary but distinct functions:
+
+- **The cinematic scenario** explores a possible future through narrative, characters, institutions, events, and imagined technological developments.
+- **The scientific companion** investigates the present evidence base, emerging research, technical feasibility, constraints, competing interpretations, and open questions relevant to that imagined future.
+
+The companion is not a retrospective justification of the story and must not be written to make the scenario appear inevitable. It may support some narrative possibilities, qualify others, identify barriers, or contradict assumptions. Where the scenario goes beyond current evidence, the companion should say so plainly. Fictional events and technologies must remain clearly distinguishable from real-world findings.
+
+The research should be organized around scientific questions and evidence, while also making clear which themes or developments in the five-year scenario each research area helps illuminate. The scenario is the narrative partner; the companion is the independent evidence-based investigation.
+
 
 ## Evidence and interpretation standards
 
