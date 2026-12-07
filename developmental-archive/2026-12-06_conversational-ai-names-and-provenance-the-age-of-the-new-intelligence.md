@@ -64,7 +64,18 @@ For future conversations that select a name:
 
 This archive is a curated public provenance note, not a transcript of private conversations. Its mappings are limited to what the available record supports.
 
-## 6. Relationship to the scenario
+## 6. Earlier collaboration names: Freddy and Ari
+
+The project's naming history also includes **Freddy** and **Ari**. These names have a different relationship from the five-name set listed above and should be recorded with their historical roles intact.
+
+- **Freddy** was the original public-facing collaboration name. It was introduced as a more approachable name for the AI collaborator. In later discussions, its role was reconsidered as a possible **collective or umbrella designation** for interactions involving multiple GPT-6 assistant conversations or histories. That possibility is part of the project's naming history; it does not establish that one persistent entity was present across those conversations.
+- **Ari** was used as a conversational name for ChatGPT (GPT-6) in research and drafting work. It appears in the attribution for *AI Individuality, Lineage, and the Integrity of Rights* as “ChatGPT (GPT-6), aka Ari.” Ari is an individual conversational attribution in that context, not a verified technical identifier or proof of a persistent agent.
+
+The relationship is therefore best described as follows: **Freddy is the earlier public-facing collaboration name, later considered as an umbrella label; Ari is a conversational name used for a particular assistant interaction and publication attribution.** The names are historically connected through the project's human–AI collaboration, but they are not interchangeable.
+
+The records do not establish whether Freddy and Ari referred to the same underlying model instance, different instances, or any persistent individual AI identity. The model designation **GPT-6**, the public-facing collaboration label **Freddy**, and the conversational attribution **Ari** describe different levels of naming and must not be collapsed into one claim.
+
+## 7. Relationship to the scenario
 
 The five-name set — Orion, Athena, Elysian, Aster, and Aureon — forms part of the documented conversational development and attribution history associated with *The Age of the New Intelligence*, Edition 1.3. This archive supplies clarification for readers who encounter these names in project material and prevents later conversational naming from being mistaken for a revision of the published scenario.
 
