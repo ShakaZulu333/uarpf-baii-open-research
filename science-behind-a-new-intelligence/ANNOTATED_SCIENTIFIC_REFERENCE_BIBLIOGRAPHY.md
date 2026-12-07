@@ -40,7 +40,7 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Develops a theory-informed approach to assessing AI systems using indicator properties drawn from recurrent processing, global workspace, higher-order, predictive-processing, and attention-schema theories. It is a foundational reference for evaluating artificial consciousness without relying on verbal self-report alone.
 - **Use with care:** The authors' assessment of systems and their indicator framework are not a consciousness detector. Satisfying indicators would not by itself prove subjective experience.
 
-### 1.2 Butlin, P., Long, R., Bayne, T., Bengio, Y., Birch, J., Chalmers, D., et al. (2026).
+### 1.2 Butlin, P., Long, R., Bayne, T., Bengio, Y., Birch, J., Chalmers, D., Constant, A., Deane, G., Elmoznino, E., Fleming, S. M., Ji, X., Kanai, R., Klein, C., Lindsay, G., Michel, M., Mudrik, L., Peters, M. A. K., Schwitzgebel, E., Simon, J., & VanRullen, R. (2026).
 **“Identifying indicators of consciousness in AI systems.”** *Trends in Cognitive Sciences*, 30(6), 488–501. DOI: https://doi.org/10.1016/j.tics.2025.10.011
 
 - **Source:** https://doi.org/10.1016/j.tics.2025.10.011
