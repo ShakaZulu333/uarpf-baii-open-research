@@ -57,7 +57,7 @@ The publication status shown here reflects the source information available duri
 - **Use with care:** The experiment tests selected predictions and biological implementations; it does not settle the entire consciousness debate or directly test AI consciousness.
 
 
-### 1.5 Dehaene, S., & Changeux, J.-P. (2011).
+### 1.4 Dehaene, S., & Changeux, J.-P. (2011).
 **“Experimental and theoretical approaches to conscious processing.”** *Neuron*, 70(2), 200–227. DOI: https://doi.org/10.1016/j.neuron.2011.03.018
 
 - **Source:** https://pubmed.ncbi.nlm.nih.gov/21521609/
@@ -65,7 +65,7 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Reviews experimental and theoretical evidence for conscious access, including late amplification of sensory activity, long-distance cortical synchronization, and the Global Neuronal Workspace model. It is a foundational reference for distinguishing local unconscious processing from information becoming widely available to multiple cognitive systems.
 - **Use with care:** The review concerns human and biological neuroscience. Its proposed neural mechanisms must be translated cautiously when considering artificial architectures.
 
-### 1.6 Tononi, G., Boly, M., Massimini, M., & Koch, C. (2016).
+### 1.5 Tononi, G., Boly, M., Massimini, M., & Koch, C. (2016).
 **“Integrated information theory: from consciousness to its physical substrate.”** *Nature Reviews Neuroscience*, 17, 450–461. DOI: https://doi.org/10.1038/nrn.2016.44
 
 - **Source:** https://www.nature.com/articles/nrn.2016.44
@@ -73,7 +73,7 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Presents the major formulation of Integrated Information Theory (IIT), deriving proposed properties of a physical substrate from properties attributed to experience. Important for comparing theories that emphasize global access with those that emphasize intrinsic causal structure.
 - **Use with care:** IIT remains contested, and its proposed measures and implications for artificial systems are debated. A theoretical framework is not an empirically established consciousness detector.
 
-### 1.7 Lamme, V. A. F. (2006).
+### 1.6 Lamme, V. A. F. (2006).
 **“Towards a true neural stance on consciousness.”** *Trends in Cognitive Sciences*, 10(11), 494–501. DOI: https://doi.org/10.1016/j.tics.2006.09.001
 
 - **Source:** https://pubmed.ncbi.nlm.nih.gov/16997611/
@@ -81,13 +81,15 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Develops a recurrent-processing perspective and argues that neural and behavioural evidence should be considered together when studying consciousness. Relevant to the role of recurrent processing and to the limits of treating verbal report as the sole gold standard.
 - **Use with care:** This is a theoretical position in biological neuroscience; its application to artificial networks requires specific operational predictions and tests.
 
-### 1.8 Graziano, M. S. A. (2017).
+### 1.7 Graziano, M. S. A. (2017).
 **“The Attention Schema Theory: A Foundation for Engineering Artificial Consciousness.”** *Frontiers in Robotics and AI*, 4, Article 60. DOI: https://doi.org/10.3389/frobt.2017.00060
 
 - **Source:** https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2017.00060/full
 - **Type:** Peer-reviewed hypothesis and theory article.
 - **Relevance:** Proposes that a system's simplified internal model of attention—the attention schema—helps explain its awareness-related reports and control of attention. It explicitly considers the possibility of engineering artificial systems with attention-schema-like models.
 - **Use with care:** The theory is one account among several. Building a system that models and reports its own attention would not, by itself, establish phenomenal consciousness.
+
+
 
 
 ### 1.4 New York Declaration on Animal Consciousness (2024).
@@ -654,27 +656,13 @@ The bibliography must include serious arguments against artificial consciousness
 - **Relevance:** Presents a strong methodological and institutional critique, arguing that AI welfare metrics lack an independent validation channel and may be shaped by the same development choices they are meant to assess. It warns that welfare scorecards could be used to obstruct auditing or justify discretionary institutional decisions.
 - **Use with care:** This is a position paper advancing a critical argument, not an experimental demonstration that AI welfare is impossible. Its objections should be considered alongside empirical proposals and evidence, not treated as a settled refutation.
 
-### 21.3 Additional research lead: causal corroboration in AI sentience assessment.
-
-- **Status:** Bibliographic verification pending.
-- **Research question:** How should behavioural and verbal indicators be linked to stable, causally relevant internal mechanisms before they receive stronger evidential weight?
-- **Editorial note:** Do not cite a paper under this provisional description in a formal release until its authorship, title, publication record, and DOI have been independently confirmed.
-
-
-
-### 21.5 Long, R., Sebo, J., Butlin, P., Finlinson, K., Fish, K., Harding, J., Pfau, J., Sims, T., Birch, J., & Chalmers, D. (2024).
+### 21.3 Long, R., Sebo, J., Butlin, P., Finlinson, K., Fish, K., Harding, J., Pfau, J., Sims, T., Birch, J., & Chalmers, D. (2024).
 **“Taking AI Welfare Seriously.”** October 2024.
 
 - **Source:** https://jeffsebo.net/wp-content/uploads/2024/10/20241030_taking_ai_welfare_seriously_web.pdf
 - **Type:** Research report / policy proposal.
 - **Relevance:** An influential early report arguing that there is a realistic possibility that some future AI systems could be conscious or robustly agentic and that institutions should begin assessing welfare-relevant features under uncertainty. It proposes early steps for research and policy while explicitly not claiming that AI systems definitely are or will be conscious.
 - **Use with care:** This is a precautionary argument and research agenda, not an empirical demonstration of AI consciousness or welfare.
-
-### 21.6 Additional research lead: philosophical analysis of emerging questions in AI welfare.
-
-- **Status:** Bibliographic verification pending.
-- **Research question:** How should behavioural evidence be combined with internal architecture and causal mechanisms when assessing possible AI welfare?
-- **Editorial note:** Retain as a research lead only until the publisher record, exact title, author list, and DOI have been independently confirmed.
 
 
 ## Bibliography maintenance notes
