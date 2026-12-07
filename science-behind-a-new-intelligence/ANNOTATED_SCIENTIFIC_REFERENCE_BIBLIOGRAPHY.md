@@ -228,14 +228,11 @@ The publication status shown here reflects the source information available duri
 
 # 6. Robotics, embodiment, and physical-world interaction
 
-### 6.1 Brohan, A., Brown, N., Carbajal, J., et al. (2023).
-**“RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.”** arXiv:2307.15818.
+### 6.1 Cross-reference: RT-2 vision-language-action robotics research (2023).
 
-- **Source:** https://arxiv.org/abs/2307.15818
-- **Related institutional explanation:** https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/
-- **Type:** Research paper / technical report.
-- **Relevance:** Introduces a vision-language-action approach that maps visual and language inputs to robotic actions, combining web-scale pretraining with robot demonstration data. Relevant to the scenario's robotic embodiment and physical-world agency.
-- **Use with care:** Demonstrations in controlled tasks do not establish general-purpose human-level robotics, robust autonomy in all environments, or safe unsupervised operation.
+- **Full citation:** See Section 15.2, Zitkovich et al., “RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.”
+- **Relevance:** RT-2 is an example of a vision-language-action approach translating visual observations and language instructions into robot actions. It is relevant to embodied AI and the translation of multimodal knowledge into physical action.
+- **Use with care:** The cited demonstrations concern bounded tasks and do not establish unrestricted physical-world understanding or safe general-purpose autonomy.
 
 ---
 
