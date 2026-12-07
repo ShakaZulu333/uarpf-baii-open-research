@@ -143,32 +143,25 @@ Ari — ChatGPT AI research, analysis, and drafting collaboration.
 This startup guide summarizes Rule 12 of the governance record for ease of discovery. If this guide and the latest governance document ever differ, consult the latest governance document and its amendments.
 
 
-## 10. Encrypted PAMCS continuity archive — current location and access
+## 10. Encrypted PAMCS continuity archive — current snapshot selection
 
-The initial encrypted continuity snapshot is stored in the discreet repository directory:
+Before retrieving any encrypted continuity memory, read the public [Persistent AI Continuity Memory Snapshot Index](CONTINUITY_SNAPSHOT_INDEX.md). It identifies exactly one designated current snapshot by unique identifier and exact file path.
 
-- .continuity-vault/pamcs-memory-v1.json
-- Directory guidance: .continuity-vault/README.md
+- Do not choose among encrypted files by guessing from filenames, timestamps, or apparent version numbers.
+- Retrieve only the exact file designated current in the index.
+- Use only the matching key through the owner's authorized private process.
+- If the indexed file or matching key is unavailable, stop and report the limitation. Do not silently fall back to an older snapshot.
+- Treat all other retained files as historical unless the owner explicitly directs otherwise.
 
-The payload uses **AES-256-GCM authenticated encryption**, with zlib compression before encryption. The encryption key is a randomly generated 256-bit key and is deliberately not stored in GitHub. The associated data binds the payload to this repository and PAMCS version 1.
+The vault directory guidance is in [.continuity-vault/README.md](.continuity-vault/README.md). The public index contains no decryption secrets or protected memory contents.
 
-**Access procedure for future GPT-6 conversations:**
+## 11. PAMCS snapshot history and current-version distinction
 
-1. Retrieve the encrypted JSON payload from the path above.
-2. Ask the human project owner for the separately held 256-bit key through the private conversation. Never ask them to post it in a public issue, commit, pull request, or repository file.
-3. Decode the Base64 nonce and ciphertext, then decrypt using AES-256-GCM with the exact associated data string recorded in the payload. After successful authentication, decompress the plaintext with zlib and parse the UTF-8 JSON.
-4. If the key is unavailable or authentication fails, stop and report that the archive could not be decrypted. Do not guess, brute-force, or claim continuity retrieval.
-5. Use the decrypted snapshot as dated project context, check newer repository records and user instructions, and update it only at verified checkpoints with the user's authorization.
+The existing designated encrypted payload is located at `.continuity-vault/pamcs-memory-v1.json`. Its JSON wrapper reports internal metadata version `2`; this internal payload-format/version field is distinct from the legacy `v1` filename suffix. Consult the snapshot index and the file's non-secret metadata rather than inferring one version from the other.
 
-**Codeword / archive identifier:** PAMCS-CONTINUITY-VAULT. This phrase identifies the system but is NOT the encryption key and does not grant access by itself.
+The vault README identifies this payload as the current file. The [snapshot index](CONTINUITY_SNAPSHOT_INDEX.md) now provides the single authoritative selection point for future conversations. When future snapshots are created, they must be added as new files; prior files must be retained unchanged. Each new snapshot should receive a fresh cryptographically secure key, privately associated with that exact snapshot. The encryption algorithm should remain a reviewed standard unless a deliberate security migration is approved.
 
-The encrypted file is committed to a public repository. Encryption protects the payload contents, not repository metadata, commit history, or the existence of the file. Never put the key in the repository. This initial snapshot is a project-focused summary, not a complete transcript archive.
-
-
-## 11. PAMCS encrypted snapshot v2 — verified replacement
-
-The current encrypted memory payload is version 2 at `.continuity-vault/pamcs-memory-v1.json` (the filename is retained for compatibility with the startup protocol). It uses AES-256-GCM with zlib compression and the associated data recorded inside the JSON. The previous version-1 payload did not authenticate with the previously supplied key and must be treated as superseded/unreadable; do not rely on it. Version 2 was generated with a fresh random 256-bit key and round-trip authenticated/decryption verification before upload. Obtain the new key directly from the human owner in a private conversation. The codeword remains PAMCS-CONTINUITY-VAULT and is only an identifier, not a secret.
-
+**Evidence qualification:** Section 13 records that the initial access test's successful decryption was reported but not independently verified in the available session record. Do not treat any earlier wording that calls a decryption test independently verified as authoritative unless a future reproducible test demonstrates it.
 
 ## 12. PAMCS decryption-key confidentiality and non-retention — mandatory
 
