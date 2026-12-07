@@ -5,9 +5,11 @@
 
 ## Confirmed repository-level observations
 
-The connected GitHub inspection reported no protected branches or repository rulesets for the examined branches. The GitHub integration available for this work can read these settings but does not expose write operations for branch protection or rulesets. Therefore, the controls below require an administrator to configure them in GitHub Settings.
+As of 7 December 2026, the UARPF/BAII repository has an active repository ruleset named **Protect main**, targeting the default branch. Its verified configuration requires pull requests, requires conversation resolution, permits squash merging only, blocks branch deletion and force pushes, requires zero approving reviews, and has no bypass actors. The additional Copilot-attribution approval setting is enabled, but has no practical effect while the required approval count is zero.
 
-The public UARPF/BAII repository contains an encrypted PAMCS snapshot. Encryption is not equivalent to keeping the ciphertext private: the payload, metadata, size, and Git history are public. No decryption key was found in the inspected public snapshot. No live decryption or cryptographic authentication test was performed during the security audit.
+The AI Diversity repository is public and uses `main` as its default branch. No repository ruleset was present at the time of this review; an equivalent **Protect main** ruleset remains an owner action in GitHub Settings. The connected GitHub integration can read rulesets but does not expose write operations to create or edit them.
+
+The public UARPF/BAII repository contains an encrypted PAMCS snapshot. Encryption is not equivalent to keeping the ciphertext private: the payload, metadata, size, and Git history are public. The public vault README and snapshot index identify the designated current file and state that its matching key is held separately by the owner. No key was found in the inspected public files. No live decryption or cryptographic authentication test of the real snapshot was performed during this security audit.
 
 ## Required account-level controls (manual GitHub settings)
 
@@ -22,16 +24,20 @@ The public UARPF/BAII repository contains an encrypted PAMCS snapshot. Encryptio
 
 Never send credentials, tokens, recovery codes, private keys, or screenshots containing them to an assistant or public issue.
 
-## Required repository rulesets
+## Repository rulesets
 
-Create a ruleset for the default branch of each public repository:
+**UARPF/BAII — verified enabled:** The default-branch ruleset described above is active.
 
-- Require pull requests before merging.
-- Block force pushes and branch deletion.
-- Require the relevant automated checks after stable CI checks exist.
-- Require conversation resolution where practical.
-- Restrict bypass actors to the smallest deliberately selected administrator set.
-- Do not require an independent approving reviewer when none exists; instead retain PR-based review and require the owner to inspect the diff and checks before merging.
+**AI Diversity — owner action required:** Create an equivalent active ruleset targeting the default branch (`main`), with:
+- Require a pull request before merging; required approvals: 0.
+- Require conversation resolution.
+- Allow squash merging only.
+- Restrict deletions.
+- Block force pushes (non-fast-forward updates).
+- Leave the bypass list empty.
+- Leave status checks unrequired until stable checks exist.
+
+Do not enable rules that would prevent ordinary owner updates, such as restrict updates or restrict creations, without a separate reason and recovery plan. Do not require an independent approving reviewer when none exists; retain pull-request review and require the owner to inspect the diff and checks before merging.
 
 Apply equivalent protection to any release or publication branch that becomes authoritative.
 
@@ -49,6 +55,8 @@ Configure SSH or GPG commit signing locally and verify that new commits display 
 - Do not run private PAMCS decryption in public CI.
 - Use synthetic fixtures and test-only keys only.
 - Review workflow changes as code.
+
+**Current Dependabot status:** GitHub Actions Dependabot configuration is proposed in open pull requests in both repositories. It is not yet present on either default branch, and should not be described as active until those changes are reviewed and merged.
 
 ## PAMCS encrypted payload decision
 
