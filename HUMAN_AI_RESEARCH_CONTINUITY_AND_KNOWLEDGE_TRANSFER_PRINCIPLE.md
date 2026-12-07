@@ -42,7 +42,7 @@ When entering the research archive, an AI collaborator should:
 
 ## Relationship to the archive's onboarding guide
 
-The repository's [START HERE guide](../START_HERE.md) provides practical instructions for human readers and AI assistants. HARKT is the broader principle that explains why this onboarding practice matters: the archive is designed to carry research history across changes in people, platforms, conversations, and AI systems.
+The repository's [START HERE guide](START_HERE.md) provides practical instructions for human readers and AI assistants. HARKT is the broader principle that explains why this onboarding practice matters: the archive is designed to carry research history across changes in people, platforms, conversations, and AI systems.
 
 The guide helps a collaborator enter the archive. HARKT establishes continuity and knowledge transfer as enduring infrastructure goals.
 
