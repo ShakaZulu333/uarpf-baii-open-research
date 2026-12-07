@@ -244,6 +244,50 @@ Never put keys, passwords, recovery phrases, or decrypted protected contents in 
 
 See the [PAMCS Continuity Archive Refresh and Versioning Policy](../developmental-archive/2026-12-07_pamcs-continuity-archive-refresh-policy.md) for the project's detailed procedure.
 
+
+## 12. Maintain an append-only encrypted memory snapshot history
+
+A persistent encrypted memory should be treated as a sequence of dated snapshots, not as one file that is repeatedly overwritten. This preserves the development of the project and provides a way to consult earlier states when necessary.
+
+### Review schedule
+
+Use the project's hybrid schedule:
+- Review the continuity memory every **10 days**. A review does not automatically mean a new encrypted file is required.
+- Review after approximately every **three to five significant publications or research milestones**, whichever comes first.
+- Review sooner after a major change to the project's architecture, foundational decisions, research direction, or continuity procedures.
+
+### Add, do not overwrite
+
+When a review determines that a new snapshot is warranted:
+1. Curate the current continuity memory; do not copy every conversation or transient detail indiscriminately.
+2. Give the snapshot a unique sequential identifier and dated filename.
+3. Generate a fresh cryptographically secure random key for that snapshot.
+4. Encrypt with a documented, well-reviewed authenticated-encryption method and correctly managed nonce/parameters.
+5. Preserve all previous encrypted snapshots unchanged.
+6. Verify integrity and perform an appropriately documented recovery test where practicable.
+7. Update the public non-secret snapshot index only after the new file and its matching key association are safely checked.
+
+Keep the encryption algorithm stable and well reviewed unless a deliberate security migration is needed. A new key and a new encrypted snapshot do not require inventing a new encryption algorithm.
+
+### Use one authoritative current-snapshot index
+
+As the archive grows, an AI should never be asked to guess which encrypted file is current. Maintain one public, non-secret index that identifies exactly one current snapshot by its unique ID and exact filename. List older snapshots as historical.
+
+The startup protocol must direct each new conversation to:
+1. Read the snapshot index.
+2. Retrieve only the exact file designated current.
+3. Use only the matching key, supplied or authorized through the owner's private process.
+4. Stop and report an access failure if the current file or its matching key is unavailable.
+5. Never silently fall back to an older snapshot.
+
+The index may contain filenames, dates, non-secret format metadata, and checksums. It must never contain keys, passwords, recovery phrases, or protected plaintext. Keep the key-to-snapshot mapping separately in a secure private location, with secure backups for keys needed to recover historical snapshots.
+
+### Keep the history recoverable
+
+Retaining old encrypted files is useful only if their corresponding keys are also preserved securely. Maintain a private, secure key inventory that associates each key with one exact snapshot identifier and filename. Do not put that inventory or its secrets in a public repository. If a historical key is lost, the corresponding encrypted snapshot may no longer be recoverable.
+
+See the [Persistent AI Continuity Memory Snapshot Index](../CONTINUITY_SNAPSHOT_INDEX.md) and [PAMCS Continuity Archive Refresh and Versioning Policy](../developmental-archive/2026-12-07_pamcs-continuity-archive-refresh-policy.md) for the working example and detailed safeguards.
+
 ## Attribution and license
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
