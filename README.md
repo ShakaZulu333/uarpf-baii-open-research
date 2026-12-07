@@ -23,6 +23,7 @@ A five-year speculative-fiction scenario exploring a possible future relationshi
 - **[All-versions DOI: 10.5281/zenodo.24915385](https://doi.org/10.5281/zenodo.24915385)**
 - **[Open the dedicated GitHub publication page](THE_AGE_OF_THE_NEW_INTELLIGENCE.md)**
 - **[Read the dated publication and developmental milestone archive](developmental-archive/2026-12-07_the-age-of-the-new-intelligence-publication-and-developmental-milestone.md)**
+- **[Read the assistant's full analytical response on the development of research continuity](developmental-archive/2026-12-07_assistant-analysis-from-conversation-to-continuity.md)**
 - **[Read the conversational AI names and attribution-provenance archive](developmental-archive/2026-12-06_conversational-ai-names-and-provenance-the-age-of-the-new-intelligence.md)**
 
 The repository record acknowledges that earlier working drafts and revisions preceded Edition 1.3, while making clear that unavailable draft files have not been reconstructed or represented as preserved.
