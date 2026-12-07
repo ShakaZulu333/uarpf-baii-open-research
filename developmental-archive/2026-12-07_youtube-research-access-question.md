@@ -5,6 +5,8 @@
 **Status:** Open question; no implementation decision made  
 **Project context:** Open Research Continuity System (ORCS), UARPF/BAII open research collection
 
+**Related public reference:** [ChatGPT Research Tools: GitHub Access and YouTube Sources](../CHATGPT_RESEARCH_TOOLS.md) — an evergreen orientation to the tool categories, current findings, and safeguards discussed in this record.
+
 ## Originating question
 
 The human contributor asked:
@@ -27,7 +29,6 @@ These are third-party examples, not evidence of an official OpenAI–YouTube par
 
 Relevant OpenAI documentation consulted:
 - Connected apps in ChatGPT: https://help.openai.com/en/articles/11487775-connectors-in-chatgpt
-- Apps in ChatGPT: https://help.openai.com/en/articles/11487775-connectors-in-chatgpt
 
 ## Potential relevance to ORCS
 
@@ -66,4 +67,3 @@ The next decision, if the project chooses to proceed, is whether ORCS should def
 - **Human-originating contribution:** The project contributor raised the question about whether GPT-6 has a YouTube integration comparable to GitHub access.
 - **AI contribution:** ChatGPT (GPT-6) performed the initial exploratory comparison, identified third-party examples, and outlined possible ORCS uses and safeguards.
 - This record documents an inquiry and preliminary research, not proof of an official OpenAI–YouTube collaboration, not a validated technical assessment of every available tool, and not an implementation decision.
-
