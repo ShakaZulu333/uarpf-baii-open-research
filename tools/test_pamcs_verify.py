@@ -83,6 +83,13 @@ class PamcsVerifierRegressionTests(unittest.TestCase):
     def test_rejects_null_wrapper_before_key_prompt(self):
         self.assert_invalid_root("null")
 
+    def test_oversized_wrapper_is_rejected_before_key_prompt(self):
+        with mock.patch.object(verifier, "MAX_WRAPPER_BYTES", 128):
+            code, _, error, get_key, _ = self.run_with_text(" " * 129)
+        self.assertEqual(code, 1)
+        self.assertIn("Snapshot wrapper exceeds the 16 MiB input safety limit.", error)
+        get_key.assert_not_called()
+
     def test_malformed_json_has_generic_error(self):
         code, _, error, get_key, _ = self.run_with_text('{"private":"DO_NOT_ECHO"')
         self.assertEqual(code, 1)
