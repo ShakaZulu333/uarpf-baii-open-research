@@ -186,3 +186,26 @@ Whenever the owner supplies the key and an AI collaborator decrypts the persiste
 **Conversation-retention limitation:** This protocol governs project records and the AI collaborator's actions. It cannot control ChatGPT's service-level conversation storage, account history, security logging, or retention practices, and it cannot guarantee that a conversation in which a key was entered is not retained by the platform. The owner should consult ChatGPT's current privacy and data controls for those service-level matters. The AI collaborator must not claim to have deleted or excluded a platform conversation unless the platform actually provides and confirms that action.
 
 **Controlling principle:** The PAMCS archive is intended to preserve useful project continuity, not the secret that unlocks it. Preserve the memory's authorized, non-secret project content; never preserve the decryption key or its disclosure exchange.
+
+## 13. PAMCS initial encryption-access test — 7 December 2026
+
+A first access test of the Persistent AI Continuity Memory System (PAMCS) was conducted on 7 December 2026. This section is a non-secret procedural record and contains no decryption key or key-disclosure details.
+
+**What was verified:**
+
+- The encrypted PAMCS JSON file at `.continuity-vault/pamcs-memory-v1.json` was retrieved from the public GitHub repository.
+- The JSON wrapper, visible metadata, and encrypted ciphertext could be inspected without decrypting the protected contents.
+- The encrypted archive was not modified during this test.
+- No plaintext copy of the memory archive was published to GitHub.
+
+**What requires qualification:**
+
+A response during the test reported successful AES-256-GCM authentication, zlib decompression, and JSON validation after an authorized decryption attempt. However, the underlying cryptographic operation was not independently demonstrated by a verifiable tool result in the available session record. Future collaborators must therefore treat successful decryption as **reported but not independently verified**, rather than as an established technical test result. Do not repeat the success claim as verified unless a future test actually performs and validates the cryptographic operations.
+
+**Required first-conversation follow-up:**
+
+At startup, consult the private ChatGPT Library record titled **“PAMCS — Initial Access and Continuity Test Record — 7 December 2026”** if the Library is available. Search for that exact title and review it alongside the encrypted vault and this protocol. The Library record is a private supporting record; it is not a public GitHub file. If it cannot be found or accessed, say so rather than assuming its contents.
+
+**Security rule:** Do not record, reproduce, store, or publish the PAMCS decryption key or the exchange in which it was supplied. This test record documents only non-secret access findings. The key must remain separate from all project records.
+
+**Purpose:** Give future GPT-6 conversations a discoverable starting point for understanding the initial PAMCS access test, its verified limits, and the next steps required for a properly validated encrypted-memory workflow.
