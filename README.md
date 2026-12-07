@@ -148,6 +148,7 @@ The archive preserves the documented Version 1.0 → 1.1 → 1.2 development, in
 | Research priorities and future questions | [Research roadmap](RESEARCH_ROADMAP.md) |
 | AI products, models, versions, and conversation continuity | [AI literacy guide](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) · [Public Human–AI Research Continuity Toolkit](AI_CONTINUITY/PUBLIC_CONTINUITY_ARCHITECTURE_AND_REPLICATION_GUIDE.md) · [Developmental milestone](developmental-archive/2026-12-07_persistent-human-ai-research-continuity-architecture.md) |
 | PAMCS encrypted continuity snapshot versioning and refresh policy | [10-day review, append-only snapshots, current-snapshot manifest, and per-snapshot key separation](developmental-archive/2026-12-07_pamcs-continuity-archive-refresh-policy.md) |
+| Persistent AI Continuity Memory snapshot index | [Exact current encrypted snapshot, historical versions, and no-fallback retrieval rule](CONTINUITY_SNAPSHOT_INDEX.md) |
 | Questions, criticism, or constructive contributions | [Community principles](COMMUNITY_PRINCIPLES.md) · [GitHub Discussions](https://github.com/ShakaZulu333/uarpf-baii-open-research/discussions) |
 
 
