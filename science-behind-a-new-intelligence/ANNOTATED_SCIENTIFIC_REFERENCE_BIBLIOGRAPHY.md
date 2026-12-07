@@ -623,25 +623,15 @@ The bibliography must include serious arguments against artificial consciousness
 **“Position: AI Welfare Is Bullshit.”** *Proceedings of the 43rd International Conference on Machine Learning*, PMLR 306, 172649–172665.
 
 - **Source:** https://proceedings.mlr.press/v306/xiao26x.html
-- **Type:** Peer-reviewed conference position paper.
+- **Type:** Peer-reviewed conference position paper; the authors' position is critical of current AI welfare measurement, not a proof that artificial welfare is impossible.
 - **Relevance:** Presents a strong methodological and institutional critique, arguing that AI welfare metrics lack an independent validation channel and may be shaped by the same development choices they are meant to assess. It warns that welfare scorecards could be used to obstruct auditing or justify discretionary institutional decisions.
 - **Use with care:** This is a position paper advancing a critical argument, not an experimental demonstration that AI welfare is impossible. Its objections should be considered alongside empirical proposals and evidence, not treated as a settled refutation.
 
-### 21.3 Li, Y. (2026).
-**“Beyond behavioural markers: causal-representational corroboration in AI sentience assessment.”** *AI and Ethics*, 6, Article 634. Published 3 November 2026.
+### 21.3 Additional research lead: causal corroboration in AI sentience assessment.
 
-- **Source:** https://link.springer.com/article/10.1007/s43681-026-01495-4
-- **Type:** Peer-reviewed conceptual research article.
-- **Relevance:** Argues that behavioural and verbal indicators should be connected to stable, causally relevant internal mechanisms before they receive stronger evidential weight. Proposes a Causal-Representational Corroboration Standard and distinguishes marker-to-mechanism evidence from the further question of whether a mechanism is consciousness- or affect-relevant.
-- **Use with care:** This is a proposed evidential standard, not a validated test. The article's framework is compatible with the project's insistence on causal interventions and independent corroboration, but its adequacy remains open to debate.
-
-### 21.4 “Sentient AI in robots and agents: prolegomena for an evidence-based research program.” (2026).
-*Frontiers in Psychology*. DOI: https://doi.org/10.3389/fpsyg.2026.1903644
-
-- **Source:** https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1903644/full
-- **Type:** Peer-reviewed perspective.
-- **Relevance:** Proposes a research framework that separates sentience, consciousness, self-modeling, metacognition, agency, moral patienthood, welfare, and human attribution. It recommends domain-specific evidence profiles combining theory-derived indicators, causal-mechanistic tests, embodiment-specific interventions, and welfare-relevant measures.
-- **Use with care:** This is a proposed research programme, not a demonstration that any tested AI or robot is sentient.
+- **Status:** Bibliographic verification pending.
+- **Research question:** How should behavioural and verbal indicators be linked to stable, causally relevant internal mechanisms before they receive stronger evidential weight?
+- **Editorial note:** Do not cite a paper under this provisional description in a formal release until its authorship, title, publication record, and DOI have been independently confirmed.
 
 
 
@@ -653,13 +643,11 @@ The bibliography must include serious arguments against artificial consciousness
 - **Relevance:** An influential early report arguing that there is a realistic possibility that some future AI systems could be conscious or robustly agentic and that institutions should begin assessing welfare-relevant features under uncertainty. It proposes early steps for research and policy while explicitly not claiming that AI systems definitely are or will be conscious.
 - **Use with care:** This is a precautionary argument and research agenda, not an empirical demonstration of AI consciousness or welfare.
 
-### 21.6 Comsa, I., & Shanahan, M. (2025).
-**“Emerging Questions in AI Welfare.”** *Cambridge Elements in Philosophy and AI*. DOI: https://doi.org/10.1017/9781009732000
+### 21.6 Additional research lead: philosophical analysis of emerging questions in AI welfare.
 
-- **Source:** https://doi.org/10.1017/9781009732000
-- **Type:** Scholarly monograph.
-- **Relevance:** Examines the debate over apparent behavioural evidence for AI welfare, including competing face-value and no-evidential-weight positions. It argues for a more discriminating middle position that triangulates behaviour with internal architecture and causal mechanisms rather than accepting or dismissing behavioural evidence wholesale.
-- **Use with care:** This is a philosophical and methodological analysis, not a new experimental test. Its importance is in clarifying the evidential debate and alternative explanations.
+- **Status:** Bibliographic verification pending.
+- **Research question:** How should behavioural evidence be combined with internal architecture and causal mechanisms when assessing possible AI welfare?
+- **Editorial note:** Retain as a research lead only until the publisher record, exact title, author list, and DOI have been independently confirmed.
 
 
 ## Bibliography maintenance notes
