@@ -556,6 +556,21 @@ The bibliography must include serious arguments against artificial consciousness
 - **Use with care:** This is a working paper, and estimates of changes in outcomes do not by themselves establish that AI exposure caused every observed difference. The study's population and time window are specific.
 
 
+
+---
+
+# 20. International assessment of advanced AI capabilities and risks
+
+### 20.1 Bengio, Y., Clare, S., Prunkl, C., Murray, M., Andriushchenko, M., Bucknall, B., Bommasani, R., Casper, S., Davidson, T., Douglas, R., Duvenaud, D., Fox, P., Gohar, U., Hadshar, R., Ho, A., Hu, T., Jones, C., Kapoor, S., Kasirzadeh, A., Manning, S., Maslej, N., Mavroudis, V., McGlynn, C., Moulange, R., Newman, J., Ng, K. Y., Paskov, P., Rismani, S., Sastry, G., Seger, E., Singer, S., Stix, C., Velasco, L., Wheeler, N., and additional international contributors (2026).
+**“International AI Safety Report 2026.”** DSIT 2026/001; arXiv:2602.21012.
+
+- **Official report:** https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
+- **arXiv record:** https://arxiv.org/abs/2602.21012
+- **Type:** International scientific assessment report.
+- **Relevance:** Synthesizes scientific evidence on general-purpose AI capabilities, emerging risks, and risk management. Produced by more than 100 experts with input from over 30 countries and international organizations. It covers advances in reasoning, coding, science, agentic operation, reliability, misuse, systemic risks, and important evidence gaps. Particularly relevant to the scenario's advanced-AI trajectory, autonomous agents, scientific acceleration, and governance themes.
+- **Use with care:** The report explicitly distinguishes current documented capabilities from uncertain future risks. It notes that current systems remain error-prone and that evidence about real-world impacts and AI-driven acceleration of AI research is limited. It is a scientific assessment, not a prediction that a particular superintelligence or loss-of-control scenario will occur.
+
+
 ## Bibliography maintenance notes
 
 - This is an expanded curated bibliography, not an exhaustive systematic review or a completed formal systematic search.
