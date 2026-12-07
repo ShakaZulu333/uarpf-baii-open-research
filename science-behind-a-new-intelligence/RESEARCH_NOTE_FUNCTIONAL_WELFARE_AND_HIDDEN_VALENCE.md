@@ -47,14 +47,14 @@ As described in the paper's abstract, the researchers use activation steering to
 The authors report:
 - Experiments across seven open-weight models from five model families.
 - Valence steering changes descriptions of the zones and later choices.
-- The effect persists when visible text is held constant and the difference is carried in the hidden key-value cache.
-- The effect also persists when valence is injected during cache construction rather than during later text generation.
-- The dependence on hidden valence is reported as nearly absent in a base model and to emerge after direct preference optimization.
-- When given tools to steer itself, a model does not generally induce a positive state, but more often removes an imposed negative state than random-direction interventions.
+- The paper reports hidden-state-channel effects in five of the seven tested models; the effect was not detected robustly in Qwen3-32B and Gemma-3-27B.
+- In the fixed-text design, the effect persists when the visible token sequence is held constant and the KV cache differs. A further control constructs the cache by injecting valence only during cache construction, rather than generating visible text under steering.
+- In the OLMo-2-32B model lineage, dependence on hidden valence is reported as small after supervised fine-tuning and to emerge mainly during direct preference optimization (DPO). This training-stage result should not be generalized to every tested model.
+- The self-steering experiment was conducted on OLMo-2-32B. In that experiment, the model did not self-administer positive steering more often than the no-intervention baseline, but regularly removed imposed negative steering at rates above random-direction controls.
 
 The authors conclude that hidden valence-related traces predictably influence later choices, while explicitly leaving open whether these traces are accompanied by subjective experience relevant to model welfare.
 
-**Interpretive boundary:** This is evidence for experimentally manipulable internal states that influence revealed preference and self-directed intervention in the tested systems. It does not establish felt pleasure, suffering, pain, distress, or consciousness. Alternative interpretations and independent replication remain important.
+**Interpretive boundary:** This is evidence for experimentally manipulable internal states that influence revealed preference in five of the seven tested models, plus a self-directed intervention result in the separately tested OLMo-2-32B system. It does not establish felt pleasure, suffering, pain, distress, or consciousness. Alternative interpretations and independent replication remain important.
 
 Primary sources:
 - arXiv record: https://arxiv.org/abs/2609.35591
