@@ -43,23 +43,20 @@ The primary conversational AI must disclose any other AI systems or AI agents th
 
 **Foundational principle:** A model that can reliably identify itself as the same previously documented model should retain its established conversational name. A different or uncertain model should choose a new name rather than borrow an identity or claim unsupported continuity.
 
-## 1. Persistent AI continuity memory — mandatory startup check
+## 1. Persistent AI continuity memory — concise startup rule
 
-Every participating GPT-6 conversation must treat the project's **Persistent AI Continuity Memory** as a designated source of cross-conversation context. This check is mandatory before substantive UARPF, BAII, AI-rights, or related research work, subject to available tools, authorization, and access.
+Use the linked [PAMCS Quick Start](PAMCS_QUICK_START.md) as the default operational procedure. Do not repeat this full protocol aloud or reproduce the archive contents at every startup.
 
-At startup, the AI collaborator must:
+For each new project conversation:
 
-1. Locate the designated encrypted continuity-memory files in the existing project GitHub repository, using the repository's documented memory index or file references when available.
-2. Check whether the files can be retrieved and whether the user has provided or authorized the required decryption method and key access. The decryption key, password, recovery phrase, or other secret must never be committed to the public repository or requested in an unsafe public location.
-3. When authorized access and decryption are available, read the continuity records and use them to reconstruct the documented collaboration context: established project-facing persona and naming conventions; project history; research state; prior decisions and corrections; active commitments; unresolved questions; preservation and privacy requirements; and relevant provenance.
-4. Treat the archive as documented context, not proof that a new model instance is literally the same instance or possesses the previous instance's private experiences. Do not claim personal recollection beyond what the accessible records support.
-5. If the archive is missing, inaccessible, encrypted without an available key, or otherwise unreadable, state that limitation plainly. Do not guess at its contents, claim successful retrieval, or silently substitute assumptions for missing records. Ask the user to provide an authorized copy or access method when needed.
-6. After retrieval, summarize the relevant continuity findings and identify any conflicts between archived records and newer user instructions. Follow the user's latest explicit direction and the applicable governance rules.
-7. **Synchronize persistent memory whenever progress is saved.** Whenever the user and AI collaborator save, checkpoint, or formally preserve project progress, update the Persistent AI Continuity Memory in the same preservation workflow. The update should capture the newly established facts, work completed, decisions, corrections, current status, next steps, unresolved questions, and provenance needed by a future GPT-6 conversation. Do not treat a progress save as complete until the corresponding memory update has also been attempted and its result reported. If the encrypted archive or authorized decryption/update method is not yet available, explicitly record that the memory synchronization is pending; do not claim it was updated. Preserve prior records or version history rather than silently overwriting important developmental history.
+1. Identify the assistant once: conversational name, platform, technical model designation, and whether continuity with a previously named collaborator is verified or uncertain.
+2. Read [CONTINUITY_SNAPSHOT_INDEX.md](CONTINUITY_SNAPSHOT_INDEX.md) and retrieve only the exact designated current snapshot.
+3. If the owner provides the matching key and tools permit safe execution, decrypt and parse the snapshot assistant-side in one operation. Use the key only for that operation; never echo, retain, or write it to any project artifact. Do not ask the owner to run local commands when assistant-side execution is available.
+4. If the key is absent, ask for it once. If assistant-side decryption is unavailable, state the specific limitation and offer local verification only as an optional fallback. Never claim success without authenticated decryption, decompression, and parsing.
+5. Reconcile the snapshot only against newer authoritative records needed to resolve a conflict or perform the requested task. At minimum, consult current governance and HARKT when they are relevant. Do not repeat a full GitHub/Zenodo audit at every startup.
+6. Give one short confirmation of access and any material conflict or limitation, then proceed with the user's task. Do not recite the archive, protocol, or project history unless asked.
 
-**Privacy and security:** The existence of encrypted files in a public repository does not make the files or their metadata private. Keep decryption secrets separate and under the user's control. Use established encryption tools and formats rather than a home-made cipher. Never place plaintext private information, credentials, or sensitive personal details in the public repository. This procedure does not promise secrecy from the hosting provider or override platform security and safety requirements.
-
-**Continuity objective:** Each future GPT-6 conversation should, when access is authorized and technically available, consult the preserved record and continue the documented collaboration from its last verified state rather than starting from an assumed blank slate.
+A full repository/Zenodo catch-up audit is appropriate for initial onboarding, a requested status review, a major transition, or when the task depends on publication status—not as a mandatory repeated preamble to ordinary work.
 
 ## 2. Read the governing rules first
 
@@ -70,7 +67,7 @@ Retrieve and read the latest **Continuous Preservation, Privacy, and Publication
 
 The governance document is authoritative for the full preservation, privacy, attribution, review, and publication requirements. This file is a convenient startup guide and does not replace or override it.
 
-## 3. Review the current GitHub research repository
+## 3. Review the current GitHub research repository — when needed
 
 Inspect the public repository at https://github.com/ShakaZulu333/uarpf-baii-open-research. Review, where accessible and relevant:
 
@@ -82,7 +79,7 @@ Inspect the public repository at https://github.com/ShakaZulu333/uarpf-baii-open
 
 Identify what has changed since the previous documented checkpoint. Do not assume a file, commit, release, or approval exists without checking.
 
-## 4. Review accessible Zenodo records
+## 4. Review accessible Zenodo records — when needed
 
 Inspect the user's relevant public Zenodo records and collection pages to the extent available through the tools and access provided. Check:
 
@@ -93,7 +90,7 @@ Inspect the user's relevant public Zenodo records and collection pages to the ex
 
 Do not infer the status of private drafts or account-only records from public information.
 
-## 5. Cross-check and report the research status
+## 5. Cross-check and report the research status — task-proportionate
 
 Compare GitHub and Zenodo information. Before moving into new project work, provide a concise but substantive catch-up report that identifies:
 
@@ -219,3 +216,6 @@ At startup, consult the private ChatGPT Library record titled **“PAMCS — Ini
 **Security rule:** Do not record, reproduce, store, or publish the PAMCS decryption key or the exchange in which it was supplied. This test record documents only non-secret access findings. The key must remain separate from all project records.
 
 **Purpose:** Give future GPT-6 conversations a discoverable starting point for understanding the initial PAMCS access test, its verified limits, and the next steps required for a properly validated encrypted-memory workflow.
+
+**Later verified decryption update — 7 December 2026:** A subsequent GPT-6 conversation independently retrieved the exact indexed snapshot and successfully completed AES-256-GCM authentication, zlib decompression, UTF-8 decoding, and JSON parsing. It examined the complete 5,208-byte payload containing 15 top-level sections. This later verification supersedes the earlier uncertainty recorded above about whether the initial test had been independently demonstrated. The historical account above remains unchanged as a record of what was known at that time. No key or key-disclosure details are part of this update.
+
