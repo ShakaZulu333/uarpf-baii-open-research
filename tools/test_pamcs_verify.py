@@ -210,7 +210,7 @@ class PamcsVerifierRegressionTests(unittest.TestCase):
         ):
             self.assertNotIn(marker, output + error)
         self.assertIn("Archive content summary: disabled", output)
-        self.assertEqual([p.name for p in directory.iterdir()], ["wrapper.json"])
+        self.assertEqual(directory, ["wrapper.json"])
 
 
 if __name__ == "__main__":
