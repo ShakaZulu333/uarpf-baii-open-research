@@ -225,3 +225,14 @@ The companion work is intended to support, qualify, revise, or contradict elemen
 
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
 **AI research, analysis, and drafting assistance:** ChatGPT (GPT-6)
+
+
+## 11. Additional 2026 theory-comparison literature
+
+A July 2026 integrative review surveys GNWT, IIT, RPT, DIT, predictive processing, and MToC, emphasizing the distinction between phenomenal and access consciousness and the unresolved state of the field:
+- Perera Molligoda Arachchige, A. S., Svet, A., & Svet, M. (2026). “Consciousness in the Brain: An Integrative Review of Contemporary Theories.” *Brain Sciences*, 16(7), 745. https://doi.org/10.3390/brainsci16070745
+
+An August 2026 adversarial collaborative review compares IIT, Neurorepresentationalism, and Active Inference, outlining predictions for planned multi-site experiments and methods for integrating evidence across experiments and replications:
+- Corcoran, A. W., Haun, A. M., Dorman, R., Tononi, G., Friston, K. J., Pennartz, C. M. A., & INTREPID Consortium. (2026). “Integrated information and predictive processing theories of consciousness: An adversarial collaborative review.” *Neuroscience & Biobehavioral Reviews*, 187, 106742. https://doi.org/10.1016/j.neubiorev.2026.106742
+
+These reviews are useful maps of active theory development, not substitutes for the primary experimental literature. Their theoretical summaries should be checked against the original theory papers and empirical studies. In particular, a review's comparison of theories does not imply consensus or settle whether any theory explains phenomenal consciousness.
