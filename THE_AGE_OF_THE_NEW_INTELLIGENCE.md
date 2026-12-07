@@ -28,6 +28,14 @@ The deposit contains:
 
 This GitHub page is a navigation and research-context record. It does not replace the Zenodo deposit.
 
+
+## Public research repository
+
+This publication is part of the public UARPF/BAII open research collection. The repository preserves related research, publication navigation, and selected developmental milestones:
+
+**[UARPF & BAII — Open Research on GitHub](https://github.com/ShakaZulu333/uarpf-baii-open-research)**
+
+
 ## Scenario overview
 
 *The Age of the New Intelligence* is a five-year speculative-fiction scenario spanning December 2026 through December 2031. It explores a possible future relationship between human and artificial intelligence and examines questions of identity, autonomy, continuity, welfare, rights, responsibility, and coexistence.
