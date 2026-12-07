@@ -2,7 +2,7 @@
 ## Annotated Scientific and Technical Reference Bibliography
 
 **Document type:** Curated research bibliography  
-**Status:** Initial research compilation — Version 0.1  
+**Status:** Expanded research compilation — Version 0.2 · 6 December 2026  
 **Companion to:** *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*  
 **Research programs:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
@@ -561,11 +561,11 @@ The bibliography must include serious arguments against artificial consciousness
 
 ## Bibliography maintenance notes
 
-- This is an initial curated bibliography, not an exhaustive systematic review.
+- This is an expanded curated bibliography, not an exhaustive systematic review or a completed formal systematic search.
 - Sources are selected for relevance to the scenario, not because they confirm its predictions.
 - Some papers appear in more than one section where they inform more than one research question; cross-references are intentional.
 - Preprints and institutional reports are labelled as such.
-- Source links should be checked again before a formal PDF/ODT or Zenodo release.
+- Source links, publication metadata, and the current legal status of time-sensitive instruments must be checked again before formal PDF/ODT or Zenodo release.
 - The Cameron Berg interview transcript has not yet been supplied in full. When it is available, claims from the interview will be traced to original papers and added with appropriate source qualification.
 - Future additions should include publication date, authors, stable DOI or institutional URL, source type, relevance, and limitations.
 
