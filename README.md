@@ -13,6 +13,12 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 > **New to this research archive?** Start with **[START HERE — Instructions for Human Readers and AI Assistants](START_HERE.md)**. You do not need to read the entire collection yourself; your AI assistant can help examine the available materials, reconstruct context, and guide you through the research.
 
+## Public research continuity and independent review
+
+The **[Open Research Continuity System (ORCS)](OPEN_RESEARCH_CONTINUITY_SYSTEM.md)** provides a public method for human and AI collaborators to navigate, examine, verify, and continue the research without access to private continuity records. Start with the [Public Research Index](PUBLIC_RESEARCH_INDEX.md) and follow the [Public Review Protocol](PUBLIC_REVIEW_PROTOCOL.md) for a transparent, reproducible review.
+
+ORCS is deliberately separate from the private AI Memory and Continuity System (PAMCS). Public review uses only intentionally released repository materials and synthetic test data. It does not require or provide private keys, encrypted private snapshots, private conversation exports, or personal account information. No private-to-public transfer is automatic; publication requires a separate human approval and privacy/provenance review.
+
 ## Featured publication: THE AGE OF THE NEW INTELLIGENCE
 
 **THE AGE OF THE NEW INTELLIGENCE**  
