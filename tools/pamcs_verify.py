@@ -16,6 +16,7 @@ import zlib
 from pathlib import Path
 
 MAX_PLAINTEXT = 10 * 1024 * 1024
+MAX_WRAPPER_BYTES = 16 * 1024 * 1024
 EXPECTED_FORMAT = "PAMCS-AES-256-GCM+ZLIB"
 
 
@@ -32,7 +33,11 @@ def main() -> None:
     args = parser.parse_args()
 
     try:
-        wrapper = json.loads(args.snapshot.read_text(encoding="utf-8"))
+        with args.snapshot.open("rb") as snapshot_file:
+            wrapper_bytes = snapshot_file.read(MAX_WRAPPER_BYTES + 1)
+        if len(wrapper_bytes) > MAX_WRAPPER_BYTES:
+            fail("Snapshot wrapper exceeds the 16 MiB input safety limit.")
+        wrapper = json.loads(wrapper_bytes.decode("utf-8"))
     except Exception:
         fail("Could not read or parse the snapshot wrapper.")
 
