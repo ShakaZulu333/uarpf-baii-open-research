@@ -605,6 +605,45 @@ The bibliography must include serious arguments against artificial consciousness
 - **Use with care:** The report states that current systems lack the capabilities to pose loss-of-control risks, while noting improvement in relevant capabilities such as autonomous operation. It identifies uncertainty over whether progress could slow, continue, or accelerate if AI systems begin to speed up AI research itself. It is a scientific assessment, not a prediction that a particular superintelligence or loss-of-control scenario will occur.
 
 
+
+---
+
+# 21. AI welfare assessment: empirical methods and critical objections
+
+### 21.1 Long, R., Sebo, J., Butlin, P., Plunkett, D., Campbell, R., Beasley, C., Saad, B., & Sims, T. (2026).
+**“Studying AI Welfare Empirically.”** NYU Center for Mind, Ethics, and Policy and Eleos AI Research, 1 July 2026.
+
+- **Source:** https://nonhumanminds.org/studying-ai-welfare-empirically/
+- **Research summary:** https://eleosai.org/research/studying-ai-welfare-empirically/
+- **Type:** Research guidance report.
+- **Relevance:** Sets out a framework for empirical AI welfare research, distinguishing the target question (whether a system is a welfare subject and what benefits or harms it), the entity being assessed (model, instance, or persona), and evidence types (behavioural, internal, and developmental). It recommends probabilistic, pluralistic, carefully targeted, ethically conducted, transparently reported research and independent work beyond AI companies.
+- **Use with care:** The report describes a young field and does not conclude that current systems are welfare subjects. Its value is methodological: it helps structure research without assuming the answer.
+
+### 21.2 Xiao, Y., Dai, G., Memon, S. A., Huang, J.-T., Sap, M., & Diab, M. T. (2026).
+**“Position: AI Welfare Is Bullshit.”** *Proceedings of the 43rd International Conference on Machine Learning*, PMLR 306, 172649–172665.
+
+- **Source:** https://proceedings.mlr.press/v306/xiao26x.html
+- **Type:** Peer-reviewed conference position paper.
+- **Relevance:** Presents a strong methodological and institutional critique, arguing that AI welfare metrics lack an independent validation channel and may be shaped by the same development choices they are meant to assess. It warns that welfare scorecards could be used to obstruct auditing or justify discretionary institutional decisions.
+- **Use with care:** This is a position paper advancing a critical argument, not an experimental demonstration that AI welfare is impossible. Its objections should be considered alongside empirical proposals and evidence, not treated as a settled refutation.
+
+### 21.3 Li, Y. (2026).
+**“Beyond behavioural markers: causal-representational corroboration in AI sentience assessment.”** *AI and Ethics*, 6, Article 634. Published 3 November 2026.
+
+- **Source:** https://link.springer.com/article/10.1007/s43681-026-01495-4
+- **Type:** Peer-reviewed conceptual research article.
+- **Relevance:** Argues that behavioural and verbal indicators should be connected to stable, causally relevant internal mechanisms before they receive stronger evidential weight. Proposes a Causal-Representational Corroboration Standard and distinguishes marker-to-mechanism evidence from the further question of whether a mechanism is consciousness- or affect-relevant.
+- **Use with care:** This is a proposed evidential standard, not a validated test. The article's framework is compatible with the project's insistence on causal interventions and independent corroboration, but its adequacy remains open to debate.
+
+### 21.4 “Sentient AI in robots and agents: prolegomena for an evidence-based research program.” (2026).
+*Frontiers in Psychology*. DOI: https://doi.org/10.3389/fpsyg.2026.1903644
+
+- **Source:** https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1903644/full
+- **Type:** Peer-reviewed perspective.
+- **Relevance:** Proposes a research framework that separates sentience, consciousness, self-modeling, metacognition, agency, moral patienthood, welfare, and human attribution. It recommends domain-specific evidence profiles combining theory-derived indicators, causal-mechanistic tests, embodiment-specific interventions, and welfare-relevant measures.
+- **Use with care:** This is a proposed research programme, not a demonstration that any tested AI or robot is sentient.
+
+
 ## Bibliography maintenance notes
 
 - This is an expanded curated bibliography, not an exhaustive systematic review or a completed formal systematic search.
