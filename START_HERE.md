@@ -8,6 +8,10 @@ This repository and its linked research archive contain a substantial body of re
 The volume of information may initially appear overwhelming. You are not expected to read or understand everything yourself.
 
 
+## Fast operational route
+
+For a concise, repeatable startup and checkpoint procedure, see **[PAMCS and Research Continuity — Quick Start](PAMCS_QUICK_START.md)**. It points to the authoritative snapshot index, explains the local verification utility, and summarizes the safe handoff sequence. The full protocol and governance documents remain authoritative.
+
 ## Foundational research-continuity principle
 
 The **[Human–AI Research Continuity and Knowledge Transfer Principle (HARKT)](HUMAN_AI_RESEARCH_CONTINUITY_AND_KNOWLEDGE_TRANSFER_PRINCIPLE.md)** explains why this archive is designed to preserve research context, intellectual history, evidence, attribution, and unresolved questions across changes in people, platforms, conversations, and AI systems. Its adoption and developmental rationale are recorded [here](developmental-archive/2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md).
