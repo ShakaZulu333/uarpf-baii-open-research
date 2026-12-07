@@ -296,6 +296,132 @@ The following topics are important to the scenario and have been identified for 
 
 ---
 
+
+---
+
+# 10. Persistent agents, memory, and long-horizon operation
+
+### 10.1 Zhao, Y., Yuan, B., Huang, J., et al. (2026).
+**“AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications.”** *Proceedings of the 43rd International Conference on Machine Learning*, PMLR 306, 162781–162809.
+
+- **Source:** https://proceedings.mlr.press/v306/zhao26bs.html
+- **Type:** Peer-reviewed conference paper.
+- **Relevance:** Introduces a benchmark designed around long-running agent–environment trajectories rather than only conversational recall. It is relevant to evaluating whether an AI agent can retain and use information across extended activity.
+- **Use with care:** A benchmark of memory performance is not a test of personal identity, subjective continuity, or consciousness.
+
+### 10.2 Park, J. S., O’Brien, J. C., Cai, C. J., Morris, M. R., Liang, P., & Bernstein, M. S. (2023).
+**“Generative Agents: Interactive Simulacra of Human Behavior.”** *Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology (UIST 2023).* DOI: https://doi.org/10.1145/3586183.3606763
+
+- **Source:** https://doi.org/10.1145/3586183.3606763
+- **Type:** Peer-reviewed conference paper.
+- **Relevance:** Presents an architecture combining memory streams, reflection, and planning to produce coherent simulated agent behaviour over time. Relevant to memory-augmented agents and the distinction between persistent behavioural organization and individual experience.
+- **Use with care:** The agents are simulations built from language models; coherent social behaviour does not establish consciousness or human-like identity.
+
+### 10.3 Packer, C., Fang, V., Patil, S. G., Lin, K., Wooders, S., & Gonzalez, J. E. (2023).
+**“MemGPT: Towards LLMs as Operating Systems.”** arXiv:2310.08560.
+
+- **Source:** https://arxiv.org/abs/2310.08560
+- **Type:** Preprint.
+- **Relevance:** Proposes hierarchical memory management for language-model agents, allowing information to be moved between limited context and external memory. Relevant to the engineering of persistent information access.
+- **Use with care:** External memory storage is a software architecture feature, not evidence of continuous subjective memory or a persistent self.
+
+---
+
+# 11. AI-assisted scientific discovery and autonomous experimentation
+
+### 11.1 Wu, M., Wang, Z., Wang, J., et al. (2026).
+**“An AI-native experimental laboratory for autonomous biomolecular operations.”** *Nature*, 659, 1103–1111.
+
+- **Source:** https://www.nature.com/articles/s41586-026-11228-6
+- **Type:** Peer-reviewed research article.
+- **Relevance:** Describes AutoDNA, an AI-native laboratory system coordinating more than 20 instrument types and over 11,000 operational steps across biomolecular workflows. The authors report applications including enzymatic DNA synthesis optimization, DNA data storage, and mutation detection. Relevant to the scenario's AI-assisted scientific discovery and laboratory automation.
+- **Use with care:** The reported system is a specialized, instrument-integrated platform. Its results do not establish unrestricted autonomous science or independent scientific understanding in the human sense.
+
+### 11.2 Panapitiya, G., Saldanha, E., Job, H., et al. (2026).
+**“AutoLabs: cognitive multi-agent systems with self-correction for autonomous chemical experimentation.”** *Scientific Reports*, 16, Article 19554.
+
+- **Source:** https://www.nature.com/articles/s41598-026-45593-z
+- **Type:** Peer-reviewed research article.
+- **Relevance:** Studies multi-agent orchestration and self-correction for translating natural-language instructions into executable chemical-laboratory protocols. Relevant to the engineering challenges of autonomous experimentation.
+- **Use with care:** Performance in a defined laboratory workflow should not be generalized to open-ended research across all scientific domains.
+
+---
+
+# 12. Neural organoids and functional biological neural systems
+
+### 12.1 Lo, C., Kiral, F. R., & Park, I.-H. (2026).
+**“Functional readouts of neural organoids.”** *Nature Reviews Bioengineering* (published 2 November 2026).
+
+- **Source:** https://www.nature.com/articles/s44222-026-00507-6
+- **Type:** Peer-reviewed review article.
+- **Relevance:** Reviews functional measurement of human neural organoids using calcium and voltage imaging, patch-clamp electrophysiology, and multielectrode arrays. It covers network activity, plasticity, assembloids, and closed-loop learning paradigms, while identifying reproducibility and benchmarking gaps. Highly relevant to evaluating biological neural tissue as a computational substrate.
+- **Use with care:** The review emphasizes that the field remains technically nascent and that standardized benchmarks are lacking. Network activity or learning-like behaviour does not establish conscious experience.
+
+### 12.2 Caraballo-Bosch, D., Castaño-Meneses, V. M., Villanueva-Sánchez, F. G., et al. (2025).
+**“From Brain Organoids to Organoid Intelligence. Benefits and Ethical-Moral Framework.”** *Current Stem Cell Reports*, 11, Article 11.
+
+- **Source:** https://link.springer.com/article/10.1007/s40778-025-00251-4
+- **Type:** Peer-reviewed review.
+- **Relevance:** Reviews organoid intelligence as an emerging biological-computing research direction and discusses its ethical and moral implications. Relevant to the biological-computation side of BAII.
+- **Use with care:** Organoid intelligence is not equivalent to a complete brain, a human mind, or a demonstrated human–AI integrated system.
+
+---
+
+# 13. Autonomous weapons, international humanitarian law, and human control
+
+### 13.1 International Committee of the Red Cross (2026).
+**“Autonomous weapon systems and international humanitarian law: Selected issues.”** Position paper, 5 January 2026.
+
+- **Source:** https://www.icrc.org/en/publication/autonomous-weapon-systems-and-international-humanitarian-law-selected-issues
+- **Type:** Official humanitarian-law position paper.
+- **Relevance:** Explains how existing international humanitarian law applies to autonomous weapon systems and identifies legal and humanitarian challenges concerning human control, distinction, proportionality, and civilian protection. Directly relevant to the scenario's proposed International Statute on AI Non-Participation in War and Oppression.
+- **Use with care:** This is the ICRC's legal and policy analysis, not a new treaty. Its recommendations should be distinguished from binding law.
+
+### 13.2 United Nations (2026).
+**“Autonomous Weapon Systems: Frequently Asked Questions.”**
+
+- **Source:** https://www.un.org/en/node/250267
+- **Type:** Official UN explanatory resource.
+- **Relevance:** Summarizes the UN position on autonomous weapons, the applicability of existing international law, and the Secretary-General's call for prohibitions and regulation. Useful for tracking the international legal debate.
+- **Use with care:** The page describes a policy position and ongoing diplomatic process; it should not be mistaken for an adopted universal treaty.
+
+### 13.3 United Nations Office at Geneva (2026).
+**“Renewed call from the United Nations Secretary-General and the President of the International Committee of the Red Cross to adopt rules on autonomous weapon systems.”** 25 August 2026.
+
+- **Source:** https://www.ungeneva.org/en/news-media/press-release/2026/08/renewed-call-united-nations-secretary-general-and-president
+- **Type:** Official joint diplomatic statement.
+- **Relevance:** Records the UN Secretary-General and ICRC President's renewed call for international rules on autonomous weapons. Relevant to the scenario's concern with preventing AI systems from being used in ways that undermine civilian protection and human accountability.
+- **Use with care:** A joint call for new rules is not itself a binding legal instrument.
+
+### 13.4 International Committee of the Red Cross (2026).
+**“Frequently asked questions: Autonomous weapon systems.”**
+
+- **Source:** https://www.icrc.org/en/article/faq-autonomous-weapon-systems
+- **Type:** Official legal and humanitarian explanatory resource.
+- **Relevance:** Explains the ICRC's proposed prohibitions and restrictions, including concerns about unpredictable systems and systems designed to target humans directly. Useful for identifying concrete legal-policy questions for the scenario's non-participation framework.
+- **Use with care:** The ICRC's proposed regulatory approach is an institutional recommendation; it is not a statement that every recommendation is already binding international law.
+
+---
+
+# 14. Updated energy and AI infrastructure
+
+### 14.1 International Energy Agency (2026).
+**“Key Questions on Energy and AI.”**
+
+- **Source:** https://www.iea.org/reports/key-questions-on-energy-and-ai
+- **Type:** Institutional report.
+- **Relevance:** Updates the relationship between AI infrastructure investment, data-centre capacity, electricity demand, and wider economic and energy-system effects. Relevant to the scenario's large-scale AI deployment and its material infrastructure requirements.
+- **Use with care:** Investment and electricity projections are conditional on projects being completed, utilization, efficiency, and energy-system constraints.
+
+### 14.2 International Energy Agency (2026).
+**“Data centre electricity use surged in 2025, even with tightening bottlenecks driving a scramble for solutions.”** 16 April 2026.
+
+- **Source:** https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions
+- **Type:** Institutional research update.
+- **Relevance:** Reports that data-centre electricity demand increased substantially in 2025, with AI-focused data centres growing faster than overall electricity demand. Relevant to checking claims about AI compute scale, power requirements, and efficiency.
+- **Use with care:** The press release summarizes the IEA's analysis; consult the underlying report for definitions, estimates, and assumptions.
+
+
 ## Bibliography maintenance notes
 
 - This is an initial curated bibliography, not an exhaustive systematic review.
