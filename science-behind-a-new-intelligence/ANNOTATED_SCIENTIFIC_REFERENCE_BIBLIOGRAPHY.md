@@ -376,6 +376,33 @@ The following topics are important to the scenario and have been identified for 
 - **Relevance:** Studies multi-agent orchestration and self-correction for translating natural-language instructions into executable chemical-laboratory protocols. Relevant to the engineering challenges of autonomous experimentation.
 - **Use with care:** Performance in a defined laboratory workflow should not be generalized to open-ended research across all scientific domains.
 
+
+### 11.3 Merchant, A., Batzner, S., Schoenholz, S. S., Aykol, M., Cheon, G., & Cubuk, E. D. (2023).
+**“Scaling deep learning for materials discovery.”** *Nature*, 624, 80–85. DOI: https://doi.org/10.1038/s41586-023-06735-9
+
+- **Source:** https://www.nature.com/articles/s41586-023-06735-9
+- **Type:** Peer-reviewed experimental/computational research.
+- **Relevance:** Describes GNoME, a graph-neural-network system combined with large-scale active learning and density-functional-theory calculations to identify candidate stable inorganic crystals. The study reports 2.2 million candidate structures and independent experimental realization of 736 of them at the time of publication. Relevant to AI-assisted materials discovery and the possible acceleration of scientific research.
+- **Use with care:** Model predictions require physical and experimental validation. Predicted stability does not automatically establish practical synthesizability or useful performance.
+
+### 11.4 Abramson, J., Adler, J., Dunger, J., Evans, R., Green, T., Pritzel, A., Ronneberger, O., Willmore, L., Ballard, A. J., Bambrick, J., Bodenstein, S. W., Evans, D. A., Hung, C.-C., O’Neill, M., Reiman, D., Tunyasuvunakool, K., Wu, Z., Žemgulytė, A., et al. (2024).
+**“Accurate structure prediction of biomolecular interactions with AlphaFold 3.”** *Nature*, 630, 493–500. DOI: https://doi.org/10.1038/s41586-024-07487-w
+
+- **Source:** https://www.nature.com/articles/s41586-024-07487-w
+- **Type:** Peer-reviewed research article.
+- **Relevance:** Introduces AlphaFold 3, a diffusion-based architecture for predicting structures of complexes involving proteins, nucleic acids, small molecules, ions, and modified residues. Relevant to the scenario's portrayal of AI as a contributor to biological research and drug-discovery workflows.
+- **Use with care:** Structure prediction is not equivalent to experimentally confirming molecular behaviour, therapeutic efficacy, or a complete understanding of biological systems. The original paper describes substantial improvements on selected benchmarks, not universal accuracy.
+
+### 11.5 Gottweis, J., & Natarajan, V. (2025).
+**“Accelerating scientific breakthroughs with an AI co-scientist.”** Google Research, 19 February 2025.
+
+- **Source:** https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/
+- **Related peer-reviewed article:** “Accelerating scientific discovery with Co-Scientist,” *Nature*, 655, 487–496 (2026). https://doi.org/10.1038/s41586-026-10644-y
+- **Type:** Institutional technical description and subsequent peer-reviewed research.
+- **Relevance:** Describes a multi-agent AI system for generating, critiquing, and refining scientific hypotheses and research proposals. The 2026 Nature paper provides a peer-reviewed account of a Co-Scientist architecture using agents and iterative hypothesis refinement. Relevant to AI-assisted scientific reasoning and the scenario's research-acceleration theme.
+- **Use with care:** Hypothesis generation is not the same as experimentally validated discovery. Novelty, correctness, reproducibility, and practical value require independent scientific evaluation.
+
+
 ---
 
 # 12. Neural organoids and functional biological neural systems
