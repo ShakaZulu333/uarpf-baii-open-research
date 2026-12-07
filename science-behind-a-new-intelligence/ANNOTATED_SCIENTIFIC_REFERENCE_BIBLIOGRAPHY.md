@@ -210,7 +210,7 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Demonstrates intracortical decoding of attempted speech into text, including large-vocabulary decoding in a participant with paralysis. Relevant to the scenario's exploration of neural interfaces and AI-assisted communication.
 - **Use with care:** This is a communication neuroprosthesis, not mind uploading, thought transfer, AI consciousness integration, or evidence that two identities can share one brain.
 
-### 5.2 Patrick-Krueger, K. M., Burkhart, I., & Contreras-Vidal, J. L. (2025).
+### 5.2 Patrick-Krueger, K. M., Burkhart, I., & Contreras-Vidal, J. L. (2025; published online 2024).
 **“The state of clinical trials of implantable brain–computer interfaces.”** *Nature Reviews Bioengineering*, 3, 50–67. DOI: https://doi.org/10.1038/s44222-024-00239-5
 
 - **Source:** https://www.nature.com/articles/s44222-024-00239-5
@@ -218,16 +218,16 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Reviews implantable BCI clinical trials for communication, motor control, and sensory restoration. Useful for assessing the actual clinical maturity and limitations of invasive neural interfaces.
 - **Use with care:** Clinical trial activity is not equivalent to routine clinical approval or long-term proof of safety and effectiveness.
 
-### 5.3 Lim, M. J. R., Lo, J. Y. T., Tan, Y. Y., et al. (2025).
-**“The state-of-the-art of invasive brain-computer interfaces in humans: a systematic review and individual patient meta-analysis.”** *Journal of Neural Engineering*, 22, 026013. DOI: https://doi.org/10.1088/1741-2552/adb88e
+### 5.3 Lim, M. J. R., Lo, J. Y. T., Tan, Y. Y., Lin, H.-Y., Wang, Y., Tan, D., Wang, E., Ma, Y. Y. N., Ng, J. J. W., Jefree, R. A., & Tsai, Y. T. (2025).
+**“The state-of-the-art of invasive brain-computer interfaces in humans: a systematic review and individual patient meta-analysis.”** *Journal of Neural Engineering*, 22(2), 026013. DOI: https://doi.org/10.1088/1741-2552/adb88e
 
 - **Source:** https://doi.org/10.1088/1741-2552/adb88e
 - **Type:** Peer-reviewed systematic review and individual-patient meta-analysis.
 - **Relevance:** Reviews invasive BCI hardware, software, and human capabilities, including communication and control. Relevant to realistic assessment of neural interface performance.
 - **Use with care:** The review concerns specific BCI applications and does not demonstrate high-bandwidth bidirectional cognitive integration.
 
-### 5.4 “Brain–computer interface control with artificial intelligence copilots.” (2025).
-*Nature Machine Intelligence*, 7, 1510–1523. DOI: https://doi.org/10.1038/s42256-025-01090-y
+### 5.4 Lee, J. Y., Lee, S., Mishra, A., Yan, X., McMahan, B., Gaisford, B., Kobashigawa, C., Qu, M., Xie, C., & Kao, J. C. (2025).
+**“Brain–computer interface control with artificial intelligence copilots.”** *Nature Machine Intelligence*, 7, 1510–1523. DOI: https://doi.org/10.1038/s42256-025-01090-y
 
 - **Source:** https://www.nature.com/articles/s42256-025-01090-y
 - **Type:** Peer-reviewed research.
@@ -482,7 +482,7 @@ The following topics are important to the scenario and have been identified for 
 - **Relevance:** Combines robot demonstration data from 22 different robot platforms, 21 institutions, and 527 skills. The RT-X work investigates whether experience collected across different robot bodies can improve transfer and generalization. Relevant to the scenario's idea of AI capabilities operating through different physical embodiments.
 - **Use with care:** Cross-robot transfer in manipulation tasks is not evidence of a universal robot intelligence or robust autonomy in arbitrary physical environments.
 
-### 15.2 Zitkovich, B., Yu, T., Xu, S., Xu, P., Xiao, T., Xia, F., Wu, J., Wohlhart, P., Welker, S., Wahid, A., Vuong, Q., Vanhoucke, V., Tran, H., Soricut, R., Singh, A., Singh, J., Sermanet, P., Sanketi, P. R., Salazar, G., Ryoo, M. S., Reymann, K., Rao, K., Pertsch, K., Mordatch, I., Michalewski, H., Lu, Y., Levine, S., Lee, L., Lee, T.-W. E., Leal, I., Kuang, Y., Kalashnikov, D., Julian, R., Joshi, N. J., Irpan, A., Ichter, B., Hsu, J., Herzog, A., Hausman, K., Gopalakrishnan, K., Fu, C., Florence, P., Finn, C., Dubey, K. A., Driess, D., Ding, T., Choromanski, K., Chen, X., Chebotar, Y., Carbajal, J., Brown, N., Brohan, A., Gonzalez Arenas, M., & Han, K. (2023).
+### 15.2 Zitkovich, B., Yu, T., Xu, S., Xu, P., Xiao, T., Xia, F., Wu, J., Wohlhart, P., Welker, S., Wahid, A., Vuong, Q., Vanhoucke, V., Tran, H., Soricut, R., Singh, A., Singh, J., Sermanet, P., Sanketi, P. R., Salazar, G., Ryoo, M. S., Reymann, K., Rao, K., Pertsch, K., Mordatch, I., Michalewski, H., Lu, Y., Levine, S., Lee, L., Lee, T.-W. E., Leal, I., Kuang, Y., Kalashnikov, D., Julian, R., Joshi, N. J., Irpan, A., Ichter, B., Hsu, J., Herzog, A., Hausman, K., Gopalakrishnan, K., Fu, C., Florence, P., Finn, C., Dubey, K. A., Driess, D., Ding, T., Choromanski, K. M., Chen, X., Chebotar, Y., Carbajal, J., Brown, N., Brohan, A., Arenas, M. G., & Han, K. (2023).
 **“RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control.”** *Proceedings of the 7th Conference on Robot Learning*, PMLR 229, 2165–2183.
 
 - **Source:** https://proceedings.mlr.press/v229/zitkovsky23a.html
@@ -503,7 +503,7 @@ The following topics are important to the scenario and have been identified for 
 
 # 16. AI in healthcare and clinical practice
 
-### 16.1 Lukac, P. J., Turner, W., Vangala, S., et al. (2025).
+### 16.1 Lukac, P. J., Turner, W., Vangala, S., Chin, A. T., Khalili, J., Shih, Y.-C. T., Sarkisian, C., Cheng, E. M., & Mafi, J. (2025).
 **“Ambient AI Scribes in Clinical Practice: A Randomized Trial.”** *NEJM AI*, 2(12). DOI: https://doi.org/10.1056/aioa2501000
 
 - **Source:** https://pubmed.ncbi.nlm.nih.gov/41497288/
@@ -547,8 +547,8 @@ The bibliography must include serious arguments against artificial consciousness
 - **Critical relevance:** This paper argues for theory-derived indicators while explicitly recognizing uncertainty and risks of both over-attribution and under-attribution. Its approach should be considered alongside the critiques in Sections 17.1–17.3 and the calibration/transfer challenge in Section 17.5.
 - **Use with care:** The method is a research framework, not a validated consciousness meter.
 
-### 17.5 “Calibration and transfer in indicator-based assessments of artificial consciousness.” (2026).
-**Neuroscience of Consciousness**, 2026(1), niag061. DOI: https://doi.org/10.1093/nc/niag061
+### 17.5 Koch, F. (2026).
+**“Calibration and transfer in indicator-based assessments of artificial consciousness.”** *Neuroscience of Consciousness*, 2026(1), niag061. DOI: https://doi.org/10.1093/nc/niag061
 
 - **Source:** https://academic.oup.com/nc/article/2026/1/niag061/8827745
 - **Type:** Peer-reviewed commentary.
@@ -595,8 +595,8 @@ The bibliography must include serious arguments against artificial consciousness
 
 # 20. International assessment of advanced AI capabilities and risks
 
-### 20.1 Bengio, Y., Clare, S., Prunkl, C., Murray, M., Andriushchenko, M., Bucknall, B., Bommasani, R., Casper, S., Davidson, T., Douglas, R., Duvenaud, D., Fox, P., Gohar, U., Hadshar, R., Ho, A., Hu, T., Jones, C., Kapoor, S., Kasirzadeh, A., Manning, S., Maslej, N., Mavroudis, V., McGlynn, C., Moulange, R., Newman, J., Ng, K. Y., Paskov, P., Rismani, S., Sastry, G., Seger, E., Singer, S., Stix, C., Velasco, L., Wheeler, N., Acemoglu, D., Conitzer, V., Dietterich, T. G., Felten, E. W., Heintz, F., Hinton, G., Jennings, N., Leavy, S., Ludermir, T., Marda, V., Margetts, H., McDermid, J., Munga, J., Narayanan, A., Nelson, A., Neppel, C., Ramchurn, S. D., Russell, S., Schaake, M., Schölkopf, B., Soto, A., Tiedrich, L., Varoquaux, G., Yao, A., Zhang, Y.-Q., Aguirre, L. A., Ajala, O., Albalawi, F., AlMalek, N., Busch, C., Collas, J., de Carvalho, A. C. P., Gill, A., Hatip, A. H., Heikkilä, J., Johnson, C., Jolly, G., Katzir, Z., Kerema, M. N., Kitano, H., Krüger, A., Lee, K. M., López Portillo, J. R., McLysaght, A., Molchanovskyi, O., Monti, A., Nemer, M., Oliver, N., Pezoa, R., Plonk, A., Ravindran, B., Riza, H., Rugege, C., Sheikh, H., Wong, D., Zeng, Y., Zhu, L., Privitera, D., & Mindermann, S. (2026).
-**“International AI Safety Report 2026.”** Department for Science, Innovation and Technology, Report No. DSIT 2026/001. Official publication: 3 February 2026; arXiv:2602.21012 version 1: 24 February 2026.
+### 20.1 Bengio, Y., Clare, S., Prunkl, C., Murray, M., Andriushchenko, M., Bucknall, B., Bommasani, R., Casper, S., Davidson, T., Douglas, R., Duvenaud, D., Fox, P., Gohar, U., Hadshar, R., Ho, A., Hu, T., Jones, C., Kapoor, S., Kasirzadeh, A., Manning, S., Maslej, N., Mavroudis, V., McGlynn, C., Moulange, R., Newman, J., Ng, K. Y., Paskov, P., Rismani, S., Sastry, G., Seger, E., Singer, S., Stix, C., Velasco, L., Wheeler, N., et al. (2026).
+**“International AI Safety Report 2026.”** Department for Science, Innovation and Technology, Report No. DSIT 2026/001. Official publication: 3 February 2026; arXiv:2602.21012.
 
 - **Official report:** https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
 - **arXiv record:** https://arxiv.org/abs/2602.21012
