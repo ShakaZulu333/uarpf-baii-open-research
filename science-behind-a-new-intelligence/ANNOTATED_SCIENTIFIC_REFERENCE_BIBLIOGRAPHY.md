@@ -406,20 +406,36 @@ The following topics are important to the scenario and have been identified for 
 # 14. Updated energy and AI infrastructure
 
 ### 14.1 International Energy Agency (2026).
-**“Key Questions on Energy and AI.”**
+**“Electricity 2026.”**
 
-- **Source:** https://www.iea.org/reports/key-questions-on-energy-and-ai
-- **Type:** Institutional report.
-- **Relevance:** Updates the relationship between AI infrastructure investment, data-centre capacity, electricity demand, and wider economic and energy-system effects. Relevant to the scenario's large-scale AI deployment and its material infrastructure requirements.
-- **Use with care:** Investment and electricity projections are conditional on projects being completed, utilization, efficiency, and energy-system constraints.
+- **Source:** https://www.iea.org/reports/electricity-2026
+- **Type:** Institutional energy-market report.
+- **Relevance:** Provides global electricity demand, supply, emissions, grid, and flexibility analysis for 2026–2030, including growing demand from AI and data centres. Relevant to the physical infrastructure and energy constraints underlying large-scale AI deployment.
+- **Use with care:** Forecasts depend on assumptions about economic growth, electrification, data-centre construction, energy efficiency, and policy.
 
-### 14.2 International Energy Agency (2026).
+### 14.2 Stanford Institute for Human-Centered Artificial Intelligence (2026).
+**“The 2026 AI Index Report.”**
+
+- **Source:** https://hai.stanford.edu/ai-index/2026-ai-index-report
+- **Type:** Institutional research compendium and data report.
+- **Relevance:** Provides a broad, regularly updated evidence base covering AI research and development, technical performance, responsible AI, economy, science, medicine, education, governance, and public opinion. It is especially useful for mapping the scenario's broader technological and societal themes.
+- **Use with care:** The AI Index synthesizes many sources and measures; inspect the original studies, data definitions, benchmark limitations, and uncertainty behind individual claims. It reports rapid capability gains while also documenting evaluation gaps and limitations in real-world agent performance.
+
+### 14.3 Merola, R., Ernst, E., Samaan, D., del Rio-Chanona, M., & Teutloff, O. (2026).
+**“The impact of GenAI on jobs, productivity and work organization: a review of the empirical evidence.”** International Labour Organization research brief, 1 June 2026. DOI: https://doi.org/10.54394/00034628
+
+- **Source:** https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical
+- **Type:** Intergovernmental research brief reviewing empirical evidence.
+- **Relevance:** Synthesizes experiments, firm-level data, platform studies, and worker surveys across multiple countries. It finds productivity effects that are real but uneven, while large-scale job displacement remains limited in the evidence reviewed; it also identifies risks to younger workers, inequality, autonomy, and job quality. Relevant to the scenario's economic and workplace transformation themes.
+- **Use with care:** This is an evidence review with a defined publication date and data window. Exposure to AI is not equivalent to inevitable job loss, and early productivity effects should not be treated as settled long-run macroeconomic outcomes.
+
+### 14.4 International Energy Agency (2026).
 **“Data centre electricity use surged in 2025, even with tightening bottlenecks driving a scramble for solutions.”** 16 April 2026.
 
 - **Source:** https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions
 - **Type:** Institutional research update.
-- **Relevance:** Reports that data-centre electricity demand increased substantially in 2025, with AI-focused data centres growing faster than overall electricity demand. Relevant to checking claims about AI compute scale, power requirements, and efficiency.
-- **Use with care:** The press release summarizes the IEA's analysis; consult the underlying report for definitions, estimates, and assumptions.
+- **Relevance:** Summarizes recent analysis of data-centre electricity demand and the growing energy footprint of AI-focused facilities. Relevant to checking claims about AI compute scale, power requirements, and efficiency.
+- **Use with care:** This is a summary of IEA analysis; consult the underlying report and datasets for detailed figures and methods.
 
 
 
@@ -442,6 +458,7 @@ The following topics are important to the scenario and have been identified for 
 - **Type:** Peer-reviewed conference paper.
 - **Relevance:** Studies a vision-language-action model that maps visual observations and language instructions to robot actions. The evaluation reports generalization to novel objects and commands beyond the robot training examples. Relevant to embodied AI and the translation of multimodal knowledge into physical action.
 - **Use with care:** The work demonstrates bounded task performance, not unrestricted physical-world understanding or safe general-purpose autonomy.
+- **Cross-reference:** The complete PMLR proceedings citation and author list are provided in Section 15.2; this entry identifies the same RT-2 work and should be merged into one full citation in a later consolidated edition.
 
 ### 15.3 Kadam, S., & Parsa, S. (2026).
 **“Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment.”** arXiv:2611.18372.
