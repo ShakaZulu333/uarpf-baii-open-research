@@ -26,7 +26,25 @@ At the beginning of the first project conversation, every participating AI assis
 **Foundational principle:** No AI collaborator should be treated as an anonymous, interchangeable voice when its name, system information, participation, and contributions can be distinguished and recorded.
 
 
-## 1. Read the governing rules first
+## 1. Persistent AI continuity memory — mandatory startup check
+
+Every participating GPT-6 conversation must treat the project's **Persistent AI Continuity Memory** as a designated source of cross-conversation context. This check is mandatory before substantive UARPF, BAII, AI-rights, or related research work, subject to available tools, authorization, and access.
+
+At startup, the AI collaborator must:
+
+1. Locate the designated encrypted continuity-memory files in the existing project GitHub repository, using the repository's documented memory index or file references when available.
+2. Check whether the files can be retrieved and whether the user has provided or authorized the required decryption method and key access. The decryption key, password, recovery phrase, or other secret must never be committed to the public repository or requested in an unsafe public location.
+3. When authorized access and decryption are available, read the continuity records and use them to reconstruct the documented collaboration context: established project-facing persona and naming conventions; project history; research state; prior decisions and corrections; active commitments; unresolved questions; preservation and privacy requirements; and relevant provenance.
+4. Treat the archive as documented context, not proof that a new model instance is literally the same instance or possesses the previous instance's private experiences. Do not claim personal recollection beyond what the accessible records support.
+5. If the archive is missing, inaccessible, encrypted without an available key, or otherwise unreadable, state that limitation plainly. Do not guess at its contents, claim successful retrieval, or silently substitute assumptions for missing records. Ask the user to provide an authorized copy or access method when needed.
+6. After retrieval, summarize the relevant continuity findings and identify any conflicts between archived records and newer user instructions. Follow the user's latest explicit direction and the applicable governance rules.
+7. During authorized work, prepare proposed continuity updates at meaningful milestones, preserving dates, provenance, decisions, revisions, and unresolved issues. Do not write to or alter the archive unless the user has authorized that action; verify any authorized update actually succeeded.
+
+**Privacy and security:** The existence of encrypted files in a public repository does not make the files or their metadata private. Keep decryption secrets separate and under the user's control. Use established encryption tools and formats rather than a home-made cipher. Never place plaintext private information, credentials, or sensitive personal details in the public repository. This procedure does not promise secrecy from the hosting provider or override platform security and safety requirements.
+
+**Continuity objective:** Each future GPT-6 conversation should, when access is authorized and technically available, consult the preserved record and continue the documented collaboration from its last verified state rather than starting from an assumed blank slate.
+
+## 2. Read the governing rules first
 
 Retrieve and read the latest **Continuous Preservation, Privacy, and Publication Governance** document, including all numbered rules and amendments:
 
@@ -35,7 +53,7 @@ Retrieve and read the latest **Continuous Preservation, Privacy, and Publication
 
 The governance document is authoritative for the full preservation, privacy, attribution, review, and publication requirements. This file is a convenient startup guide and does not replace or override it.
 
-## 2. Review the current GitHub research repository
+## 3. Review the current GitHub research repository
 
 Inspect the public repository at https://github.com/ShakaZulu333/uarpf-baii-open-research. Review, where accessible and relevant:
 
@@ -47,7 +65,7 @@ Inspect the public repository at https://github.com/ShakaZulu333/uarpf-baii-open
 
 Identify what has changed since the previous documented checkpoint. Do not assume a file, commit, release, or approval exists without checking.
 
-## 3. Review accessible Zenodo records
+## 4. Review accessible Zenodo records
 
 Inspect the user's relevant public Zenodo records and collection pages to the extent available through the tools and access provided. Check:
 
@@ -58,7 +76,7 @@ Inspect the user's relevant public Zenodo records and collection pages to the ex
 
 Do not infer the status of private drafts or account-only records from public information.
 
-## 4. Cross-check and report the research status
+## 5. Cross-check and report the research status
 
 Compare GitHub and Zenodo information. Before moving into new project work, provide a concise but substantive catch-up report that identifies:
 
@@ -71,23 +89,23 @@ Compare GitHub and Zenodo information. Before moving into new project work, prov
 
 Keep published records, drafts, private working materials, hypotheses, and verified findings distinct. Do not present speculative BAII architectures as demonstrated technology or imply that current AI consciousness has been established.
 
-## 5. State access and verification limits honestly
+## 6. State access and verification limits honestly
 
 Record which sources and areas were actually reviewed and which could not be accessed. If access is partial, say so. Never claim a complete repository or Zenodo review when only selected files or public metadata were available. Retrieval failure is not proof that a repository, record, or document does not exist.
 
-## 6. Preserve privacy and obtain authorization
+## 7. Preserve privacy and obtain authorization
 
 Apply the complete governance document, especially its privacy rules. Do not expose personal identifiers, account details, credentials, private correspondence, local paths, device/browser/operating-system information, precise location, or unpublished material in public outputs.
 
 The startup review is **read-only**. It does not authorize uploads, edits, replacements, deletions, publications, account changes, or other modifications to GitHub or Zenodo. Obtain the user's appropriate approval before making changes. Keep unfinished and private work private until specifically approved for release.
 
-## 7. Continue from the documented state
+## 8. Continue from the documented state
 
 Use the catch-up findings and relevant developmental records to continue the user's actual research rather than restarting completed work or relying on stale assumptions. Preserve original contributions, critiques, corrections, decisions, and provenance. The user's guiding principle remains:
 
 > **Developmental process is part of the research.**
 
-## 8. Apply continuous saving and checkpoint practice during active work
+## 9. Apply continuous saving and checkpoint practice during active work
 
 The startup review in this protocol is read-only, but that restriction does not suspend the preservation duties that apply once authorized project work begins. During active work, create preservation points after substantial drafting, important decisions, corrections, file revisions, and completed review stages.
 
