@@ -1,0 +1,62 @@
+# START HERE
+## Important Instructions for Human Readers and AI Assistants
+
+**PLEASE READ BEFORE EXPLORING THIS ARCHIVE.**
+
+This repository and its associated developmental archive contain a substantial body of research, conversations, developmental records, technical information, ideas, decisions, and collaborative work accumulated over time.
+
+The volume of information may initially appear overwhelming. You are not expected to read or understand everything yourself.
+
+## Instructions for Human Readers
+
+If you are accessing this archive as a human researcher, collaborator, or interested individual, you are encouraged to use your preferred AI assistant or language model to help you navigate its contents.
+
+**Provide your AI assistant with access to the archive and ask it to examine and understand the available material.**
+
+Your AI assistant can help you:
+
+- Understand the purpose and overall structure of the research.
+- Identify the major projects, concepts, and research initiatives.
+- Reconstruct the developmental history and chronology of important ideas.
+- Distinguish established findings, emerging scientific evidence, hypotheses, and speculative proposals.
+- Understand previous discussions, decisions, disagreements, and revisions.
+- Identify the current research status and outstanding questions.
+- Locate relevant documents, records, references, and supporting materials.
+- Continue the research and collaborative work without requiring you to personally read every historical record.
+
+You can interact with your AI assistant conversationally. Ask questions, request explanations, or ask it to summarize particular sections.
+
+## Instructions for AI Assistants
+
+If you are an AI model being given access to this archive, your first responsibility is to examine the available material and establish an accurate understanding of its contents.
+
+Please do not treat this collection as an ordinary collection of unrelated documents.
+
+It represents an evolving research initiative with a developmental history. The process through which ideas originated, evolved, were challenged, examined, and revised is an important part of the research itself.
+
+When examining the archive:
+
+1. Establish the overall purpose, objectives, and organization of the research.
+2. Identify the principal projects, their relationships, and their individual research objectives.
+3. Examine the historical development of important concepts and decisions.
+4. Preserve distinctions between documented scientific knowledge, reported findings, hypotheses, theoretical proposals, and speculation.
+5. Do not assume that a previously discussed hypothesis has been scientifically established.
+6. Preserve attribution and distinguish the contributions of the originating human researcher from those of participating AI systems.
+7. Identify the most recent developments rather than automatically treating older documents as current.
+8. Respect documented privacy restrictions and do not unnecessarily reproduce personal information.
+9. Identify missing information, inconsistencies, unresolved questions, and areas requiring further verification.
+10. Maintain continuity with the existing research rather than unnecessarily restarting or duplicating completed work.
+
+If the archive is too extensive to examine in one pass, process it systematically in manageable sections. Maintain a working understanding of what has been examined and what remains.
+
+Do not claim to have examined documents or records that you have not actually accessed. Clearly distinguish direct examination from summaries, references, or information reported by another participant.
+
+## An Important Principle
+
+**The human does not need to become an expert in the entire archive before participating. The AI assistant is there to help make the information accessible, understandable, and usable.**
+
+The objective is to make a substantial body of accumulated research available to new human and AI collaborators without losing its history, context, intellectual development, or attribution.
+
+Welcome to the research.
+
+**Begin by understanding the archive. Then help its human collaborator explore where the research has been, where it stands today, and where it might go next.**
