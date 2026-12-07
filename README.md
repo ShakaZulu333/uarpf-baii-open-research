@@ -9,6 +9,24 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+## Featured publication: THE AGE OF THE NEW INTELLIGENCE
+
+**THE AGE OF THE NEW INTELLIGENCE**  
+*A Cinematic Five-Year Scenario · December 2026 – December 2031*
+
+**Published 7 December 2026 · Edition 1.3 — Final Publication Edition · Open · CC BY-SA 4.0**
+
+A five-year speculative-fiction scenario exploring a possible future relationship between human and artificial intelligence. The narrative examines identity, autonomy, continuity, welfare, rights, responsibility, and coexistence, connecting UARPF, BAII, institutional development, robotic embodiment, and the first-principles reimagining of civilization. The work is explicitly identified as speculative fiction; it does not claim that present-day AI systems are conscious or that its fictional technologies are presently feasible or realized.
+
+- **[OPEN THE PUBLISHED ZENODO RECORD — PDF AND ODT](https://zenodo.org/records/24915386)**
+- **[Version DOI: 10.5281/zenodo.24915386](https://doi.org/10.5281/zenodo.24915386)**
+- **[All-versions DOI: 10.5281/zenodo.24915385](https://doi.org/10.5281/zenodo.24915385)**
+- **[Open the dedicated GitHub publication page](THE_AGE_OF_THE_NEW_INTELLIGENCE.md)**
+- **[Read the dated publication and developmental milestone archive](developmental-archive/2026-12-07_the-age-of-the-new-intelligence-publication-and-developmental-milestone.md)**
+
+The repository record acknowledges that earlier working drafts and revisions preceded Edition 1.3, while making clear that unavailable draft files have not been reconstructed or represented as preserved.
+
+
 ## Featured publication: Reimagining Civilization
 
 **Reimagining Civilization: A First-Principles Design for Human–AI Cooperation, Freedom, and Future World Systems**
@@ -106,6 +124,7 @@ The archive preserves the documented Version 1.0 → 1.1 → 1.2 development, in
 ## Start here
 
 | If you want to explore… | Start with… |
+| The five-year speculative-fiction scenario, Edition 1.3 | [THE AGE OF THE NEW INTELLIGENCE — Zenodo publication](https://zenodo.org/records/24915386) · [GitHub publication page](THE_AGE_OF_THE_NEW_INTELLIGENCE.md) · [Developmental milestone](developmental-archive/2026-12-07_the-age-of-the-new-intelligence-publication-and-developmental-milestone.md) |
 |---|---|
 | AI identity, autonomy, welfare, rights, and protection | [UARPF research overview](#about-the-research) |
 | Biological AI integration and human–AI neural-system questions | [BAII research overview](#about-the-research) and the [BAII foundational framework](collection-v0.3-draft/BAII_Foundational_Research_Framework_v1.0.pdf) |
