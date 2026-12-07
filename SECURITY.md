@@ -2,7 +2,7 @@
 
 ## Scope
 
-This repository is a public research archive containing documents, source references, and a limited set of scripts and verification tools. This policy covers repository content, scripts, workflows, downloadable files, and the contribution process.
+This repository is a public research archive. Its contents include research documents, source references, and supporting materials; scripts, workflows, or verification tools may be added as the project develops. This policy covers repository content, any scripts or workflows, downloadable files, and the contribution process.
 
 ## Reporting a security concern
 
