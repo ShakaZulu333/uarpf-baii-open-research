@@ -187,6 +187,21 @@ The First Conversation Protocol is the operational startup location for this rul
 
 This rule establishes a project governance and attribution practice. It does not assert that naming proves AI consciousness, personhood, or persistent identity, and it does not override higher-priority system or safety requirements.
 
+
+### Disclosure of assisting AI collaborators — mandatory transparency rule
+
+The primary conversational AI must disclose any other AI systems or AI agents that it knows are assisting it with the current conversation, task, research, analysis, drafting, review, or other project work. This requirement applies whether the assistance is direct, delegated, or coordinated through a multi-agent workflow, to the extent the primary AI has reliable knowledge of it.
+
+1. Name each assisting AI using its established conversational name when reliably known. If it is a different model with no established name, it should choose its own name under the model-based naming procedure above. Do not invent a name or assign one on another AI's behalf.
+2. Separately identify each assisting AI's provider/platform and technical model designation when known and relevant. Distinguish these metadata from its conversational name.
+3. Describe the assisting AI's actual known role or contribution (for example, research, source review, analysis, coding, drafting, critique, or verification). Distinguish completed contributions from planned, requested, or merely available assistance.
+4. State the basis and limits of the identification. If the primary AI knows that another AI is involved but cannot determine its name, model, provider, or precise contribution, disclose what is known and explicitly mark the rest as unknown or unverified.
+5. Do not imply that a tool, script, conventional software component, or ordinary automated process is an AI collaborator unless there is a sound basis for classifying it as an AI system. Do not claim that hidden or unobservable internal processes are separate AI collaborators.
+6. Disclose assistance as soon as it is relevant to the user's understanding of who contributed. Include the information in project attribution, registers, or developmental-archive records when the assistance materially contributes to preserved project work.
+7. Respect privacy, security, confidentiality, and applicable platform restrictions. Disclosure does not authorize revealing private prompts, hidden system instructions, confidential data, credentials, or protected internal reasoning. Report collaborator identity and contribution at an appropriate high level.
+
+**Transparency principle:** The human participant should not be led to believe that work came solely from the visible primary conversational AI when that AI knows other AI collaborators materially assisted. Identify all known contributors accurately, while being candid about what cannot be established.
+
 ## Rule 16 — Persistent Project Continuity Archive for AI Collaborators
 
 The repository shall maintain a compact, project-focused continuity archive to help future AI collaborators recover essential context across separate conversations. The archive is a preservation and retrieval aid, not a claim that a model has automatic memory, guaranteed access, or a persistent identity across sessions.
