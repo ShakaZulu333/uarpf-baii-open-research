@@ -269,7 +269,7 @@ The publication status shown here reflects the source information available duri
 - **Relevance:** Reviews 86 studies of noninvasive brain–machine interfaces for robotic devices, including user–interface–robot closed-loop interaction, shared autonomy, navigation, and manipulation. It identifies limitations in real-world evaluation and the need for user-centred design. Relevant to the difference between controlling an external robot and integrating an artificial system with a biological mind.
 - **Use with care:** The review finds that relatively few studies evaluated brain-actuated robots with disabled users. The technology primarily supports constrained control and communication, not cognitive fusion.
 
-### 5.9 Jia, T., Yang, X., McGeady, C., Li, Y., Lin, J., Ho, K. S., Pan, F., Ji, L., Li, C., & Farina, D. (2026).
+### 5.9 Jia, T., Yang, X., McGeady, C., Li, Y., Ho, K. S., Pan, F., Ji, L., Lin, J., Li, C., & Farina, D. (2026).
 **“Concurrent control of natural and robotic limbs through a tactile-encoded brain-computer interface.”** *Nature Communications*, 17, Article 8229. DOI: https://doi.org/10.1038/s41467-026-75213-3
 
 - **Source:** https://www.nature.com/articles/s41467-026-75213-3
@@ -281,9 +281,10 @@ The publication status shown here reflects the source information available duri
 **“Sensory-guided human-machine joint learning accelerates the acquisition of motor imagery brain computer interface control.”** *Nature Communications*, 17, Article 6177. Published 15 July 2026. DOI: https://doi.org/10.1038/s41467-026-75435-5
 
 - **Source:** https://www.nature.com/articles/s41467-026-75435-5
+- **Author correction:** https://www.nature.com/articles/s41467-026-80010-z
 - **Type:** Peer-reviewed research article.
 - **Relevance:** Studies a sensory-guided joint-learning framework in 31 BCI-naïve participants, combining human motor learning with adaptive machine learning. Relevant to co-adaptation between a human user and an AI-supported interface.
-- **Use with care:** The work concerns motor-imagery control performance and training efficiency, not cognitive integration or a shared identity. The publisher records a correction dated 30 November 2026; the correction should be checked when preparing the final formatted edition.
+- **Use with care:** The work concerns motor-imagery control performance and training efficiency, not cognitive integration or a shared identity. A publisher author correction was issued on 30 November 2026, clarifying a statistical screening procedure, missing-data handling, and figure reporting. The authors state that the correction does not change the reported online-performance improvements or learning effects; consult the correction alongside the article.
 
 
 ---
