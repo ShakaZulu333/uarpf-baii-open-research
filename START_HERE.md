@@ -16,7 +16,7 @@ The **[Human–AI Research Continuity and Knowledge Transfer Principle (HARKT)](
 
 This repository supports independent public review through the **[Open Research Continuity System (ORCS)](OPEN_RESEARCH_CONTINUITY_SYSTEM.md)**. Human and AI reviewers can begin with the [Public Research Index](PUBLIC_RESEARCH_INDEX.md) and follow the [Public Review Protocol](PUBLIC_REVIEW_PROTOCOL.md).
 
-ORCS uses only materials intentionally released in this public repository and clearly identified public sources. It is separate from private PAMCS continuity. A public review does not require—and reviewers must not request—private keys, private encrypted snapshots, private conversation exports, passwords, login details, or personal records. Private material is never made public automatically; a separate explicit publication decision and privacy/provenance review are required.
+ORCS uses only materials intentionally released in this public repository and clearly identified public sources. A public review does not require private credentials, private conversation exports, or personal records. Publication requires a separate explicit decision and privacy/provenance review.
 
 ## Instructions for Human Readers
 
