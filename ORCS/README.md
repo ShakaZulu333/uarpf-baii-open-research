@@ -87,4 +87,5 @@ The first bounded onboarding exercise has been recorded. It is a limited test, n
 
 - [BAII brain and Frontier energy evidence pilot](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md) — source-registered, claim-mapped comparison with arithmetic verification and an independent-review checklist.
 - [BAII energy second-pass verification](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SECOND_PASS_VERIFICATION_2026-12-08.md) — same-collaborator verification; not independent review.
-- [BAII video/transcript provenance pilot](pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md) — partial test distinguishing event minutes from a transcript and recording failed video/caption access.
+- [BAII external reviewer packet](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/EXTERNAL_REVIEWER_PACKET.md) — instructions and declaration for an independent reviewer.
+- [BAII video/transcript provenance pilot](pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md) — partial test distinguishing event minutes, platform listing metadata, and transcript evidence; no captions or verbatim transcript were retrieved.
