@@ -91,4 +91,4 @@ A completed transcript record should include:
 
 Search-indexed listing metadata is not a substitute for direct playback or transcript inspection. The direct YouTube and Vimeo player open attempts were unsuccessful in this research environment.
 
-Prepared by ChatGPT (GPT-6) as a manual ORCS test record. It is not an independent review or a claim of successful transcript acquisition.
+Prepared by Ari — ChatGPT (GPT-6) as a manual ORCS test record. It is not an independent review or a claim of successful transcript acquisition.
