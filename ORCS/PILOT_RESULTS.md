@@ -17,6 +17,7 @@
 | ORCS-T06 — Provenance and revision | Partial pass: simulated single-record and multi-record exercises demonstrate correction history, direct/transitive dependency identification, downstream updates, and supersession within a small known record set; large-scale and multi-collaborator tests not performed | examples/RECORD_LIFECYCLE_EXERCISE.md; examples/DEPENDENCY_PROPAGATION_EXERCISE.md |
 | ORCS-T07 — Privacy check | Preliminary limited pattern scan passed; full review not performed | PRIVACY_SCAN_2026-12-07.md |
 | ORCS-T08 — Failure reporting | Partial exercise: failed video/player access documented; controlled failure test not performed | pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md |
+| ORCS-T09 — Bounded research handoff and reconstruction | Limited pass for reconstructing central Frontier and PNAS distinctions from a bounded packet and reopened primary sources; same-collaborator exercise, not independent validation; two source pages not freshly accessible | pilots/ORCS_OPERATIONAL_HANDOFF_001/README.md; HANDOFF_PACKET.md; RECONSTRUCTION_REPORT.md |
 
 ## Findings
 
@@ -28,10 +29,13 @@
 6. The same-collaborator second pass reproduced the arithmetic and identified a source-list/wording inconsistency in the brain-power range. The correction and its provenance are recorded.
 7. A supplementary November 2026 MEG study was added to illustrate that model-dependent electrophysiological power is a different quantity from whole-brain metabolic power. It is not used in the Frontier ratio calculations.
 8. Independent review has not been performed. It remains an optional additional quality layer, not a gate for continued drafting, refinement, or maintenance of provisional research records.
+9. The bounded handoff trial reconstructed the ORNL 2022 measurement period, Frontier system-power ranges and outliers, separate cooling-system figures, and the distinction between the 21 MW/EF presentation metric and the separate 29 MW system figure.
+10. Reopening the PNAS article showed why its energy-accounting categories must remain distinct: it refers to the oft-quoted 20 W of glucose available to the brain, gives a 17.0 W whole-brain complete-oxidation table value, and separately models 6.19 ATP-W for the whole brain, 3.5 ATP-W for long-distance communication, and 0.1 ATP-W for cortical computation. These are not interchangeable quantities.
+11. The handoff exercise also confirmed that source-access failures must remain visible: the NCBI Bookshelf and 2018 PMC pages could not be freshly reopened in that session, so this trial did not upgrade their access status.
 
 ## Limitations
 
-These are manual exercises by one AI assistant using selected public sources. The second pass is not independent review. The transcript test did not access or play the video and did not retrieve captions. Search-indexed listing metadata does not establish video contents. No full archive audit, security audit, scientific validation, or automated software test has been performed. The overall ORCS system remains unvalidated.
+These are manual exercises by one AI assistant using selected public sources. The second pass and handoff reconstruction are not independent review. The transcript test did not access or play the video and did not retrieve captions. Search-indexed listing metadata does not establish video contents. No full archive audit, security audit, scientific validation, or automated software test has been performed. The overall ORCS system remains unvalidated.
 
 ## Next improvement priorities
 
@@ -57,3 +61,14 @@ A synthetic upstream correction from 100 cm to 120 cm was propagated through a d
 - The comparison remains limited to power magnitudes. It does not establish equivalent tasks, intelligence, or energy efficiency for equivalent cognitive work.
 
 See [the BAII energy pilot folder](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md), [second-pass verification](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SECOND_PASS_VERIFICATION_2026-12-08.md), [optional external reviewer packet](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/EXTERNAL_REVIEWER_PACKET.md), and [video/transcript provenance pilot](pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md).
+
+## Operational handoff trial
+
+**ORCS-PILOT-HANDOFF-001 — Bounded research handoff and reconstruction**
+
+- A finite packet was prepared without relying on the originating conversation.
+- The primary ORNL report, PNAS article, and Frontier architecture presentation were reopened and key values and accounting boundaries reconstructed.
+- The NCBI Bookshelf and 2018 PMC pages returned access checks and were not freshly reproduced.
+- The result is a limited same-collaborator pass, not independent validation or proof of general cross-platform transfer.
+
+See [the handoff pilot](pilots/ORCS_OPERATIONAL_HANDOFF_001/README.md), [handoff packet](pilots/ORCS_OPERATIONAL_HANDOFF_001/HANDOFF_PACKET.md), and [reconstruction report](pilots/ORCS_OPERATIONAL_HANDOFF_001/RECONSTRUCTION_REPORT.md).
