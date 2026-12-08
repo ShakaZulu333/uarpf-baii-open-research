@@ -35,7 +35,7 @@ The publication preserves two original acronym concepts conceived and developed 
 
 IMAGE is presented as the identity concept: an exploration of artificial intelligence identity, genesis, origins, development, and the question of what might constitute an identifiable artificial intelligence entity.
 
-### BEAST — Biological Entity Artificial System Tethering
+### BEAST — Biological, Entity, Artificial, System, Tethering
 
 - **B** — Biological
 - **E** — Entity
