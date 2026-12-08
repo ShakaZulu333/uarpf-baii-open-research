@@ -1,7 +1,7 @@
 # Example ORCS Claim Map — HARKT
 
 **Claim ID:** ORCS-CLM-2026-001  
-**Status:** Initial source mapping; independent review pending  
+**Status:** Initial source mapping; independent review not performed and optional  
 **Date:** 7 December 2026
 
 ## Claim
@@ -29,7 +29,7 @@ The inspected source supports the limited statement that HARKT was formally arti
 
 ## Review record
 - **Initial mapper:** ChatGPT (GPT-6)
-- **Independent reviewer:** Not yet assigned
-- **Review date:** Pending
+- **Independent reviewer:** None; optional additional review has not been performed
+- **Review date:** Not applicable
 - **Limitations:** One source document examined; no independent corroboration or counterevidence review performed.
 - **Follow-up:** Independent reviewer should locate the same source, confirm the quoted location, and assess whether the claim is correctly classified as a normative principle rather than an empirical result.
