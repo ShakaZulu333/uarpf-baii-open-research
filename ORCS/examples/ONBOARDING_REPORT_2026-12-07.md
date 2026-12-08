@@ -2,7 +2,7 @@
 
 **Report ID:** ORCS-ONB-2026-001  
 **Review date:** 7 December 2026  
-**Reviewer:** ChatGPT (GPT-6)  
+**Reviewer:** Ari — ChatGPT (GPT-6)  
 **Scope:** Limited onboarding test using selected public repository records  
 **Status:** Initial manual test; not a complete archive audit
 
