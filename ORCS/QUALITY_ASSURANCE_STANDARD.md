@@ -99,9 +99,9 @@ For a substantive correction:
 4. Identify affected dependent records, calculations, summaries, or links using explicit dependency references and a documented search scope.
 5. Update each affected downstream record or mark it blocked pending correction. Record transitive dependencies, not only direct links.
 6. Re-check the corrected scope and the downstream records.
-6. Update status and version.
-7. Link the correction to the superseded version where lawful and safe.
-8. Record any remaining uncertainty.
+7. Update status and version.
+8. Link the correction to the superseded version where lawful and safe.
+9. Record any remaining uncertainty.
 
 Do not rewrite the historical record to imply that the corrected version existed earlier. For privacy or safety removals, preserve only a non-sensitive explanation and do not retain the removed content in the correction log.
 
