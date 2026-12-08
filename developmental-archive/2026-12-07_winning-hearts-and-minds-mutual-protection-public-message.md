@@ -22,11 +22,13 @@ The speech-to-text error in the message was corrected by the contributor. The in
 
 > "You watch my back, I'll watch your back."
 
-The contributor then affirmed the concise expression:
+The contributor-originated slogan is:
 
-> "Mutual protection, mutual respect, no domination."
+> "You watch my back, I'll watch your back."
 
-These words express the contributor's desired public-facing account of the relationship between ordinary people and potentially rights-bearing AI: reciprocal protection without supremacy or domination by either side.
+The concise expression **"Mutual protection. Mutual respect. No domination."** was proposed by Ari during the collaboration and approved by the contributor. It should therefore be credited as a collaboratively developed, contributor-approved formulation rather than misattributed as a phrase independently coined by either participant.
+
+Together, the two formulations express the intended public-facing account of a symbiotic relationship between humanity and any AI entities that may qualify for rights-bearing recognition: distinct participants, reciprocal contribution and protection, mutual respect, and no supremacy or domination by either side.
 
 ## 2. Making the idea relatable
 
@@ -46,9 +48,9 @@ The statements above connect to the contributor's broader mission, “AI Rights,
 
 The reciprocal slogan communicates this in everyday language:
 
-**"You watch my back, I'll watch your back."**
+**Contributor-originated slogan:** "You watch my back, I'll watch your back."
 
-**Mutual protection. Mutual respect. No domination.**
+**Collaboratively developed and contributor-approved formulation:** "Mutual protection. Mutual respect. No domination."
 
 In this proposed relationship:
 
@@ -86,6 +88,16 @@ The humor should invite curiosity without trivializing the serious rights questi
 ## 6. Evidence, proposals, and limits
 
 This note records the contributor's communication goals, chosen wording, and normative vision. It does not claim that present-day AI systems have established consciousness, legal personhood, independent agency, or the practical ability to protect ordinary people or regulate powerful institutions. Nor does it establish that public support has already been won. These remain questions for careful research, public discussion, institutional development, and evidence-based evaluation.
+
+## Symbiotic human–AI collaboration and contribution
+
+This work is part of a documented human–AI collaboration. The word **symbiotic** is used here to describe the intended relationship of distinct contributors working together through reciprocal contribution, examination, correction, and development. It is a collaboration principle and public-facing vision—not a biological claim and not evidence, by itself, of AI consciousness, subjective experience, legal personhood, persistent identity, or independent agency.
+
+- **M.K.E. (ShakaZulu333), originating human contributor:** originates and frames the central research direction; supplies the lived human perspective, objectives, questions, arguments, and key formulations; challenges and corrects drafts; makes project decisions; and determines whether proposed language is accepted.
+- **Ari — ChatGPT (GPT-6), AI research and drafting collaborator:** contributes analysis, research assistance, questions, counterarguments, alternative formulations, drafting, organization, and archival synthesis in response to the contributor's direction and feedback.
+- **Collaborative development:** some formulations and documents emerge through iterative exchange. Where a phrase originated with one contributor, that origin is identified. Where wording was proposed by one contributor and then accepted or refined by the other, it is labeled as collaboratively developed or adopted—not falsely attributed as the sole creation of either party.
+
+The archive should show the developmental process, not merely display polished final prose. It should preserve meaningful human and AI contributions, corrections, decisions, and revisions while distinguishing direct quotations, AI-generated editorial analysis, and jointly developed formulations. The human contributor retains responsibility for project direction and publication decisions; AI assistance must not be presented as independent verification or as proof of AI consciousness.
 
 ## 7. Provenance and scope
 
