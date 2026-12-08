@@ -9,6 +9,8 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+> **Continuity-system notice (7 December 2026):** The former PAMCS encrypted continuity system is retired and is being removed from active branches and corrected historical guidance. Do not follow old PAMCS snapshot, vault, or decryption instructions. See the [PAMCS Retirement Notice](PAMCS_RETIREMENT_NOTICE.md).
+
 - **[Foundational principle: Human–AI Research Continuity and Knowledge Transfer (HARKT)](HUMAN_AI_RESEARCH_CONTINUITY_AND_KNOWLEDGE_TRANSFER_PRINCIPLE.md)** — the principle governing continuity, knowledge transfer, provenance, and responsible collaboration across AI systems and platforms. [Read its adoption and developmental record](developmental-archive/2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md).
 
 > **New to this research archive?** Start with **[START HERE — Instructions for Human Readers and AI Assistants](START_HERE.md)**. You do not need to read the entire collection yourself; your AI assistant can help examine the available materials, reconstruct context, and guide you through the research.
