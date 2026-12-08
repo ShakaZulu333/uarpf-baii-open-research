@@ -18,6 +18,7 @@
 | ORCS-T07 — Privacy check | Preliminary limited pattern scan passed; full review not performed | PRIVACY_SCAN_2026-12-07.md |
 | ORCS-T08 — Failure reporting | Partial exercise: failed video/player access documented; controlled failure test not performed | pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md |
 | ORCS-T09 — Bounded research handoff and reconstruction | Limited pass for reconstructing central Frontier and PNAS distinctions from a bounded packet and reopened primary sources; same-collaborator exercise, not independent validation; two source pages not freshly accessible | pilots/ORCS_OPERATIONAL_HANDOFF_001/README.md; HANDOFF_PACKET.md; RECONSTRUCTION_REPORT.md |
+| ORCS-T10 — Bounded record-level quality check | Limited pass: six source records, five claims, handoff report, and source template examined; one minor wording defect corrected and one template enhancement added | QA_CHECK_2026-12-08.md |
 
 ## Findings
 
@@ -32,6 +33,7 @@
 9. The bounded handoff trial reconstructed the ORNL 2022 measurement period, Frontier system-power ranges and outliers, separate cooling-system figures, and the distinction between the 21 MW/EF presentation metric and the separate 29 MW system figure.
 10. Reopening the PNAS article showed why its energy-accounting categories must remain distinct: it refers to the oft-quoted 20 W of glucose available to the brain, gives a 17.0 W whole-brain complete-oxidation table value, and separately models 6.19 ATP-W for the whole brain, 3.5 ATP-W for long-distance communication, and 0.1 ATP-W for cortical computation. These are not interchangeable quantities.
 11. The handoff exercise also confirmed that source-access failures must remain visible: the NCBI Bookshelf and 2018 PMC pages could not be freshly reopened in that session, so this trial did not upgrade their access status.
+12. A bounded record-level QA check applied the QA standard to the six BAII source records, five mapped claims, handoff report, and source template. It corrected one minor internal privacy-scan file-count mismatch and added structured optional quantitative measurement metadata to the source template. The result is limited and same-collaborator; existing records were not retroactively certified.
 
 ## Real-record dependency impact exercise
 
@@ -43,10 +45,10 @@ These are manual exercises by one AI assistant using selected public sources. Th
 
 ## Next improvement priorities
 
-1. Apply the new [Quality Assurance and Record Lifecycle Standard](QUALITY_ASSURANCE_STANDARD.md) to a small number of existing ORCS records and record any defects found.
-2. Test dependency discovery against a larger set of real, authorized research records and record the limits of manual search.
-3. Expand privacy review beyond a limited pattern scan, without collecting or reproducing private material.
-4. Continue the video/transcript test only if a lawful, accessible transcript or captions source becomes available; do not mislabel event minutes as a transcript.
+1. Test dependency discovery against a larger set of real, authorized research records and record the limits of manual search.
+2. Expand privacy review beyond a limited pattern scan, without collecting or reproducing private material.
+3. Continue the video/transcript test only if a lawful, accessible transcript or captions source becomes available; do not mislabel event minutes as a transcript.
+4. Consider applying the quantitative metadata fields to existing source records in a later controlled revision; no retroactive restructuring was performed in this QA pass.
 
 These priorities are improvement work, not prerequisites for continuing ordinary research.
 
