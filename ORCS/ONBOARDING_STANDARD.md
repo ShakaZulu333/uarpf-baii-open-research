@@ -46,7 +46,7 @@ Attribute work accurately. Distinguish human-originated research direction, huma
 
 ## 6. Privacy and permissions
 
-Use only authorized, relevant research materials. Do not request or expose credentials, private keys, personal emails, private correspondence, private conversation exports, or unrelated personal information. Do not access a collaborator's personal computer or account unless separately and explicitly authorized through an appropriate supported workflow. This project implementation does not require access to the user's Fedora computer.
+Use only authorized, relevant research materials. Do not request or expose credentials, private keys, personal emails, private correspondence, private conversation exports, or unrelated personal information. Do not access a collaborator's personal computer or account unless separately and explicitly authorized through an appropriate supported workflow. This project implementation does not require access to any contributor's personal computer.
 
 PAMCS is retired and must not be used or revived.
 
