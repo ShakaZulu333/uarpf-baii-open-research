@@ -63,7 +63,6 @@ For public code or technical procedures:
 7. Check whether failure paths avoid disclosing secrets or sensitive payloads.
 8. Report the difference between what the tests demonstrate and what they do not demonstrate.
 
-A synthetic test passing does not prove that a private production archive has been restored successfully. Retrieval, integrity verification, authenticated decryption, and reconciliation are distinct operations; public ORCS reviews do not perform private PAMCS decryption.
 
 ## 6. Review report template
 
