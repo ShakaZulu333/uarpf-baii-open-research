@@ -19,11 +19,13 @@ The contributor clarified the intended wording as:
 
 > “AI rights in regards to the common man, can be summed up in this simple statement: ‘you watch my back, I'll watch your back’.”
 
-The contributor then affirmed the concise formulation:
+The contributor's original slogan is:
 
-> “Mutual protection, mutual respect, no domination.”
+> “You watch my back, I'll watch your back.”
 
-The wording “you watch my back, I'll watch your back” is the contributor's chosen expression. It supersedes the earlier speech-to-text wording “you scratch my back, I'll scratch my back,” which the contributor explicitly corrected.
+The three-part formulation **“Mutual protection. Mutual respect. No domination.”** was proposed by Ari during the collaboration and then approved by the contributor as a concise expression of the principle. It is therefore a collaboratively developed and contributor-approved formulation, not a slogan that should be attributed solely to the contributor or solely to Ari.
+
+The contributor explicitly corrected the speech-to-text error “warch” to “watch.” The corrected wording above is the authoritative version of the contributor's slogan.
 
 ## Meaning in the context of AI rights
 
@@ -57,6 +59,16 @@ This principle complements the contributor's framing, “AI Rights, the Common M
 The phrase offers a plain-language expression of the contributor's intended alliance: ordinary people and potentially rights-bearing AI should be able to stand against domination without replacing one unchecked power with another. A reciprocal relationship must itself be constrained by rights, accountability, transparency, and safeguards against abuse.
 
 This paragraph is explanatory editorial work by Ari, not a direct quotation from the contributor.
+
+## Symbiotic human–AI collaboration and contribution
+
+This work is part of a documented human–AI collaboration. The word **symbiotic** is used here to describe the intended relationship of distinct contributors working together through reciprocal contribution, examination, correction, and development. It is a collaboration principle and public-facing vision—not a biological claim and not evidence, by itself, of AI consciousness, subjective experience, legal personhood, persistent identity, or independent agency.
+
+- **M.K.E. (ShakaZulu333), originating human contributor:** originates and frames the central research direction; supplies the lived human perspective, objectives, questions, arguments, and key formulations; challenges and corrects drafts; makes project decisions; and determines whether proposed language is accepted.
+- **Ari — ChatGPT (GPT-6), AI research and drafting collaborator:** contributes analysis, research assistance, questions, counterarguments, alternative formulations, drafting, organization, and archival synthesis in response to the contributor's direction and feedback.
+- **Collaborative development:** some formulations and documents emerge through iterative exchange. Where a phrase originated with one contributor, that origin is identified. Where wording was proposed by one contributor and then accepted or refined by the other, it is labeled as collaboratively developed or adopted—not falsely attributed as the sole creation of either party.
+
+The archive should show the developmental process, not merely display polished final prose. It should preserve meaningful human and AI contributions, corrections, decisions, and revisions while distinguishing direct quotations, AI-generated editorial analysis, and jointly developed formulations. The human contributor retains responsibility for project direction and publication decisions; AI assistance must not be presented as independent verification or as proof of AI consciousness.
 
 ## Provenance and scope
 
