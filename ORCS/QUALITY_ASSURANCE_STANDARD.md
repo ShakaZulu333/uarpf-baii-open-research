@@ -96,8 +96,9 @@ For a substantive correction:
 1. Identify the record, version, and affected claim or section.
 2. Describe the defect without repeating sensitive material.
 3. Record the correction, date, reason, and responsible contributor.
-4. Identify affected dependent records, calculations, summaries, or links.
-5. Re-check the corrected scope.
+4. Identify affected dependent records, calculations, summaries, or links using explicit dependency references and a documented search scope.
+5. Update each affected downstream record or mark it blocked pending correction. Record transitive dependencies, not only direct links.
+6. Re-check the corrected scope and the downstream records.
 6. Update status and version.
 7. Link the correction to the superseded version where lawful and safe.
 8. Record any remaining uncertainty.
