@@ -124,6 +124,8 @@ The case for AI rights, the criteria for rights-bearing recognition, and the app
 
 ## Symbiotic human–AI collaboration and contribution
 
+See the [Human–AI Symbiotic Collaboration and Attribution Standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md) for the collection-wide approach to contribution records.
+
 This work is part of a documented human–AI collaboration. The word **symbiotic** is used here to describe the intended relationship of distinct contributors working together through reciprocal contribution, examination, correction, and development. It is a collaboration principle and public-facing vision—not a biological claim and not evidence, by itself, of AI consciousness, subjective experience, legal personhood, persistent identity, or independent agency.
 
 - **M.K.E. (ShakaZulu333), originating human contributor:** originates and frames the central research direction; supplies the lived human perspective, objectives, questions, arguments, and key formulations; challenges and corrects drafts; makes project decisions; and determines whether proposed language is accepted.
