@@ -217,3 +217,16 @@ Additional source records registered in the AIPN/AIPI funding clarification:
 - [ORCS-SRC-2026-026 — AI Policy Network's official entity and funding disclosure](SOURCE_026_AI_POLICY_NETWORK_OFFICIAL_DISCLOSURE.md)
 - [ORCS-SRC-2026-027 — FEC record for the separate AIPN PAC](SOURCE_027_AI_POLICY_NETWORK_PAC_FEC.md)
 - [ORCS-SRC-2026-028 — AI Policy Institute's official entity profile](SOURCE_028_AI_POLICY_INSTITUTE_OFFICIAL_PROFILE.md)
+
+
+## Coxon amplification: FTI analysis and later clarification — 7 December 2026
+
+A further source materially refines the earlier chronology. FTI Consulting's 9 November 2026 analysis reports that Coxon later said he had “misspoke” when denying third-party involvement and acknowledged working with others to try to make the announcement viral. FTI cites a later X clarification, a CNN interview, and the 16 September WSJ profile.
+
+FTI reports three very early interactions by Encode-associated accounts: its founder retweeted 2 minutes 28 seconds after Coxon's post; its general counsel quote-posted 6 minutes 6 seconds after; and its national-security policy director retweeted 8 minutes 53 seconds after. FTI characterizes the broader distribution pattern as consistent, with **medium confidence**, with coordinated amplification by aligned advocacy efforts.
+
+This refines, but does not erase, the Washington Post's earlier account that Coxon said he had not worked with organizations to promote the announcement before posting and that he organized a group chat after posting. The later clarification means the research should not describe the amplification as solely spontaneous. It also does not establish that the resignation was fabricated, that Coxon was paid, that a donor directed the effort, or that the effort was designed to inflate Anthropic's valuation.
+
+FTI is a secondary professional-services analysis. Its article does not publish a complete underlying dataset or reproducible methodology. Attribute the exact timings and medium-confidence assessment to FTI unless independently reconstructed.
+
+See [SOURCE 029 — FTI Consulting analysis and Coxon clarification](SOURCE_029_FTI_COXON_AMPLIFICATION_ANALYSIS.md), claim-map entries TB-36 and TB-37, and the updated developmental archive. The exact 18-minute WSJ publication interval remains unverified.
