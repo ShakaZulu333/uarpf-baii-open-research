@@ -67,3 +67,8 @@ All four calculations reproduce. The annualized mean is derived from the report'
 - “Evaluating the gray and white matter energy budgets of human brain function” (2018): https://pmc.ncbi.nlm.nih.gov/articles/PMC6092772/
 - Gao et al. (2023), ORNL/TM-2023/3218: https://info.ornl.gov/sites/publications/Files/Pub207081.pdf
 - Atchley (2022), ORNL Frontier Architecture presentation: https://www.olcf.ornl.gov/wp-content/uploads/Frontiers-Architecture-Frontier-Training-Series-final.pdf
+
+
+## Project status addendum — 8 December 2026
+
+The recommendation above was recorded at the time of the second-pass verification. The project contributor has since stated that an external reviewer is not needed for continued ORCS refinement. No external review has been performed, and none is currently being pursued. This does not change the historical independence classification of this second pass: it remains a same-collaborator reproducibility check, not independent review. The optional checklist and reviewer packet are retained as reference materials only and are not prerequisites or blockers.
