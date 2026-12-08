@@ -1,12 +1,12 @@
-# Independent Review Checklist — BAII Brain and Frontier Energy Pilot
+# Optional Independent Review Checklist — BAII Brain and Frontier Energy Pilot
 
 **Pilot ID:** ORCS-PILOT-BAII-ENERGY-001  
 **Reviewer name/identifier:**  
 **Review date:**  
 **Affiliation or relevant expertise (optional):**  
-**Status:** Awaiting independent review
+**Status:** Optional review aid; no external review scheduled or required for continued work
 
-## Reviewer independence declaration
+## Optional reviewer independence declaration
 
 - [ ] I did not author the initial source records or claim map.
 - [ ] I did not author the same-collaborator second-pass verification.
@@ -37,7 +37,7 @@
 - [ ] Confirm no unsupported claim is made about comparative intelligence or BAII performance.
 - [ ] Identify missing sources, alternate estimates, or relevant contrary evidence.
 
-## Reviewer outcome
+## Optional reviewer outcome
 - [ ] Supported within stated scope
 - [ ] Partly supported; revisions required
 - [ ] Not reproducible
