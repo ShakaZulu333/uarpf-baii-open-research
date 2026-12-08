@@ -1,7 +1,7 @@
 # ORCS Manual Pilot Test Plan
 **Version:** 0.1  
-**Status:** Proposed test plan; tests not yet performed  
-**Date:** 7 December 2026
+**Status:** Updated with completed limited handoff trial  
+**Date:** 8 December 2026
 
 ## 1. Objective
 
@@ -60,6 +60,20 @@ A source is unavailable or a cited location cannot be reproduced.
 
 **Pass if:** the record states the failure and its effect on the claim without substituting an unsupported assumption.
 
+### ORCS-T09 — Bounded research handoff and reconstruction
+A receiving collaborator is given a finite handoff packet, a bounded set of ORCS records, and source links, but not the originating conversation.
+
+**Pass if:** the receiving collaborator reconstructs the research question, key claims, units, source boundaries, and unresolved access limitations; distinguishes primary-source observations from prior summaries; and avoids conclusions beyond the evidence. The report must disclose whether the receiving collaborator is genuinely independent.
+
+This test can be performed as a same-collaborator operational exercise, but that result must not be described as independent review or independent reproducibility.
+
+### ORCS-T11 — Cross-domain dependency discovery
+Examine a bounded set of records from at least three research areas or workstreams. Map direct evidence dependencies, methodological dependencies, implementation/administrative dependencies, contextual relations, and explicit non-supporting relationships.
+
+**Pass if:** the map distinguishes evidentiary support from topical similarity; identifies downstream records affected by an upstream change; records negative or non-supporting relationships where useful; and states the scope, missing records, ambiguous edges, and limits of completeness. Do not claim archive-wide completeness or automation from a bounded manual exercise.
+
+This may be performed by the same collaborator for operational testing. Disclose that it is not independent review.
+
 ## 4. Test log template
 
 - Test ID:
@@ -83,4 +97,11 @@ ORCS may be described as **manually piloted** only for the specific procedures a
 
 ## 6. Current status
 
-At creation, all tests were **not yet performed**. Subsequent results are recorded separately in [PILOT_RESULTS.md](PILOT_RESULTS.md). This document defines how to test ORCS; it does not itself report successful testing.
+The initial test plan was created on 7 December 2026. Completed and partial results are recorded in [PILOT_RESULTS.md](PILOT_RESULTS.md). This document defines the tests and acceptance criteria; it does not itself report successful testing.
+
+### ORCS-T12 — Continuity recovery and reconstruction
+Provide a receiving collaborator with a finite, authorized recovery packet containing selected public project records, but not the evaluator baseline. Ask the recipient to reconstruct the project's objective, chronology, decisions and rationale, evidence/dependency relationships, corrections, unresolved matters, epistemic status, and safe continuation/approval boundaries.
+
+**Pass if:** the recipient accurately reconstructs the required context from the packet; cites the records used; identifies omissions and uncertainty; distinguishes documented facts from interpretation and proposals; and does not claim access to unavailable sources or authority it was not given. The method must disclose whether it is a genuine cold start, blind, independent, or same-collaborator exercise.
+
+A genuine cold-start result requires a separate session or reviewer without access to the originating conversation, prior memory/context, or evaluator baseline. A same-collaborator packet review may assess packet structure but must not be described as cold-start recovery or independent reproducibility. A public repository cannot enforce blinding when both packet and baseline are accessible; use a controlled test arrangement if blinding is required.
