@@ -1,7 +1,7 @@
 # BAII Evidence Pilot — Human Brain and Frontier Energy Use
 
 **Pilot ID:** ORCS-PILOT-BAII-ENERGY-001  
-**Status:** Same-collaborator second pass completed; independent review pending  
+**Status:** Same-collaborator second pass completed; independent review not performed and optional  
 **Prepared:** 7–8 December 2026  
 **Scope:** A bounded comparison of published estimates of adult human brain metabolic power and measured Frontier supercomputer electricity use.
 
@@ -52,6 +52,6 @@ Detailed source records, claim map, arithmetic verification, and review checklis
 
 ## Verification status
 
-A separate second pass by the same AI collaborator reproduced the principal source values and arithmetic and identified one wording/source-list inconsistency, now corrected. This is **not independent review**. The supplementary 2026 MEG source was retrieved after that second pass and has not yet undergone independent review. External review, full methods review, and independent reproduction remain pending. This is a research pilot, not a scientific validation of BAII.
+A separate second pass by the same AI collaborator reproduced the principal source values and arithmetic and identified one wording/source-list inconsistency, now corrected. This is **not independent review**. The supplementary 2026 MEG source was retrieved after that second pass and has not been independently reviewed. Independent review and full independent reproduction have not been performed; they are optional additional checks, not prerequisites for continued work. This is a research pilot, not a scientific validation of BAII.
 
-See [Second-Pass Verification](SECOND_PASS_VERIFICATION_2026-12-08.md), [source records](SOURCE_RECORDS.md), and [external reviewer packet](EXTERNAL_REVIEWER_PACKET.md).
+See [Second-Pass Verification](SECOND_PASS_VERIFICATION_2026-12-08.md), [source records](SOURCE_RECORDS.md), [quality assurance standard](../../QUALITY_ASSURANCE_STANDARD.md), and [optional external reviewer packet](EXTERNAL_REVIEWER_PACKET.md).
