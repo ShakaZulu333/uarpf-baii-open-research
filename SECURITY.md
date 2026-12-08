@@ -25,14 +25,6 @@ Where safe and appropriate, provide:
 
 Do not access, alter, retrieve, decrypt, or disclose another person's private information while investigating.
 
-## PAMCS and ORCS separation
-
-PAMCS is private continuity infrastructure. ORCS is the public research continuity workflow. The public repository must not contain PAMCS decryption keys, passwords, recovery codes, decrypted private snapshots, private conversation exports, or personal account data.
-
-Public reviewers must never be asked to supply private credentials. Synthetic test data and test-only keys are the only acceptable materials for public automated tests.
-
-The presence of an encrypted payload does not make it harmless: ciphertext, metadata, version history, and file size are public when committed. Any decision to publish, retain, migrate, or remove encrypted PAMCS payloads must be documented and approved separately. Removing a file in a later commit does not erase prior Git history or copies made by others.
-
 ## Review and disclosure
 
 Reports will be assessed in good faith. Maintainers may investigate, prepare a correction, and coordinate responsible disclosure. No fixed response or remediation timeline is promised. Avoid public disclosure of unpatched vulnerabilities or sensitive proof-of-concept details while a report is assessed.
@@ -43,4 +35,3 @@ GitHub hosting does not certify every file or executable artifact. Verify publis
 
 ## Privacy
 
-Do not include passwords, authentication codes, recovery codes, API keys, private email addresses, account identifiers, private conversation links, decrypted PAMCS contents, or unrelated personal information in public reports or commits.
