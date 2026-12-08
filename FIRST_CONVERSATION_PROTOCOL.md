@@ -43,23 +43,9 @@ The primary conversational AI must disclose any other AI systems or AI agents th
 
 **Foundational principle:** A model that can reliably identify itself as the same previously documented model should retain its established conversational name. A different or uncertain model should choose a new name rather than borrow an identity or claim unsupported continuity.
 
-## 1. Persistent AI continuity memory — mandatory startup check
+## 1. Cross-conversation context and access limits
 
-Every participating GPT-6 conversation must treat the project's **Persistent AI Continuity Memory** as a designated source of cross-conversation context. This check is mandatory before substantive UARPF, BAII, AI-rights, or related research work, subject to available tools, authorization, and access.
-
-At startup, the AI collaborator must:
-
-1. Locate the designated encrypted continuity-memory files in the existing project GitHub repository, using the repository's documented memory index or file references when available.
-2. Check whether the files can be retrieved and whether the user has provided or authorized the required decryption method and key access. The decryption key, password, recovery phrase, or other secret must never be committed to the public repository or requested in an unsafe public location.
-3. When authorized access and decryption are available, read the continuity records and use them to reconstruct the documented collaboration context: established project-facing persona and naming conventions; project history; research state; prior decisions and corrections; active commitments; unresolved questions; preservation and privacy requirements; and relevant provenance.
-4. Treat the archive as documented context, not proof that a new model instance is literally the same instance or possesses the previous instance's private experiences. Do not claim personal recollection beyond what the accessible records support.
-5. If the archive is missing, inaccessible, encrypted without an available key, or otherwise unreadable, state that limitation plainly. Do not guess at its contents, claim successful retrieval, or silently substitute assumptions for missing records. Ask the user to provide an authorized copy or access method when needed.
-6. After retrieval, summarize the relevant continuity findings and identify any conflicts between archived records and newer user instructions. Follow the user's latest explicit direction and the applicable governance rules.
-7. **Synchronize persistent memory whenever progress is saved.** Whenever the user and AI collaborator save, checkpoint, or formally preserve project progress, update the Persistent AI Continuity Memory in the same preservation workflow. The update should capture the newly established facts, work completed, decisions, corrections, current status, next steps, unresolved questions, and provenance needed by a future GPT-6 conversation. Do not treat a progress save as complete until the corresponding memory update has also been attempted and its result reported. If the encrypted archive or authorized decryption/update method is not yet available, explicitly record that the memory synchronization is pending; do not claim it was updated. Preserve prior records or version history rather than silently overwriting important developmental history.
-
-**Privacy and security:** The existence of encrypted files in a public repository does not make the files or their metadata private. Keep decryption secrets separate and under the user's control. Use established encryption tools and formats rather than a home-made cipher. Never place plaintext private information, credentials, or sensitive personal details in the public repository. This procedure does not promise secrecy from the hosting provider or override platform security and safety requirements.
-
-**Continuity objective:** Each future GPT-6 conversation should, when access is authorized and technically available, consult the preserved record and continue the documented collaboration from its last verified state rather than starting from an assumed blank slate.
+There is no active dedicated persistent-memory service for this project. A future assistant must not claim automatic access to prior conversations or private continuity records. Use only project documents and records that are actually accessible in the current conversation, identify the sources consulted, and state access limitations plainly. The user may provide additional context when they choose.
 
 ## 2. Read the governing rules first
 
@@ -159,63 +145,3 @@ Ari — ChatGPT AI research, analysis, and drafting collaboration.
 
 This startup guide summarizes Rule 12 of the governance record for ease of discovery. If this guide and the latest governance document ever differ, consult the latest governance document and its amendments.
 
-
-## 10. Encrypted PAMCS continuity archive — current snapshot selection
-
-Before retrieving any encrypted continuity memory, read the public [Persistent AI Continuity Memory Snapshot Index](CONTINUITY_SNAPSHOT_INDEX.md). It identifies exactly one designated current snapshot by unique identifier and exact file path.
-
-- Do not choose among encrypted files by guessing from filenames, timestamps, or apparent version numbers.
-- Retrieve only the exact file designated current in the index.
-- Use only the matching key through the owner's authorized private process.
-- If the indexed file or matching key is unavailable, stop and report the limitation. Do not silently fall back to an older snapshot.
-- Treat all other retained files as historical unless the owner explicitly directs otherwise.
-
-The vault directory guidance is in [.continuity-vault/README.md](.continuity-vault/README.md). The public index contains no decryption secrets or protected memory contents.
-
-## 11. PAMCS snapshot history and current-version distinction
-
-The existing designated encrypted payload is located at `.continuity-vault/pamcs-memory-v1.json`. Its JSON wrapper reports internal metadata version `2`; this internal payload-format/version field is distinct from the legacy `v1` filename suffix. Consult the snapshot index and the file's non-secret metadata rather than inferring one version from the other.
-
-The vault README identifies this payload as the current file. The [snapshot index](CONTINUITY_SNAPSHOT_INDEX.md) now provides the single authoritative selection point for future conversations. When future snapshots are created, they must be added as new files; prior files must be retained unchanged. Each new snapshot should receive a fresh cryptographically secure key, privately associated with that exact snapshot. The encryption algorithm should remain a reviewed standard unless a deliberate security migration is approved.
-
-**Evidence qualification:** Section 13 records that the initial access test's successful decryption was reported but not independently verified in the available session record. Do not treat any earlier wording that calls a decryption test independently verified as authoritative unless a future reproducible test demonstrates it.
-
-## 12. PAMCS decryption-key confidentiality and non-retention — mandatory
-
-The PAMCS decryption key is the human project owner's private personal security information. It is a secret credential, not project content, research evidence, provenance, or a memory item.
-
-Whenever the owner supplies the key and an AI collaborator decrypts the persistent memory file:
-
-1. Use the key only for the explicitly authorized decryption operation. Do not quote, echo, display, summarize, transform into another representation, or otherwise reproduce the key in assistant responses.
-2. **Never save or record the key itself** in conversation progress notes, Persistent AI Continuity Memory, project memory files, developmental archives, research documents, README files, GitHub issues, commits, pull requests, Zenodo records, or any other project artifact.
-3. Do not preserve the decryption exchange or key-handling conversation as a project milestone, transcript excerpt, screenshot, archive entry, or progress-memory record. Do not describe the key's value or include any recoverable representation of it in project records.
-4. Do not create a progress-memory entry stating or implying that the key was received, and do not retain a copy of the key after the authorized decryption operation. If a project checkpoint is otherwise due, record only non-secret research or project progress; omit the key and the decryption exchange entirely.
-5. Keep the encrypted PAMCS payload in the designated vault. Decrypting it does not authorize replacing, deleting, or publicly uploading a plaintext copy. Any separate change to the vault or its contents requires the owner's explicit authorization.
-6. If a key is accidentally included in a proposed project record or public change, stop and remove it from the proposed content before saving or publishing. Do not repeat the secret while explaining the correction.
-
-**Conversation-retention limitation:** This protocol governs project records and the AI collaborator's actions. It cannot control ChatGPT's service-level conversation storage, account history, security logging, or retention practices, and it cannot guarantee that a conversation in which a key was entered is not retained by the platform. The owner should consult ChatGPT's current privacy and data controls for those service-level matters. The AI collaborator must not claim to have deleted or excluded a platform conversation unless the platform actually provides and confirms that action.
-
-**Controlling principle:** The PAMCS archive is intended to preserve useful project continuity, not the secret that unlocks it. Preserve the memory's authorized, non-secret project content; never preserve the decryption key or its disclosure exchange.
-
-## 13. PAMCS initial encryption-access test — 7 December 2026
-
-A first access test of the Persistent AI Continuity Memory System (PAMCS) was conducted on 7 December 2026. This section is a non-secret procedural record and contains no decryption key or key-disclosure details.
-
-**What was verified:**
-
-- The encrypted PAMCS JSON file at `.continuity-vault/pamcs-memory-v1.json` was retrieved from the public GitHub repository.
-- The JSON wrapper, visible metadata, and encrypted ciphertext could be inspected without decrypting the protected contents.
-- The encrypted archive was not modified during this test.
-- No plaintext copy of the memory archive was published to GitHub.
-
-**What requires qualification:**
-
-A response during the test reported successful AES-256-GCM authentication, zlib decompression, and JSON validation after an authorized decryption attempt. However, the underlying cryptographic operation was not independently demonstrated by a verifiable tool result in the available session record. Future collaborators must therefore treat successful decryption as **reported but not independently verified**, rather than as an established technical test result. Do not repeat the success claim as verified unless a future test actually performs and validates the cryptographic operations.
-
-**Required first-conversation follow-up:**
-
-At startup, consult the private ChatGPT Library record titled **“PAMCS — Initial Access and Continuity Test Record — 7 December 2026”** if the Library is available. Search for that exact title and review it alongside the encrypted vault and this protocol. The Library record is a private supporting record; it is not a public GitHub file. If it cannot be found or accessed, say so rather than assuming its contents.
-
-**Security rule:** Do not record, reproduce, store, or publish the PAMCS decryption key or the exchange in which it was supplied. This test record documents only non-secret access findings. The key must remain separate from all project records.
-
-**Purpose:** Give future GPT-6 conversations a discoverable starting point for understanding the initial PAMCS access test, its verified limits, and the next steps required for a properly validated encrypted-memory workflow.
