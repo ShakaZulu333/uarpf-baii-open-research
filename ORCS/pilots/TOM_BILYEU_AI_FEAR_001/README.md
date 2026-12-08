@@ -197,3 +197,17 @@ Additional source records registered in the Senate testimony and executive-order
 - [ORCS-SRC-2026-023 — 2024 BIS proposed reporting rule](SOURCE_023_BIS_2024_PROPOSED_REPORTING_RULE.md)
 - [ORCS-SRC-2026-024 — POLITICO reporting on RAND's role and funding](SOURCE_024_POLITICO_RAND_BIDEN_EO.md)
 - [ORCS-SRC-2026-025 — Executive Order 14148 rescission of EO 14110](SOURCE_025_EXECUTIVE_ORDER_14148_RESCISSION.md)
+
+
+## AIPN versus AIPI — funding and legal-entity clarification
+
+A further entity-level check was completed because the earlier discussion and some public commentary risked conflating AI Policy Network (AIPN) with AI Policy Institute (AIPI).
+
+- **AIPN** is a 501(c)(4) social-welfare advocacy organization. Its own Support page says it relies primarily on individual contributions, does not receive funding from for-profit organizations, and does not publicly disclose donor identities. It says it is not itself a PAC.
+- **AIPI** is a separate donor-supported 501(c)(3) research and polling organization. AIPI identifies Daniel Colson as its founder and executive director; it says he separately founded and leads AIPN.
+- The SFF 2025 recommendation table lists a grant recommendation for **AIPI**, not AIPN. It does not establish a grant to AIPN.
+- The FEC separately lists an affiliated **AIPN PAC**. This is a separate committee from the AIPN 501(c)(4) operating organization. Its displayed records show $140,000 in individual contributions and no contributions from other committees; that does not establish corporate funding of AIPN or the PAC.
+
+This means the claim that the three accounts named in the amplification allegation all received money from the same two billionaires is not established by the records examined. Two of the organizations have documented SFF-related funding relationships; the third's donor identities are not publicly disclosed and its own stated funding model is primarily individual contributions. The fact that the organizations share personnel or work in adjacent policy areas does not prove a shared donor or coordinated message.
+
+See source records 026–028.
