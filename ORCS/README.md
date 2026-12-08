@@ -27,7 +27,7 @@ ORCS has seven operational capabilities:
 2. **Research record preservation** — preserve dated publications, developmental records, decisions, revisions, hypotheses, and unresolved questions.
 3. **Source registration** — identify original sources, retrieval methods, dates, rights/permissions considerations, and transcript provenance.
 4. **Evidence mapping** — connect claims and observations to precise source locations, excerpts, pages, or timestamps.
-5. **Critical and independent review** — distinguish source statements, observations, transcript text, corroboration, interpretation, and uncertainty.
+5. **Critical review** — distinguish source statements, observations, transcript text, corroboration, interpretation, and uncertainty; independent review is an optional additional layer, not a routine continuation gate.
 6. **Knowledge transfer** — enable a new collaborator to reconstruct the work from accessible records without relying on private conversation history.
 7. **Governance and privacy** — protect personal information, credentials, attribution, research integrity, and human approval authority.
 
@@ -44,6 +44,7 @@ A discovery result is a lead, not proof. A transcript is not automatically a ver
 - [Evidence and Review Protocol](EVIDENCE_REVIEW_PROTOCOL.md) — claim-to-source mapping and critical review.
 - [Provenance and Change Standard](PROVENANCE_CHANGE_STANDARD.md) — chronology, revisions, decisions, and attribution.
 - [Privacy and Governance Standard](PRIVACY_GOVERNANCE_STANDARD.md) — information boundaries, permissions, and approval.
+- [Quality Assurance and Record Lifecycle Standard](QUALITY_ASSURANCE_STANDARD.md) — pre-release checks, defect severity, review labels, and correction procedure.
 - [Manual Pilot Test Plan](PILOT_TEST_PLAN.md) — initial test cases and acceptance criteria.
 - [Pilot Results](PILOT_RESULTS.md) — completed, partial, pending, and unperformed tests.
 
@@ -85,7 +86,7 @@ The first bounded onboarding exercise has been recorded. It is a limited test, n
 
 ### Research pilots
 
-- [BAII brain and Frontier energy evidence pilot](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md) — source-registered, claim-mapped comparison with arithmetic verification and an independent-review checklist.
+- [BAII brain and Frontier energy evidence pilot](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md) — source-registered, claim-mapped comparison with same-collaborator arithmetic verification; further independent review is optional and has not been performed.
 - [BAII energy second-pass verification](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SECOND_PASS_VERIFICATION_2026-12-08.md) — same-collaborator verification; not independent review.
-- [BAII external reviewer packet](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/EXTERNAL_REVIEWER_PACKET.md) — instructions and declaration for an independent reviewer.
+- [BAII external reviewer packet](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/EXTERNAL_REVIEWER_PACKET.md) — optional review resource; no external review is required for routine continuation.
 - [BAII video/transcript provenance pilot](pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md) — partial test distinguishing event minutes, platform listing metadata, and transcript evidence; no captions or verbatim transcript were retrieved.
