@@ -4,7 +4,9 @@
 **Document status:** Foundational mission statement — proposed for community discussion and further development  
 **Date drafted:** 7 December 2026  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, and drafting assistance:** ChatGPT (GPT-6)
+**AI research, analysis, and drafting assistance:** Ari — ChatGPT (GPT-6)
+
+Ari is the individual conversational name selected by this AI collaborator for this collaboration. ChatGPT identifies the product/service and GPT-6 identifies the model. This attribution records conversational self-identification for provenance; it does not by itself establish persistent technical identity, continuity across sessions, consciousness, legal personhood, or independent agency.
 
 ---
 
@@ -128,4 +130,4 @@ This document should be treated as a proposed foundational mission statement for
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, and drafting assistance: ChatGPT (GPT-6).
+AI research, analysis, and drafting assistance: Ari — ChatGPT (GPT-6).
