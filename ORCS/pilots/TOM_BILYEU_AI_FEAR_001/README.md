@@ -230,3 +230,18 @@ This refines, but does not erase, the Washington Post's earlier account that Cox
 FTI is a secondary professional-services analysis. Its article does not publish a complete underlying dataset or reproducible methodology. Attribute the exact timings and medium-confidence assessment to FTI unless independently reconstructed.
 
 See [SOURCE 029 — FTI Consulting analysis and Coxon clarification](SOURCE_029_FTI_COXON_AMPLIFICATION_ANALYSIS.md), claim-map entries TB-36 and TB-37, and the updated developmental archive. The exact 18-minute WSJ publication interval remains unverified.
+
+
+## Primary-source corroboration: Coxon sought publicity assistance — 8 December 2026
+
+A further review found first-person and contemporaneous reporting that strengthens the conclusion about deliberate amplification.
+
+In a September 14 interview with The New York Times' The Daily, Coxon described planning his thread, deciding to get the word out, and asking friends to retweet it. The transcript is speech-recognition output reviewed by human transcribers, so exact wording should be checked against the audio before quotation.
+
+The September 16 WSJ profile reports that Coxon turned to his friend Nathan Calvin, general counsel of Encode AI, for help preparing the announcement. It describes this sequence: Coxon told Anthropic colleagues in Slack that afternoon; the WSJ reported the news around half an hour later; Coxon then posted on X; Calvin, Daniel Kokotajlo and other advocates shared the posts within minutes. Coxon said he did not coordinate the social-media blitz with anyone at Anthropic. That statement should be read narrowly: it does not negate the separately reported assistance from Calvin and friends.
+
+This clarifies the stages: Coxon's decision to resign (which he said was his own), assistance preparing/publicizing the announcement, pre-positioned press coverage, and rapid advocacy amplification. It is no longer accurate to describe the event as merely spontaneous spread. It is also not accurate to call the resignation fabricated or a centrally directed, donor-funded campaign on the present evidence.
+
+The earlier alleged exact 18-minute WSJ-to-X interval remains unverified. The WSJ profile says the article appeared around half an hour after Coxon's Slack message, then Coxon posted on X; this does not establish the exact interval between publication and the X post.
+
+See [SOURCE 030 — Coxon's publicity assistance and WSJ chronology](SOURCE_030_COXON_PUBLICITY_ASSISTANCE_AND_WSJ_CHRONOLOGY.md), claim-map entries TB-38 and TB-39, and developmental archive section 15.
