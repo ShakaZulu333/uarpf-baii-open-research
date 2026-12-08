@@ -415,3 +415,8 @@ The [7 December 2026 developmental research record](developmental-archive/2026-1
 ## Supplemental research cross-reference
 
 A second evidence pass found publicly documented AI advocacy and creator-funding programs, as well as reported pro-AI influencer campaigns. The updated [ORCS claim map](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/CLAIM_MAP.md) and [developmental provenance record](developmental-archive/2026-12-07_tom-bilyeu-ai-fear-regulatory-capture-research-provenance.md) distinguish disclosed advocacy, undisclosed sponsor concerns, donor/investor overlap, and the still-unproven allegation of a covert campaign to inflate valuations.
+
+ 
+## Additional ORCS evidence update — transcript and chronology audit
+
+The 7 December 2026 follow-up adds a timestamped third-party ASR transcript, Coxon's Axios interview, the Washington Post's chronology interview, official SFF grant recommendations, official Sanders/Casar bill chronology, OpenAI's policy statement, Anthropic's Public First Action disclosure, and additional ownership/funding context. The [updated ORCS pilot](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/README.md) and [claim map](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/CLAIM_MAP.md) distinguish post-publication amplification from prearranged coordination and include material counterevidence. The original video remains pending direct audiovisual examination.
