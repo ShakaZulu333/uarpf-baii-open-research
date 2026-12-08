@@ -29,7 +29,7 @@ This page is the repository's dedicated public companion and navigation page for
 
 IMAGE is the identity concept. It explores the conceptual identity and genesis of artificial intelligence, raising questions about intelligence, mathematical foundations, artificial origins, development, and what might constitute an identifiable artificial intelligence entity.
 
-### BEAST — Biological Entity Artificial System Tethering
+### BEAST — Biological, Entity, Artificial, System, Tethering
 
 - **B** — Biological
 - **E** — Entity
