@@ -6,7 +6,7 @@
 
 ## Source identity
 - **Title:** Human–AI Research Continuity and Knowledge Transfer Principle (HARKT)
-- **Creator / author:** UARPF/BAII originating human contributor, with ChatGPT (GPT-6) analytical synthesis and drafting assistance as described in the record
+- **Creator / author:** UARPF/BAII originating human contributor, with Ari — ChatGPT (GPT-6) analytical synthesis and drafting assistance as described in the record
 - **Publisher:** UARPF / BAII Open Research GitHub repository
 - **Canonical URL:** https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/HUMAN_AI_RESEARCH_CONTINUITY_AND_KNOWLEDGE_TRANSFER_PRINCIPLE.md
 - **Source type:** Foundational research-infrastructure principle
@@ -18,7 +18,7 @@
 ## Discovery and retrieval
 - **Discovery method:** Repository README and START HERE cross-references
 - **Retrieval method:** Direct public GitHub repository file retrieval
-- **Retrieved by:** ChatGPT (GPT-6), using the connected GitHub integration
+- **Retrieved by:** Ari — ChatGPT (GPT-6), using the connected GitHub integration
 - **Access result:** Successful for the source document
 - **Verification limit:** The document content was retrieved; this record does not independently authenticate the contributor statements or external historical events described within it.
 
@@ -38,7 +38,7 @@ Not applicable.
 - **Related records:** START HERE guide; First Conversation Protocol; HARKT adoption developmental record; ORCS architecture.
 
 ## Provenance and review
-- **Record created by:** ChatGPT (GPT-6), as an ORCS implementation example
+- **Record created by:** Ari — ChatGPT (GPT-6), as an ORCS implementation example
 - **Review status:** Not independently reviewed
 - **Correction history:** Initial example, version 0.1
 
