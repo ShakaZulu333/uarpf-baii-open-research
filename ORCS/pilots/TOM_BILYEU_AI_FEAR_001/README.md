@@ -245,3 +245,16 @@ This clarifies the stages: Coxon's decision to resign (which he said was his own
 The earlier alleged exact 18-minute WSJ-to-X interval remains unverified. The WSJ profile says the article appeared around half an hour after Coxon's Slack message, then Coxon posted on X; this does not establish the exact interval between publication and the X post.
 
 See [SOURCE 030 — Coxon's publicity assistance and WSJ chronology](SOURCE_030_COXON_PUBLICITY_ASSISTANCE_AND_WSJ_CHRONOLOGY.md), claim-map entries TB-38 and TB-39, and developmental archive section 15.
+
+
+## DEY. and the PR-firm allegation — 8 December 2026
+
+The next source check separates later media booking from the original launch.
+
+Pirate Wires reported on September 24 that it had seen a September 9 email in which DEY. Ideas + Influence sought to book Coxon for an interview. It also cited two unnamed sources familiar with the firm's involvement. The email date is the day after Coxon's September 8 X post. The report does not, by itself, establish that DEY. helped prepare the original statement or that Coxon had formally retained the firm before posting.
+
+Nate Soares later said, as reported by FTI Consulting and Everything-PR, that he introduced Coxon to DEY. after the post passed 100,000 likes, roughly within 24 hours. This places the reported introduction after the post had already gone viral. The most defensible conclusion is post-publication media-booking assistance, not established pre-launch orchestration.
+
+A separate timestamp cross-check now supports the reported 18-minute gap between the original WSJ breaking-news article (reported at 7:46 p.m. Eastern) and Coxon's first X post (approximately 8:04 p.m. Eastern). The interval is corroborated by secondary timestamp records, but direct first-party WSJ and X metadata remain to be retrieved. The interval alone does not prove improper coordination, particularly because the WSJ profile reports Coxon had spoken to a reporter before posting.
+
+See [SOURCE 031 — DEY. post-publication booking allegation and timestamp reconciliation](SOURCE_031_DEY_POST_PUBLICATION_BOOKING_AND_TIMESTAMP_RECONCILIATION.md), claim-map entries TB-40 and TB-41, and developmental archive section 16.

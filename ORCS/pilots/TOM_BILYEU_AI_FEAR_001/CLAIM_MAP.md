@@ -212,3 +212,24 @@ The following remain unproven: a fabricated resignation, payment to Coxon, donor
 - WSJ profile, 16 September 2026: https://www.wsj.com/tech/ai/jacob-coxon-quit-anthropic-ai-safety-3f4e877c  
 - Syndicated WSJ copy: https://www.tovima.com/wsj/the-anonymous-math-geek-who-quit-anthropic-and-became-the-face-of-ai-safety/amp/  
 - FTI Consulting, 9 November 2026: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding
+
+
+## DEY. PR-firm allegation and timestamp reconciliation — 8 December 2026
+
+| ID | Proposition | Evidence examined | Updated outcome | Limitation |
+|---|---|---|---|---|
+| TB-40 | DEY. Ideas + Influence helped arrange Coxon's media appearances after his initial post went viral. | Pirate Wires' September 24 report says it reviewed a September 9 booking email and cites two unnamed sources; FTI and Everything-PR report Nate Soares said he introduced Coxon to DEY. after the post passed 100,000 likes. | **Post-publication booking effort is supported as an attributed report; later introduction is supported as a reported clarification.** The best-supported chronology places DEY.'s involvement after the original post was public and viral. | The booking email has not been independently inspected here; it does not establish a formal contract, the beginning of any relationship, or pre-launch involvement. |
+| TB-41 | The original WSJ article preceded Coxon's X thread by about 18 minutes. | Secondary timestamp records report WSJ publication at 7:46 p.m. ET and Coxon's X post at about 8:04 p.m. ET on September 8, 2026. | **Corroborated by secondary timestamp records; primary-metadata verification pending.** The claim should no longer be described as wholly unsupported. | The first-party WSJ publication metadata and original X event record were not independently retrieved in this session. The interval alone does not prove improper coordination. |
+
+### Stage distinction
+
+The available evidence supports a multi-stage sequence: Coxon decided to resign; sought help from friends and Nathan Calvin of Encode; spoke with WSJ before posting; received rapid first-hour amplification from Encode-associated accounts; and DEY. was reportedly seeking media bookings the following day. Soares' reported clarification places his introduction of Coxon to DEY. after the post had passed 100,000 likes.
+
+Do not infer from later DEY. booking activity that DEY. directed the initial resignation or first-minute reposts. Likewise, the 18-minute WSJ-to-X interval is consistent with a pre-arranged press interview but does not by itself establish a centrally directed campaign.
+
+**Sources:**  
+- Pirate Wires, 24 September 2026: https://www.piratewires.com/p/jacob-coxon-worked-with-ai-doomer-firm  
+- FTI Consulting, 9 November 2026: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding  
+- Everything-PR, 26 September 2026; updated 14 November: https://everything-pr.com/dey-jacob-coxon-whistleblower-pr  
+- DEY. official website: https://www.dey.nyc/  
+- InfluenceWatch timestamp discussion: https://www.influencewatch.org/for-profit/dey-ideas-influence/
