@@ -1,20 +1,20 @@
 # ORCS Claim-to-Evidence Map — BAII Brain and Frontier Energy Pilot
 
 **Pilot ID:** ORCS-PILOT-BAII-ENERGY-001  
-**Prepared:** 7 December 2026  
+**Prepared:** 8 December 2026  
 **Mapper:** ChatGPT (GPT-6)  
-**Status:** Initial mapping; independent review pending
+**Status:** Revised after same-collaborator verification; external independent review pending
 
 ## Claim ORCS-CLM-BAII-001
 
-**Claim:** The adult human brain's whole-organ metabolic power is commonly estimated at approximately 20 W as a frequently quoted approximation.
+**Claim:** Published neuroscience literature commonly describes adult whole-brain metabolic power estimates in an approximate 10–20 W range; a classic NCBI reference chapter derives approximately 20 W under its stated normal-adult assumptions.
 
 - **Type:** Quantitative scientific background claim.
-- **Sources:** ORCS-SRC-BAII-001; ORCS-SRC-BAII-002.
-- **Evidence:** The NCBI Bookshelf reference chapter gives an approximate 20 W energy equivalent derived from cerebral oxygen consumption. Levy and Calvert refer to the commonly quoted 20 W of glucose energy available to the brain.
-- **Assessment:** Supported as an approximate whole-organ metabolic-power estimate within the source conditions and definitions.
+- **Sources:** ORCS-SRC-BAII-001; ORCS-SRC-BAII-002; ORCS-SRC-BAII-005.
+- **Evidence:** The NCBI Bookshelf reference chapter gives an approximate 20 W energy equivalent derived from cerebral oxygen consumption. Levy and Calvert refer to the commonly quoted 20 W of glucose energy available to the brain. The 2018 gray/white matter energy-budget article describes the estimated brain requirement as 10–20 W.
+- **Assessment:** Supported as a broad literature range and a commonly used approximate 20 W whole-organ metabolic-power figure, subject to source assumptions and accounting definitions.
 - **Qualification:** It is not a direct measure of computation alone, not a universal fixed value for every individual or state, and not a measurement of cognitive output.
-- **Review status:** Independent review pending.
+- **Review status:** Same-collaborator verification completed; independent review pending.
 
 ## Claim ORCS-CLM-BAII-002
 
@@ -22,10 +22,10 @@
 
 - **Type:** Quantitative operational measurement claim.
 - **Source:** ORCS-SRC-BAII-003.
-- **Evidence location:** Section 2.2, report page 6; conclusion, report page 22.
+- **Evidence location:** Section 2.2, report page 6.
 - **Assessment:** Supported by the ORNL technical report.
 - **Qualification:** This is a historical one-year operational dataset (2022), not a universal or current real-time power specification. Cooling-system power is reported separately and must not be silently mixed into the same boundary.
-- **Review status:** Independent review pending.
+- **Review status:** Same-collaborator verification completed; independent review pending.
 
 ## Claim ORCS-CLM-BAII-003
 
@@ -36,40 +36,40 @@
 - **Evidence location:** Slides 5 and 6.
 - **Assessment:** Supported by the presentation's displayed units and separate system overview.
 - **Qualification:** The presentation is dated 2022 and should not be used as a substitute for measured operational data. The unit “MW/EF” is not interchangeable with total system power “MW.”
-- **Review status:** Independent review pending.
+- **Review status:** Same-collaborator verification completed; independent review pending.
 
 ## Claim ORCS-CLM-BAII-004
 
 **Claim:** A direct numerical ratio between whole-brain metabolic watts and Frontier system electrical watts does not, by itself, establish comparative intelligence, equivalent computational work, or energy efficiency for equivalent tasks.
 
 - **Type:** Methodological inference.
-- **Sources:** ORCS-SRC-BAII-001 through ORCS-SRC-BAII-004.
+- **Sources:** ORCS-SRC-BAII-001 through ORCS-SRC-BAII-005.
 - **Evidence:** The sources describe different systems, functions, measurement boundaries, and accounting categories. Levy and Calvert explicitly distinguish whole-brain glucose energy from their estimated cortical computation and communication allocations.
 - **Assessment:** Strong methodological limitation; the ratio alone cannot support the stronger equivalence claims.
 - **Qualification:** A fair efficiency comparison would require a defined common task, comparable input/output quality, time horizon, system boundary, and full energy accounting.
-- **Review status:** Independent review pending.
+- **Review status:** Same-collaborator verification completed; independent review pending.
 
 ## Claim ORCS-CLM-BAII-005
 
-**Claim:** Using 20 W as a conventional whole-brain metabolic estimate, the ratio of Frontier's reported 2022 monthly average system power range (6.5–16.5 MW) to 20 W is approximately 325,000–825,000; the ratio at the reported 27.9 MW peak is approximately 1,395,000.
+**Claim:** Using 20 W as a selected conventional whole-brain metabolic estimate, the ratio of Frontier's reported 2022 monthly average system power range (6.5–16.5 MW) to 20 W is approximately 325,000–825,000; the ratio at the reported 27.9 MW peak is approximately 1,395,000.
 
 - **Type:** Derived arithmetic.
 - **Sources:** ORCS-SRC-BAII-001 and ORCS-SRC-BAII-003.
 - **Calculation:** Convert MW to W, then divide by 20 W.
-- **Assessment:** Arithmetic is correct for the selected input values.
-- **Qualification:** This is only a ratio of power magnitudes, not a normalized measure of performance or efficiency. The denominator is an approximate biological metabolic budget; the numerator is supercomputer electrical power. These boundaries are not equivalent.
-- **Review status:** Independent calculation check pending.
+- **Assessment:** Arithmetic reproduced in SECOND_PASS_VERIFICATION_2026-12-08.md.
+- **Qualification:** This is only a ratio of power magnitudes, not a normalized measure of performance or efficiency. The denominator is an approximate biological metabolic budget; the numerator is supercomputer electrical power. These boundaries are not equivalent. The 10–20 W literature range is not substituted into this ratio table; 20 W is the explicitly selected denominator.
+- **Review status:** Same-collaborator verification completed; independent calculation check pending.
 
 ## Overall pilot conclusion
 
-The evidence supports the narrow conclusion that whole-brain metabolic power is commonly estimated in the tens of watts, while Frontier operated at multi-megawatt power levels in the measured 2022 period. It also corrects a potentially misleading unit interpretation: the ORNL presentation's 21 MW/EF is a power-efficiency metric, not a total 21 MW draw.
+The evidence supports the narrow conclusion that published adult-brain metabolic-power estimates are commonly described in an approximate 10–20 W range, with a frequently quoted classic estimate around 20 W, while Frontier operated at multi-megawatt power levels in the measured 2022 period. It also corrects a potentially misleading unit interpretation: the ORNL presentation's 21 MW/EF is a power-efficiency metric, not a total 21 MW draw.
 
 The evidence does **not** establish that the brain and Frontier perform the same work, that the brain is a fixed number of times more efficient, or that BAII integration would inherit the brain's full energy profile or efficiency. Those are separate hypotheses requiring operational definitions, experimental design, and evidence.
 
 ## Required independent-review questions
 
 1. Can the reviewer reproduce each source's stated values and units?
-2. Is the 20 W value correctly described as whole-organ metabolic power?
+2. Is the 10–20 W literature range distinguished from the specific NCBI chapter's approximately 20 W derivation?
 3. Is the PNAS energy partitioning represented as the authors' analysis rather than settled universal accounting?
 4. Is Frontier's 2022 dataset accurately distinguished from its 2022 presentation specifications?
 5. Are MW, MW/EF, annual kWh, and monthly averages used consistently?
