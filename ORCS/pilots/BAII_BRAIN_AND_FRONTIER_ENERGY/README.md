@@ -11,7 +11,7 @@ What do authoritative sources establish about (a) the approximate metabolic powe
 
 ## Executive result
 
-- Neuroscience literature commonly describes the whole adult human brain's metabolic energy use as approximately **10–20 W**, with 20 W a frequently quoted order-of-magnitude estimate. This is metabolic power supporting the whole organ, not a direct measurement of computational work alone.
+- Neuroscience literature commonly describes the whole adult human brain's metabolic energy use as approximately **20 W** as a frequently quoted order-of-magnitude estimate. This is metabolic power supporting the whole organ, not a direct measurement of computational work alone.
 - A 2023 Oak Ridge National Laboratory technical report, based on one year of operational measurements in 2022, reports Frontier monthly average system power consumption of **6.5–16.5 MW**, an idling value of **0.8 MW**, and a peak of **27.9 MW**. It separately reports cooling-system power.
 - The same report gives annual Frontier energy use as approximately **1 × 10^8 kWh**. Dividing by 8,760 hours gives an annualized mean of approximately **11.4 MW**.
 - A frequently repeated Frontier figure of **21 MW/EF** in an ORNL 2022 presentation is a power-per-performance metric (megawatts per exaflop/s), not a statement that the whole system draws 21 MW. The same presentation separately lists 29 MW power consumption in its Frontier overview.
