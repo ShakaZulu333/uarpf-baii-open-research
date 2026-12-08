@@ -72,7 +72,7 @@ HARKT supplies the continuity principle. ORCS supplies source registration, evid
 
 Six additional sources are now registered as ORCS-SRC-2026-003 through ORCS-SRC-2026-008. This pass materially refines the initial conclusion:
 
-- FLI publicly operates a Digital Media Accelerator that funds creator content about AI safety and risk. Its published terms require successful creators to disclose FLI support. The page states a budget of up to $100,000 per month.
+- FLI publicly operates a Digital Media Accelerator that offers funding to creators producing content about AI safety and risk. Its published terms require successful creators to disclose FLI support. The page states a budget of up to $100,000 per month.
 - FLI publicly announced its Protect What's Human campaign in February 2026, describing a multimillion-dollar effort to support federal and state AI regulation, with spending of up to $8 million.
 - FLI's own finance page reports media and outreach spending, identifies donor-governance rules, and states that donors do not influence policy positions except Jaan Tallinn, who is a board member. FLI also states that it does not accept donations from Big Tech or companies seeking to build AGI. These are FLI's own disclosures and have not been independently audited in this pilot.
 - The Washington Post reports that AI-safety advocates have spent years cultivating congressional relationships and that Jaan Tallinn and Dustin Moskovitz are among wealthy funders of nonprofit networks in the field.
