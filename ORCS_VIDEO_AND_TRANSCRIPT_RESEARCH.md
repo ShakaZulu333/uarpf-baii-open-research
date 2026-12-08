@@ -161,15 +161,15 @@ Any implementation must:
 
 The use of a third-party connector is optional and requires separate evaluation and explicit approval. The existence of a tool does not itself authorize its use.
 
-## 7. Separation from PAMCS
+## 7. Separation from private continuity records and retired systems
 
-ORCS video research is a public research workflow. It must remain separate from PAMCS, the private AI Memory and Continuity System.
+ORCS is a public research workflow based only on intentionally released research materials and clearly identified public sources. PAMCS (Persistent AI Continuity Memory System) has been retired and is not an active or approved project system. ORCS must not access, revive, recreate, or depend on it.
 
-- ORCS does not access, retrieve, decrypt, index, or summarize PAMCS records.
-- No PAMCS keys, encrypted snapshots, private conversation exports, or confidential continuity contents may be used as input to this capability.
-- There is no automatic data bridge from PAMCS to ORCS.
+- ORCS does not access, retrieve, decrypt, index, or summarize private continuity records.
+- No private keys, encrypted private snapshots, private conversation exports, credentials, or confidential continuity contents may be used as input to this capability.
+- There is no automatic data bridge from private records or retired systems into ORCS.
 - Any proposed public research record must be independently prepared and pass the project's publication, privacy, provenance, and rights review.
-- Public video research must not weaken PAMCS access controls or privacy requirements.
+- Public video research does not require or authorize access to private continuity material, and it does not restore or replace any retired continuity system.
 
 ## 8. Proposed implementation phases
 
@@ -185,7 +185,7 @@ No specific third-party provider is selected by this proposal.
 
 ### Phase 3 — Limited pilot
 
-If a suitable tool is approved, test it on a small set of public, low-risk videos. Compare returned metadata and transcript segments against the original source. Use synthetic or public test material only; do not use private account data or PAMCS content.
+If a suitable tool is approved, test it on a small set of public, low-risk videos. Compare returned metadata and transcript segments against the original source. Use synthetic or public test material only; do not use private account data or confidential continuity material.
 
 ### Phase 4 — Independent reviewer workflow
 
