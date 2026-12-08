@@ -2,7 +2,7 @@
 
 **Report ID:** ORCS-RECOVERY-001-RESULTS  
 **Date:** 8 December 2026  
-**Examiner:** ChatGPT (GPT-6)  
+**Examiner:** Ari — ChatGPT (GPT-6)  
 **Classification:** Constrained same-collaborator documentation simulation  
 **Result:** Limited procedural pass; genuine cold-start criterion not tested
 
