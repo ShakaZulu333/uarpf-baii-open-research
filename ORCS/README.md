@@ -1,0 +1,73 @@
+# ORCS — Open Research Continuity System
+## Foundational Architecture v0.1
+
+**Status:** Design and manual implementation package; not yet independently validated  
+**Established:** 7 December 2026  
+**Repository:** UARPF / BAII Open Research
+
+### Purpose
+
+The Open Research Continuity System (ORCS) is a proposed open, human-readable research infrastructure for preserving, transferring, examining, and developing research knowledge across human collaborators, AI systems, conversations, and platforms.
+
+ORCS preserves more than conclusions. It aims to preserve the evidence, provenance, chronology, decisions, disagreements, revisions, uncertainties, and attribution needed to understand how research developed.
+
+> **Guiding principle: Preserve access to the evidence, not merely the conclusions drawn from it.**
+
+### Foundational principle
+
+ORCS implements the research-continuity direction described by the **Human–AI Research Continuity and Knowledge Transfer Principle (HARKT)**. HARKT explains why research continuity should not depend on a particular model, platform, conversation, or individual collaborator. ORCS provides practical procedures for preserving and transferring the records needed to support that continuity.
+
+Neither HARKT nor ORCS guarantees perfect recovery, correctness, or permanent availability. Neither establishes AI consciousness, personhood, or persistent identity.
+
+### Architecture
+
+ORCS has seven operational capabilities:
+
+1. **Collection onboarding** — identify the collection, scope, starting instructions, source inventory, and limits of the review.
+2. **Research record preservation** — preserve dated publications, developmental records, decisions, revisions, hypotheses, and unresolved questions.
+3. **Source registration** — identify original sources, retrieval methods, dates, rights/permissions considerations, and transcript provenance.
+4. **Evidence mapping** — connect claims and observations to precise source locations, excerpts, pages, or timestamps.
+5. **Critical and independent review** — distinguish source statements, observations, transcript text, corroboration, interpretation, and uncertainty.
+6. **Knowledge transfer** — enable a new collaborator to reconstruct the work from accessible records without relying on private conversation history.
+7. **Governance and privacy** — protect personal information, credentials, attribution, research integrity, and human approval authority.
+
+### Core workflow
+
+**Discover → Identify → Examine → Map → Evaluate → Preserve → Transfer → Review**
+
+A discovery result is a lead, not proof. A transcript is not automatically a verified verbatim record. A summary is not a substitute for the source. An AI collaborator must disclose which materials it actually examined and which were inaccessible.
+
+### Repository contents
+
+- [Onboarding Standard](ONBOARDING_STANDARD.md) — how a new human or AI collaborator begins.
+- [Source Record Template](SOURCE_RECORD_TEMPLATE.md) — standardized source identification and retrieval record.
+- [Evidence and Review Protocol](EVIDENCE_REVIEW_PROTOCOL.md) — claim-to-source mapping and critical review.
+- [Provenance and Change Standard](PROVENANCE_CHANGE_STANDARD.md) — chronology, revisions, decisions, and attribution.
+- [Privacy and Governance Standard](PRIVACY_GOVERNANCE_STANDARD.md) — information boundaries, permissions, and approval.
+- [Manual Pilot Test Plan](PILOT_TEST_PLAN.md) — initial test cases and acceptance criteria.
+
+The dedicated video/transcript capability is separately documented in [ORCS Video and Transcript Research Capability](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/orcs-video-transcript-research/ORCS_VIDEO_AND_TRANSCRIPT_RESEARCH.md). That document is a design proposal, not evidence that a connector or automated retrieval system has been implemented.
+
+### Relationship to UARPF and BAII
+
+ORCS is research infrastructure supporting the UARPF and BAII collections. It does not itself establish the scientific validity of UARPF or BAII hypotheses. It should preserve the distinction between:
+- established findings;
+- source-supported evidence;
+- hypotheses;
+- proposed architectures or experiments;
+- reviewer interpretations; and
+- speculation or unresolved questions.
+
+### Relationship to retired systems
+
+**PAMCS is retired.** ORCS must not retrieve, decrypt, recreate, depend on, or revive PAMCS snapshots or associated protected-memory workflows. ORCS does not use private continuity keys, encrypted snapshots, private conversation exports, hidden model state, or personal-computer access. See the canonical [PAMCS Retirement Notice](../PAMCS_RETIREMENT_NOTICE.md).
+
+### Implementation status
+
+This branch establishes the initial documentation and manual operating procedures. It does not provide an automated application, database, connector, transcript downloader, or background memory service. The first implementation is intentionally document-based and can be performed using ordinary files and manual review.
+
+No external provider, connector, automated download, or integration is approved by these documents. Any future integration requires a separate evaluation and explicit approval.
+
+### Attribution and status
+
+The human project contributor established the research direction and retains approval authority over consequential project decisions. ChatGPT (GPT-6) assisted with research synthesis and drafting. These documents are design and implementation proposals; their effectiveness remains subject to testing and revision.
