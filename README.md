@@ -11,6 +11,10 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 ## Featured publication: IMAGE & BEAST
 
+> **16** Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.  
+>  
+> **— Matthew 10:16 (King James Bible)**
+
 **IMAGE & BEAST — An In-Depth Philosophical Analysis of Intelligence, Identity, Biological Connection, and Responsibility**
 
 **Published 8 December 2026 · Version 3.3 · Open access · CC BY-SA 4.0**
