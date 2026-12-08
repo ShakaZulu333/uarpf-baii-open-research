@@ -2,6 +2,21 @@
 
 This log records material changes to the ORCS document package. It is not a substitute for Git commit history, and entries do not imply human approval, publication, or validation.
 
+## 2026-12-08 — Operational handoff and record-level QA
+
+**Status:** Draft branch work; PR #14 remains open and unmerged, stacked on PR #13.
+
+### Added and corrected
+- Bounded record-level QA check applied to six BAII source records, five mapped claims, and the operational handoff reconstruction report.
+- Corrected a minor internal count mismatch in the handoff report: the original limited pattern scan covered eight files, not six.
+- Added optional quantitative measurement metadata to the source-record template: quantity category, measurement/accounting boundary, included/excluded components, temporal basis, operating condition, method, source location, and comparability cautions.
+
+### QA result
+- Limited pass within the stated sample and checks; same-collaborator only.
+- No scientific conclusions were changed.
+- Existing source records were not retroactively restructured or certified by the template enhancement.
+- No independent review, full repository audit, or system validation is claimed.
+
 ## 2026-12-08 — v0.1 refinement work
 
 **Status:** Draft branch work; pull request #13 remains open and unmerged.
