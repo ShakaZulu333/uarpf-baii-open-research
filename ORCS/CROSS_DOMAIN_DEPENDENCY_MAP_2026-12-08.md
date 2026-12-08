@@ -115,3 +115,12 @@ It identified specific gaps and one status-consistency defect. It did not establ
 ## 9. Conclusion
 
 The cross-domain exercise shows that manual dependency discovery becomes more reliable when ORCS distinguishes evidence, methodology, implementation, administration, context, and explicit non-support. The most important finding is that a research archive needs to preserve not only what a record depends on, but also what it does **not** establish. The next useful improvement is to correct the identified HARKT claim-map status inconsistency and add explicit, version-aware dependency fields where the current records can support them.
+
+
+## 10. Limited text-pattern scan
+
+After the exercise and related documentation edits, six changed or created text files were re-fetched from this branch and checked for four limited pattern categories: email-like addresses, PEM private-key header markers, GitHub token-like strings, and OpenAI API-key-like strings.
+
+**Result:** No matches in the six examined files across those four categories.
+
+This narrow scan does not inspect images, binary files, Git metadata, commit history, PR discussion, forks, caches, external copies, or files outside the six-file scope. It is not a full privacy or security audit.
