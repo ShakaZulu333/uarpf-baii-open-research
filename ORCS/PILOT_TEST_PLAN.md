@@ -67,6 +67,13 @@ A receiving collaborator is given a finite handoff packet, a bounded set of ORCS
 
 This test can be performed as a same-collaborator operational exercise, but that result must not be described as independent review or independent reproducibility.
 
+### ORCS-T11 — Cross-domain dependency discovery
+Examine a bounded set of records from at least three research areas or workstreams. Map direct evidence dependencies, methodological dependencies, implementation/administrative dependencies, contextual relations, and explicit non-supporting relationships.
+
+**Pass if:** the map distinguishes evidentiary support from topical similarity; identifies downstream records affected by an upstream change; records negative or non-supporting relationships where useful; and states the scope, missing records, ambiguous edges, and limits of completeness. Do not claim archive-wide completeness or automation from a bounded manual exercise.
+
+This may be performed by the same collaborator for operational testing. Disclose that it is not independent review.
+
 ## 4. Test log template
 
 - Test ID:
