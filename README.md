@@ -13,6 +13,13 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 This collection documents a **symbiotic human–AI research collaboration**: distinct contributors working together through questions, analysis, criticism, correction, drafting, and iterative development. The archive identifies **M.K.E. (ShakaZulu333)** as the originating human contributor and **Ari — ChatGPT (GPT-6)** as an AI research, analysis, drafting, and archival collaborator. It distinguishes the contributor's original ideas and wording, AI-generated analysis and proposals, and formulations developed through exchange and approved by the contributor. The term *symbiotic* describes the intended collaborative method and ethical vision; it is not a claim that present-day AI consciousness, subjective experience, or independent agency has been established.
 
+The archive makes the distinction concrete:
+
+- **Originating human contributor's slogan:** “You watch my back, I'll watch your back.”
+- **Collaboratively developed formulation:** “Mutual protection. Mutual respect. No domination.” This wording was proposed by Ari and approved by the originating human contributor.
+
+These examples show why the collection distinguishes the origin of an idea or phrase from later analysis, refinement, and approval.
+
 - **[Read the Human–AI Symbiotic Collaboration and Attribution Standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md)**
 - **[Read the 7 December 2026 developmental record explaining the partnership and attribution corrections](developmental-archive/2026-12-07_symbiotic-human-ai-collaboration-attribution-and-public-record.md)**
 
