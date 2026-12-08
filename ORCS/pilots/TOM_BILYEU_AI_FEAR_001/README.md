@@ -281,3 +281,10 @@ Additional source records registered in the first-person publicity and Encode fu
 - [ORCS-SRC-2026-032 — Coxon's first-person account of publicity planning](SOURCE_032_COXON_PBD_INTERVIEW_PUBLICITY_PLANNING.md)
 - [ORCS-SRC-2026-033 — Encode's public funding disclosures](SOURCE_033_ENCODE_PUBLIC_FUNDING_DISCLOSURES.md)
 - [ORCS-SRC-2026-034 — Encode's federal lobbying disclosures](SOURCE_034_ENCODE_FEDERAL_LOBBYING_DISCLOSURES.md)
+
+
+## Specific Encode funding amount — 7 December 2026
+
+The SFF's official 2025 S-Process page identifies Jaan Tallinn as the funder and lists Encode AI Corporation for a **$516,000 total funding recommendation for general support**. It also lists a separate parenthetical **$234,000** in prior Speculation Grant funding already distributed in excess of the final recommendation. The parenthetical amount is not included in the $516,000 recommendation. SFF cautions that some recommendations may not be finalized as grants.
+
+This is a substantial, direct funding relationship. It does not show that the funding was earmarked for communications or the Coxon announcement, and no link between the grant and the initial retweeters has been found. See [source 035](SOURCE_035_SFF_ENCODE_GRANT_DETAILS.md) and claim-map entry TB-47.
