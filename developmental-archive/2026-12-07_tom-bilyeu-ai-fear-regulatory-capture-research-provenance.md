@@ -131,3 +131,42 @@ This is a GitHub developmental archive record. It is not a new Zenodo publicatio
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
 **AI research, analysis, and drafting collaboration:** Ari — ChatGPT (GPT-6).  
 Licensed under CC BY-SA 4.0, subject to applicable third-party rights and notices.
+
+
+## 10. Supplemental research update — 7 December 2026
+
+A second source pass materially refined the preliminary findings. Additional ORCS source records 003–008 were registered for the Future of Life Institute's creator program, its public AI-regulation campaign, its finance disclosures, Washington Post reporting, WIRED reporting on a pro-AI influencer campaign, and Anthropic's official Series A announcement.
+
+### 10.1 Organized AI advocacy is real and publicly documented
+
+The Future of Life Institute publicly offers funding for creator content about AI safety and risk through its Digital Media Accelerator. Its page lists video, social-media, newsletter, and podcast formats and says successful creators must disclose FLI support. It states a budget of up to $100,000 per month.
+
+FLI also publicly announced its Protect What's Human campaign in February 2026, describing a multimillion-dollar campaign for federal and state AI regulation with potential spending up to $8 million.
+
+These are organized advocacy and communications programs. Their public disclosure does not establish that they are covert, that every claim they promote is accurate, or that they were designed to inflate Anthropic's valuation.
+
+### 10.2 Donor and investor overlap is documented, but motive is not
+
+The Washington Post reported that Jaan Tallinn and Dustin Moskovitz are among wealthy funders of nonprofit networks in the AI-safety movement. Anthropic's official 2021 Series A announcement identifies Tallinn as lead investor and Moskovitz as a participant.
+
+This is a real overlap between early Anthropic investors and the wider AI-safety funding ecosystem. It creates a legitimate question about financial conflicts and institutional influence. It does not prove that either investor directed a particular advocacy campaign, controlled a nonprofit's decisions, coordinated Coxon's post, or sought to inflate Anthropic's valuation.
+
+FLI's own finance page says that donors do not influence policy positions except Jaan Tallinn, who is a board member, and says FLI does not accept donations from Big Tech or companies seeking to build AGI. It reports more than 1,800 donations and identifies Vitalik Buterin as its largest donor. These are the organization's own disclosures and are not a substitute for an independent audit of every influence pathway.
+
+The summary page's spelling “Yan Talon” appears likely to refer to Jaan Tallinn, but the original video has not been examined and the exact attribution must remain provisional.
+
+### 10.3 Pro-AI influencer messaging is also documented
+
+WIRED reported that Build American AI, linked to the Leading the Future super PAC, paid or sought to pay influencers to promote U.S. AI development and frame China's AI progress as a threat. The report described offers up to $5,000 per TikTok video and examples where the post identified itself as an advertisement without identifying the funder. OpenAI and Palantir denied that their companies funded or supported the groups.
+
+This matters because the AI public-messaging environment is not one-directional. Both AI-safety advocacy and pro-AI political campaigns have organized communications and financial support, but their goals, funding channels, disclosure practices, and methods differ.
+
+### 10.4 Refined conclusion
+
+The evidence now supports the existence of organized, funded AI advocacy and paid creator messaging on more than one side of the debate. It also supports a legitimate inquiry into overlapping donors, investors, nonprofit networks, and political influence.
+
+It still does **not** establish the narrower allegation that a covert coordinated fear campaign was designed to inflate Anthropic's valuation, that donors directed the Coxon post, or that a single unified group controlled the public narrative.
+
+The most defensible conclusion is that AI policy and public opinion are being actively contested by well-funded advocacy and industry interests. That makes transparency, independent scrutiny, accurate disclosure, and careful separation of evidence from inference essential.
+
+The Wall Street Journal timing claim about an interview shortly before Coxon's post, the original thread's amplification data, the specific grant trails, lobbying filings, campaign contracts, and the summary's claimed valuation-to-campaign causal link remain open research tasks.
