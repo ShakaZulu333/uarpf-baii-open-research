@@ -1,7 +1,7 @@
 # ORCS Source Records — BAII Brain and Frontier Energy Pilot
 
 **Pilot ID:** ORCS-PILOT-BAII-ENERGY-001  
-**Record set version:** 0.2  
+**Record set version:** 0.3  
 **Prepared:** 8 December 2026
 
 ## ORCS-SRC-BAII-001 — Whole-brain metabolic power estimate
@@ -76,6 +76,24 @@
 - **Status:** Located; relevant indexed content examined. Full methods and underlying estimates were not independently reproduced in this pass.
 - **Limitations:** The 10–20 W statement is a literature range and should not be treated as a direct measurement from this paper. The range helps prevent overprecision when summarizing the broader literature.
 - **Rights:** No full text copied into this record.
+
+## ORCS-SRC-BAII-006 — MEG-derived electrophysiological power estimate
+
+- **Title:** Electrophysiological “Brain Power” Dissipation: MEG Model-Dependent Power Estimates and Regional Metabolic Correlates
+- **Authors:** Vikram Nathan, Malte Hoeltershinken, Eleanor Hill, Carsten H. Wolters, and Sylvain Baillet
+- **Journal:** Human Brain Mapping, volume 47, issue 17, article e70692
+- **First published:** 18 November 2026
+- **DOI:** 10.1002/hbm.70692
+- **URL:** https://onlinelibrary.wiley.com/doi/10.1002/hbm.70692
+- **Source type:** Open-access peer-reviewed research article
+- **Relevant statement:** The authors estimate a mean total primary power of 6.6 × 10^-9 W summed across their modeled cortical source space in 30 participants. They explicitly interpret this as a model-dependent estimate for the synchronized component of cortical activity accessible to MEG, not as total cortical power or total metabolic demand.
+- **Retrieval:** Full public article opened; abstract, introduction, methods overview, and key limitations inspected.
+- **Access date:** 8 December 2026
+- **Status:** Retrieved and examined for the stated scope.
+- **Limitations:** This is a different physical and methodological quantity from whole-brain metabolic power. It must not replace the 10–20 W metabolic estimate or be treated as a measure of total brain energy use. The authors report that methodological choices shift the estimate by roughly one to two orders of magnitude and describe phantom/sensitivity analyses as checks rather than direct validation of absolute power.
+- **Use in this pilot:** Supplementary methodological caution only. It is not used in the brain-versus-Frontier ratio calculations.
+- **Rights:** Open-access article; consult its license before reuse. No full text copied into this record.
+
 
 ## Provenance note
 
