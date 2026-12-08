@@ -84,3 +84,8 @@ For quantitative source records, require a dedicated **measurement boundary and 
 **Not demonstrated:** independent review, full reproduction of every source record, comprehensive archive transfer, automated continuity, or system validation.
 
 This result is evidence of one bounded manual exercise only. It must not be generalized into a claim that ORCS is validated.
+
+
+## 7. Limited publication preflight
+
+A narrow text-pattern scan was run against the six files created or updated for this handoff pilot: the three pilot documents, the pilot test plan, pilot results, and ORCS README. The scan checked for email-like addresses, PEM private-key header markers, GitHub token-like strings, and OpenAI API-key-like strings. No matches were found in those six examined text files. This is a limited preflight only; it is not a complete privacy/security audit and does not cover repository metadata, commit history, PR discussions, forks, caches, external copies, binary files, or files outside the six-file scope.
