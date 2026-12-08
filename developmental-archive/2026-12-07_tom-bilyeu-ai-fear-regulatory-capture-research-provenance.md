@@ -328,3 +328,60 @@ The strongest current formulation is: **a genuine resignation and stated safety 
 - Washington Post, 10 September 2026: https://www.washingtonpost.com/technology/2026/09/10/ai-researcher-who-warned-disaster-is-now-target-right/
 
 The new source is registered as ORCS-SRC-2026-029. Claim-map entries TB-36 and TB-37 record the revised evidentiary outcomes. This is a research correction and provenance update, not a change to the formal UARPF framework.
+
+
+## 15. Primary-source corroboration of publicity assistance and chronology — 8 December 2026
+
+This source pass found independently accessible first-person and contemporaneous reporting that materially strengthens the finding of deliberate publicity assistance.
+
+### 15.1 Coxon's own account
+
+In a September 14 interview with The New York Times' *The Daily*, Coxon explained that he planned his thread, then decided to try to get the word out and asked friends to retweet it. The transcript is labeled as speech-recognition output reviewed by human transcribers and warns that errors may remain. The account is first-person evidence of deliberate amplification, but exact transcript wording should be checked against the audio before quotation.
+
+### 15.2 WSJ chronology and Encode assistance
+
+The September 16 WSJ profile reports that Coxon decided to leave the industry on his own and then sought advice from friends and AI-safety community members. When preparing to announce his departure, he turned to his friend Nathan Calvin, general counsel of Encode AI, for help.
+
+The WSJ reports the following sequence:
+1. Coxon told Anthropic colleagues in a Slack message that afternoon that he was quitting.
+2. The WSJ reported the news around half an hour later.
+3. Coxon then published his posts on X.
+4. Calvin, Daniel Kokotajlo and other AI-safety advocates shared the posts within minutes.
+5. That evening, Anthropic alignment leader Evan Hubinger publicly echoed Coxon's concerns.
+
+Coxon said he did not coordinate the social-media blitz with anyone at Anthropic. That is a specific denial about coordination with Anthropic; it should not be expanded into a denial of all outside assistance. The same profile reports that he sought help from Calvin before announcing his departure.
+
+### 15.3 Reconciliation with FTI and the Washington Post
+
+The September 10 Washington Post account reported Coxon's statement that he had not worked with organizations to promote the announcement before posting, and that he organized a group chat after posting. FTI's November analysis later reported that Coxon said he had “misspoke” when denying third-party involvement and acknowledged working with others to increase virality.
+
+The New York Times interview and WSJ profile now independently support the central factual point: Coxon sought assistance in spreading and publicizing his announcement. FTI adds a distribution analysis, including three early Encode-associated interactions and its medium-confidence assessment that the pattern was consistent with coordinated amplification by aligned advocacy efforts.
+
+These accounts can be reconciled without assuming the resignation itself was staged. The decision to resign, assistance in preparing the announcement, press pre-briefing, and post-publication amplification are distinct stages.
+
+### 15.4 Correction to the timing note
+
+Earlier records flagged the alleged exact 18-minute interval between the WSJ publication and Coxon's X post as unverified. The WSJ profile now gives a more reliable qualitative sequence: Slack resignation message; WSJ report around half an hour later; Coxon's X posts afterward. It does not establish the exact WSJ-to-X interval. The exact 18-minute claim therefore remains unverified and must not be repeated as fact.
+
+### 15.5 Current evidentiary conclusion
+
+The evidence supports **deliberate, assisted publicity and rapid advocacy amplification around a genuine resignation**. It is stronger than a description of purely spontaneous viral spread.
+
+The evidence does not establish:
+- that Coxon's decision to resign was fabricated or directed by an outside organization;
+- that he was paid or financially induced;
+- that a donor, Anthropic, political actor, or PR firm directed the announcement before it occurred;
+- that all amplifiers operated under one command structure or common funding source;
+- that the purpose was to inflate Anthropic's valuation or secure regulatory capture.
+
+The appropriate conclusion is neither “nothing was coordinated” nor “the resignation was a manufactured conspiracy.” The evidence establishes assistance and amplification; it does not establish the more expansive allegations.
+
+### 15.6 Sources
+
+- The New York Times, *The Daily*, 14 September 2026: https://www.nytimes.com/2026/09/14/podcasts/the-daily/the-ai-researcher-whose-rebellion-is-changing-everything.html
+- WSJ profile, 16 September 2026: https://www.wsj.com/tech/ai/jacob-coxon-quit-anthropic-ai-safety-3f4e877c
+- Syndicated WSJ copy: https://www.tovima.com/wsj/the-anonymous-math-geek-who-quit-anthropic-and-became-the-face-of-ai-safety/amp/
+- FTI Consulting, 9 November 2026: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding
+- Washington Post, 10 September 2026: https://www.washingtonpost.com/technology/2026/09/10/ai-researcher-who-warned-disaster-is-now-target-right/
+
+Source record ORCS-SRC-2026-030 is added to the pilot. Claim-map entries TB-38 and TB-39 record the updated findings. This is a research provenance update, not a change to the formal UARPF framework.
