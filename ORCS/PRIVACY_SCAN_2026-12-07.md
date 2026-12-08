@@ -8,10 +8,11 @@
 
 ## Scope
 
-Twenty-four retrieved text files were examined: the ORCS architecture and standards, pilot plan and results, example records and exercises, BAII pilot records, the video/transcript pilot, and the repository-level README and START_HERE instructions.
+Twenty-five retrieved text files were examined: the ORCS architecture and standards, pilot plan and results, example records and exercises, BAII pilot records, the video/transcript pilot, and the repository-level README and START_HERE instructions.
 
 ### Files examined
 
+- `ORCS/CHANGELOG.md`
 - `ORCS/README.md`
 - `ORCS/ONBOARDING_STANDARD.md`
 - `ORCS/SOURCE_RECORD_TEMPLATE.md`
@@ -47,7 +48,7 @@ The retrieved text of each listed file was scanned for:
 
 ## Result
 
-**No matches were found** in the 24 examined text files for the four tested pattern categories.
+**No matches were found** in the 25 examined text files for the four tested pattern categories.
 
 ## Limitations
 
