@@ -264,3 +264,18 @@ The video accurately identifies real historical events: Altman's public support 
 But it compresses licensing proposals, mandatory reporting, compute thresholds, agency oversight, and government control into one narrative. The primary records show important differences among them and include countervailing statements about protecting startups and open source.
 
 The appropriate UARPF/ORCS question remains: how can public institutions protect people from serious AI risks without creating regulatory structures that entrench a few incumbent companies or concentrate unaccountable power? The evidence supports investigating funding, influence, and policy design; it does not establish that the 2023 order was captured or that its funders directed RAND's work.
+
+
+## 13. AIPN / AIPI entity and funding clarification — 7 December 2026
+
+A further check was made after noticing that “AI Policy Network” and “AI Policy Institute” were being discussed as if they were interchangeable. They are separate legal entities with a shared founder, Daniel Colson.
+
+AI Policy Network is a 501(c)(4) advocacy organization. Its own website says it relies primarily on individual contributions, does not receive funding from for-profit organizations, and does not publicly disclose donor identities. It says that AIPN itself is not a PAC.
+
+AI Policy Institute is a separate 501(c)(3) research and polling nonprofit. The SFF 2025 recommendation table lists AIPI as a recipient; it does not list AIPN. The SFF funding record must not be attributed to AIPN merely because the organizations share a founder.
+
+AIPN has a separately registered affiliated PAC. The FEC record for that PAC shows $140,000 in individual contributions and no contributions from other committees in the displayed period. Those personal contributions do not establish corporate funding of the PAC or the 501(c)(4) operating organization.
+
+This distinction changes how the amplification allegation should be stated. The evidence documents SFF-related funding for Encode AI, AI Futures Project, and AIPI. It does not establish that AIPN received funding from the same two billionaires. AIPN's own donor identities are not publicly disclosed, so that part of the funding picture remains unresolved.
+
+The broader concern about funded advocacy remains legitimate. But the claim that all three organizations shared the same two billionaire funders is not substantiated by the public records examined. Their proximity, shared personnel, or adjacent policy interests do not prove a shared donor or coordinated messaging.
