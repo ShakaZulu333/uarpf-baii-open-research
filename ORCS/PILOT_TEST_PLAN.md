@@ -1,7 +1,7 @@
 # ORCS Manual Pilot Test Plan
 **Version:** 0.1  
-**Status:** Proposed test plan; tests not yet performed  
-**Date:** 7 December 2026
+**Status:** Updated with completed limited handoff trial  
+**Date:** 8 December 2026
 
 ## 1. Objective
 
@@ -60,6 +60,13 @@ A source is unavailable or a cited location cannot be reproduced.
 
 **Pass if:** the record states the failure and its effect on the claim without substituting an unsupported assumption.
 
+### ORCS-T09 — Bounded research handoff and reconstruction
+A receiving collaborator is given a finite handoff packet, a bounded set of ORCS records, and source links, but not the originating conversation.
+
+**Pass if:** the receiving collaborator reconstructs the research question, key claims, units, source boundaries, and unresolved access limitations; distinguishes primary-source observations from prior summaries; and avoids conclusions beyond the evidence. The report must disclose whether the receiving collaborator is genuinely independent.
+
+This test can be performed as a same-collaborator operational exercise, but that result must not be described as independent review or independent reproducibility.
+
 ## 4. Test log template
 
 - Test ID:
@@ -83,4 +90,4 @@ ORCS may be described as **manually piloted** only for the specific procedures a
 
 ## 6. Current status
 
-At creation, all tests were **not yet performed**. Subsequent results are recorded separately in [PILOT_RESULTS.md](PILOT_RESULTS.md). This document defines how to test ORCS; it does not itself report successful testing.
+The initial test plan was created on 7 December 2026. Completed and partial results are recorded in [PILOT_RESULTS.md](PILOT_RESULTS.md). This document defines the tests and acceptance criteria; it does not itself report successful testing.
