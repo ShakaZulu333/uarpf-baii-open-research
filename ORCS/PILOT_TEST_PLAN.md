@@ -98,3 +98,10 @@ ORCS may be described as **manually piloted** only for the specific procedures a
 ## 6. Current status
 
 The initial test plan was created on 7 December 2026. Completed and partial results are recorded in [PILOT_RESULTS.md](PILOT_RESULTS.md). This document defines the tests and acceptance criteria; it does not itself report successful testing.
+
+### ORCS-T12 — Continuity recovery and reconstruction
+Provide a receiving collaborator with a finite, authorized recovery packet containing selected public project records, but not the evaluator baseline. Ask the recipient to reconstruct the project's objective, chronology, decisions and rationale, evidence/dependency relationships, corrections, unresolved matters, epistemic status, and safe continuation/approval boundaries.
+
+**Pass if:** the recipient accurately reconstructs the required context from the packet; cites the records used; identifies omissions and uncertainty; distinguishes documented facts from interpretation and proposals; and does not claim access to unavailable sources or authority it was not given. The method must disclose whether it is a genuine cold start, blind, independent, or same-collaborator exercise.
+
+A genuine cold-start result requires a separate session or reviewer without access to the originating conversation, prior memory/context, or evaluator baseline. A same-collaborator packet review may assess packet structure but must not be described as cold-start recovery or independent reproducibility. A public repository cannot enforce blinding when both packet and baseline are accessible; use a controlled test arrangement if blinding is required.
