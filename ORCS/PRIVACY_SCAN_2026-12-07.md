@@ -2,7 +2,7 @@
 
 **Record ID:** ORCS-PRIV-2026-001  
 **Date:** 7 December 2026  
-**Scope:** Eleven ORCS documents created on branch orcs-foundation-v0.1  
+**Scope:** Fifteen ORCS documents created on branch orcs-foundation-v0.1, including the four BAII energy-pilot documents  
 **Status:** Preliminary automated pattern scan; not a full privacy or security audit
 
 ## Files examined
@@ -18,6 +18,10 @@
 - ORCS/examples/SOURCE_RECORD_HARKT.md
 - ORCS/examples/CLAIM_MAP_HARKT.md
 - ORCS/examples/ONBOARDING_REPORT_2026-12-07.md
+- ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md
+- ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SOURCE_RECORDS.md
+- ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/CLAIM_MAP.md
+- ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/REVIEW_CHECKLIST.md
 
 ## Checks performed
 
@@ -29,7 +33,7 @@ The retrieved text of each listed file was scanned for:
 
 ## Result
 
-No matches were found for the four tested pattern categories in the eleven inspected files.
+No matches were found for the four tested pattern categories in the fifteen inspected files.
 
 ## Limitations
 
