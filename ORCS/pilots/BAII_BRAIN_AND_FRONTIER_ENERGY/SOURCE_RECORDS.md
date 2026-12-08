@@ -1,8 +1,8 @@
 # ORCS Source Records — BAII Brain and Frontier Energy Pilot
 
 **Pilot ID:** ORCS-PILOT-BAII-ENERGY-001  
-**Record set version:** 0.1  
-**Prepared:** 7 December 2026
+**Record set version:** 0.2  
+**Prepared:** 8 December 2026
 
 ## ORCS-SRC-BAII-001 — Whole-brain metabolic power estimate
 
@@ -12,9 +12,9 @@
 - **Source type:** Scientific reference chapter
 - **Relevant statement:** Gives an approximate 20 W energy equivalent for total cerebral metabolic rate, derived from oxygen consumption and carbohydrate oxidation.
 - **Source scope:** Whole-brain metabolic energy consumption under the described normal adult conditions.
-- **Retrieval:** Search result content inspected; direct page opening was blocked by an automated browser challenge in this research session.
-- **Access date:** 7 December 2026
-- **Status:** Located; relevant search-indexed content examined; full page not independently retrieved in this session.
+- **Retrieval:** Search-indexed source extract inspected in the initial pass; a fresh search-indexed extract was retrieved in the second pass. Direct page opening was not successful in this research environment.
+- **Access dates:** 7 and 8 December 2026
+- **Status:** Relevant indexed content examined; direct full-page retrieval remains unavailable.
 - **Limitations:** The value is an approximate metabolic-power conversion, not direct measurement of computational output. The source's assumptions and reference context should be checked by an independent reviewer.
 - **Rights:** No full text copied into this record.
 
@@ -27,7 +27,7 @@
 - **URL:** https://pmc.ncbi.nlm.nih.gov/articles/PMC8106317/
 - **Source type:** Peer-reviewed research article
 - **Relevant statements:** The article distinguishes the oft-quoted 20 W of glucose energy available to the brain from the fraction allocated to cortical computation in its accounting (0.1 W ATP) and long-distance communication (3.5 W ATP). It describes the analysis as an energy audit with explicit definitions and assumptions.
-- **Retrieval:** Full public article opened and relevant abstract/significance/introduction content inspected.
+- **Retrieval:** Full public article opened and relevant abstract/significance/introduction and energy-audit sections inspected.
 - **Access date:** 7 December 2026
 - **Status:** Retrieved and examined for the cited sections.
 - **Limitations:** The partitioning is the authors' model and accounting framework; do not generalize its categories or values without examining the full methods and assumptions. It is not a measurement of total human cognitive performance.
@@ -42,9 +42,9 @@
 - **URL:** https://info.ornl.gov/sites/publications/Files/Pub207081.pdf
 - **Source type:** Government laboratory technical report
 - **Relevant statements:** Reports one year of 2022 real-time measurements. Frontier monthly average system power was 6.5–16.5 MW; idling power was 0.8 MW; peak power was 27.9 MW. Cooling-system monthly average power was separately reported as 0.4–0.9 MW. Annual energy use was approximately 1 × 10^8 kWh.
-- **Relevant location:** Section 2.2, “Energy Data Set of Frontier Supercomputer,” report page 6; conclusion, report page 22.
-- **Retrieval:** PDF opened; relevant text and conclusion inspected.
-- **Access date:** 7 December 2026
+- **Relevant location:** Section 2.2, “Energy Data Set of Frontier Supercomputer,” report page 6; annual data and monthly averages are shown in the report's PDF text around lines 200–215.
+- **Retrieval:** PDF opened and relevant text inspected in both initial and second passes.
+- **Access dates:** 7 and 8 December 2026
 - **Status:** Retrieved and examined for the cited measurements.
 - **Limitations:** Measurements cover 2022, not all operating years or all possible workloads. Interpret the report's definitions of system power, cooling power, and facility boundary carefully.
 - **Rights:** Public technical report; no full text reproduced.
@@ -58,12 +58,25 @@
 - **URL:** https://www.olcf.ornl.gov/wp-content/uploads/Frontiers-Architecture-Frontier-Training-Series-final.pdf
 - **Source type:** Technical presentation
 - **Relevant statements:** Slide 5 lists Frontier at 21 MW/EF in an energy-efficiency progression. Slide 6 separately lists 29 MW power consumption in the Frontier system overview.
-- **Retrieval:** PDF opened; relevant slides inspected.
+- **Retrieval:** PDF opened; relevant slides inspected in the initial pass.
 - **Access date:** 7 December 2026
 - **Status:** Retrieved and examined.
 - **Limitations:** The presentation's 21 MW/EF metric is power per exaflop/s as presented in the efficiency progression; it must not be restated as 21 MW total system power. The 29 MW overview figure is a system specification in the presentation, not the 2022 measured annual mean.
 - **Rights:** Public ORNL presentation; no slide images reproduced.
 
+## ORCS-SRC-BAII-005 — Published range for adult brain energy budget
+
+- **Title:** Evaluating the gray and white matter energy budgets of human brain function
+- **Journal:** Journal of Cerebral Blood Flow & Metabolism, 2018
+- **URL:** https://pmc.ncbi.nlm.nih.gov/articles/PMC6092772/
+- **Source type:** Peer-reviewed research article/review of brain energy-budget estimates
+- **Relevant statement:** The introduction describes the estimated energy requirement of the human brain as 10–20 W.
+- **Retrieval:** Public search-indexed article content inspected during the second-pass verification.
+- **Access date:** 8 December 2026
+- **Status:** Located; relevant indexed content examined. Full methods and underlying estimates were not independently reproduced in this pass.
+- **Limitations:** The 10–20 W statement is a literature range and should not be treated as a direct measurement from this paper. The range helps prevent overprecision when summarizing the broader literature.
+- **Rights:** No full text copied into this record.
+
 ## Provenance note
 
-These records were prepared by ChatGPT (GPT-6) as an ORCS evidence-mapping pilot using public sources. The source set and interpretation have not yet been independently reviewed. Source records document what was accessed and the scope of inspection; they do not certify all statements in the sources as universally true.
+These records were prepared by ChatGPT (GPT-6) as an ORCS evidence-mapping pilot using public sources. A separate second verification pass by the same AI collaborator is recorded in SECOND_PASS_VERIFICATION_2026-12-08.md; this is not independent review. Source records document what was accessed and the scope of inspection; they do not certify all statements in the sources as universally true.
