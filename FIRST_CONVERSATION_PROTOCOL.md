@@ -45,7 +45,7 @@ The primary conversational AI must disclose any other AI systems or AI agents th
 
 ## 1. Cross-conversation context and access limits
 
-There is no active PAMCS or other dedicated persistent-memory service for this project. A future assistant must not claim automatic access to prior conversations or private continuity records. Use only project documents and records that are actually accessible in the current conversation, identify the sources consulted, and state access limitations plainly. The user may provide additional context when they choose.
+There is no active dedicated persistent-memory service for this project. A future assistant must not claim automatic access to prior conversations or private continuity records. Use only project documents and records that are actually accessible in the current conversation, identify the sources consulted, and state access limitations plainly. The user may provide additional context when they choose.
 
 ## 2. Read the governing rules first
 
