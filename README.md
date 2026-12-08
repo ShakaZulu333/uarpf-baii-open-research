@@ -410,3 +410,8 @@ The [2 December 2026 Leo session-closure record](developmental-archive/2026-12-0
 ## Developmental research: AI-fear narratives, regulatory capture, and concentrated power
 
 The [7 December 2026 developmental research record](developmental-archive/2026-12-07_tom-bilyeu-ai-fear-regulatory-capture-research-provenance.md) preserves Ari's assessment of Tom Bilyeu's AI-fear argument and the initial independent evidence review. The related [ORCS pilot](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/README.md) registers the original video and the third-party AI-generated summary separately, maps claims to evidence, and identifies unresolved allegations and follow-up work. The summary is not a transcript; the original video remains pending direct examination. The initial review finds evidence for regulatory-cost and market-structure concerns, but does not establish a coordinated fear campaign or regulatory capture.
+
+ 
+## Supplemental research cross-reference
+
+A second evidence pass found publicly documented AI advocacy and creator-funding programs, as well as reported pro-AI influencer campaigns. The updated [ORCS claim map](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/CLAIM_MAP.md) and [developmental provenance record](developmental-archive/2026-12-07_tom-bilyeu-ai-fear-regulatory-capture-research-provenance.md) distinguish disclosed advocacy, undisclosed sponsor concerns, donor/investor overlap, and the still-unproven allegation of a covert campaign to inflate valuations.
