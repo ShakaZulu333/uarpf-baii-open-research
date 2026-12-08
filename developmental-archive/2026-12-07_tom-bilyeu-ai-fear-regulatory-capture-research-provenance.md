@@ -385,3 +385,57 @@ The appropriate conclusion is neither “nothing was coordinated” nor “the r
 - Washington Post, 10 September 2026: https://www.washingtonpost.com/technology/2026/09/10/ai-researcher-who-warned-disaster-is-now-target-right/
 
 Source record ORCS-SRC-2026-030 is added to the pilot. Claim-map entries TB-38 and TB-39 record the updated findings. This is a research provenance update, not a change to the formal UARPF framework.
+
+
+## 16. DEY. PR-firm allegation and timestamp reconciliation — 8 December 2026
+
+This source pass examined whether DEY. Ideas + Influence's reported involvement supports the claim that a communications firm orchestrated Coxon's original resignation announcement.
+
+### 16.1 What Pirate Wires reported
+
+Hunter Ryerson's September 24 Pirate Wires report says the publication reviewed an email in which DEY. sought to book Coxon for an interview on September 9, the day after his September 8 X post. It also cites two unnamed sources familiar with the firm's work for Coxon. The accessible Pirate Wires page in this research session exposed only a preview, not the full article text, so the email itself has not been independently inspected.
+
+The booking email, as described, documents a post-publication booking effort. It does not establish when a relationship began, whether Coxon formally retained DEY., or whether DEY. helped prepare the initial resignation statement.
+
+### 16.2 Soares' reported clarification
+
+FTI Consulting's November 9 analysis says an AI-safety author introduced Coxon to a PR firm weeks after the announcement, after the post had already gone viral. FTI identifies Everything-PR's September 26 report in a footnote.
+
+Everything-PR, updated November 14, reports that Nate Soares said he introduced Coxon to DEY. after the original post passed 100,000 likes, a threshold reached roughly within 24 hours. The outlet says it did not independently confirm the booking email and notes that the email does not establish when the relationship began or whether DEY. helped prepare the initial statement.
+
+This is consistent with a post-virality introduction and later media booking. It does not prove that no prior contact of any kind occurred, but the accessible evidence does not establish DEY. involvement in the initial launch.
+
+### 16.3 Distinguishing the stages
+
+The current evidence supports a sequence with distinct stages:
+1. Coxon made his own decision to resign, according to his account in the WSJ profile.
+2. He sought help from friends and Nathan Calvin, Encode AI's general counsel, in preparing and publicizing the announcement.
+3. He spoke with a WSJ reporter before his X post; the WSJ report preceded the X thread.
+4. Encode-associated accounts amplified the X post rapidly; FTI assesses the pattern as consistent, with medium confidence, with coordinated advocacy amplification.
+5. DEY. was reportedly seeking media bookings on September 9, after the September 8 X post; Soares' reported introduction came after the post had passed 100,000 likes.
+
+The later DEY. booking effort should not be treated as proof that DEY. directed the initial resignation or first-minute Encode reposts. The separate evidence about Encode and the first-hour amplification should remain its own claim.
+
+### 16.4 The 18-minute WSJ-to-X interval
+
+The earlier archive treated the exact 18-minute interval as unverified. This pass found secondary timestamp records that report the original WSJ breaking-news article at 7:46 p.m. Eastern on September 8 and Coxon's first X post at approximately 8:04 p.m. Eastern. InfluenceWatch explicitly identifies the 18-minute interval; another contemporaneous forum copy reproduces the WSJ publication line, and a mirrored post record gives the X time.
+
+**Updated status:** The interval is corroborated by multiple secondary timestamp records, but the original WSJ publication metadata and X event record were not independently retrieved from first-party systems in this research session. It should be described as secondary-source corroborated, with primary-metadata verification pending. It is not proof of improper coordination. The later WSJ profile reports that Coxon had spoken to a reporter before posting, which is a relevant part of the chronology.
+
+### 16.5 Current assessment
+
+The evidence supports deliberate publicity assistance, pre-publication contact with the WSJ, rapid first-hour advocacy amplification, and later DEY. media-booking activity. It does not establish that DEY. directed the resignation, that Coxon had a paid DEY. contract before posting, that DEY. organized the first-minute Encode reposts, or that a donor or company directed the announcement.
+
+The central research question is no longer whether anyone helped publicize the announcement. The evidence says they did. The remaining question is how the different forms of assistance were connected, who initiated them, and whether any funding or common direction can be documented. The evidence reviewed here does not yet establish one organization or funder orchestrated the entire sequence.
+
+### 16.6 Sources
+
+- Pirate Wires, 24 September 2026: https://www.piratewires.com/p/jacob-coxon-worked-with-ai-doomer-firm
+- FTI Consulting, 9 November 2026: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding
+- Everything-PR, 26 September 2026; updated 14 November: https://everything-pr.com/dey-jacob-coxon-whistleblower-pr
+- DEY. official website: https://www.dey.nyc/
+- InfluenceWatch timestamp discussion: https://www.influencewatch.org/for-profit/dey-ideas-influence/
+- Original WSJ breaking-news article: https://www.wsj.com/tech/ai/anthropic-researcher-quits-over-out-of-control-ai-fears-707b7628
+- Coxon's X thread: https://xunroll.com/thread/2097476196791709843
+
+Source record ORCS-SRC-2026-031 is added to the pilot. Claim-map entries TB-40 and TB-41 record the findings. This is a research provenance update, not a change to the formal UARPF framework.
