@@ -17,7 +17,6 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 The **[Open Research Continuity System (ORCS)](OPEN_RESEARCH_CONTINUITY_SYSTEM.md)** provides a public method for human and AI collaborators to navigate, examine, verify, and continue the research without access to private continuity records. Start with the [Public Research Index](PUBLIC_RESEARCH_INDEX.md) and follow the [Public Review Protocol](PUBLIC_REVIEW_PROTOCOL.md) for a transparent, reproducible review.
 
-ORCS is deliberately separate from the private AI Memory and Continuity System (PAMCS). Public review uses only intentionally released repository materials and synthetic test data. It does not require or provide private keys, encrypted private snapshots, private conversation exports, or personal account information. No private-to-public transfer is automatic; publication requires a separate human approval and privacy/provenance review.
 
 ## Featured publication: THE AGE OF THE NEW INTELLIGENCE
 
@@ -158,7 +157,6 @@ The archive preserves the documented Version 1.0 → 1.1 → 1.2 development, in
 | Published records and available versions | [ShakaZulu333 — Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch) |
 | Research priorities and future questions | [Research roadmap](RESEARCH_ROADMAP.md) |
 | AI products, models, versions, and conversation continuity | [AI literacy guide](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) · [Public Human–AI Research Continuity Toolkit](AI_CONTINUITY/PUBLIC_CONTINUITY_ARCHITECTURE_AND_REPLICATION_GUIDE.md) · [Developmental milestone](developmental-archive/2026-12-07_persistent-human-ai-research-continuity-architecture.md) |
-| PAMCS encrypted continuity snapshot versioning and refresh policy | [10-day review, append-only snapshots, current-snapshot manifest, and per-snapshot key separation](developmental-archive/2026-12-07_pamcs-continuity-archive-refresh-policy.md) |
 | Persistent AI Continuity Memory snapshot index | [Exact current encrypted snapshot, historical versions, and no-fallback retrieval rule](CONTINUITY_SNAPSHOT_INDEX.md) |
 | Questions, criticism, or constructive contributions | [Community principles](COMMUNITY_PRINCIPLES.md) · [GitHub Discussions](https://github.com/ShakaZulu333/uarpf-baii-open-research/discussions) |
 
