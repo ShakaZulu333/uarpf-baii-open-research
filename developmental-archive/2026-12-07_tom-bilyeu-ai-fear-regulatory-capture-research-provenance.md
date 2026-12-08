@@ -170,3 +170,54 @@ It still does **not** establish the narrower allegation that a covert coordinate
 The most defensible conclusion is that AI policy and public opinion are being actively contested by well-funded advocacy and industry interests. That makes transparency, independent scrutiny, accurate disclosure, and careful separation of evidence from inference essential.
 
 The Wall Street Journal timing claim about an interview shortly before Coxon's post, the original thread's amplification data, the specific grant trails, lobbying filings, campaign contracts, and the summary's claimed valuation-to-campaign causal link remain open research tasks.
+
+
+## 11. Transcript and chronology audit — 7 December 2026
+
+After the initial source and claim-map passes, Ari located a third-party ASR transcript page for the original Tom Bilyeu video. This improved the ability to distinguish the video's actual argument from the earlier YouTubeToSummary article. The ASR transcript is not official, may mishear proper names and details, and has not been checked against the audiovisual recording. The original video itself remains pending direct playback.
+
+### 11.1 What the video says and how it qualifies its thesis
+
+The transcript indicates that Bilyeu introduced the coordinated-fear theory as an early, forming hypothesis. He then developed a theory that AI-risk warnings could help companies establish the value and strategic importance of their technology, obtain government protection, and accept regulations that might disadvantage smaller competitors. He argued that open-source AI could be a particular target.
+
+Importantly, he later stated that the evidence did not prove Coxon was a plant and that coincidence, luck, or timing could explain the amplification. These caveats should be preserved alongside his stronger rhetorical claims.
+
+### 11.2 Coxon's financial incentive and pre-post coordination
+
+Axios reports that Coxon said he left Anthropic before his equity vested and had nothing to gain by inflating Anthropic's valuation. He still held equity in OpenAI, so the evidence does not establish that he had no financial interests of any kind.
+
+The Washington Post reports that Coxon said he had not worked with organizations to promote his announcement before posting. He said he then created a group chat of about ten people to share the post after publication, including the founder of Encode. This is compatible with rapid post-publication amplification but weighs against inferring that advocacy groups arranged the announcement with him in advance.
+
+The Washington Post also reports that the Wall Street Journal first reported the resignation and that Coxon spoke with a WSJ reporter before posting. The exact “18 minutes” interval attributed to Parker Thayer in Bilyeu's transcript remains unverified. An interview before publication is not, by itself, evidence of improper coordination.
+
+### 11.3 The advocacy funding trail is real but must be mapped precisely
+
+The Survival and Flourishing Fund's official 2025 recommendations page identifies Jaan Tallinn as funder for the S-Process round. It lists recommendations to AI Futures Project, Encode AI, and AI Policy Institute. AI Policy Institute is not AI Policy Network. The AI Futures Project's own website says its funding comes primarily from SFF and a major individual donor.
+
+These public funding records provide evidence of an organized funding ecosystem. They do not prove that grants were conditioned on amplifying Coxon's post or that recipients coordinated with him before publication. Nor do they show that the same individual or foundation funded every named group in Bilyeu's account.
+
+### 11.4 The Sanders/Casar bill chronology
+
+The video says Sanders and Casar announced a bill five days before Coxon's post. The official Sanders press release confirms that the forthcoming legislation was announced on 3 September 2026, five days before Coxon's post on 8 September Pacific time. Formal Senate introduction occurred on 23 September and House introduction on 24 September. The distinction between announcement and formal introduction is important; the video’s “announced” formulation is supported.
+
+### 11.5 OpenAI's public policy statement is a meaningful counterpoint
+
+OpenAI's 9 September 2026 policy statement calls for mandatory, capability-based national safety requirements. But it also states that requirements should target the handful of well-resourced frontier labs, not startups or small developers; that regulation should not entrench incumbents; and that open models should not be weakened. This is the company's stated public position. It does not prove how any later law would operate or establish private motives, but it is counterevidence to the blanket claim that OpenAI's public regulatory position was to eliminate startups and open models.
+
+### 11.6 Anthropic's political-policy donations and investor interests
+
+Anthropic publicly confirmed $40 million in donations to Public First Action in 2026. Anthropic describes the recipient as nonpartisan and says the donations were for public education and policy work, not candidate-election influence. These are donor statements and require separate review of recipient spending and governance.
+
+The evidence also documents early Anthropic investment by Jaan Tallinn and Dustin Moskovitz. Later reporting says Moskovitz and Cari Tuna transferred their Anthropic stake to an undisclosed nonprofit in early 2025; an earlier estimate put the stake at about $500 million. Current ownership is unclear. Jaan Tallinn's holdings are also undisclosed, and his separate philanthropic funding of AI-safety organizations is documented. These financial interests should be investigated, but the investors' identities, holdings, and giving channels must not be conflated.
+
+### 11.7 Revised assessment
+
+The evidence supports an active and well-funded contest over AI policy and public opinion. It documents advocacy programs, public policy campaigns, donor/investor overlap, political spending, and rapid post-publication amplification of Coxon's warning. It also documents Coxon's account that he did not arrange organizational promotion before posting and that he shared the post with a group afterward.
+
+The evidence does not establish that Coxon was recruited or directed by donors, that advocacy groups coordinated his resignation in advance, that Moskovitz's foundation currently holds a multi-billion-dollar Anthropic stake, or that all named organizations shared one funder or one plan.
+
+The strongest defensible conclusion is that the AI policy environment includes organized, funded advocacy and real conflicts-of-interest questions, while the specific allegation of a single coordinated fear campaign to inflate Anthropic's valuation remains unproven.
+
+### 11.8 Additional provenance
+
+This audit relied on the public ASR transcript page, official organization and government disclosures, and reported interviews. It did not access private messages, private accounts, or the contributor's device. No private project exports, credentials, or personal account information were included. No Zenodo publication or formal UARPF manuscript amendment was made.
