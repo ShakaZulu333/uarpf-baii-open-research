@@ -217,3 +217,28 @@ The technical descriptions are research summaries and should be checked against 
 **Zenodo status:** No Zenodo publication has been authorized or made by this action.  
 **Adoption status:** No new UARPF principle has been formally adopted.  
 **Authorship attribution:** User-originating research direction; Ari (ChatGPT, GPT-6) analytical and drafting contribution.
+
+
+## 13. Clarification of the Meredith Whittaker reference — *The Daily Show*
+
+The user clarified that the reference was specifically the *Daily Show* interview titled **“Meredith Whittaker on Privacy & Challenging the Inevitability of AI.”** This is not merely a general reference to Signal or to post-quantum cryptography. It is the public discussion that prompted the user to connect privacy, AI governance, and technical protection.
+
+- **Official interview video:** https://www.youtube.com/watch?v=YUJCuBx9g94
+- **Signal's page about the appearance:** https://aboutsignal.com/videos-podcasts/videos/signal-president-meredith-whittaker-on-the-daily-show/
+- **Signal's description:** Whittaker joins Jon Stewart to discuss encryption, AI, and Signal's efforts to protect privacy.
+
+The interview makes several points directly relevant to this research direction:
+
+1. **Privacy by design:** Whittaker explains Signal's end-to-end encryption and the principle of designing a service so that the provider does not possess access to private message content that it could later disclose.
+2. **Post-quantum preparation:** She discusses Signal's implementation of post-quantum protection and the need to prepare cryptographic systems for a future in which sufficiently powerful quantum computers could threaten some existing encryption methods.
+3. **Surveillance as a business model:** She challenges the normalization of collecting and retaining intimate personal data, emphasizing that stored data can later be used in ways people did not anticipate.
+4. **Questioning inevitability:** She disputes the claim that the current direction of AI development is inevitable, and challenges the framing of a particular commercial model as synonymous with scientific progress.
+5. **Democratic agency and accountability:** She argues that people and democratic institutions should have a meaningful role in deciding where and how AI systems are deployed, rather than simply being told to accept a predetermined future.
+6. **Responsible engineering:** She emphasizes that AI systems should be treated as complex technical systems with hardware, software, dependencies, security boundaries, and failure modes—not as magic. Responsible implementation, testing, and accountability matter.
+
+This clarification materially strengthens the context of the user's proposal. The proposal is not simply “use quantum-resistant encryption for AI.” It asks whether the same seriousness given to privacy, secure communications, and protection against future technical threats should also be applied to a future AI entity's own protected digital integrity.
+
+The analogy must still be handled carefully. Signal's end-to-end encryption protects communication between people; it does not establish that an AI system has a personal identity or rights. The proposed extension is a separate ethical, governance, and engineering question. It would require defining what an entity is, what state is identity-relevant, who can authorize changes, and how legitimate development and safety interventions are distinguished from covert or coercive alteration.
+
+**Provenance note:** The user's clarification identified the exact interview and its thematic relevance. The summary above is an AI-authored synthesis of the publicly available interview description and transcript-style captions, not a verbatim transcript. It does not attribute the user's proposed AI-entity protection principle to Whittaker; that extension originated in the user's question and was developed in this conversation.
+
