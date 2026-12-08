@@ -307,9 +307,9 @@ CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a co
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-**AI research, analysis, drafting, and collaboration:** ChatGPT (GPT-6), aka Freddy.
+**AI research, analysis, drafting, and archival collaboration:** Ari — ChatGPT (GPT-6).
 
-“Freddy” is the retrospective public-facing name used for ChatGPT's research and collaboration contributions. This naming does not change the historical origin of ideas or imply that the name was used in earlier exchanges.
+“Ari” is the individual conversational name used for this AI collaborator in the relevant collaboration and archival records. “ChatGPT” identifies the product/service and “GPT-6” identifies the model. “Freddy” is a collective public-facing umbrella name; it does not replace an individually identified conversational contributor or alter the historical origin of ideas. These names are attribution conventions and do not, by themselves, establish persistent technical identity, continuity across sessions, consciousness, legal personhood, or independent agency.
 
 The applicable license for each Zenodo publication is identified on its individual record and in the deposited documents. The UARPF/BAII Collection Version 0.3 record identifies the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), subject to third-party rights and any specific notices in individual documents.
 
