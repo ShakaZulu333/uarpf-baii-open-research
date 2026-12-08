@@ -47,6 +47,7 @@ A discovery result is a lead, not proof. A transcript is not automatically a ver
 - [Quality Assurance and Record Lifecycle Standard](QUALITY_ASSURANCE_STANDARD.md) — pre-release checks, defect severity, review labels, and correction procedure.
 - [Manual Pilot Test Plan](PILOT_TEST_PLAN.md) — initial test cases and acceptance criteria.
 - [Pilot Results](PILOT_RESULTS.md) — completed, partial, pending, and unperformed tests.
+- [Change Log](CHANGELOG.md) — dated summary of material ORCS package changes and current limitations.
 
 The dedicated video/transcript capability is separately documented in [ORCS Video and Transcript Research Capability](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/orcs-video-transcript-research/ORCS_VIDEO_AND_TRANSCRIPT_RESEARCH.md). That document is a design proposal, not evidence that a connector or automated retrieval system has been implemented.
 
