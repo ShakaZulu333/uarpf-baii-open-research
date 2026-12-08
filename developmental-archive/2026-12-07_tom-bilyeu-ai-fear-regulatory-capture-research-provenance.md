@@ -279,3 +279,52 @@ AIPN has a separately registered affiliated PAC. The FEC record for that PAC sho
 This distinction changes how the amplification allegation should be stated. The evidence documents SFF-related funding for Encode AI, AI Futures Project, and AIPI. It does not establish that AIPN received funding from the same two billionaires. AIPN's own donor identities are not publicly disclosed, so that part of the funding picture remains unresolved.
 
 The broader concern about funded advocacy remains legitimate. But the claim that all three organizations shared the same two billionaire funders is not substantiated by the public records examined. Their proximity, shared personnel, or adjacent policy interests do not prove a shared donor or coordinated messaging.
+
+
+## 14. Coxon amplification: FTI analysis and later clarification — 7 December 2026
+
+A new source pass located FTI Consulting's 9 November 2026 article, “From Unknown to Viral: AI Narrative Seeding.” This source materially changes the evidentiary status of the amplification question and requires an explicit correction to the earlier chronology assessment.
+
+### 14.1 FTI's reported timing analysis
+
+FTI says its analysis of the first hours and days of Coxon's X thread identified, with **medium confidence**, a distribution pattern consistent with coordinated amplification by aligned advocacy efforts rather than purely organic spread.
+
+FTI reports that:
+- Encode's founder retweeted Coxon's post 2 minutes 28 seconds after publication.
+- Encode's general counsel quote-posted it 6 minutes 6 seconds after publication.
+- Encode's national-security policy director retweeted it 8 minutes 53 seconds after publication.
+
+FTI says the initial reach did not build from Coxon's pre-existing audience and that these early steps preceded Elon Musk's engagement. These precise intervals and the medium-confidence conclusion are FTI's reported findings; the article does not publish the complete underlying dataset, account list, analytic code, or a fully reproducible methodology.
+
+### 14.2 Coxon's later clarification
+
+The Washington Post's 10 September report quoted Coxon saying that he had not worked with organizations to promote the announcement before posting, and that after posting he organized a group chat of about ten people to retweet and share it.
+
+FTI's later article reports an important clarification: Coxon subsequently said he had “misspoke” when denying third-party involvement and acknowledged working with others to “try to make this a bit viral.” FTI cites a later X clarification, a CNN interview transcript, and the 16 September WSJ profile. FTI further says Coxon confirmed collaborating with friends in the AI-safety space and participating in an initial WSJ interview before his public posts to improve visibility.
+
+The two accounts should not be simplified into either “entirely organic” or “fabricated.” The later clarification supports deliberate efforts by Coxon and associates to increase the announcement's reach. It does not, by itself, establish that the resignation was false, that he was paid, that a donor directed him, or that every organization amplifying the post shared a common plan.
+
+### 14.3 What the evidence now supports
+
+- Coxon's resignation and his stated concerns were genuine public events.
+- Coxon later acknowledged working with others to increase the announcement's virality.
+- FTI reports rapid early amplification by multiple Encode-associated accounts and assesses the distribution pattern as consistent, with medium confidence, with coordinated amplification by aligned advocacy efforts.
+- The Washington Post's earlier reporting remains relevant as an account of what Coxon said at that time; the later clarification changes the interpretation and must be cited alongside it.
+- The precise 18-minute interval between the WSJ publication and Coxon's post remains unverified in this record.
+- The FTI article does not establish payment to Coxon, donor direction, fabrication of the resignation, a plan to inflate Anthropic's valuation, or regulatory capture.
+
+### 14.4 Source limitations and research discipline
+
+FTI is a professional-services consultancy and its article is a secondary analysis, not an adjudicated finding. Its “medium confidence” assessment should be attributed to FTI, not presented as a universal or independently replicated conclusion. The article does not disclose the full dataset or detailed reproducible method. Exact timings should likewise be attributed to FTI pending independent reconstruction from platform records.
+
+The strongest current formulation is: **a genuine resignation and stated safety concerns were deliberately amplified by Coxon and associates, with FTI identifying a first-hour distribution pattern consistent with coordinated amplification by aligned advocacy efforts.** The more serious claims about who directed the effort, whether it was paid, and whether it served a valuation or regulatory-capture objective remain unproven.
+
+### 14.5 Source references
+
+- FTI Consulting, 9 November 2026: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding
+- Coxon's X clarification cited by FTI: https://x.com/hilbertspaess/status/2100950530759819437
+- CNN interview transcript cited by FTI: https://transcripts.cnn.com/show/acd/date/2026-09-09/segment/01
+- WSJ follow-up profile cited by FTI: https://www.wsj.com/tech/ai/jacob-coxon-quit-anthropic-ai-safety-3f4e877c
+- Washington Post, 10 September 2026: https://www.washingtonpost.com/technology/2026/09/10/ai-researcher-who-warned-disaster-is-now-target-right/
+
+The new source is registered as ORCS-SRC-2026-029. Claim-map entries TB-36 and TB-37 record the revised evidentiary outcomes. This is a research correction and provenance update, not a change to the formal UARPF framework.
