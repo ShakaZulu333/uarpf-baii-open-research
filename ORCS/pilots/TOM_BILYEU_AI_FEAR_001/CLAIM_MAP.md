@@ -277,3 +277,10 @@ This establishes a substantial funding relationship between Jaan Tallinn and Enc
 The funding record should be described as **$516,000 recommended for general support, plus $234,000 in additional prior Speculation Grant funding already distributed in excess of the recommendation**. Do not describe the full $750,000 as a new grant paid after the recommendation, and do not describe the $516,000 recommendation as fully disbursed without further confirmation.
 
 **Source:** [ORCS-SRC-2026-035 — SFF's specific funding recommendation for Encode AI Corporation](SOURCE_035_SFF_ENCODE_GRANT_DETAILS.md).
+
+
+## Earlier interview corroboration — 7 December 2026
+
+| ID | Proposition | Evidence examined | Updated outcome | Limitation |
+|---|---|---|---|---|
+| TB-48 | Coxon's account of pre-planned publicity and Encode-associated early amplifiers was first disclosed only in the later November interview. | 6 October 2026 PBD interview transcript, compared with 18 November 2026 PBD interview transcript. | **Not supported.** The October interview already contains the core account: advance preparation, pre-publication WSJ contact, friends retweeting, Nathan Calvin and a transcript-rendered name likely referring to Sneha Revanur as Encode-associated early amplifiers, and three or four core initial retweeters. | Both records are third-party transcripts; the audio has not been independently checked and proper-name transcription is uncertain. |
