@@ -68,3 +68,10 @@ The transcript is a third-party rendering. Its page labels the interview as a ve
 **Assessment:** This source strengthens the finding of pre-planned, assisted publicity and a small initial retweet group that included influential people associated with Encode. It does not prove institutional authorization, donor direction, payment, or the broader valuation/capture allegation.
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor. Research analysis and drafting collaboration: Ari — ChatGPT (GPT-6). CC BY-SA 4.0, subject to applicable third-party rights and notices.
+
+
+## Earlier corroborating interview
+
+The same core account appears in Coxon's earlier PBD interview on 6 October 2026, before the 18 November interview described above. The October transcript independently records his statements about advance planning, a Wall Street Journal connection, delaying his departure to prepare, friends retweeting, Nathan Calvin and a transcript-rendered name likely referring to Encode founder Sneha Revanur, and three or four initial retweeters.
+
+See [ORCS-SRC-2026-036 — Coxon's 6 October PBD interview](SOURCE_036_COXON_OCTOBER_PBD_INTERVIEW.md). The two transcript pages contain similar automated name-rendering errors; neither has been independently checked against the original audio in this research pass.
