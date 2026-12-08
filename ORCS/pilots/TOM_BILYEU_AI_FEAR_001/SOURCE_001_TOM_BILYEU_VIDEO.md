@@ -14,7 +14,7 @@
 - **Discovery method:** Contributor supplied title, creator, date, and YouTube ID.
 - **Retrieval method:** Identifying details recorded from the discussion; original video not played or directly examined by Ari in this pass.
 - **Access result:** Located; direct audiovisual examination pending.
-- **Not obtained:** Transcript, exact quotations, timestamps, full argument sequence, and direct audio/video observations.
+- **Not obtained:** An official transcript, direct audiovisual examination, and independently verified timestamps. A third-party ASR transcript was located later and is separately registered as ORCS-SRC-2026-009.
 
 ## Transcript provenance
 No transcript or extraction was obtained. The separately registered YouTubeToSummary page is AI-generated summary text, not the original transcript.
