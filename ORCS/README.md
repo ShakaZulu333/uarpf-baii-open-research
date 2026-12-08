@@ -45,6 +45,7 @@ A discovery result is a lead, not proof. A transcript is not automatically a ver
 - [Provenance and Change Standard](PROVENANCE_CHANGE_STANDARD.md) — chronology, revisions, decisions, and attribution.
 - [Privacy and Governance Standard](PRIVACY_GOVERNANCE_STANDARD.md) — information boundaries, permissions, and approval.
 - [Manual Pilot Test Plan](PILOT_TEST_PLAN.md) — initial test cases and acceptance criteria.
+- [Pilot Results](PILOT_RESULTS.md) — completed, partial, pending, and unperformed tests.
 
 The dedicated video/transcript capability is separately documented in [ORCS Video and Transcript Research Capability](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/orcs-video-transcript-research/ORCS_VIDEO_AND_TRANSCRIPT_RESEARCH.md). That document is a design proposal, not evidence that a connector or automated retrieval system has been implemented.
 
@@ -72,7 +73,6 @@ No external provider, connector, automated download, or integration is approved 
 
 The human project contributor established the research direction and retains approval authority over consequential project decisions. ChatGPT (GPT-6) assisted with research synthesis and drafting. These documents are design and implementation proposals; their effectiveness remains subject to testing and revision.
 
-
 ### Initial manual pilot artifacts
 
 The first bounded onboarding exercise has been recorded. It is a limited test, not a full archive audit or validation of ORCS.
@@ -81,9 +81,10 @@ The first bounded onboarding exercise has been recorded. It is a limited test, n
 - [Example onboarding report](examples/ONBOARDING_REPORT_2026-12-07.md)
 - [Example HARKT source record](examples/SOURCE_RECORD_HARKT.md)
 - [Example HARKT claim map](examples/CLAIM_MAP_HARKT.md)
-
-The initial report marks onboarding as a **partial pass** and source registration / claim mapping as examples pending independent review. Remaining pilot tests have not been performed.
-
 - [Preliminary privacy scan record](PRIVACY_SCAN_2026-12-07.md) — limited pattern scan of the initial ORCS documents; not a full privacy audit.
 
-- [BAII brain and Frontier energy evidence pilot](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md) — source-registered, claim-mapped comparison with an independent-review checklist.
+### Research pilots
+
+- [BAII brain and Frontier energy evidence pilot](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md) — source-registered, claim-mapped comparison with arithmetic verification and an independent-review checklist.
+- [BAII energy second-pass verification](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SECOND_PASS_VERIFICATION_2026-12-08.md) — same-collaborator verification; not independent review.
+- [BAII video/transcript provenance pilot](pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md) — partial test distinguishing event minutes from a transcript and recording failed video/caption access.
