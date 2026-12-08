@@ -3,7 +3,7 @@
 **Pilot ID:** ORCS-PILOT-BAII-ENERGY-001  
 **Pass ID:** ORCS-VERIFY-BAII-ENERGY-002  
 **Date:** 8 December 2026  
-**Verifier:** ChatGPT (GPT-6), separate verification pass  
+**Verifier:** Ari — ChatGPT (GPT-6), separate verification pass  
 **Independence status:** NOT INDEPENDENT — same AI collaborator as initial mapping  
 **Purpose:** Re-check source wording, arithmetic, units, scope, and internal consistency. This is a reproducibility check, not an external peer review.
 
