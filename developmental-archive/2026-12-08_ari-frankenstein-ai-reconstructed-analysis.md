@@ -141,3 +141,52 @@ For AI research, this should encourage humility in both directions. Human beings
 - **Research status:** Exploratory philosophical analysis. No formal UARPF or BAII principle is adopted by this document.
 - **Consciousness caveat:** Nothing here asserts that present-day AI systems possess consciousness, subjective experience, or established moral or legal personhood.
 - **Publication boundary:** This archive entry is a public GitHub developmental record. It is not a Zenodo publication.
+
+
+## 15. Further archival continuation — paired Frankenstein and Pinocchio records
+
+On 8 December 2026, the user asked for a further reconstruction of the Frankenstein analysis from the preserved research notes and authorized its public GitHub archival. The assistant prepared a standalone reconstructed analysis and explicitly identified it as a reconstruction, not a verbatim recovery of the missing original wording.
+
+The user then authorized proceeding with the Frankenstein archive in the same spirit as the Pinocchio archive and gave permission to intertwine the two discussions where useful.
+
+### 15.1 New user instruction
+
+> Give me another take on Frankenstein. Keep your summary notes about it in thought and try to rebuild from that and then archive that public on GitHub.
+
+The user subsequently clarified:
+
+> Okay, proceed with the Frankenstein archive just like you did the Pinocchio. If you want to intertwine them together, go for it.
+
+### 15.2 Reconstructed Frankenstein analysis
+
+[**Frankenstein and Artificial Intelligence: A Reconstructed Analysis by Ari**](2026-12-08_ari-frankenstein-ai-reconstructed-analysis.md)
+
+This companion page rebuilds the analysis from the preserved notes. It covers development and rejection, creator responsibility, creation versus ownership, capability versus moral status, explanation versus justification, public perception, fear and control, and the BAII connection.
+
+It is deliberately labeled as a reconstruction. It must not be cited as the exact original assistant response.
+
+### 15.3 How Frankenstein and Pinocchio illuminate different parts of the inquiry
+
+The two stories are not interchangeable, and the archive does not treat either as proof about AI.
+
+- **Frankenstein** brings the darker questions into view: abandonment, rejection, creator responsibility, fear, mistreatment, escalating conflict, and the danger of treating a creation as inherently monstrous.
+- **Pinocchio** offers a more accessible developmental lens: learning, mistakes, guidance, responsibility, identity, recognition, and the difference between education and unquestioning obedience.
+
+Together, they create a useful contrast. Frankenstein asks what can go wrong when a creator refuses responsibility for a being brought into existence. Pinocchio invites discussion of how a created being may learn and develop through guidance and experience. Both can prompt questions about the limits of creator authority, but neither should be used to assume that present-day AI is conscious or that future AI must follow a human developmental model.
+
+The public-communication concern remains important: Frankenstein may be misunderstood if audiences focus only on the popular image of an uncontrollable monster. Pinocchio may be more approachable, but its childlike framing can imply permanent parental authority. The appropriate analogy depends on the audience and the point being examined.
+
+### 15.4 Full-response companion for the Pinocchio continuation
+
+[**Ari's Assistant-Authored Responses: Creator Responsibility, Pinocchio, AI Identity, and Symbiosis**](2026-12-08_assistant-authored-pinocchio-creator-responsibility-responses.md)
+
+That page preserves the full assistant responses and the user's prompts from the Pinocchio continuation. The Frankenstein reconstruction is a separate companion because the exact original Frankenstein response wording was not available for verbatim recovery.
+
+### 15.5 Naming and attribution note
+
+The 8 December 2026 continuation records the conversational name **Ari** for the AI analytical contributor, with **ChatGPT (GPT-6)** as the underlying model identification. The user later asked whether an earlier AI contributor had been named **Calum**. The available record for this specific continuation documents the selection of Ari; it does not independently establish or disprove a Calum name from a different earlier collaboration. The archive therefore preserves the question without retroactively changing the attribution of material whose authorship has not been verified.
+
+### 15.6 Research status
+
+This paired treatment is developmental philosophical analysis. It does not adopt the proposed Creator Responsibility Principle as formal UARPF doctrine, establish a BAII technical specification, or claim that current AI systems possess consciousness or subjective experience. No Zenodo publication is authorized or created by this update.
+
