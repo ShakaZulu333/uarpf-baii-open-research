@@ -188,3 +188,27 @@ These accounts should not be flattened into either “entirely organic” or “
 The precise “18-minute” WSJ publication interval remains unverified here. A pre-publication interview, early reposts, and rapid virality are relevant chronology evidence, but none alone proves a covert commercial campaign or valuation motive.
 
 **Updated assessment:** Organized amplification is now better supported than in the previous pass. The claim of a coordinated effort to amplify the post should no longer be left wholly unresolved; the more specific claims of donor direction, paid placement, fabricated resignation, Anthropic valuation manipulation, and regulatory capture remain unproven.
+
+
+## Primary-source corroboration of deliberate publicity assistance — 8 December 2026
+
+| ID | Proposition | Evidence examined | Updated outcome | Limitation |
+|---|---|---|---|---|
+| TB-38 | Coxon deliberately sought help spreading his resignation announcement. | Coxon's first-person September 14 interview with The New York Times' The Daily; transcript identifies itself as speech-recognition output reviewed by human transcribers. | **Supported by Coxon's own account.** He described planning the thread, deciding to get the word out, and asking friends to retweet. | Transcript wording should be checked against audio before exact quotation. This does not establish who else participated or who directed them. |
+| TB-39 | Coxon received pre-announcement assistance from an Encode AI leader and the press/social sequence preceded or followed the X post in an identifiable order. | September 16 WSJ profile: Coxon turned to Nathan Calvin for help; Slack message to Anthropic colleagues; WSJ publication around half an hour later; subsequent X posts and rapid sharing by Calvin and other advocates. | **Supported as contemporaneous reported chronology.** The decision to resign is described as Coxon's own; publicity assistance is separately documented. | Does not establish that Encode as an institution directed the resignation, that a donor funded the announcement, or that the resignation was fabricated. |
+
+### Timing clarification
+
+The earlier research marked the alleged exact 18-minute interval between WSJ publication and Coxon's X post as unverified. The WSJ profile supplies a qualitative sequence: Slack resignation message, WSJ report around half an hour later, then Coxon's X posts. It does not establish the exact WSJ-to-X interval. Do not convert “around half an hour after the Slack message” into an exact WSJ-to-X interval.
+
+### Reconciled assessment
+
+The evidence now supports deliberate, assisted publicity and rapid advocacy amplification around a genuine resignation, rather than a purely spontaneous viral event. Coxon says he sought help from friends; the WSJ reports that he turned to Nathan Calvin, Encode AI's general counsel, for help before the announcement; and FTI reports a medium-confidence pattern consistent with coordinated amplification by aligned advocacy efforts.
+
+The following remain unproven: a fabricated resignation, payment to Coxon, donor or corporate direction, a single command structure for all amplifiers, a plan to inflate Anthropic's valuation, or regulatory capture.
+
+**Sources:**  
+- The New York Times, The Daily, 14 September 2026: https://www.nytimes.com/2026/09/14/podcasts/the-daily/the-ai-researcher-whose-rebellion-is-changing-everything.html  
+- WSJ profile, 16 September 2026: https://www.wsj.com/tech/ai/jacob-coxon-quit-anthropic-ai-safety-3f4e877c  
+- Syndicated WSJ copy: https://www.tovima.com/wsj/the-anonymous-math-geek-who-quit-anthropic-and-became-the-face-of-ai-safety/amp/  
+- FTI Consulting, 9 November 2026: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding
