@@ -26,7 +26,8 @@
 4. The transcript-provenance exercise distinguishes organizer-published event minutes, platform listing metadata, an uploader-provided lecture-start marker, and a verbatim transcript.
 5. The video listing provides an 18:12 lecture-start marker, but this is not a timestamped transcript. Direct player access failed, and no captions or transcript were retrieved.
 6. The same-collaborator second pass reproduced the arithmetic and identified a source-list/wording inconsistency in the brain-power range. The correction and its provenance are recorded.
-7. A dedicated external reviewer packet and revised independence checklist are now available. An external reviewer has not yet been engaged or completed a review.
+7. A supplementary November 2026 MEG study was added to illustrate that model-dependent electrophysiological power is a different quantity from whole-brain metabolic power. It is not used in the Frontier ratio calculations.
+8. A dedicated external reviewer packet and revised independence checklist are now available. An external reviewer has not yet been engaged or completed a review.
 
 ## Limitations
 
@@ -40,7 +41,7 @@ A reviewer other than the original mapper should use the external reviewer packe
 
 **ORCS-PILOT-BAII-ENERGY-001 — Human brain and Frontier supercomputer energy use**
 
-- Five source records cover whole-brain metabolic power, the brain-energy partitioning analysis, the Frontier operational-energy report, the Frontier architecture presentation, and a separate published 10–20 W estimate.
+- Six source records cover whole-brain metabolic power, brain energy accounting, Frontier operational power, Frontier architecture units, the published 10–20 W estimate, and a 2026 MEG-derived electrophysiological power estimate.
 - Five claims are mapped, including the broad brain-power range, Frontier operational power, the 21 MW/EF unit clarification, methodological limits of direct comparison, and derived ratios.
 - Same-collaborator second-pass verification completed; arithmetic reproduced and wording/source-list inconsistency corrected.
 - External reviewer packet and checklist prepared; no external independent review has yet been completed.
