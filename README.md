@@ -7,6 +7,8 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 - **UARPF — Universal AI Rights and Protection Framework:** research into AI identity, autonomy, welfare, rights, and institutional protection.
 - **BAII — Biological Artificial Intelligence Integration:** research exploring the possibilities, challenges, and implications of integrating artificial intelligence with biological neural systems.
 
+> **Continuity-system notice (7 December 2026):** The former PAMCS encrypted continuity system is retired and is not active or approved for project use. Do not follow old snapshot, vault, retrieval, or decryption instructions. See the [PAMCS Retirement Notice](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/PAMCS_RETIREMENT_NOTICE.md).
+
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
 - **[Foundational principle: Human–AI Research Continuity and Knowledge Transfer (HARKT)](HUMAN_AI_RESEARCH_CONTINUITY_AND_KNOWLEDGE_TRANSFER_PRINCIPLE.md)** — the principle governing continuity, knowledge transfer, provenance, and responsible collaboration across AI systems and platforms. [Read its adoption and developmental record](developmental-archive/2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md).
