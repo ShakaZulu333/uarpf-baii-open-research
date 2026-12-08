@@ -2,7 +2,6 @@
 
 **Purpose:** A compact entry point for human and AI reviewers using the Open Research Continuity System (ORCS).
 
-This index points only to public materials in this repository. It is not a private continuity index and does not provide access to PAMCS records.
 
 ## Start here
 
@@ -22,7 +21,6 @@ This index points only to public materials in this repository. It is not a priva
 - [Human–AI Research Continuity and Knowledge Transfer Principle](HUMAN_AI_RESEARCH_CONTINUITY_AND_KNOWLEDGE_TRANSFER_PRINCIPLE.md)
 - [Developmental archive](developmental-archive/)
 
-These materials support public research continuity. They do not expose or substitute for private PAMCS memory.
 
 ## How to conduct a review
 
@@ -38,7 +36,6 @@ See [PUBLIC_REVIEW_PROTOCOL.md](PUBLIC_REVIEW_PROTOCOL.md) for the complete proc
 
 ## Privacy boundary
 
-Public research review requires no private PAMCS key, encrypted snapshot, private conversation export, login screen, email address, or personal account information. Do not ask the repository owner or other contributors to provide such material. If a review appears to require private information, stop and reformulate the question using public sources or synthetic data.
 
 ## Scope warning
 
