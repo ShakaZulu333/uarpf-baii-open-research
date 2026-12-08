@@ -211,3 +211,9 @@ A further entity-level check was completed because the earlier discussion and so
 This means the claim that the three accounts named in the amplification allegation all received money from the same two billionaires is not established by the records examined. Two of the organizations have documented SFF-related funding relationships; the third's donor identities are not publicly disclosed and its own stated funding model is primarily individual contributions. The fact that the organizations share personnel or work in adjacent policy areas does not prove a shared donor or coordinated message.
 
 See source records 026–028.
+
+
+Additional source records registered in the AIPN/AIPI funding clarification:
+- [ORCS-SRC-2026-026 — AI Policy Network's official entity and funding disclosure](SOURCE_026_AI_POLICY_NETWORK_OFFICIAL_DISCLOSURE.md)
+- [ORCS-SRC-2026-027 — FEC record for the separate AIPN PAC](SOURCE_027_AI_POLICY_NETWORK_PAC_FEC.md)
+- [ORCS-SRC-2026-028 — AI Policy Institute's official entity profile](SOURCE_028_AI_POLICY_INSTITUTE_OFFICIAL_PROFILE.md)
