@@ -1,9 +1,11 @@
 # Public Human–AI Research Continuity Toolkit
 
 **Project:** UARPF / BAII Open Research Collection  
-**Status:** Public, practical methodology and replication guide  
+**Status:** Public historical methodology and replication guide  
 **Initial release:** 7 December 2026  
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+> **CURRENT STATUS NOTICE — 7 December 2026:** PAMCS (Persistent AI Continuity Memory System), including its encrypted snapshot workflow, is retired and is not an active or approved project system. The former encrypted-storage section below is retained only as historical technical discussion; it is not current project guidance and must not be used to recreate or operate PAMCS. Do not reuse or request the previously exposed key. Current project continuity relies on approved source records, provenance, and explicit verification. See the [PAMCS Retirement Notice](../PAMCS_RETIREMENT_NOTICE.md).
 
 ## Purpose
 
@@ -20,10 +22,10 @@ The toolkit separates five functions that are often mistakenly treated as one:
 1. **External research repository** — holds public source documents, PDFs, images, indexes, version history, and project guidance.
 2. **Conversation startup protocol** — tells a new AI conversation what to review, in what order, and how to report its findings and limitations.
 3. **Project continuity memory** — a concise, maintained summary of stable project context, decisions, current status, and pointers to detailed records.
-4. **Protected memory storage** — an optional encrypted archive for information that should not be published in plaintext. Keep secrets and private personal material out of public repositories.
+4. **(Historical, retired) Protected memory storage** — the former optional encrypted archive concept. This is not a current project component and must not be implemented as PAMCS.
 5. **Dated developmental archive** — records significant decisions, experiments, corrections, and milestones without publishing private conversation transcripts by default.
 
-These layers are complementary. A repository does not automatically load itself into an AI conversation. A protocol does not create model memory. An encrypted file does not make its metadata private. A continuity record does not establish that two sessions are the same AI entity.
+These layers are complementary. A repository does not automatically load itself into an AI conversation. A protocol does not create model memory. The historical encrypted-storage discussion below is not part of the current project architecture. A continuity record does not establish that two sessions are the same AI entity.
 
 ## 2. Layer one: use an external repository as the research library
 
@@ -106,39 +108,11 @@ Keep the core memory short enough to retrieve and review efficiently. Put substa
 
 Do not store passwords, API keys, encryption keys, recovery phrases, private account data, or sensitive personal details in a public continuity file.
 
-## 5. Layer four: optional encrypted continuity storage
+## 5. Layer four: historical encrypted-storage discussion — retired
 
-Encryption can protect the contents of a continuity archive when it is stored in a location that is not itself private. It must be implemented carefully.
+**This section is retained only to document a former technical concept. It is not current project guidance.** PAMCS and its encrypted continuity-snapshot workflow have been retired. Do not create, update, retrieve, decrypt, restore, or otherwise operate PAMCS snapshots or recreate the former system from this discussion. The previously exposed key is compromised and must never be reused, requested, recorded, or transmitted.
 
-### Minimum design requirements
-
-- Use a well-reviewed authenticated-encryption scheme and a reputable cryptographic library.
-- Generate a strong random key using a cryptographically secure random generator.
-- Keep the key separate from the encrypted file and outside the public repository.
-- Authenticate the ciphertext before treating decrypted content as valid.
-- Record non-secret format/version metadata needed for future recovery.
-- Test encryption and decryption using a harmless test payload before relying on the archive.
-- Maintain a secure recovery and backup plan for the key.
-- Never invent a cipher or design a home-made cryptographic scheme.
-
-Authenticated encryption (for example, AES-256-GCM when correctly implemented) can detect unauthorized changes to ciphertext. Compression may be applied before encryption, but the exact order, parameters, nonce handling, and associated data must be documented consistently and tested. Follow the cryptographic library's requirements for nonce uniqueness and key handling.
-
-### Public repository warning
-
-Putting ciphertext in a public repository does not make the file invisible or its metadata private. Observers may see the file's existence, size, timestamps, commit history, filenames, and any unencrypted metadata. Encryption protects only the properly encrypted payload. It does not protect secrets accidentally placed beside it, nor does it prevent deletion, copying, or denial of access by the hosting service.
-
-For sensitive personal memories or confidential material, prefer genuinely access-controlled storage. A public repository should contain only a deliberately reviewed encrypted artifact and non-sensitive documentation, if public hosting is appropriate at all.
-
-### Key-handling rules
-
-- Never commit the key, password, recovery phrase, or a reversible representation of it.
-- Never ask someone to post a key in a public issue, pull request, commit, or repository file.
-- Do not include the key in prompts, screenshots, logs, transcripts, or developmental archives.
-- Share a key only through a secure, private method appropriate to the threat model.
-- Do not claim that an encrypted archive was successfully decrypted unless the cryptographic operation and authenticated result were actually verified.
-- If the key is lost, do not claim that the encrypted archive can be recovered. Recovery depends on a valid backup or another deliberately established recovery mechanism.
-
-This guide does not prescribe a particular key-transfer service or claim that any specific storage provider is secure for every threat model.
+The former architecture discussed authenticated encryption, key separation, metadata, and recovery planning. Those descriptions are preserved as historical context only; they are not an implementation recipe, approval, or recommendation for this project. Current UARPF/BAII continuity uses approved source records, dated provenance, current user instructions, and transparent reporting of retrieval and verification limits. It does not rely on encrypted continuity snapshots.
 
 ## 6. Layer five: preserve developmental provenance without publishing private conversations
 
