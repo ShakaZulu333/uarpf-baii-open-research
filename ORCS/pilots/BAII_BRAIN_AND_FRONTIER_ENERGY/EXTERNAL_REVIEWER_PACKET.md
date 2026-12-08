@@ -6,7 +6,7 @@
 
 ## What is being reviewed
 
-The pilot compares published estimates of adult human brain metabolic power with Oak Ridge National Laboratory's historical measurements of Frontier supercomputer electrical power. It also examines a unit distinction in an ORNL architecture presentation.
+The pilot compares published estimates of adult human brain metabolic power with Oak Ridge National Laboratory's historical measurements of Frontier supercomputer electrical power. It also examines a unit distinction in an ORNL architecture presentation and a newer, distinct MEG-derived electrophysiological power estimate.
 
 The pilot does not claim that the brain and Frontier perform equivalent tasks, that the brain is a supercomputer, or that any BAII architecture has been demonstrated.
 
@@ -25,6 +25,7 @@ The reviewer should:
 - check source context, units, measurement boundaries, and publication dates;
 - reproduce all derived arithmetic;
 - examine whether any material contrary evidence or alternate estimates are missing;
+- specifically assess whether the 2026 MEG study is correctly distinguished from whole-brain metabolic power;
 - disclose relevant prior involvement or conflicts;
 - record corrections with enough detail for another reviewer to reproduce them.
 
