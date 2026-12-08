@@ -85,3 +85,5 @@ The first bounded onboarding exercise has been recorded. It is a limited test, n
 The initial report marks onboarding as a **partial pass** and source registration / claim mapping as examples pending independent review. Remaining pilot tests have not been performed.
 
 - [Preliminary privacy scan record](PRIVACY_SCAN_2026-12-07.md) — limited pattern scan of the initial ORCS documents; not a full privacy audit.
+
+- [BAII brain and Frontier energy evidence pilot](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md) — source-registered, claim-mapped comparison with an independent-review checklist.
