@@ -262,3 +262,18 @@ The later account materially changes the earlier conclusion. It is no longer acc
 - FTI Consulting: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding
 
 **Updated assessment:** The evidence now supports deliberate pre-planned publicity assistance and a small initial retweet group that included influential Encode-associated friends. It does not establish a formally authorized Encode campaign, donor direction, payment, or the broader claim that a coordinated fear campaign was designed to inflate Anthropic's valuation or capture regulators.
+
+
+## Specific SFF funding relationship — 7 December 2026
+
+| ID | Proposition | Evidence examined | Updated outcome | Limitation |
+|---|---|---|---|---|
+| TB-47 | Jaan Tallinn, through the SFF 2025 S-Process, provided substantial general-support funding to Encode AI Corporation. | SFF's official 2025 recommendation page and its grant notation/footnote. | **Direct funding relationship documented.** SFF lists a $516,000 total funding recommendation for Encode AI Corporation, plus a separate $234,000 in prior Speculation Grant funding already distributed in excess of the final recommendation. | The $516,000 is a recommendation that SFF says may not always be finalized; $234,000 is prior excess funding already distributed. The purpose is general support. No link to Coxon's publicity effort or individual retweets is documented. |
+
+### Interpretation
+
+This establishes a substantial funding relationship between Jaan Tallinn and Encode AI Corporation. It strengthens the evidence that Encode has institutional resources and a donor relationship relevant to AI policy advocacy. It does not establish that Tallinn directed Encode's policy choices, that he communicated with Coxon or the initial retweeters, or that the funding paid for the September 2026 publicity effort.
+
+The funding record should be described as **$516,000 recommended for general support, plus $234,000 in additional prior Speculation Grant funding already distributed in excess of the recommendation**. Do not describe the full $750,000 as a new grant paid after the recommendation, and do not describe the $516,000 recommendation as fully disbursed without further confirmation.
+
+**Source:** [ORCS-SRC-2026-035 — SFF's specific funding recommendation for Encode AI Corporation](SOURCE_035_SFF_ENCODE_GRANT_DETAILS.md).
