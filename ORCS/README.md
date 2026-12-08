@@ -73,7 +73,7 @@ No external provider, connector, automated download, or integration is approved 
 
 ### Attribution and status
 
-The human project contributor established the research direction and retains approval authority over consequential project decisions. ChatGPT (GPT-6) assisted with research synthesis and drafting. These documents are design and implementation proposals; their effectiveness remains subject to testing and revision.
+The human project contributor, M.K.E. (ShakaZulu333), establishes the research direction and retains approval authority over consequential project decisions. Ari — ChatGPT (GPT-6) contributes research synthesis, analysis, questions, and drafting. This work is part of the project's intended symbiotic human–AI collaboration: distinct contributions developed through interaction, correction, and review. The term “symbiotic” describes the collaborative method and vision; it does not establish present-day AI consciousness, subjective experience, or independent agency. These documents are design and implementation proposals; their effectiveness remains subject to testing and revision.
 
 ### Initial manual pilot artifacts
 
@@ -86,6 +86,10 @@ The first bounded onboarding exercise has been recorded. It is a limited test, n
 - [Multi-record dependency propagation exercise](examples/DEPENDENCY_PROPAGATION_EXERCISE.md) — simulated upstream correction propagated through a dependent calculation and summary; bounded manual partial pass, not research evidence.
 - [Simulated record-lifecycle correction exercise](examples/RECORD_LIFECYCLE_EXERCISE.md) — demonstrates a synthetic unit-conversion correction, impact assessment, supersession, and review labeling; not research evidence.
 - [Preliminary privacy scan record](PRIVACY_SCAN_2026-12-07.md) — 25-file retrieved-text pattern scan; no matches in four tested categories; not a full privacy/security audit or history audit.
+
+### Video and transcript research capability
+
+- [Video and transcript research capability design](VIDEO_AND_TRANSCRIPT_RESEARCH_CAPABILITY.md) — approved provider-neutral research direction for examining original public audiovisual sources, transcript provenance, timestamped evidence, and independent review. This is a design proposal, not an implemented connector or automated retrieval service.
 
 ### Research pilots
 
