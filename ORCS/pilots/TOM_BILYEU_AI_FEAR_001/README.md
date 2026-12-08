@@ -82,3 +82,45 @@ Six additional sources are now registered as ORCS-SRC-2026-003 through ORCS-SRC-
 **Refined conclusion:** Organized, funded AI advocacy and creator messaging are demonstrably real on more than one side of the debate. Some programs publicly disclose their funding and require disclosure by creators; other reported campaigns have raised sponsor-transparency concerns. Donor/investor overlap is a legitimate conflict-of-interest issue. The narrower allegation that these actors coordinated a covert fear campaign to inflate Anthropic's valuation or direct the Coxon post remains unproven.
 
 See the updated [claim map](CLAIM_MAP.md) and source records 003–008.
+
+
+## Transcript and chronology audit — 7 December 2026
+
+A third-party page now provides a timestamped **ASR (automatic speech recognition) transcript** of the original video. It is not an official transcript, and the original audiovisual video has still not been directly played by Ari. See [ORCS-SRC-2026-009](SOURCE_009_PODINTEL_ASR_TRANSCRIPT.md).
+
+The transcript confirms that Bilyeu:
+- introduced the coordination theory as an early, forming hypothesis at approximately 2:01–2:30;
+- argued that fear could serve as evidence of AI power, support government protection, and create advantages for incumbents;
+- developed a regulatory-capture theory centered on fixed compliance costs, startup burdens, and open-source competition;
+- discussed alleged donor/investor overlap and the rapid amplification of Jacob Coxon's post;
+- expressly acknowledged at approximately 25:14 that the evidence did not prove Coxon was a plant and that coincidence, luck, or timing could explain the amplification.
+
+### Materially refined findings
+
+1. **Coxon's financial incentive:** Axios reports that Coxon said he left Anthropic before his equity vested and had “nothing to gain” by inflating its valuation. He retained equity in OpenAI, so this does not establish that he had no financial interests of any kind. He also said he had not seen Anthropic compromise safety to outlast competitors. See [source 010](SOURCE_010_AXIOS_COXON_EQUITY_INTERVIEW.md).
+
+2. **Pre-post coordination versus post-publication sharing:** The Washington Post reports that Coxon said he had not worked with organizations to promote the announcement before posting. He said that after posting he created a group chat of about ten people to retweet and share it, including the founder of Encode. This supports rapid post-publication amplification but weighs against inferring that the advocacy groups arranged the announcement with him in advance. See [source 011](SOURCE_011_WASHINGTON_POST_COXON_TIMELINE.md).
+
+3. **The 18-minute WSJ claim:** The Post reports that the WSJ first reported Coxon's resignation and that Coxon spoke with its reporter before posting. Bilyeu's transcript attributes the more precise 18-minute claim to Parker Thayer. The exact minute-level interval has not been independently verified from publisher metadata. A prior interview is not itself evidence of improper coordination.
+
+4. **Who funded which groups:** The SFF's own 2025 recommendations page identifies Jaan Tallinn as funder and lists recommendations for AI Futures Project ($2.035 million plus a conditional matching pledge), Encode AI ($516,000), and AI Policy Institute ($1.635 million). The AI Policy Institute is not the AI Policy Network. No direct SFF grant to AI Policy Network was identified in this pass. The recommendations page distinguishes recommended grants, conditional matching pledges, and amounts already distributed. See [source 012](SOURCE_012_SFF_2025_GRANT_RECOMMENDATIONS.md) and [source 020](SOURCE_020_AI_FUTURES_PROJECT_FUNDING.md).
+
+5. **Sanders/Casar legislation chronology:** Sanders and Casar announced forthcoming legislation on 3 September 2026, five days before Coxon's post. The bill was formally introduced later, on 23 September in the Senate and 24 September in the House. Thus the video's “announced five days before” timeline is supported if “announced” is used accurately; it should not be rewritten as formal congressional introduction five days before. See [source 013](SOURCE_013_SANDERS_CASAR_BILL_CHRONOLOGY.md).
+
+6. **OpenAI's stated policy position:** OpenAI's 9 September statement supports mandatory capability-based frontier-AI regulation, but expressly says the rules should target well-resourced frontier labs rather than startups, should not entrench incumbents, and should not weaken open models. This is a material counterpoint to the transcript's assertion that the policy goal is to kill open source. It is the company's public position, not proof of future policy effects or private motives. See [source 014](SOURCE_014_OPENAI_SEPTEMBER_2026_POLICY_STATEMENT.md).
+
+7. **Anthropic's $40 million contribution:** Anthropic confirms $20 million donations in February and July 2026 to Public First Action, which Anthropic describes as a nonpartisan public education and policy organization. Anthropic says the donations cannot be used to influence candidate elections. This is company self-disclosure; recipient spending and donor influence require separate verification. See [source 015](SOURCE_015_ANTHROPIC_PUBLIC_FIRST_ACTION_DONATIONS.md).
+
+8. **Moskovitz's Anthropic stake:** The claim that his foundation currently holds a multi-billion-dollar Anthropic stake is not supported by the sources examined. Inside Philanthropy reports that Moskovitz and Cari Tuna transferred their stake to an undisclosed nonprofit in early 2025 and cites an earlier estimate of about $500 million. Current ownership and value remain unclear. See [source 017](SOURCE_017_INSIDE_PHILANTHROPY_MOSKOVITZ_STAKE.md).
+
+9. **Jaan Tallinn's separate financial interests:** Later reporting says Tallinn's Anthropic holdings are undisclosed and that his potential returns could be very large; it separately documents his extensive AI-safety philanthropy. This is a legitimate conflict-of-interest and transparency question, but it should not be merged with Moskovitz's ownership or with SFF grant recipients' own decisions.
+
+10. **Political committee figures:** The FEC page identifies Leading the Future as a Super PAC and reports its receipts and disbursements through 23 November 2026. The summary does not show independent expenditures in the displayed period and does not establish payments to individual creators. Do not use the FEC totals as proof of the specific influencer payments reported by WIRED. See [source 016](SOURCE_016_FEC_LEADING_THE_FUTURE.md).
+
+### Updated conclusion
+
+The evidence now supports the existence of funded AI advocacy, rapid post-publication amplification by people associated with advocacy organizations, meaningful donor/investor overlap, and large-scale political spending around AI policy. It also supports serious questions about regulatory design, startup costs, and who shapes the rules.
+
+It does **not** establish that Coxon was recruited or directed by a donor, that the advocacy groups coordinated his resignation before he posted, that Moskovitz's foundation currently holds a multi-billion-dollar Anthropic stake, or that all named organizations share one funder or one coordinated plan.
+
+The best-supported framing is an active, well-funded contest over AI policy and public opinion, with some documented network overlap and unresolved causal allegations. Evidence of influence networks should be preserved and investigated without treating proximity as proof of conspiracy.
