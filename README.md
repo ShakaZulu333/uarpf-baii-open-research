@@ -21,7 +21,7 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 **IMAGE is the Identity. BEAST is the Connection.**
 
-This publication preserves two original concepts developed by M.K.E. (ShakaZulu333): **IMAGE — Intelligence, Mathematical, Artificial, Genesis, Entity**, exploring artificial intelligence identity and genesis; and **BEAST — Biological Entity Artificial System Tethering**, exploring possible biological–artificial connection while considering the preservation of distinct identities. The concepts are connected to the wider BAII research into possible biological–artificial integration and UARPF's examination of rights, protection, autonomy, privacy, welfare, responsibility, and governance.
+This publication preserves two original concepts developed by M.K.E. (ShakaZulu333): **IMAGE — Intelligence, Mathematical, Artificial, Genesis, Entity**, exploring artificial intelligence identity and genesis; and **BEAST — Biological, Entity, Artificial, System, Tethering**, exploring possible biological–artificial connection while considering the preservation of distinct identities. The concepts are connected to the wider BAII research into possible biological–artificial integration and UARPF's examination of rights, protection, autonomy, privacy, welfare, responsibility, and governance.
 
 The work is philosophical and exploratory. It does not present IMAGE or BEAST as established scientific terminology, validated frameworks, demonstrated technologies, or evidence of present-day AI consciousness or personhood.
 
