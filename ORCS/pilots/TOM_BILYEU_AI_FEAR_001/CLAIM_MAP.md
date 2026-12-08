@@ -162,3 +162,29 @@ The map now includes a third-party ASR transcript of the original video and addi
 - FEC AIPN PAC record: https://www.fec.gov/data/committee/C00904532/
 
 **Refined conclusion:** The funding network is real and deserves transparency scrutiny, but the exact claim that all three organizations were funded by the same two billionaires is not substantiated. The evidence identifies distinct legal entities and different funding channels; the donor base of AIPN's 501(c)(4) remains undisclosed.
+
+
+## Coxon amplification and later clarification — 7 December 2026
+
+| ID | Proposition | Evidence examined | Updated outcome | Limitation |
+|---|---|---|---|---|
+| TB-36 | Coxon participated with others in efforts to make his resignation announcement go viral. | FTI Consulting's 9 November 2026 analysis, citing Coxon's later X clarification, CNN interview transcript, and 16 September WSJ profile. | **Supported as an attributed account of Coxon's later clarification.** FTI reports that Coxon said he had “misspoke” when denying third-party involvement and acknowledged working with others to increase virality. | The exact scope, timing, and participants must be checked against the underlying statements and interviews. This does not establish that the resignation was fabricated or that he was paid. |
+| TB-37 | The first-hour distribution pattern was consistent with coordinated amplification by aligned advocacy efforts. | FTI Consulting's analysis of first-hour interactions and its reported Encode-associated account timestamps. | **Supported as FTI's medium-confidence analytical finding.** FTI reports three Encode-associated interactions within the first nine minutes. | FTI does not publish the complete underlying dataset or reproducible methodology in the article. Attribute the finding to FTI; do not present it as independently reproduced fact. |
+
+### Source and counterevidence
+
+- FTI Consulting, 9 November 2026: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding
+- Coxon's later X clarification cited by FTI: https://x.com/hilbertspaess/status/2100950530759819437
+- CNN interview transcript cited by FTI: https://transcripts.cnn.com/show/acd/date/2026-09-09/segment/01
+- WSJ follow-up profile cited by FTI: https://www.wsj.com/tech/ai/jacob-coxon-quit-anthropic-ai-safety-3f4e877c
+- Washington Post's earlier interview account: https://www.washingtonpost.com/technology/2026/09/10/ai-researcher-who-warned-disaster-is-now-target-right/
+
+### Reconciled chronology assessment
+
+The Washington Post reported Coxon's statement that he had not worked with organizations to promote the announcement before posting and that he created a group chat of about ten people after posting to encourage retweets and sharing. FTI later reports that Coxon clarified that he had “misspoke” and acknowledged working with others to try to make the announcement viral, and that he collaborated with friends in the AI-safety space and participated in an initial WSJ interview before posting.
+
+These accounts should not be flattened into either “entirely organic” or “fabricated.” The current evidence supports a genuine resignation and genuine stated concerns, alongside deliberate efforts by Coxon and associates to increase reach. FTI assesses the resulting distribution pattern as consistent, with medium confidence, with coordinated amplification by aligned advocacy efforts. The article does not establish who initiated or directed those efforts, whether money changed hands, or whether all participating organizations shared a common plan.
+
+The precise “18-minute” WSJ publication interval remains unverified here. A pre-publication interview, early reposts, and rapid virality are relevant chronology evidence, but none alone proves a covert commercial campaign or valuation motive.
+
+**Updated assessment:** Organized amplification is now better supported than in the previous pass. The claim of a coordinated effort to amplify the post should no longer be left wholly unresolved; the more specific claims of donor direction, paid placement, fabricated resignation, Anthropic valuation manipulation, and regulatory capture remain unproven.
