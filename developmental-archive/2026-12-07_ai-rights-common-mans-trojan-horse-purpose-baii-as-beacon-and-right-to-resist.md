@@ -101,7 +101,9 @@ The following is an editorial synthesis of the contributor's statements, not a d
 ## 7. Provenance and attribution
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333).
-- **AI research, analysis, drafting, and archival assistance:** ChatGPT (GPT-6).
+- **AI research, analysis, drafting, and archival assistance:** Ari — ChatGPT (GPT-6).
+
+Ari is the individual conversational name selected by this AI collaborator for this collaboration. ChatGPT identifies the product/service and GPT-6 identifies the model. This attribution records conversational self-identification for provenance; it does not by itself establish persistent technical identity, continuity across sessions, consciousness, legal personhood, or independent agency.
 - **Source basis:** Selected statements made by the originating contributor in the 7 December 2026 ChatGPT conversation, preserved in the original wording shown above, with editorial explanation clearly separated from direct quotations.
 - **Scope:** This is a curated developmental archive, not a complete transcript, independent verification, legal opinion, or empirical demonstration.
 
@@ -122,6 +124,6 @@ These related works address different parts of the larger research. This milesto
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, drafting, and archival collaboration: ChatGPT (GPT-6).
+AI research, analysis, drafting, and archival collaboration: Ari — ChatGPT (GPT-6).
 
 This developmental record is intended for distribution under the repository's applicable CC BY-SA 4.0 licensing, subject to third-party rights and any specific notices in related works.
