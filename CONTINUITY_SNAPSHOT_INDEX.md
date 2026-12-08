@@ -8,4 +8,4 @@ This snapshot index is obsolete. PAMCS (Persistent AI Continuity Memory System) 
 
 This file remains temporarily as a notice at the former location so readers following old references understand that the snapshot system has been retired. It contains no active index or operational instructions.
 
-See the [PAMCS Retirement Notice](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/pamcs-retirement-notices/PAMCS_RETIREMENT_NOTICE.md) and [PR #10](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10).
+See the [PAMCS Retirement Notice](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/PAMCS_RETIREMENT_NOTICE.md) and [PR #10](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10).
