@@ -163,6 +163,8 @@ The use of a third-party connector is optional and requires separate evaluation 
 
 ## 7. Separation from private continuity records and retired systems
 
+> **Retirement reference:** PAMCS is retired. The canonical [PAMCS Retirement Notice](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/PAMCS_RETIREMENT_NOTICE.md) governs the status of the former system and supersedes its historical operating instructions.
+
 ORCS is a public research workflow based only on intentionally released research materials and clearly identified public sources. PAMCS (Persistent AI Continuity Memory System) has been retired and is not an active or approved project system. ORCS must not access, revive, recreate, or depend on it.
 
 - ORCS does not access, retrieve, decrypt, index, or summarize private continuity records.
