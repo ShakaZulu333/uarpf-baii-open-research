@@ -19,6 +19,9 @@ Each substantial research record should identify, where known:
 - AI assistance and model/platform, when relevant and known.
 - Reviewers and their role.
 - Related records and source IDs.
+- **Depends on:** record IDs and versions from which this record is derived or without which it cannot be reproduced.
+- **Used by:** known downstream record IDs and versions that rely on this record.
+- **Dependency scope:** complete within stated search scope / partial / unknown.
 - Change summary.
 - Approval status.
 
