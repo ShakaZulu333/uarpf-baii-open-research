@@ -77,6 +77,8 @@ No external provider, connector, automated download, or integration is approved 
 
 The human project contributor established the research direction and retains approval authority over consequential project decisions. ChatGPT (GPT-6) assisted with research synthesis and drafting. These documents are design and implementation proposals; their effectiveness remains subject to testing and revision.
 
+- [ORCS-T12 continuity recovery pilot](pilots/ORCS_CONTINUITY_RECOVERY_001/README.md) — packet-based project-context recovery exercise; limited same-collaborator procedural pass, genuine blind cold-start not tested.
+
 ### Initial manual pilot artifacts
 
 The first bounded onboarding exercise has been recorded. It is a limited test, not a full archive audit or validation of ORCS.
