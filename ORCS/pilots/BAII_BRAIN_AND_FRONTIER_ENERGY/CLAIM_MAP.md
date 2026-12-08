@@ -43,11 +43,11 @@
 **Claim:** A direct numerical ratio between whole-brain metabolic watts and Frontier system electrical watts does not, by itself, establish comparative intelligence, equivalent computational work, or energy efficiency for equivalent tasks.
 
 - **Type:** Methodological inference.
-- **Sources:** ORCS-SRC-BAII-001 through ORCS-SRC-BAII-005.
-- **Evidence:** The sources describe different systems, functions, measurement boundaries, and accounting categories. Levy and Calvert explicitly distinguish whole-brain glucose energy from their estimated cortical computation and communication allocations.
+- **Sources:** ORCS-SRC-BAII-001 through ORCS-SRC-BAII-006.
+- **Evidence:** The sources describe different systems, functions, measurement boundaries, and accounting categories. Levy and Calvert explicitly distinguish whole-brain glucose energy from their estimated cortical computation and communication allocations. Nathan et al. (2026) separately demonstrate why model-dependent electrical power associated with synchronized MEG-visible cortical activity must not be conflated with total metabolic power.
 - **Assessment:** Strong methodological limitation; the ratio alone cannot support the stronger equivalence claims.
-- **Qualification:** A fair efficiency comparison would require a defined common task, comparable input/output quality, time horizon, system boundary, and full energy accounting.
-- **Review status:** Same-collaborator verification completed; independent review pending.
+- **Qualification:** A fair efficiency comparison would require a defined common task, comparable input/output quality, time horizon, system boundary, and full energy accounting. The 2026 MEG estimate is supplementary context only and is not used as a substitute for the whole-brain metabolic estimate.
+- **Review status:** Same-collaborator verification completed for the original five-source mapping; supplementary source 006 added afterward and awaiting independent review.
 
 ## Claim ORCS-CLM-BAII-005
 
@@ -74,4 +74,5 @@ The evidence does **not** establish that the brain and Frontier perform the same
 4. Is Frontier's 2022 dataset accurately distinguished from its 2022 presentation specifications?
 5. Are MW, MW/EF, annual kWh, and monthly averages used consistently?
 6. Does the interpretation avoid claiming equivalent workload or performance?
-7. Can the reviewer independently recalculate the ratios?
+7. Is the 2026 MEG-derived synchronized electrophysiological power metric kept separate from whole-brain metabolic power?
+8. Can the reviewer independently recalculate the ratios?
