@@ -8,4 +8,4 @@ PAMCS (Persistent AI Continuity Memory System) is no longer active, supported, o
 
 This file remains temporarily as a notice at the former location so readers encountering old links understand why the vault is no longer available. It contains no payload and provides no operational instructions.
 
-See the [PAMCS Retirement Notice](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/pamcs-retirement-notices/PAMCS_RETIREMENT_NOTICE.md) and [PR #10](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10).
+See the [PAMCS Retirement Notice](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/PAMCS_RETIREMENT_NOTICE.md) and [PR #10](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10).
