@@ -1,5 +1,9 @@
 # IMAGE & BEAST — Publication and Developmental Milestone
 
+> **16** Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.  
+>  
+> **— Matthew 10:16 (King James Bible)**
+
 **Date:** 8 December 2026  
 **Publication:** *IMAGE & BEAST — An In-Depth Philosophical Analysis of Intelligence, Identity, Biological Connection, and Responsibility*  
 **Zenodo version:** 3.3  
