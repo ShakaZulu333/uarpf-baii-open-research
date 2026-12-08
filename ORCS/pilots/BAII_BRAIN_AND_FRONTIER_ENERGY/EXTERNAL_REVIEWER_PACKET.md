@@ -1,8 +1,10 @@
-# External Reviewer Packet — ORCS BAII Energy Pilot
+# Optional External Review Packet — ORCS BAII Energy Pilot
 
 **Pilot:** ORCS-PILOT-BAII-ENERGY-001  
-**Review status:** Awaiting an external reviewer  
+**Review status:** Optional resource; no external review scheduled or required for continued work  
 **Purpose:** Enable a reviewer who did not author the pilot to reproduce its evidence, calculations, and limitations.
+
+This packet is retained for possible future use if an independent review is useful. No external reviewer is currently being sought, and the absence of an external review does not block ongoing ORCS work.
 
 ## What is being reviewed
 
