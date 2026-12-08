@@ -2,7 +2,7 @@
 
 **Pilot ID:** ORCS-PILOT-BAII-ENERGY-001  
 **Prepared:** 8 December 2026  
-**Mapper:** ChatGPT (GPT-6)  
+**Mapper:** Ari — ChatGPT (GPT-6)  
 **Status:** Revised after same-collaborator verification; independent review not performed and optional
 
 ## Claim ORCS-CLM-BAII-001
