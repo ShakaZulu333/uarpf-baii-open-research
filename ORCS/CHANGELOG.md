@@ -70,3 +70,20 @@ This log records material changes to the ORCS document package. It is not a subs
 - Added initial HARKT source and claim examples and bounded onboarding report.
 - Recorded BAII brain/Frontier energy and video/transcript provenance pilots with explicit limitations.
 - Documented PAMCS retirement boundary and separation from ORCS.
+
+
+## 2026-12-08 — Continuity recovery and reconstruction (ORCS-T12)
+
+**Status:** Draft branch work; PR #14 remains open and unmerged, stacked on PR #13.
+
+### Added
+- Finite recovery packet, reconstruction template, separate evaluator baseline, and reconstruction report for ORCS-T12.
+- Coverage of project objective, chronology, decisions, evidence/dependency relationships, corrections, uncertainty, epistemic status, and safe continuation/approval gates.
+
+### Result and limitations
+- Limited procedural pass for packet structure and coverage.
+- Genuine cold-start was not tested because the examiner had existing conversation and continuity context; no independent reviewer or separate AI system was engaged.
+- Packet and baseline are separate files but both public; this does not enforce blinding.
+- Version-pinned source references, finer-grained chronology, and explicit decision/approval provenance remain improvement priorities.
+- No canonical UARPF/BAII scientific conclusion changed; no private material or PAMCS content used.
+- ORCS remains manual and document-based, not validated or automated.
