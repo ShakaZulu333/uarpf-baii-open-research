@@ -1,6 +1,6 @@
 # IMAGE & BEAST — Publication and Developmental Milestone
 
-> **16** Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.  
+> Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.  
 >  
 > **— Matthew 10:16 (King James Bible)**
 
