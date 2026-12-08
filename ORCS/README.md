@@ -71,3 +71,15 @@ No external provider, connector, automated download, or integration is approved 
 ### Attribution and status
 
 The human project contributor established the research direction and retains approval authority over consequential project decisions. ChatGPT (GPT-6) assisted with research synthesis and drafting. These documents are design and implementation proposals; their effectiveness remains subject to testing and revision.
+
+
+### Initial manual pilot artifacts
+
+The first bounded onboarding exercise has been recorded. It is a limited test, not a full archive audit or validation of ORCS.
+
+- [Initial pilot results](PILOT_RESULTS.md)
+- [Example onboarding report](examples/ONBOARDING_REPORT_2026-12-07.md)
+- [Example HARKT source record](examples/SOURCE_RECORD_HARKT.md)
+- [Example HARKT claim map](examples/CLAIM_MAP_HARKT.md)
+
+The initial report marks onboarding as a **partial pass** and source registration / claim mapping as examples pending independent review. Remaining pilot tests have not been performed.
