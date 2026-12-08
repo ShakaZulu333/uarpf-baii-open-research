@@ -119,3 +119,27 @@ The map now includes a third-party ASR transcript of the original video and addi
 - Inside Philanthropy on Moskovitz and Tallinn: https://www.insidephilanthropy.com/home/how-might-anthropics-other-ipo-winners-give
 
 **Current assessment:** The broad concern about organized, funded advocacy and possible regulatory capture remains legitimate. The narrow claim of a single coordinated campaign directing Coxon or manufacturing his warning remains unproven. See source records 009–020.
+
+
+## Senate testimony and executive-order audit — 7 December 2026
+
+| ID | Proposition | Evidence examined | Updated outcome | Limitation |
+|---|---|---|---|---|
+| TB-26 | Sam Altman advocated a federal agency with revocable licenses for AI above capability thresholds. | Official GPO transcript of 16 May 2023 Senate hearing. | **Supported.** Altman said he would form an agency to license systems above a capability scale and revoke licenses for noncompliance. | This is his 2023 public position, not proof of later implementation or private motive. |
+| TB-27 | Altman sought to impose licensing burdens on all AI developers, including startups and open-source projects. | Same official hearing transcript. | **Contradicted by his stated position.** He said smaller companies, open-source models, and researchers should not be slowed; regulatory pressure should focus on leading frontier developers. | Smaller systems may still face some rules; the exact policy design was left to lawmakers. |
+| TB-28 | Biden EO 14110 created general AI licensing and preclearance. | Official Federal Register text, Section 4.2. | **Not supported.** It established reporting requirements for certain high-compute dual-use models and computing clusters. | Reporting requirements still create government information-collection powers and can raise legitimate concerns. |
+| TB-29 | RAND helped draft parts of EO 14110 while receiving Open Philanthropy funding. | POLITICO reporting; RAND spokesperson response; official EO. | **Supported as a documented institutional relationship and funding overlap.** | RAND denied that funders influenced its recommendations; reporting did not establish improper conduct or capture. |
+| TB-30 | The 2024 BIS rule would have required every AI company to report. | Official 11 September 2024 proposed rule. | **Contradicted.** BIS estimated zero to fifteen companies exceeded the thresholds and said all were well-resourced. | It was a proposed rule, not a final regulation. |
+| TB-31 | EO 14110 is still in force in December 2026. | Executive Order 14148 and official White House report to Congress. | **Contradicted.** EO 14110 was revoked on 20 January 2025. | Separate statutes, rules, or later actions require individual status checks. |
+| TB-32 | Gary Marcus warned about regulatory capture during the same hearing. | Official GPO hearing transcript. | **Supported.** Marcus warned that excessive burdens could exclude small players without solving the underlying problems. | This is an attributed warning, not proof that capture occurred. |
+
+### Additional primary and reported sources
+
+- Official Senate hearing transcript: https://www.govinfo.gov/content/pkg/CHRG-118shrg52706/html/CHRG-118shrg52706.htm
+- Executive Order 14110: https://www.govinfo.gov/content/pkg/FR-2023-11-01/html/2023-24283.htm
+- 2024 BIS proposed rule: https://www.govinfo.gov/content/pkg/FR-2024-09-11/html/2024-20529.htm
+- POLITICO on RAND's role: https://www.politico.com/news/2023/12/15/billionaire-backed-think-tank-played-key-role-in-bidens-ai-order-00132128
+- Executive Order 14148 rescission: https://www.govinfo.gov/content/pkg/FR-2025-01-28/html/2025-01901.htm
+- White House report confirming revocation: https://www.govinfo.gov/content/pkg/CDOC-119hdoc28/html/CDOC-119hdoc28.htm
+
+**Updated assessment:** The strongest concern is not that a 2023 executive order secretly licensed every AI model. It is that a small number of well-connected actors and institutions can influence the design of frontier-AI policy. The public record supports investigating that influence, while also showing that the legal mechanisms and policy positions were more differentiated than the video's compressed account suggests.
