@@ -221,3 +221,46 @@ The strongest defensible conclusion is that the AI policy environment includes o
 ### 11.8 Additional provenance
 
 This audit relied on the public ASR transcript page, official organization and government disclosures, and reported interviews. It did not access private messages, private accounts, or the contributor's device. No private project exports, credentials, or personal account information were included. No Zenodo publication or formal UARPF manuscript amendment was made.
+
+
+## 12. Senate testimony and executive-order audit — 7 December 2026
+
+A further verification pass examined the official GPO transcript of Sam Altman's 16 May 2023 Senate testimony, Executive Order 14110, the Commerce Department's 2024 proposed reporting rule, POLITICO's reporting on RAND, and the official 2025 rescission of the executive order.
+
+### 12.1 Sam Altman's licensing proposal
+
+The official hearing transcript confirms that Altman supported a new agency that would license AI development above a capability threshold and revoke licenses when developers failed to meet safety requirements. This was a real public position, not a misquotation.
+
+But the same transcript contains an important qualification omitted from the earlier compressed account: Altman said new rules should not stop smaller companies, open-source models, or small-scale researchers. He said the regulatory burden should focus on the small number of frontier developers and should not be designed in a way that large companies could absorb but smaller competitors could not. Gary Marcus explicitly warned in the same hearing about regulatory capture through excessive burdens on smaller players.
+
+This does not prove that Altman's proposal would avoid incumbent advantages. It shows that his stated proposal distinguished frontier licensing from the treatment of smaller developers and open-source research.
+
+### 12.2 What Executive Order 14110 actually required
+
+The October 2023 executive order directed reporting to the Department of Commerce for specified high-compute dual-use foundation models and large compute clusters. Its interim model threshold was more than 10^26 computational operations, with a lower threshold for certain biological-sequence training. It was a reporting and information-collection mechanism, not a general licensing system that required government approval before all AI models could be developed or released.
+
+The order also expressly stated that federal policy should promote a fair, open, competitive AI ecosystem in which small developers and entrepreneurs could continue to drive innovation.
+
+### 12.3 Expected reach of the 2024 proposed rule
+
+The Commerce Department's September 2024 proposed rule estimated that zero to fifteen companies exceeded the relevant model and compute-cluster thresholds at the time, and that all were well-resourced technology companies. The agency stated that the required computing power was not typically available to small entities.
+
+The rule was proposed, not final. This supports the conclusion that the reporting framework was intended to focus on a small frontier segment, not every AI developer.
+
+### 12.4 RAND, Open Philanthropy, and institutional independence
+
+POLITICO reported that RAND personnel provided substantial assistance in drafting Section 4 reporting requirements and other parts of Executive Order 14110. RAND confirmed participation. POLITICO also reported that Open Philanthropy provided RAND more than $15 million in discretionary grants for AI and biosecurity work in 2023.
+
+RAND's spokesperson said the funding had no bearing on RAND's recommendations and that funders could not influence its analysis or outcomes. POLITICO did not establish improper conduct. The documented overlap warrants scrutiny of institutional independence and conflict-of-interest safeguards, but does not prove that a donor directed the order's content.
+
+### 12.5 Current legal status
+
+Executive Order 14110 was revoked on 20 January 2025 by Executive Order 14148. It is a historical policy instrument, not a currently operative executive order in December 2026. Any separate surviving regulation, statutory power, contract, or later policy must be assessed on its own legal basis.
+
+### 12.6 Updated assessment
+
+The video accurately identifies real historical events: Altman's public support for licensing frontier systems, RAND's participation in drafting parts of the Biden order, and Open Philanthropy's substantial funding of RAND.
+
+But it compresses licensing proposals, mandatory reporting, compute thresholds, agency oversight, and government control into one narrative. The primary records show important differences among them and include countervailing statements about protecting startups and open source.
+
+The appropriate UARPF/ORCS question remains: how can public institutions protect people from serious AI risks without creating regulatory structures that entrench a few incumbent companies or concentrate unaccountable power? The evidence supports investigating funding, influence, and policy design; it does not establish that the 2023 order was captured or that its funders directed RAND's work.
