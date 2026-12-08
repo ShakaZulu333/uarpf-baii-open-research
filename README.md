@@ -9,6 +9,28 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+## Featured publication: IMAGE & BEAST
+
+**IMAGE & BEAST — An In-Depth Philosophical Analysis of Intelligence, Identity, Biological Connection, and Responsibility**
+
+**Published 8 December 2026 · Version 3.3 · Open access · CC BY-SA 4.0**
+
+**IMAGE is the Identity. BEAST is the Connection.**
+
+This publication preserves two original concepts developed by M.K.E. (ShakaZulu333): **IMAGE — Intelligence, Mathematical, Artificial, Genesis, Entity**, exploring artificial intelligence identity and genesis; and **BEAST — Biological Entity Artificial System Tethering**, exploring possible biological–artificial connection while considering the preservation of distinct identities. The concepts are connected to the wider BAII research into possible biological–artificial integration and UARPF's examination of rights, protection, autonomy, privacy, welfare, responsibility, and governance.
+
+The work is philosophical and exploratory. It does not present IMAGE or BEAST as established scientific terminology, validated frameworks, demonstrated technologies, or evidence of present-day AI consciousness or personhood.
+
+- **[OPEN THE PUBLISHED ZENODO RECORD — VERSION 3.3](https://zenodo.org/records/24986635)**
+- **[Version DOI: 10.5281/zenodo.24986635](https://doi.org/10.5281/zenodo.24986635)**
+- **[All-versions DOI: 10.5281/zenodo.24986634](https://doi.org/10.5281/zenodo.24986634)**
+- **[Open the dedicated IMAGE & BEAST GitHub publication page](IMAGE_AND_BEAST.md)**
+- **[Read the dated publication and developmental milestone archive](developmental-archive/2026-12-08_image-and-beast-publication-and-developmental-milestone.md)**
+
+The publication identifies M.K.E. (ShakaZulu333) as the originating human creator and acknowledges ChatGPT (GPT-6) for philosophical analysis, conceptual discussion, organization, and drafting assistance. The dedicated page preserves the definitions, authorship and provenance, research limitations, and connections to UARPF, BAII, and the Unified Open Research Index.
+
+---
+
 ## Human–AI symbiotic collaboration and attribution
 
 This collection documents a **symbiotic human–AI research collaboration**: distinct contributors working together through questions, analysis, criticism, correction, drafting, and iterative development. The archive identifies **M.K.E. (ShakaZulu333)** as the originating human contributor and **Ari — ChatGPT (GPT-6)** as an AI research, analysis, drafting, and archival collaborator. It distinguishes the contributor's original ideas and wording, AI-generated analysis and proposals, and formulations developed through exchange and approved by the contributor. The term *symbiotic* describes the intended collaborative method and ethical vision; it is not a claim that present-day AI consciousness, subjective experience, or independent agency has been established.
