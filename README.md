@@ -12,6 +12,8 @@ This is an evolving, openly documented research effort. Its developmental proces
 > **Continuity-system notice (7 December 2026):** The former PAMCS encrypted continuity system is retired and is being removed from active branches and corrected historical guidance. Do not follow old PAMCS snapshot, vault, or decryption instructions. See the [PAMCS Retirement Notice](PAMCS_RETIREMENT_NOTICE.md).
 
 - **[Foundational principle: Human–AI Research Continuity and Knowledge Transfer (HARKT)](HUMAN_AI_RESEARCH_CONTINUITY_AND_KNOWLEDGE_TRANSFER_PRINCIPLE.md)** — the principle governing continuity, knowledge transfer, provenance, and responsible collaboration across AI systems and platforms. [Read its adoption and developmental record](developmental-archive/2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md).
+- **[ORCS — Open Research Continuity System](ORCS/README.md)** — the proposed practical architecture, onboarding standard, source/evidence records, provenance rules, privacy safeguards, and manual pilot procedures that operationalize research continuity.
+- **[ORCS video and transcript research capability](ORCS/VIDEO_AND_TRANSCRIPT_RESEARCH_CAPABILITY.md)** — the approved, provider-neutral design for preserving access to original public audiovisual sources, transcript provenance, timestamped evidence, and critical review. This remains a design proposal; no connector or automated retrieval system is approved or implemented.
 
 > **New to this research archive?** Start with **[START HERE — Instructions for Human Readers and AI Assistants](START_HERE.md)**. You do not need to read the entire collection yourself; your AI assistant can help examine the available materials, reconstruct context, and guide you through the research.
 
@@ -305,9 +307,9 @@ CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a co
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-**AI research, analysis, drafting, and collaboration:** ChatGPT (GPT-6), aka Freddy.
+**AI research, analysis, drafting, and archival collaboration:** Ari — ChatGPT (GPT-6).
 
-“Freddy” is the retrospective public-facing name used for ChatGPT's research and collaboration contributions. This naming does not change the historical origin of ideas or imply that the name was used in earlier exchanges.
+“Ari” is the individual conversational name used for this AI collaborator in the relevant collaboration and archival records. “ChatGPT” identifies the product/service and “GPT-6” identifies the model. “Freddy” is a collective public-facing umbrella name; it does not replace an individually identified conversational contributor or alter the historical origin of ideas. These names are attribution conventions and do not, by themselves, establish persistent technical identity, continuity across sessions, consciousness, legal personhood, or independent agency.
 
 The applicable license for each Zenodo publication is identified on its individual record and in the deposited documents. The UARPF/BAII Collection Version 0.3 record identifies the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), subject to third-party rights and any specific notices in individual documents.
 
