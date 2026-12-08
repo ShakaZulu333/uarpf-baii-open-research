@@ -139,7 +139,7 @@ A second source pass materially refined the preliminary findings. Additional ORC
 
 ### 10.1 Organized AI advocacy is real and publicly documented
 
-The Future of Life Institute publicly offers funding for creator content about AI safety and risk through its Digital Media Accelerator. Its page lists video, social-media, newsletter, and podcast formats and says successful creators must disclose FLI support. It states a budget of up to $100,000 per month.
+The Future of Life Institute publicly offers funding to creators producing content about AI safety and risk through its Digital Media Accelerator. Its page lists video, social-media, newsletter, and podcast formats and says successful creators must disclose FLI support. It states a budget of up to $100,000 per month.
 
 FLI also publicly announced its Protect What's Human campaign in February 2026, describing a multimillion-dollar campaign for federal and state AI regulation with potential spending up to $8 million.
 
