@@ -5,6 +5,8 @@
 **Initial release:** 7 December 2026  
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 
+> **CURRENT STATUS NOTICE — 7 December 2026:** The project's former PAMCS encrypted continuity archive and snapshot workflow are retired and are being removed from active guidance. Section 5 below is retained as historical/general technical discussion only; it is **not** part of the current UARPF/BAII operating architecture and must not be used to recreate or operate PAMCS. Do not reuse or request the previously exposed key. Current project continuity relies on approved source records, provenance, and explicit verification—not encrypted snapshots. See the [PAMCS Retirement Notice](../PAMCS_RETIREMENT_NOTICE.md).
+
 ## Purpose
 
 This guide documents a practical approach developed during a long-running human–AI research project to reduce repeated uploads, preserve project context across separate conversations, maintain research provenance, and protect private material. It is published so that other researchers, developers, educators, and community groups can adapt the techniques.
@@ -15,12 +17,14 @@ The approach is platform-independent in principle. The examples refer to GitHub 
 
 ## 1. The layered architecture
 
+The toolkit's original design discussed several functions. Following the 7 December 2026 retirement decision, encrypted continuity storage is no longer part of this project's active architecture. The remaining current workflow centers on approved source repositories, startup review, compact non-secret context, developmental provenance, and human-governed updates.
+
 The toolkit separates five functions that are often mistakenly treated as one:
 
 1. **External research repository** — holds public source documents, PDFs, images, indexes, version history, and project guidance.
 2. **Conversation startup protocol** — tells a new AI conversation what to review, in what order, and how to report its findings and limitations.
 3. **Project continuity memory** — a concise, maintained summary of stable project context, decisions, current status, and pointers to detailed records.
-4. **Protected memory storage** — an optional encrypted archive for information that should not be published in plaintext. Keep secrets and private personal material out of public repositories.
+4. **(Historical, retired)** Protected memory storage — the former optional encrypted archive concept. This is not a current project component and must not be implemented as PAMCS.
 5. **Dated developmental archive** — records significant decisions, experiments, corrections, and milestones without publishing private conversation transcripts by default.
 
 These layers are complementary. A repository does not automatically load itself into an AI conversation. A protocol does not create model memory. An encrypted file does not make its metadata private. A continuity record does not establish that two sessions are the same AI entity.
@@ -106,7 +110,7 @@ Keep the core memory short enough to retrieve and review efficiently. Put substa
 
 Do not store passwords, API keys, encryption keys, recovery phrases, private account data, or sensitive personal details in a public continuity file.
 
-## 5. Layer four: optional encrypted continuity storage
+## 5. Historical technical discussion: encrypted continuity storage (retired from this project's architecture)
 
 Encryption can protect the contents of a continuity archive when it is stored in a location that is not itself private. It must be implemented carefully.
 

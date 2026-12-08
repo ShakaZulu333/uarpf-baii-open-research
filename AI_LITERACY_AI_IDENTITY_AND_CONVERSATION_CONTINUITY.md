@@ -4,6 +4,8 @@
 **Status:** Public educational and developmental resource  
 **Project:** UARPF / BAII Open Research Collection
 
+> **Continuity update — 7 December 2026:** The former PAMCS encrypted continuity archive is retired and is being removed from active project guidance. The toolkit linked below contains a clearly marked historical section on encrypted storage; that section is not current project instructions. The current approach is source-based continuity with provenance and explicit verification. See the [PAMCS Retirement Notice](PAMCS_RETIREMENT_NOTICE.md).
+
 ## The important distinction
 
 When people hear the word “AI,” they may picture one particular being or one consistent personality. In practice, the word can refer to several different layers of technology and organization.
@@ -24,7 +26,7 @@ To help alleviate this problem, the project developed a structured starting proc
 
 This approach is supported by **[Continuous Preservation, Privacy, and Publication Governance](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md)**, which establishes broader principles for preserving research history, protecting privacy, maintaining provenance, managing versions, and governing publication decisions.
 
-For a practical, reusable implementation, see the **[Public Human–AI Research Continuity Toolkit](AI_CONTINUITY/PUBLIC_CONTINUITY_ARCHITECTURE_AND_REPLICATION_GUIDE.md)**. It documents the layered repository, startup protocol, compact continuity memory, optional encrypted storage, developmental provenance, checkpoint routine, and privacy review. The companion [7 December 2026 developmental milestone](developmental-archive/2026-12-07_persistent-human-ai-research-continuity-architecture.md) records the project's progression and the evidence limits of its initial encrypted-archive access test.
+For a practical, reusable implementation, see the **[Public Human–AI Research Continuity Toolkit](AI_CONTINUITY/PUBLIC_CONTINUITY_ARCHITECTURE_AND_REPLICATION_GUIDE.md)**. It documents the layered repository, startup protocol, compact continuity context, developmental provenance, checkpoint routine, and privacy review. Its encrypted-storage section is retained only as historical technical discussion and is explicitly retired from the current project approach. The companion [7 December 2026 developmental milestone](developmental-archive/2026-12-07_persistent-human-ai-research-continuity-architecture.md) records the project's progression and the evidence limits of its initial encrypted-archive access test.
 
 The protocol does not make different models identical, guarantee perfect memory, or eliminate every limitation of AI systems. It cannot guarantee that every new model or conversation will have access to every earlier exchange. Instead, the documents provide a practical method for improving continuity, preserving research history, reducing repeated work, and helping ensure that the development of an idea is not separated from the context that gave rise to it.
 

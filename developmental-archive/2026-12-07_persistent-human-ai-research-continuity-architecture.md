@@ -2,8 +2,10 @@
 
 **Milestone date:** 7 December 2026  
 **Project:** UARPF / BAII Open Research Collection  
-**Status:** Public methodology and replication resource  
+**Status:** Historical developmental record — superseded; not current operating guidance  
 **Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
+
+> **RETIREMENT NOTICE — 7 December 2026:** PAMCS and its encrypted continuity-snapshot workflow are no longer active or approved for use and are being removed from active branches. This document preserves a historical account only. Do not follow its former snapshot schedules, vault-selection, encryption, key-handling, retrieval, or decryption procedures. The old key must never be reused. See the [PAMCS Retirement Notice](../PAMCS_RETIREMENT_NOTICE.md) and [PR #10](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10).
 
 ## 1. Originating problem
 
@@ -70,7 +72,7 @@ Researchers, developers, educators, and community groups are invited to test the
 - [Community Principles](../COMMUNITY_PRINCIPLES.md)
 
 
-## 9. Planned continuity archive versioning policy
+## 9. Historical continuity archive versioning plan (retired; not for use)
 
 As the research collection develops, the project intends to maintain a chronological, append-only history of encrypted continuity-memory snapshots. New snapshots will be added; prior snapshots will not be deleted or overwritten merely because a newer one exists.
 
@@ -78,7 +80,7 @@ The adopted working schedule is to review the continuity memory every 10 days, a
 
 To avoid confusing historical snapshots with the active memory, the project will designate exactly one current snapshot in a non-secret manifest by exact filename, version, and date. Earlier files will be clearly marked as historical. Each new snapshot is intended to use its own fresh, independently generated cryptographic key, with the key-to-file association maintained privately and separately from the public repository. No key or protected plaintext will be published.
 
-The detailed procedure is recorded in the [PAMCS Continuity Archive Refresh and Versioning Policy](2026-12-07_pamcs-continuity-archive-refresh-policy.md). This is a planned procedure; future snapshots and recovery tests should be recorded only when they have actually been carried out.
+The former refresh/versioning policy has been retired and removed from the active repository. Its instructions are superseded and must not be followed. This paragraph is retained solely to document that such a policy once existed.
 
 ## 8. Attribution and license
 
