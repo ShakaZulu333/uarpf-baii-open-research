@@ -45,6 +45,7 @@ A discovery result is a lead, not proof. A transcript is not automatically a ver
 - [Provenance and Change Standard](PROVENANCE_CHANGE_STANDARD.md) — chronology, revisions, decisions, and attribution.
 - [Privacy and Governance Standard](PRIVACY_GOVERNANCE_STANDARD.md) — information boundaries, permissions, and approval.
 - [Quality Assurance and Record Lifecycle Standard](QUALITY_ASSURANCE_STANDARD.md) — pre-release checks, defect severity, review labels, and correction procedure.
+- [Bounded record-level QA check](QA_CHECK_2026-12-08.md) — applies the standard to selected BAII source/claim records and the handoff report; limited same-collaborator check.
 - [Manual Pilot Test Plan](PILOT_TEST_PLAN.md) — initial test cases and acceptance criteria.
 - [Pilot Results](PILOT_RESULTS.md) — completed, partial, pending, and unperformed tests.
 - [Change Log](CHANGELOG.md) — dated summary of material ORCS package changes and current limitations.
