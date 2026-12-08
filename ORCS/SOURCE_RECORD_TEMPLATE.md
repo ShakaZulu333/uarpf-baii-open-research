@@ -64,6 +64,24 @@ Never label automated captions or machine-generated text as a verified verbatim 
 - **Known downstream records (record IDs and versions):**
 - **Dependency search scope:** complete within stated scope / partial / unknown
 
+## Quantitative measurement metadata
+
+Complete this optional section when a source contains quantitative measurements, estimates, modeled values, design specifications, or derived metrics. Keep distinct quantities in separate entries.
+
+- **Quantity / metric name:**
+- **Value and unit:**
+- **Quantity category:** measured / estimated / modeled / derived / design specification / operational target / other
+- **Measurement or accounting boundary:** (what system, tissue, subsystem, or process is included)
+- **Included components:**
+- **Excluded or separately reported components:**
+- **Temporal basis:** (instantaneous / peak / idle / interval average / monthly average / annual total / other)
+- **Operating condition or population:** (if applicable)
+- **Method / instrument / model:** (if known)
+- **Source location:** (page, section, table, figure, slide, dataset field, or timestamp)
+- **Comparability cautions:** (quantities or boundaries that must not be treated as equivalent)
+
+Do not force unlike measurements into one field or one headline value. If a field is unknown or not applicable, say so. This section records the source's measurement structure; it does not validate the source's method or result.
+
 ## Provenance and review
 
 - **Record created by:**

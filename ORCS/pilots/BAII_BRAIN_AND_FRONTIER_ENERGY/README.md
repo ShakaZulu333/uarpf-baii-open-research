@@ -42,7 +42,7 @@ The 2026 MEG study reinforces that the term “brain power” can refer to diffe
 5. [Evaluating the gray and white matter energy budgets of human brain function (2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6092772/) — describes the adult brain energy requirement as an estimated 10–20 W range.
 6. [Nathan et al. (2026), “Electrophysiological ‘Brain Power’ Dissipation: MEG Model-Dependent Power Estimates and Regional Metabolic Correlates”](https://onlinelibrary.wiley.com/doi/10.1002/hbm.70692) — a distinct model-dependent estimate of synchronized MEG-visible cortical electrical power; supplementary methodological context only, not a total-brain metabolic-power estimate.
 
-Detailed source records, claim map, arithmetic verification, and review checklist are in this folder.
+Detailed source records, claim map, arithmetic verification, dependency map, and review checklist are in this folder. See [the real-record dependency map and impact exercise](DEPENDENCY_MAP_AND_IMPACT_EXERCISE.md) for a reciprocal six-source/five-claim dependency map and hypothetical correction-impact checks.
 
 ## Current assessment
 
