@@ -124,3 +124,18 @@ The evidence now supports the existence of funded AI advocacy, rapid post-public
 It does **not** establish that Coxon was recruited or directed by a donor, that the advocacy groups coordinated his resignation before he posted, that Moskovitz's foundation currently holds a multi-billion-dollar Anthropic stake, or that all named organizations share one funder or one coordinated plan.
 
 The best-supported framing is an active, well-funded contest over AI policy and public opinion, with some documented network overlap and unresolved causal allegations. Evidence of influence networks should be preserved and investigated without treating proximity as proof of conspiracy.
+
+
+Additional source records registered after the second pass:
+- [ORCS-SRC-2026-009 — Podintel ASR transcript (third-party, not official)](SOURCE_009_PODINTEL_ASR_TRANSCRIPT.md)
+- [ORCS-SRC-2026-010 — Axios interview with Coxon about equity and incentives](SOURCE_010_AXIOS_COXON_EQUITY_INTERVIEW.md)
+- [ORCS-SRC-2026-011 — Washington Post interview on Coxon chronology and post-publication sharing](SOURCE_011_WASHINGTON_POST_COXON_TIMELINE.md)
+- [ORCS-SRC-2026-012 — SFF official 2025 grant recommendations](SOURCE_012_SFF_2025_GRANT_RECOMMENDATIONS.md)
+- [ORCS-SRC-2026-013 — Sanders/Casar bill announcement and introduction chronology](SOURCE_013_SANDERS_CASAR_BILL_CHRONOLOGY.md)
+- [ORCS-SRC-2026-014 — OpenAI's 9 September 2026 policy statement](SOURCE_014_OPENAI_SEPTEMBER_2026_POLICY_STATEMENT.md)
+- [ORCS-SRC-2026-015 — Anthropic's Public First Action donation disclosure](SOURCE_015_ANTHROPIC_PUBLIC_FIRST_ACTION_DONATIONS.md)
+- [ORCS-SRC-2026-016 — FEC record for Leading the Future](SOURCE_016_FEC_LEADING_THE_FUTURE.md)
+- [ORCS-SRC-2026-017 — Inside Philanthropy on Moskovitz's Anthropic stake](SOURCE_017_INSIDE_PHILANTHROPY_MOSKOVITZ_STAKE.md)
+- [ORCS-SRC-2026-018 — Wall Street Journal report on Coxon's resignation](SOURCE_018_WSJ_COXON_FIRST_REPORT.md)
+- [ORCS-SRC-2026-019 — Reported David Sacks amplification allegation](SOURCE_019_SACKS_AMPLIFICATION_ALLEGATION.md)
+- [ORCS-SRC-2026-020 — AI Futures Project funding disclosure](SOURCE_020_AI_FUTURES_PROJECT_FUNDING.md)
