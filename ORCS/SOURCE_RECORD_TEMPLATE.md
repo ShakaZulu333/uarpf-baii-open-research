@@ -60,6 +60,9 @@ Never label automated captions or machine-generated text as a verified verbatim 
 - **Known limitations or conflicts:**
 - **Related ORCS source IDs:**
 - **Related research records:**
+- **Depends on (record IDs and versions):**
+- **Known downstream records (record IDs and versions):**
+- **Dependency search scope:** complete within stated scope / partial / unknown
 
 ## Provenance and review
 
