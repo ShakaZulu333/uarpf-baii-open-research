@@ -93,3 +93,4 @@ The first bounded onboarding exercise has been recorded. It is a limited test, n
 - [BAII energy second-pass verification](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SECOND_PASS_VERIFICATION_2026-12-08.md) — same-collaborator verification; not independent review.
 - [BAII external reviewer packet](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/EXTERNAL_REVIEWER_PACKET.md) — optional review resource; no external review is required for routine continuation.
 - [BAII video/transcript provenance pilot](pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md) — partial test distinguishing event minutes, platform listing metadata, and transcript evidence; no captions or verbatim transcript were retrieved.
+- [ORCS operational handoff pilot](pilots/ORCS_OPERATIONAL_HANDOFF_001/README.md) — bounded same-collaborator reconstruction of the BAII energy pilot from a finite handoff packet and reopened public sources; limited pass, not independent validation.
