@@ -1,12 +1,23 @@
 # Independent Review Checklist — BAII Brain and Frontier Energy Pilot
 
 **Pilot ID:** ORCS-PILOT-BAII-ENERGY-001  
-**Reviewer:**  
+**Reviewer name/identifier:**  
 **Review date:**  
+**Affiliation or relevant expertise (optional):**  
 **Status:** Awaiting independent review
+
+## Reviewer independence declaration
+
+- [ ] I did not author the initial source records or claim map.
+- [ ] I did not author the same-collaborator second-pass verification.
+- [ ] I independently retrieved and examined the sources cited below rather than relying only on the pilot's summaries.
+- [ ] I disclosed any prior involvement, collaboration, or conflict that could affect this review.
+
+**Prior involvement / potential conflict disclosure:**
 
 ## Source reproduction
 - [ ] Locate the NCBI Bookshelf source and confirm the metabolic-power estimate and its stated basis.
+- [ ] Independently inspect the 2018 peer-reviewed gray/white matter energy-budget article and verify how it presents the 10–20 W range.
 - [ ] Read the relevant PNAS paper sections and confirm the distinctions between whole-brain glucose energy, cortical computation, and communication.
 - [ ] Locate the ORNL/TM-2023/3218 report and reproduce the 2022 Frontier power figures.
 - [ ] Inspect the ORNL 2022 presentation slides and confirm the distinction between 21 MW/EF and 29 MW power consumption.
