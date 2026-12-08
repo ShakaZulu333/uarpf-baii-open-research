@@ -97,4 +97,4 @@
 
 ## Provenance note
 
-These records were prepared by ChatGPT (GPT-6) as an ORCS evidence-mapping pilot using public sources. A separate second verification pass by the same AI collaborator is recorded in SECOND_PASS_VERIFICATION_2026-12-08.md; this is not independent review. Source records document what was accessed and the scope of inspection; they do not certify all statements in the sources as universally true.
+These records were prepared by Ari — ChatGPT (GPT-6) as an ORCS evidence-mapping pilot using public sources. A separate second verification pass by the same AI collaborator is recorded in SECOND_PASS_VERIFICATION_2026-12-08.md; this is not independent review. Source records document what was accessed and the scope of inspection; they do not certify all statements in the sources as universally true.
