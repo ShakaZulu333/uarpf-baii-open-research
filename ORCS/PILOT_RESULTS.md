@@ -13,7 +13,7 @@
 | ORCS-T04 — Transcript provenance | Not performed | No video/transcript pilot selected |
 | ORCS-T05 — Independent review | Not performed | No separate reviewer completed the procedure |
 | ORCS-T06 — Provenance and revision | Not performed | No controlled revision exercise completed |
-| ORCS-T07 — Privacy check | Not performed as a formal test | Governance requirements documented; audit still needed |
+| ORCS-T07 — Privacy check | Preliminary limited pattern scan passed; full review pending | PRIVACY_SCAN_2026-12-07.md |
 | ORCS-T08 — Failure reporting | Not performed | No controlled unavailable-source exercise completed |
 
 ## Findings
