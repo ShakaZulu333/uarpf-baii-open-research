@@ -89,3 +89,16 @@ This log records material changes to the ORCS document package. It is not a subs
 - Version-pinned source references, finer-grained chronology, and explicit decision/approval provenance remain improvement priorities.
 - No canonical UARPF/BAII scientific conclusion changed; no private material or PAMCS content used.
 - ORCS remains manual and document-based, not validated or automated.
+
+
+## 2026-12-08 — Main-branch integration
+
+**Status:** Merged into `main`.
+
+- [PR #13](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/13) merged the ORCS foundational architecture and manual operating standards.
+- [PR #20](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/20) merged the UARPF mission and symbiotic human–AI collaboration archive, carrying forward the substantive work from historical draft [PR #18](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/18).
+- [PR #21](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/21) merged the operational handoff, continuity-recovery, cross-domain dependency, and bounded QA pilots, carrying forward the substantive work from historical draft [PR #19](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/19).
+- Original PRs #18 and #19 were closed as superseded after their clean main-based replacements merged. Their original branches and commit records were retained.
+- The repository permits squash merges only. The replacement PRs therefore used clean post-foundation branches to avoid replaying foundation files already present in `main`.
+
+The integrated ORCS remains a manual, document-based research continuity system. The pilots are bounded procedural exercises, not independent validation, a full security audit, or an automated implementation.
