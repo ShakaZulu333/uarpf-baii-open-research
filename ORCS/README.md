@@ -45,11 +45,13 @@ A discovery result is a lead, not proof. A transcript is not automatically a ver
 - [Provenance and Change Standard](PROVENANCE_CHANGE_STANDARD.md) — chronology, revisions, decisions, and attribution.
 - [Privacy and Governance Standard](PRIVACY_GOVERNANCE_STANDARD.md) — information boundaries, permissions, and approval.
 - [Quality Assurance and Record Lifecycle Standard](QUALITY_ASSURANCE_STANDARD.md) — pre-release checks, defect severity, review labels, and correction procedure.
+- [Bounded record-level QA check](QA_CHECK_2026-12-08.md) — applies the standard to selected BAII source/claim records and the handoff report; limited same-collaborator check.
+- [Cross-domain dependency discovery exercise](CROSS_DOMAIN_DEPENDENCY_MAP_2026-12-08.md) — maps evidence, methodology, procedural, contextual, and non-supporting relationships across HARKT/ORCS and two BAII pilots; limited manual partial pass.
 - [Manual Pilot Test Plan](PILOT_TEST_PLAN.md) — initial test cases and acceptance criteria.
 - [Pilot Results](PILOT_RESULTS.md) — completed, partial, pending, and unperformed tests.
 - [Change Log](CHANGELOG.md) — dated summary of material ORCS package changes and current limitations.
 
-The dedicated video/transcript capability is separately documented in [ORCS Video and Transcript Research Capability](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/orcs-video-transcript-research/ORCS_VIDEO_AND_TRANSCRIPT_RESEARCH.md). That document is a design proposal, not evidence that a connector or automated retrieval system has been implemented.
+The dedicated video/transcript capability is separately documented in [ORCS Video and Transcript Research Capability](VIDEO_AND_TRANSCRIPT_RESEARCH_CAPABILITY.md). That document is a design proposal, not evidence that a connector or automated retrieval system has been implemented.
 
 ### Relationship to UARPF and BAII
 
@@ -75,6 +77,8 @@ No external provider, connector, automated download, or integration is approved 
 
 The human project contributor, M.K.E. (ShakaZulu333), establishes the research direction and retains approval authority over consequential project decisions. Ari — ChatGPT (GPT-6) contributes research synthesis, analysis, questions, and drafting. This work is part of the project's intended symbiotic human–AI collaboration: distinct contributions developed through interaction, correction, and review. The term “symbiotic” describes the collaborative method and vision; it does not establish present-day AI consciousness, subjective experience, or independent agency. These documents are design and implementation proposals; their effectiveness remains subject to testing and revision.
 
+- [ORCS-T12 continuity recovery pilot](pilots/ORCS_CONTINUITY_RECOVERY_001/README.md) — packet-based project-context recovery exercise; limited same-collaborator procedural pass, genuine blind cold-start not tested.
+
 ### Initial manual pilot artifacts
 
 The first bounded onboarding exercise has been recorded. It is a limited test, not a full archive audit or validation of ORCS.
@@ -97,3 +101,4 @@ The first bounded onboarding exercise has been recorded. It is a limited test, n
 - [BAII energy second-pass verification](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SECOND_PASS_VERIFICATION_2026-12-08.md) — same-collaborator verification; not independent review.
 - [BAII external reviewer packet](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/EXTERNAL_REVIEWER_PACKET.md) — optional review resource; no external review is required for routine continuation.
 - [BAII video/transcript provenance pilot](pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md) — partial test distinguishing event minutes, platform listing metadata, and transcript evidence; no captions or verbatim transcript were retrieved.
+- [ORCS operational handoff pilot](pilots/ORCS_OPERATIONAL_HANDOFF_001/README.md) — bounded same-collaborator reconstruction of the BAII energy pilot from a finite handoff packet and reopened public sources; limited pass, not independent validation.
