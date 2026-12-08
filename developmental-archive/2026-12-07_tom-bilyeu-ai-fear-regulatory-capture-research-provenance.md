@@ -545,3 +545,18 @@ This establishes a substantial direct funding relationship between Jaan Tallinn 
 The SFF recommendation states the purpose as general support. No source reviewed identifies a grant restriction, payment, contract, or expenditure linking the funding to Coxon's announcement or the first-hour X activity.
 
 **Source:** [ORCS-SRC-2026-035 — SFF's specific funding recommendation for Encode AI Corporation](../ORCS/pilots/TOM_BILYEU_AI_FEAR_001/SOURCE_035_SFF_ENCODE_GRANT_DETAILS.md). This is a developmental evidence clarification, not a formal UARPF amendment or Zenodo publication.
+
+
+## 19. Earlier corroboration of Coxon's publicity account — 7 December 2026
+
+A PBD interview transcript dated 6 October 2026 was located after the 18 November interview had been registered. The October interview predates the later interview and independently contains the same central account.
+
+Coxon says he planned his public departure strategically, delayed quitting by about a week to prepare, had a connection at the Wall Street Journal, spoke to the Journal, and got friends to retweet. When asked about influential early amplifiers, he names Nathan Calvin and a transcript-rendered name likely referring to Encode founder Sneha Revanur. He describes them as influential and as friends. He later says he had three or four core initial retweeters and then asked additional friends to distribute the post in group chats.
+
+This earlier interview is significant because it shows that the account of pre-planned publicity and Encode-associated early amplifiers was publicly described by 6 October 2026, rather than appearing only in the November interview. It is not independent corroboration of every underlying event: both sources are interviews with Coxon, and both are third-party transcripts whose audio has not been independently reviewed in this pass.
+
+The proper-name transcript error remains. The transcript renders the name as “Snare Snare Revenue” and later “Snail.” The likely identification as Sneha Revanur is contextual and supported by Encode's official team page, but should not be treated as a verified exact transcription until the audio is checked.
+
+**Updated assessment:** Two separate PBD interview transcripts, dated 6 October and 18 November 2026, preserve substantially the same first-person account of advance publicity planning, a small initial retweet group, and influential Encode-associated friends among early amplifiers. This strengthens confidence that Coxon publicly described the arrangement. It still does not establish formal Encode authorization, donor direction, payment, or a single institutional command structure.
+
+**Source:** [ORCS-SRC-2026-036 — Coxon's 6 October PBD interview](../ORCS/pilots/TOM_BILYEU_AI_FEAR_001/SOURCE_036_COXON_OCTOBER_PBD_INTERVIEW.md). This is a developmental provenance addition, not a formal UARPF amendment or Zenodo publication.

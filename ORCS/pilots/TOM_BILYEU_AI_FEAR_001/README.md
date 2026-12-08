@@ -288,3 +288,8 @@ Additional source records registered in the first-person publicity and Encode fu
 The SFF's official 2025 S-Process page identifies Jaan Tallinn as the funder and lists Encode AI Corporation for a **$516,000 total funding recommendation for general support**. It also lists a separate parenthetical **$234,000** in prior Speculation Grant funding already distributed in excess of the final recommendation. The parenthetical amount is not included in the $516,000 recommendation. SFF cautions that some recommendations may not be finalized as grants.
 
 This is a substantial, direct funding relationship. It does not show that the funding was earmarked for communications or the Coxon announcement, and no link between the grant and the initial retweeters has been found. See [source 035](SOURCE_035_SFF_ENCODE_GRANT_DETAILS.md) and claim-map entry TB-47.
+
+
+### Earlier corroboration of Coxon's publicity account
+
+A second, earlier PBD interview transcript dated 6 October 2026 contains the same core account later repeated on 18 November: advance planning, pre-publication WSJ contact, friends retweeting, Nathan Calvin and a transcript-rendered name likely referring to Encode founder Sneha Revanur, and three or four initial retweeters. This confirms that the account was publicly stated before the November interview. See [source 036](SOURCE_036_COXON_OCTOBER_PBD_INTERVIEW.md) and claim-map entry TB-48. The transcript's proper-name errors remain unresolved pending direct audio review.
