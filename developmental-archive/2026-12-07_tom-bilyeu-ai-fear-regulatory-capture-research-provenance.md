@@ -439,3 +439,90 @@ The central research question is no longer whether anyone helped publicize the a
 - Coxon's X thread: https://xunroll.com/thread/2097476196791709843
 
 Source record ORCS-SRC-2026-031 is added to the pilot. Claim-map entries TB-40 and TB-41 record the findings. This is a research provenance update, not a change to the formal UARPF framework.
+
+
+## 17. First-person publicity planning and Encode funding/lobbying — 7 December 2026
+
+This pass located a timestamped third-party transcript of Jacob Coxon's 18 November 2026 PBD interview. The transcript provides a fuller first-person account of the planning and initial distribution of his resignation announcement.
+
+### 17.1 Coxon's later account
+
+At approximately 1:52:14, Coxon says there was planning and that he did not simply resign and immediately type an angry post. He describes deciding to make his departure public strategically, delaying his resignation by about a week to prepare, making contact with the Wall Street Journal, speaking with the Journal, and writing the X thread.
+
+He says friends gave him advice about making the post more likely to spread and that he got friends to retweet it. When asked about influential people who amplified the post quickly, he names Nathan Calvin and a name the transcript renders as “Snare Revenue,” later as “Snail.” He identifies them as being at Encode AI, describes them as influential in the AI community, and says they were friends.
+
+Coxon later says he had three or four core names for initial retweets. After posting, he sent the link to additional friends and asked them to share it in group chats. He says the post had already reached about 20,000 likes by the time one friend finished preparing a quote-post.
+
+The transcript also attributes to Coxon the statement that no politician knew he was going to post and that the friends involved were outside Anthropic and OpenAI. These are his own statements, not an independently verified communications audit.
+
+### 17.2 Material correction to the earlier chronology
+
+The September 10 Washington Post account reported Coxon's statement that he had not worked with organizations to promote the announcement before posting and that he organized a group chat after posting. The November 18 interview describes a fuller sequence: advance preparation, pre-publication WSJ contact, a small group of initial retweeters, and then broader post-publication sharing through additional friends.
+
+The later account materially qualifies the earlier record. It is no longer accurate to say that the evidence weighs against all pre-publication coordination. The better-supported formulation is that Coxon personally arranged publicity assistance with friends and influential people associated with Encode before and immediately after publication.
+
+The transcript's “Snare Revenue” / “Snail” rendering likely refers to Encode founder Sneha Revanur, who is identified as founder and president on Encode's official team page. Because the interview audio was not independently played in this pass, the name identification remains a qualified match rather than a verified verbatim transcription.
+
+### 17.3 What this says about Encode—and what it does not
+
+FTI's November analysis reports that Encode's founder, general counsel, and national-security policy director interacted with Coxon's post within the first nine minutes. FTI assesses the overall distribution pattern as consistent, with medium confidence, with coordinated amplification by aligned advocacy efforts.
+
+Coxon's later first-person account now supplies context for the early activity: he says influential Encode-associated friends were among the people helping to retweet and spread the announcement. Taken together, these sources support pre-planned personal publicity assistance and rapid amplification by people associated with Encode.
+
+They do not establish that Encode's board or management formally authorized an organizational campaign, that every participant acted in an official capacity, or that all activity was centrally directed. Personal friendship and organizational employment are both relevant context, but neither alone proves institutional authorization.
+
+### 17.4 Encode funding disclosures
+
+Encode's official pages list support from individual donors and philanthropic foundations, including the Responsible Technology Youth Power Fund, Heising-Simons Foundation, Survival and Flourishing Fund, Archewell Foundation, We Are Family Foundation, Future of Life Institute, and America's Promise Alliance. Encode also says it has received donations from rank-and-file employees at frontier AI companies and states that it does not accept funding from corporations, foreign governments, or executives at frontier AI companies.
+
+These are the organization's own disclosures. They do not provide a complete donor ledger, grant amounts, restrictions, or an independent audit. They do not identify a donor who paid for or directed Coxon's publicity effort.
+
+### 17.5 Encode federal lobbying disclosures
+
+Primary federal LDA filings show Encode AI Corporation reported:
+- Q1 2026: $110,000 in its own reported lobbying expenses;
+- Q2 2026: $120,000; and
+- Q3 2026: $130,000.
+
+The Q3 filing names the House and Senate and lists discussion of token-tax future legislation, preemption, and chatbot legislation not yet introduced. These are lobbying expenses reported under the LDA's selected accounting method, not donations or social-media expenditures. They do not establish that lobbying funds supported the Coxon announcement.
+
+A public index aggregates $1.02 million across 20 Encode-related filings from 2025 through 20 October 2026, including Encode's own reported expenses and income reported by three outside lobbying firms. That aggregate should be attributed to the index and not confused with Encode's own in-house expense totals.
+
+### 17.6 Updated evidentiary conclusion
+
+The current record supports:
+- a genuine resignation and Coxon's stated concerns;
+- deliberate advance preparation of the public announcement;
+- pre-publication contact with the Wall Street Journal;
+- a small group of initial retweeters, according to Coxon;
+- Coxon's identification of influential Encode-associated friends among the early amplifiers;
+- FTI's medium-confidence assessment of a distribution pattern consistent with coordinated amplification by aligned advocacy efforts;
+- Encode's status as a funded AI-policy advocacy organization, according to its own disclosures; and
+- substantial publicly reported federal lobbying activity by Encode in 2026.
+
+The record still does not establish:
+- formal authorization by Encode's board or management;
+- payment to Coxon or the initial retweeters;
+- direction by a donor, investor, political actor, Anthropic, or PR firm;
+- a single command structure or shared funding source for all amplifiers;
+- a fabricated resignation or fabricated safety concerns;
+- a plan to inflate Anthropic's valuation; or
+- regulatory capture.
+
+The strongest current formulation is: **Coxon deliberately prepared and publicized a genuine resignation with help from friends and influential people associated with Encode; FTI separately identifies a first-hour pattern consistent, with medium confidence, with coordinated amplification by aligned advocacy efforts. The available evidence does not establish that Encode formally authorized the activity or that donors directed or paid for it.**
+
+### 17.7 Sources
+
+- PBD interview transcript, 18 November 2026: https://ceointerviews.ai/interview/3425816/
+- Video surfaced by transcript page: https://www.youtube.com/watch?v=3aBYt3ALvi0
+- Encode official team and funding disclosures: https://encodeai.org/who-we-are/
+- Encode donation page: https://encodeai.org/donation/
+- Official Q3 2026 LDA filing: https://lda.gov/filings/public/filing/3849773b-d50d-45a5-adc7-86c54a3da52e/print/
+- Official Q2 2026 LDA filing: https://lda.gov/filings/public/filing/cfe795cc-9542-4b6e-9b27-69606170855a/print/
+- Official Q1 2026 LDA filing: https://lda.gov/filings/public/filing/33e60018-ba08-493b-b737-087f88e6840c/print/
+- Public lobbying index and methodology: https://openamerica.io/lobbying/client/65584/
+- FTI Consulting, 9 November 2026: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding
+- Washington Post, 10 September 2026: https://www.washingtonpost.com/technology/2026/09/10/ai-researcher-who-warned-disaster-is-now-target-right/
+- WSJ profile, 16 September 2026: https://www.wsj.com/tech/ai/jacob-coxon-quit-anthropic-ai-safety-3f4e877c
+
+New ORCS source records 032–034 are registered. Claim-map entries TB-42–TB-46 record the updated outcomes. This is a developmental research and provenance update only; it does not amend UARPF or publish a Zenodo record.
