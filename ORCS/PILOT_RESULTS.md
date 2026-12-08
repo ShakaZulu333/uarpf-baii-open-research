@@ -83,3 +83,18 @@ See [the BAII energy pilot folder](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.
 - The result is a limited same-collaborator pass, not independent validation or proof of general cross-platform transfer.
 
 See [the handoff pilot](pilots/ORCS_OPERATIONAL_HANDOFF_001/README.md), [handoff packet](pilots/ORCS_OPERATIONAL_HANDOFF_001/HANDOFF_PACKET.md), and [reconstruction report](pilots/ORCS_OPERATIONAL_HANDOFF_001/RECONSTRUCTION_REPORT.md).
+
+
+## Continuity recovery and reconstruction exercise
+
+**ORCS-T12 — ORCS-RECOVERY-001**
+
+- Added a finite recovery packet, blank reconstruction template, separate evaluator baseline, and reconstruction report under `pilots/ORCS_CONTINUITY_RECOVERY_001/`.
+- The packet covers project objective, HARKT/ORCS relationship, chronology, decisions, evidence/dependency relationships, corrections, unresolved matters, epistemic distinctions, and safe continuation/approval gates.
+- The report classifies the exercise honestly as a constrained same-collaborator documentation simulation. Existing conversation and continuity context were available to the examiner; therefore, a genuine blind cold-start was **not tested**.
+- The baseline is separate from the packet, but both are in a public repository. This is organizational separation, not access control or enforced blinding.
+- The bounded record set supports project orientation and selected-workstream recovery, not complete archive recovery. It identifies version-pinning, chronology granularity, and decision-approval provenance as improvement areas.
+- Result: **limited procedural pass** for packet structure and coverage; genuine cold-start, independent/cross-platform reconstruction, complete archive recovery, automation, and system validation not demonstrated.
+- No canonical UARPF or BAII scientific conclusion changed. No private exports, credentials, keys, personal account data, or PAMCS materials were used.
+
+See [T12 pilot overview](pilots/ORCS_CONTINUITY_RECOVERY_001/README.md), [recovery packet](pilots/ORCS_CONTINUITY_RECOVERY_001/RECOVERY_PACKET.md), [reconstruction report](pilots/ORCS_CONTINUITY_RECOVERY_001/RECONSTRUCTION_REPORT.md), and [evaluator baseline](pilots/ORCS_CONTINUITY_RECOVERY_001/REFERENCE_BASELINE.md).
