@@ -526,3 +526,22 @@ The strongest current formulation is: **Coxon deliberately prepared and publiciz
 - WSJ profile, 16 September 2026: https://www.wsj.com/tech/ai/jacob-coxon-quit-anthropic-ai-safety-3f4e877c
 
 New ORCS source records 032–034 are registered. Claim-map entries TB-42–TB-46 record the updated outcomes. This is a developmental research and provenance update only; it does not amend UARPF or publish a Zenodo record.
+
+
+## 18. Specific SFF funding relationship with Encode — 7 December 2026
+
+A closer reading of the official SFF 2025 S-Process recommendation page refines the funding picture for Encode AI Corporation.
+
+The page identifies Jaan Tallinn as the funder of the round and lists Encode AI Corporation as receiving a **$516,000 total funding recommendation for general support**. A separate parenthetical **($234,000)** is shown for Encode. SFF's footnote explains that parenthetical amounts represent additional funding already distributed through Speculation Grants where the earlier speculation grant exceeded the final recommendation. That excess is not included in the total funding recommended, but is included in the total expected to be distributed.
+
+The correct description is therefore:
+- $516,000 recommended for general support; and
+- $234,000 in additional prior Speculation Grant funding already distributed in excess of that recommendation.
+
+Do not describe the $234,000 as part of the $516,000 recommendation. Do not describe $750,000 as newly paid after the recommendation. SFF also cautions that some recommendations might not be finalized as grants.
+
+This establishes a substantial direct funding relationship between Jaan Tallinn and Encode AI Corporation. In combination with the public record identifying Tallinn as an Anthropic investor, this is a legitimate financial-overlap and institutional-independence question. It does not establish that Tallinn directed Encode's actions, communicated with Coxon, instructed the initial retweeters, or earmarked funds for the September 2026 publicity effort.
+
+The SFF recommendation states the purpose as general support. No source reviewed identifies a grant restriction, payment, contract, or expenditure linking the funding to Coxon's announcement or the first-hour X activity.
+
+**Source:** [ORCS-SRC-2026-035 — SFF's specific funding recommendation for Encode AI Corporation](../ORCS/pilots/TOM_BILYEU_AI_FEAR_001/SOURCE_035_SFF_ENCODE_GRANT_DETAILS.md). This is a developmental evidence clarification, not a formal UARPF amendment or Zenodo publication.
