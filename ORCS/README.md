@@ -82,6 +82,7 @@ The first bounded onboarding exercise has been recorded. It is a limited test, n
 - [Example onboarding report](examples/ONBOARDING_REPORT_2026-12-07.md)
 - [Example HARKT source record](examples/SOURCE_RECORD_HARKT.md)
 - [Example HARKT claim map](examples/CLAIM_MAP_HARKT.md)
+- [Multi-record dependency propagation exercise](examples/DEPENDENCY_PROPAGATION_EXERCISE.md) — simulated upstream correction propagated through a dependent calculation and summary; bounded manual partial pass, not research evidence.
 - [Simulated record-lifecycle correction exercise](examples/RECORD_LIFECYCLE_EXERCISE.md) — demonstrates a synthetic unit-conversion correction, impact assessment, supersession, and review labeling; not research evidence.
 - [Preliminary privacy scan record](PRIVACY_SCAN_2026-12-07.md) — limited pattern scan of the initial ORCS documents; not a full privacy audit.
 
