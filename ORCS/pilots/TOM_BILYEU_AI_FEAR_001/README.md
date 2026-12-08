@@ -189,3 +189,11 @@ The video is right that Sam Altman publicly advocated a licensing agency for the
 However, the video compresses several different things—licensing proposals, mandatory reporting, compute thresholds, agency oversight, and government “control”—into one narrative. The primary records show important distinctions: Altman also advocated protections for startups and open source; EO 14110 established reporting requirements rather than general licensing; the 2024 rule was only proposed and expected to cover at most a small number of well-resourced firms; and EO 14110 was revoked in 2025.
 
 See source records 021–025.
+
+
+Additional source records registered in the Senate testimony and executive-order audit:
+- [ORCS-SRC-2026-021 — Official GPO transcript of the 2023 Altman Senate hearing](SOURCE_021_OFFICIAL_SENATE_ALTMAN_TESTIMONY.md)
+- [ORCS-SRC-2026-022 — Executive Order 14110](SOURCE_022_EXECUTIVE_ORDER_14110.md)
+- [ORCS-SRC-2026-023 — 2024 BIS proposed reporting rule](SOURCE_023_BIS_2024_PROPOSED_REPORTING_RULE.md)
+- [ORCS-SRC-2026-024 — POLITICO reporting on RAND's role and funding](SOURCE_024_POLITICO_RAND_BIDEN_EO.md)
+- [ORCS-SRC-2026-025 — Executive Order 14148 rescission of EO 14110](SOURCE_025_EXECUTIVE_ORDER_14148_RESCISSION.md)
