@@ -5,7 +5,7 @@
 **Initial release:** 7 December 2026  
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 
-> **CURRENT STATUS NOTICE — 7 December 2026:** PAMCS (Persistent AI Continuity Memory System), including its encrypted snapshot workflow, is retired and is not an active or approved project system. The former encrypted-storage section below is retained only as historical technical discussion; it is not current project guidance and must not be used to recreate or operate PAMCS. Do not reuse or request the previously exposed key. Current project continuity relies on approved source records, provenance, and explicit verification. See the [PAMCS Retirement Notice](../PAMCS_RETIREMENT_NOTICE.md).
+> **CURRENT STATUS NOTICE — 7 December 2026:** PAMCS (Persistent AI Continuity Memory System), including its encrypted snapshot workflow, is retired and is not an active or approved project system. The former encrypted-storage section below is retained only as historical technical discussion; it is not current project guidance and must not be used to recreate or operate PAMCS. Do not reuse or request the previously exposed key. Current project continuity relies on approved source records, provenance, and explicit verification. See the [PAMCS Retirement Notice](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/PAMCS_RETIREMENT_NOTICE.md).
 
 ## Purpose
 
