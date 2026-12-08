@@ -85,3 +85,37 @@ The summary page's reference to “Yan Talon” appears likely to be a misspelli
 ### Remaining unknowns
 
 The Wall Street Journal timing claim about an interview shortly before Coxon's post has not been independently verified. The full Coxon thread, amplification data, specific grant trails, lobbying filings, campaign contracts, and the summary's claimed valuation-to-campaign causal link still require primary-source examination.
+
+
+## Transcript and chronology audit — 7 December 2026
+
+The map now includes a third-party ASR transcript of the original video and additional primary or reported sources. The transcript is a research aid, not an official transcript; the original audiovisual recording remains pending direct examination.
+
+| ID | Proposition | Evidence examined | Updated outcome | Limitation |
+|---|---|---|---|---|
+| TB-15 | Bilyeu presented the coordinated-fear theory as proven fact from the outset. | Podintel ASR transcript, 2:01–2:30 and 25:14–25:40. | **Qualified.** He called it an early, forming hypothesis and later said the evidence did not prove Coxon was a plant. | His later rhetoric makes stronger causal assertions; assess the whole argument, not isolated caveats. |
+| TB-16 | Coxon had a financial incentive to inflate Anthropic's valuation. | Axios interview, 9 September 2026. | **Material counterevidence.** Coxon said his Anthropic equity had not vested and he had nothing to gain from juicing its valuation. | He retained equity in OpenAI; this is his own account, not proof of all financial interests. |
+| TB-17 | Coxon coordinated with advocacy organizations before posting. | Washington Post interview, 10 September 2026. | **Not supported; Coxon's account weighs against it.** He said he had no organizational promotion arranged before posting and formed a sharing group chat afterward. | The account is reported journalism; it does not reveal every private communication. |
+| TB-18 | The WSJ interview was published exactly 18 minutes before the X post. | Bilyeu ASR transcript; Washington Post says WSJ first reported the resignation and Coxon spoke to a WSJ reporter before posting. | **Pre-publication contact supported; exact 18-minute interval unverified.** | Need publisher-level publication metadata and original X timestamps to establish exact interval. |
+| TB-19 | Three advocacy groups amplified Coxon's post within 15 minutes and all were funded by the same two Anthropic investors. | Bilyeu transcript; Benzinga account of Sacks's claim; Washington Post interview; SFF 2025 grant table. | **Rapid amplification and some donor overlap supported; blanket funding claim overbroad.** | SFF lists Jaan Tallinn as funder and grants to Encode AI and AI Futures Project; it lists AI Policy Institute, not AI Policy Network. No evidence here that recipients coordinated in advance with Coxon. |
+| TB-20 | Sanders/Casar announced a bill five days before Coxon's post. | Official Sanders press release, 3 September 2026; later official bill records. | **Supported as an announcement.** | Formal Senate introduction was 23 September and House introduction 24 September. Do not conflate announcement and introduction. |
+| TB-21 | OpenAI's September 2026 regulatory proposal sought to eliminate startups and open models. | OpenAI official statement, 9 September 2026. | **Contradicted by its stated position.** | OpenAI supports mandatory frontier requirements but says they should not apply to startups, entrench incumbents, or weaken open models. Public position does not establish private motive or future effects. |
+| TB-22 | Anthropic donated $40 million to Public First Action. | Anthropic official statement, 21 July 2026. | **Supported as a company-reported donation.** | Anthropic describes the recipient as nonpartisan and says funds cannot be used to influence candidate elections. Recipient expenditure and donor influence not independently audited. |
+| TB-23 | Moskovitz's foundation currently holds a multi-billion-dollar Anthropic stake. | Inside Philanthropy, 2 December 2026. | **Not supported by evidence examined.** | Article reports Moskovitz and Tuna transferred their stake to an undisclosed nonprofit in early 2025 and cites an earlier estimate of about $500 million. Current ownership unknown. |
+| TB-24 | Jaan Tallinn's investment and philanthropy overlap in AI-safety networks. | Anthropic 2021 Series A announcement; SFF 2025 recommendations; WSJ and Inside Philanthropy reporting. | **Supported as documented financial and philanthropic relationships.** | Does not prove direction of recipients, improper coordination, or that advocacy was designed to benefit Anthropic. |
+| TB-25 | The FEC's Leading the Future summary proves the Super PAC paid influencers in the WIRED report. | FEC committee summary through 23 November 2026. | **Not established.** | The FEC page establishes committee status and reported finances, not the specific creator payments or any connection to Build American AI. |
+
+### Additional sources
+
+- Podintel ASR transcript: https://podcastsponsors.io/podcast/tom-bilyeu-s-impact-theory/the-real-reason-ai-companies-are-desperate-to-be-regulated-tom-bilyeu-deep-dive
+- Axios Coxon interview: https://www.axios.com/2026/09/09/anthropic-researcher-ai-warning-interview
+- Washington Post Coxon chronology: https://www.washingtonpost.com/technology/2026/09/10/ai-researcher-who-warned-disaster-is-now-target-right/
+- SFF 2025 recommendations: https://survivalandflourishing.fund/2025/recommendations
+- AI Futures Project funding disclosure: https://www.aifutures.org/about
+- Sanders/Casar announcement: https://www.sanders.senate.gov/press-releases/news-sanders-casar-to-introduce-legislation-to-ban-artificial-superintelligence-and-temporarily-pause-advanced-ai-development/
+- OpenAI policy statement: https://openai.com/index/ai-policy-window/
+- Anthropic Public First Action donations: https://www.anthropic.com/news/donation-public-first-action
+- FEC Leading the Future: https://www.fec.gov/data/committee/C00916114/?cycle=2026
+- Inside Philanthropy on Moskovitz and Tallinn: https://www.insidephilanthropy.com/home/how-might-anthropics-other-ipo-winners-give
+
+**Current assessment:** The broad concern about organized, funded advocacy and possible regulatory capture remains legitimate. The narrow claim of a single coordinated campaign directing Coxon or manufacturing his warning remains unproven. See source records 009–020.
