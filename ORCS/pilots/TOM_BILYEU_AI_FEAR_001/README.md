@@ -258,3 +258,26 @@ Nate Soares later said, as reported by FTI Consulting and Everything-PR, that he
 A separate timestamp cross-check now supports the reported 18-minute gap between the original WSJ breaking-news article (reported at 7:46 p.m. Eastern) and Coxon's first X post (approximately 8:04 p.m. Eastern). The interval is corroborated by secondary timestamp records, but direct first-party WSJ and X metadata remain to be retrieved. The interval alone does not prove improper coordination, particularly because the WSJ profile reports Coxon had spoken to a reporter before posting.
 
 See [SOURCE 031 — DEY. post-publication booking allegation and timestamp reconciliation](SOURCE_031_DEY_POST_PUBLICATION_BOOKING_AND_TIMESTAMP_RECONCILIATION.md), claim-map entries TB-40 and TB-41, and developmental archive section 16.
+
+
+## First-person publicity planning and Encode funding/lobbying — 7 December 2026
+
+A further source pass located a timestamped third-party transcript of Jacob Coxon's 18 November 2026 PBD interview. This materially refines the earlier account of his publicity arrangements. See [source 032](SOURCE_032_COXON_PBD_INTERVIEW_PUBLICITY_PLANNING.md).
+
+In that interview, Coxon says he planned the public announcement, delayed quitting by about a week to prepare, spoke to the Wall Street Journal before posting, and had a small group of three or four initial retweeters. When asked about influential early amplifiers, he names Nathan Calvin and a name the transcript renders as “Snare Revenue” / “Snail,” likely Encode founder Sneha Revanur. He describes them as friends associated with Encode. He then describes asking additional friends to share the post in group chats.
+
+This materially qualifies the Washington Post's earlier account, which focused on the post-publication group chat and Coxon's statement that he had not worked with organizations to promote the announcement before posting. The later first-person account supports pre-planned publicity assistance with friends and influential Encode-associated people. The transcript's proper-name rendering should be checked against audio before exact quotation or definitive identification.
+
+Encode's own pages publicly identify philanthropic and individual supporters and state its funding restrictions. These are self-disclosures, not an independently audited donor ledger. See [source 033](SOURCE_033_ENCODE_PUBLIC_FUNDING_DISCLOSURES.md).
+
+Primary federal LDA filings show Encode's own reported lobbying expenses of $110,000 in Q1, $120,000 in Q2, and $130,000 in Q3 2026. The Q3 filing describes discussions concerning token-tax legislation, preemption, and chatbot legislation. These lobbying figures are not donations or social-media spending and do not establish that lobbying funds supported Coxon's announcement. See [source 034](SOURCE_034_ENCODE_FEDERAL_LOBBYING_DISCLOSURES.md).
+
+**Updated conclusion:** The evidence supports deliberate pre-planned publicity assistance and a small initial retweet group that included influential people associated with Encode. It does not establish that Encode's board or management formally authorized an institutional campaign, that a donor directed or paid for the activity, or that the publicity was part of a plan to inflate Anthropic's valuation or capture regulators.
+
+New source records 032–034 are registered below. The claim map now corrects TB-17 and adds TB-42 through TB-46.
+
+
+Additional source records registered in the first-person publicity and Encode funding/lobbying pass:
+- [ORCS-SRC-2026-032 — Coxon's first-person account of publicity planning](SOURCE_032_COXON_PBD_INTERVIEW_PUBLICITY_PLANNING.md)
+- [ORCS-SRC-2026-033 — Encode's public funding disclosures](SOURCE_033_ENCODE_PUBLIC_FUNDING_DISCLOSURES.md)
+- [ORCS-SRC-2026-034 — Encode's federal lobbying disclosures](SOURCE_034_ENCODE_FEDERAL_LOBBYING_DISCLOSURES.md)
