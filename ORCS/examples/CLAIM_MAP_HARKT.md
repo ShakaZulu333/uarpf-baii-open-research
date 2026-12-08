@@ -28,7 +28,7 @@
 The inspected source supports the limited statement that HARKT was formally articulated in the repository. It does not demonstrate that ORCS has been implemented, tested, or validated. That requires separate pilot evidence.
 
 ## Review record
-- **Initial mapper:** ChatGPT (GPT-6)
+- **Initial mapper:** Ari — ChatGPT (GPT-6)
 - **Independent reviewer:** Not yet assigned
 - **Review date:** Pending
 - **Limitations:** One source document examined; no independent corroboration or counterevidence review performed.
