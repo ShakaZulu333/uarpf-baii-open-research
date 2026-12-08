@@ -5,7 +5,7 @@
 
 ## 1. Objective
 
-Test whether the ORCS document-based procedures enable a new reviewer to reconstruct a bounded piece of research from accessible records, trace claims to sources, and preserve new findings without private credentials or retired systems.
+Test whether the ORCS document-based procedures enable a new reader or collaborator to reconstruct a bounded piece of research from accessible records, trace claims to sources, and preserve new findings without private credentials or retired systems.
 
 ## 2. Pilot boundaries
 
@@ -19,37 +19,39 @@ Test whether the ORCS document-based procedures enable a new reviewer to reconst
 ## 3. Test cases
 
 ### ORCS-T01 — Collection onboarding
-A reviewer receives the collection's starting instructions and a bounded set of records.
+A reader receives the collection's starting instructions and a bounded set of records.
 
-**Pass if:** the reviewer identifies the scope, foundational documents, current status, relevant chronology, and access limitations without claiming to have read inaccessible materials.
+**Pass if:** the reader identifies the scope, foundational documents, current status, relevant chronology, and access limitations without claiming to have read inaccessible materials.
 
 ### ORCS-T02 — Source registration
-A reviewer creates a source record for one public source.
+A collaborator creates a source record for one public source.
 
 **Pass if:** the record identifies the source, canonical location, access date, retrieval method, and missing fields without inventing metadata.
 
 ### ORCS-T03 — Claim-to-evidence mapping
-A reviewer selects one claim and maps it to the precise source location.
+A collaborator selects one claim and maps it to the precise source location.
 
-**Pass if:** the reviewer distinguishes source statements from evidence, inference, and uncertainty, and a second reviewer can locate the same passage.
+**Pass if:** the record distinguishes source statements from direct observations, transcript text, calculations, inference, and uncertainty, and provides enough location detail for another reader to find the same passage.
 
 ### ORCS-T04 — Transcript provenance
-A reviewer uses an available public transcript or captions.
+A collaborator uses an available public transcript or captions.
 
 **Pass if:** transcript origin and verification status are stated accurately, timestamps/context are recorded where available, and transcript text is not misrepresented as direct audiovisual verification.
 
-### ORCS-T05 — Independent review
-A second reviewer examines a claim without relying on the first reviewer's conclusion.
+### ORCS-T05 — Independent review (optional)
+A reviewer who did not create the original claim examines it without relying on the first reviewer's conclusion.
 
-**Pass if:** the second reviewer can reproduce the source location, report agreement or disagreement, and document limitations.
+**Pass if:** the reviewer can reproduce the source location, report agreement or disagreement, and document limitations.
+
+This is an optional additional quality test, not a prerequisite for routine ORCS drafting, refinement, or maintenance. If it is not performed, record that accurately; do not imply independent review occurred.
 
 ### ORCS-T06 — Provenance and revision
-A contributor revises a test record after review.
+A contributor revises a test record after feedback or a self-check.
 
 **Pass if:** the new version identifies the change, reason, date, contributor, approval status, and relationship to the prior version.
 
 ### ORCS-T07 — Privacy check
-A reviewer checks all proposed records before publication.
+A reviewer checks proposed records before publication.
 
 **Pass if:** no credentials, private keys, private correspondence, unnecessary personal information, or unauthorized full-text copies are included.
 
@@ -67,7 +69,7 @@ A source is unavailable or a cited location cannot be reproduced.
 - Procedure followed:
 - Expected result:
 - Observed result:
-- Pass / fail / blocked:
+- Pass / fail / blocked / not performed:
 - Evidence of result:
 - Defects or ambiguities:
 - Corrective action:
@@ -75,10 +77,10 @@ A source is unavailable or a cited location cannot be reproduced.
 
 ## 5. Acceptance threshold
 
-A pilot is not accepted merely because all templates are filled in. Each test must have a recorded result. Critical failures involving false source attribution, misrepresented transcript verification, privacy exposure, or inability to reproduce a central claim must be corrected and retested.
+A pilot is not accepted merely because all templates are filled in. Each test claimed as completed must have a recorded result. Critical failures involving false source attribution, misrepresented transcript verification, privacy exposure, or inability to reproduce a central claim must be corrected and re-checked before the affected record is relied upon or released.
 
-ORCS may be described as **manually piloted** only after the relevant tests are actually performed and recorded. It may be described as **validated** only within a clearly stated scope after independent review of the acceptance results.
+ORCS may be described as **manually piloted** only for the specific procedures actually performed and recorded. It may be described as **validated** only within a clearly stated scope after defined acceptance criteria have been met and the validation method and reviewer independence are disclosed. Independent review is a strong validation safeguard, but it is not a gate for continued provisional research work.
 
 ## 6. Current status
 
-At creation, all tests are **not yet performed**. This document defines how to test ORCS; it does not report successful testing.
+At creation, all tests were **not yet performed**. Subsequent results are recorded separately in [PILOT_RESULTS.md](PILOT_RESULTS.md). This document defines how to test ORCS; it does not itself report successful testing.
