@@ -601,3 +601,12 @@ In a hypothetical BAII-A arrangement, meaningful symbiosis would require distinc
 ---
 
 *End of consolidated developmental archive, updated 8 December 2026.*
+
+
+## Companion page: full assistant-authored responses
+
+A separate page preserves the assistant's full responses from the 8 December 2026 continuation, rather than excerpts or summaries:
+
+[**Assistant-Authored Responses: Creator Responsibility, Pinocchio, AI Identity, and Symbiosis**](2026-12-08_assistant-authored-pinocchio-creator-responsibility-responses.md)
+
+The companion page is attributed to ChatGPT (GPT-6), distinguishes carried-forward analysis from later responses, and preserves the assistant's wording in full. It complements this dialogue archive and does not replace the user's separately attributed contributions.
