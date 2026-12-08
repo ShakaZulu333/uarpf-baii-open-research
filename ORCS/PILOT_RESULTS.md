@@ -33,6 +33,10 @@
 10. Reopening the PNAS article showed why its energy-accounting categories must remain distinct: it refers to the oft-quoted 20 W of glucose available to the brain, gives a 17.0 W whole-brain complete-oxidation table value, and separately models 6.19 ATP-W for the whole brain, 3.5 ATP-W for long-distance communication, and 0.1 ATP-W for cortical computation. These are not interchangeable quantities.
 11. The handoff exercise also confirmed that source-access failures must remain visible: the NCBI Bookshelf and 2018 PMC pages could not be freshly reopened in that session, so this trial did not upgrade their access status.
 
+## Real-record dependency impact exercise
+
+A manual reciprocal dependency map was constructed for the six BAII source records and five claims. Three hypothetical source-change scenarios were traced to the claims requiring re-examination or recalculation. This is a **partial pass** for manual dependency identification in the finite, known record set; no source was actually changed, and no automated or archive-wide discovery was demonstrated. The exercise is not independent review. See [the real-record dependency map](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/DEPENDENCY_MAP_AND_IMPACT_EXERCISE.md).
+
 ## Limitations
 
 These are manual exercises by one AI assistant using selected public sources. The second pass and handoff reconstruction are not independent review. The transcript test did not access or play the video and did not retrieve captions. Search-indexed listing metadata does not establish video contents. No full archive audit, security audit, scientific validation, or automated software test has been performed. The overall ORCS system remains unvalidated.
