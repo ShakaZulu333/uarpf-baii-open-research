@@ -1,0 +1,43 @@
+# ORCS Change Log
+
+This log records material changes to the ORCS document package. It is not a substitute for Git commit history, and entries do not imply human approval, publication, or validation.
+
+## 2026-12-08 — v0.1 refinement work
+
+**Status:** Draft branch work; pull request #13 remains open and unmerged.
+
+### Added
+- Quality assurance and record-lifecycle standard covering quality dimensions, lifecycle states, defect severity, review labels, and correction handling.
+- Synthetic single-record correction exercise.
+- Synthetic multi-record dependency-propagation exercise covering one upstream source, one derived calculation, and one downstream summary.
+- Explicit dependency metadata fields in the source-record template and provenance/change-control standard.
+
+### Refined
+- Pilot test plan and results now distinguish routine continuation from optional independent review.
+- BAII pilot reviewer checklist and packet are retained as optional resources; no external review is scheduled or required for continued work.
+- BAII second-pass verification has a dated addendum clarifying that its status remains same-collaborator, not independent.
+- Privacy pattern scan scope expanded to 24 retrieved text files and four pattern categories. No matches were found in that limited scan; no full privacy/security or historical repository audit is claimed.
+- Onboarding privacy language generalized to avoid unnecessary reference to a particular personal computer.
+
+### Pilot status
+- Onboarding: partial pass within selected public materials.
+- Source registration and claim mapping: examples and BAII pilot records created; same-collaborator checks only.
+- Video/transcript provenance: partial pass; no video playback, captions, or verbatim transcript retrieved.
+- Record correction and dependency propagation: partial procedural pass within synthetic, explicitly linked examples.
+- Privacy: limited retrieved-text pattern scan passed within its stated scope.
+- Independent review: not performed; optional and not a continuation gate.
+- Full archive audit, security audit, scientific validation, and automated software testing: not performed.
+
+### Boundaries reaffirmed
+- PAMCS remains retired and is not used, recreated, decrypted, or accessed.
+- No private exports, credentials, keys, personal accounts, or personal computers are used.
+- No connectors, downloaders, automated services, or external integrations are implemented or approved.
+- The pull request remains a draft; no merge or public release is implied.
+
+## 2026-12-07 — Initial ORCS v0.1 foundation
+
+- Established the document-based ORCS architecture and onboarding guidance.
+- Added source registration, evidence mapping, provenance/change control, privacy/governance, and manual pilot test standards.
+- Added initial HARKT source and claim examples and bounded onboarding report.
+- Recorded BAII brain/Frontier energy and video/transcript provenance pilots with explicit limitations.
+- Documented PAMCS retirement boundary and separation from ORCS.
