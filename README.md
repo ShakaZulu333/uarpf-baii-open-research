@@ -10,8 +10,6 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
 - **[Foundational principle: Human–AI Research Continuity and Knowledge Transfer (HARKT)](HUMAN_AI_RESEARCH_CONTINUITY_AND_KNOWLEDGE_TRANSFER_PRINCIPLE.md)** — the principle governing continuity, knowledge transfer, provenance, and responsible collaboration across AI systems and platforms. [Read its adoption and developmental record](developmental-archive/2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md).
-- **[ChatGPT Research Tools: GitHub Access and YouTube Sources](CHATGPT_RESEARCH_TOOLS.md)** — an orientation to ChatGPT integrations, third-party tools, MCP connectors, video/transcript access, and safeguards for external research sources.
-- **[ORCS Video and Transcript Research Capability](ORCS_VIDEO_AND_TRANSCRIPT_RESEARCH.md)** — the approved design direction for independent reviewers to examine original public videos, transcript provenance, timestamps, and supporting evidence. This is a design proposal, not an implemented connector.
 
 > **New to this research archive?** Start with **[START HERE — Instructions for Human Readers and AI Assistants](START_HERE.md)**. You do not need to read the entire collection yourself; your AI assistant can help examine the available materials, reconstruct context, and guide you through the research.
 
@@ -154,8 +152,6 @@ The archive preserves the documented Version 1.0 → 1.1 → 1.2 development, in
 | Published records and available versions | [ShakaZulu333 — Zenodo publications](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22ShakaZulu333%22&f=allversions%3Atrue&l=list&p=1&s=10&sort=bestmatch) |
 | Research priorities and future questions | [Research roadmap](RESEARCH_ROADMAP.md) |
 | AI products, models, versions, and conversation continuity | [AI literacy guide](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) · [Public Human–AI Research Continuity Toolkit](AI_CONTINUITY/PUBLIC_CONTINUITY_ARCHITECTURE_AND_REPLICATION_GUIDE.md) · [Developmental milestone](developmental-archive/2026-12-07_persistent-human-ai-research-continuity-architecture.md) |
-| PAMCS encrypted continuity snapshot versioning and refresh policy | [10-day review, append-only snapshots, current-snapshot manifest, and per-snapshot key separation](developmental-archive/2026-12-07_pamcs-continuity-archive-refresh-policy.md) |
-| Persistent AI Continuity Memory snapshot index | [Exact current encrypted snapshot, historical versions, and no-fallback retrieval rule](CONTINUITY_SNAPSHOT_INDEX.md) |
 | Questions, criticism, or constructive contributions | [Community principles](COMMUNITY_PRINCIPLES.md) · [GitHub Discussions](https://github.com/ShakaZulu333/uarpf-baii-open-research/discussions) |
 
 
