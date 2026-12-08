@@ -7,7 +7,7 @@
 
 ## Claim ORCS-CLM-BAII-001
 
-**Claim:** The adult human brain's whole-organ metabolic power is commonly estimated at approximately 10–20 W, with 20 W a frequently quoted approximation.
+**Claim:** The adult human brain's whole-organ metabolic power is commonly estimated at approximately 20 W as a frequently quoted approximation.
 
 - **Type:** Quantitative scientific background claim.
 - **Sources:** ORCS-SRC-BAII-001; ORCS-SRC-BAII-002.
