@@ -16,7 +16,7 @@ This log records material changes to the ORCS document package. It is not a subs
 - Pilot test plan and results now distinguish routine continuation from optional independent review.
 - BAII pilot reviewer checklist and packet are retained as optional resources; no external review is scheduled or required for continued work.
 - BAII second-pass verification has a dated addendum clarifying that its status remains same-collaborator, not independent.
-- Privacy pattern scan scope expanded to 24 retrieved text files and four pattern categories. No matches were found in that limited scan; no full privacy/security or historical repository audit is claimed.
+- Privacy pattern scan scope expanded to 25 retrieved text files and four pattern categories. No matches were found in that limited scan; no full privacy/security or historical repository audit is claimed.
 - Onboarding privacy language generalized to avoid unnecessary reference to a particular personal computer.
 
 ### Pilot status
