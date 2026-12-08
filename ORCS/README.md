@@ -83,3 +83,5 @@ The first bounded onboarding exercise has been recorded. It is a limited test, n
 - [Example HARKT claim map](examples/CLAIM_MAP_HARKT.md)
 
 The initial report marks onboarding as a **partial pass** and source registration / claim mapping as examples pending independent review. Remaining pilot tests have not been performed.
+
+- [Preliminary privacy scan record](PRIVACY_SCAN_2026-12-07.md) — limited pattern scan of the initial ORCS documents; not a full privacy audit.
