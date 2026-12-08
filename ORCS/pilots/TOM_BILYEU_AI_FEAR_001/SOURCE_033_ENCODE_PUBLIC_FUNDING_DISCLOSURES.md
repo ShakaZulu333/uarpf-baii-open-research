@@ -44,3 +44,14 @@ The funding disclosures are relevant context when assessing the institutional re
 **Assessment:** Encode's status as a funded AI-policy advocacy organization is supported by its own disclosures. A donor-to-Coxon-publicity payment or direction pathway is not established.
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor. Research analysis and drafting collaboration: Ari — ChatGPT (GPT-6). CC BY-SA 4.0, subject to applicable third-party rights and notices.
+
+
+## Specific SFF grant amount and prior disbursement — correction and precision note
+
+The SFF's official 2025 recommendation page provides a more precise funding record than the general funder list alone. It identifies Jaan Tallinn as the funder for the round and lists Encode AI Corporation as receiving a **$516,000 total funding recommendation for general support**. A separate parenthetical **($234,000)** appears for prior Speculation Grant funding in excess of the final recommendation. SFF's footnote says these parenthetical amounts represent additional funding already distributed and are not included in the total funding recommended.
+
+This means the $234,000 must not be described as part of the $516,000 recommendation. Nor should the two figures be described as $750,000 newly awarded after the recommendation. The SFF page documents a $516,000 recommendation and $234,000 in additional prior Speculation Grant funding already distributed in excess of that recommendation. SFF also cautions that some final recommendations might not be finalized as grants.
+
+See [ORCS-SRC-2026-035 — SFF's specific funding recommendation for Encode AI Corporation](SOURCE_035_SFF_ENCODE_GRANT_DETAILS.md).
+
+The funding relationship is substantial and direct. Its stated purpose is general support, not a specified communications campaign. No source reviewed links the grant to Coxon's announcement, the initial retweeters, or the specific Encode-associated posts.
