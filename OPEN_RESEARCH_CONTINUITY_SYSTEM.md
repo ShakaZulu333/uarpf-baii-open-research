@@ -2,7 +2,6 @@
 
 **Status:** Initial public design — proposed for independent review  
 **Scope:** Publicly released UARPF/BAII research and related open research materials  
-**Companion system:** Private AI Memory and Continuity System (PAMCS)
 
 ## 1. Purpose
 
@@ -14,16 +13,11 @@ The developmental process is part of the research. ORCS therefore preserves not 
 
 ## 2. Strict separation from private continuity
 
-ORCS and PAMCS are separate systems with different purposes and access boundaries.
-
-| ORCS — public | PAMCS — private |
 |---|---|
 | Publicly released research, indexes, publications, and approved developmental records | Private continuity records and confidential project history |
 | Accessible through public repository materials | Encrypted and access-controlled |
 | No private key or private snapshot required | Authorized restoration may require a protected key and encrypted snapshot |
 | Independent review using public evidence and synthetic test data | Private restoration and reconciliation under owner authorization |
-
-**There is no automatic public-to-private or private-to-public data bridge.** ORCS does not retrieve, decrypt, index, summarize, or otherwise access PAMCS records. PAMCS contents must never be presumed publishable because they may be useful to public research.
 
 A private item may enter the public collection only after a separate, explicit publication decision by the responsible human contributor. That decision must be followed by privacy, provenance, rights, and content review. Automated redaction alone is not publication authorization.
 
@@ -101,23 +95,12 @@ Do not include private chat transcripts, private memory contents, credentials, d
 
 ## 6. Public technical verification
 
-Public technical verification must be independently runnable without private PAMCS access. Use synthetic test data and test-only keys generated for the test process. Test fixtures must not be derived from private snapshots. Logs and failure messages must avoid printing secrets, decrypted content, or sensitive payloads.
-
 A passing synthetic test suite demonstrates only the behavior covered by those tests. It does not prove that a private snapshot can be retrieved, decrypted, or reconciled.
 
 Keep these stages distinct:
 1. **Retrieval:** obtaining the intended public source or artifact.
 2. **Integrity and identity checks:** establishing that the artifact matches the expected public identity, version, and integrity metadata.
-3. **Authenticated decryption:** a private PAMCS operation, outside ORCS scope.
 4. **Reconciliation:** assessing and applying continuity information under the applicable authority and approval rules.
-
-ORCS covers public retrieval, public integrity checks, and public research reconciliation. It does not perform PAMCS decryption.
-
-## 7. Relationship to PAMCS
-
-PAMCS protects private continuity. ORCS supports public research continuity. They may share general engineering principles—integrity, provenance, version awareness, fail-closed behavior, traceability, and privacy-by-design—but their storage, access, and publication pathways remain separate.
-
-A public reviewer can complete an ORCS review without PAMCS access. A private restoration must not depend on the public reviewer having access to confidential material.
 
 ## 8. Status and change control
 
