@@ -425,3 +425,8 @@ The 7 December 2026 follow-up adds a timestamped third-party ASR transcript, Cox
 ## Additional evidence cross-reference: Senate testimony and Biden executive order
 
 The [ORCS pilot](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/README.md) now includes an official GPO hearing transcript, Executive Order 14110, the 2024 BIS proposed reporting rule, POLITICO reporting on RAND's role and funding, and the official rescission of EO 14110 in 2025. The updated claim map distinguishes frontier licensing from compute-based reporting requirements and records both Altman's startup/open-source qualifications and the documented RAND/Open Philanthropy relationship.
+
+ 
+## Additional ORCS funding clarification: AI Policy Network versus AI Policy Institute
+
+The [updated claim map](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/CLAIM_MAP.md) now distinguishes AI Policy Network (AIPN), AI Policy Institute (AIPI), and the separately registered AIPN PAC. The new records show why the SFF grant to AIPI cannot be attributed to AIPN and why the claim that all three amplification organizations shared the same billionaire funders remains unverified.

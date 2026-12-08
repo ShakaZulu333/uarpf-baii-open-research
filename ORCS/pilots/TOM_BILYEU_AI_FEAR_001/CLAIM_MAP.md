@@ -143,3 +143,22 @@ The map now includes a third-party ASR transcript of the original video and addi
 - White House report confirming revocation: https://www.govinfo.gov/content/pkg/CDOC-119hdoc28/html/CDOC-119hdoc28.htm
 
 **Updated assessment:** The strongest concern is not that a 2023 executive order secretly licensed every AI model. It is that a small number of well-connected actors and institutions can influence the design of frontier-AI policy. The public record supports investigating that influence, while also showing that the legal mechanisms and policy positions were more differentiated than the video's compressed account suggests.
+
+
+## AIPN / AIPI entity and funding distinction — 7 December 2026
+
+| ID | Proposition | Evidence examined | Updated outcome | Limitation |
+|---|---|---|---|---|
+| TB-33 | AI Policy Network and AI Policy Institute are the same organization. | Official AIPN and AIPI About pages. | **Contradicted.** They are distinct entities with a shared founder, Daniel Colson. AIPN is a 501(c)(4) advocacy organization; AIPI is a 501(c)(3) research and polling nonprofit. | Shared leadership does not erase separate legal and financial identities. |
+| TB-34 | The same two billionaires funded all three organizations named in the amplification allegation. | SFF official 2025 recommendations; AI Futures Project funding disclosure; AIPN's own funding disclosure. | **Not established.** SFF lists funding recommendations to Encode AI, AI Futures Project, and AIPI, not AIPN. AIPN says it is primarily funded by individual contributions and does not receive funding from for-profit organizations. | AIPN does not publicly disclose individual donor identities, so its donor base cannot be fully verified from its own public page. |
+| TB-35 | AIPN's affiliated PAC proves that a company or billionaire funded AIPN. | FEC committee record for AIPN PAC, C00904532. | **Not established.** The separate PAC reports $140,000 in individual contributions and $0 from other committees in the displayed period. | Personal contributions are not corporate donations. PAC records are not the same as the 501(c)(4)'s donor records. |
+
+### Additional sources
+
+- AI Policy Network About: https://theaipn.org/about/
+- AI Policy Network Support / donor disclosure: https://theaipn.org/support-us/
+- AI Policy Institute About: https://theaipi.org/about/
+- AI Policy Institute donor-supported profile: https://theaipi.org/donate/
+- FEC AIPN PAC record: https://www.fec.gov/data/committee/C00904532/
+
+**Refined conclusion:** The funding network is real and deserves transparency scrutiny, but the exact claim that all three organizations were funded by the same two billionaires is not substantiated. The evidence identifies distinct legal entities and different funding channels; the donor base of AIPN's 501(c)(4) remains undisclosed.
