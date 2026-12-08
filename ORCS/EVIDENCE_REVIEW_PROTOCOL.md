@@ -70,9 +70,11 @@ For each claim, answer:
 
 Avoid numerical confidence scores unless a defined scoring method is documented. Prefer a short rationale and a qualitative status.
 
-## 7. Independent review procedure
+## 7. Optional independent review procedure
 
-A reviewer who did not create the original claim should:
+Independent review is an additional quality method, not a prerequisite for routine drafting, revision, or continuation of provisional ORCS research. A project may require it for a specific high-stakes publication or decision, but absent such a project-specific requirement, the record should simply state whether it was performed.
+
+When this method is used, a reviewer who did not create the original claim should:
 
 1. Locate the cited source independently.
 2. Confirm source identity and version.
