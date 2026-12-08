@@ -2,6 +2,35 @@
 
 This log records material changes to the ORCS document package. It is not a substitute for Git commit history, and entries do not imply human approval, publication, or validation.
 
+## 2026-12-08 — Cross-domain dependency discovery
+
+**Status:** Draft branch work; PR #14 remains open and unmerged, stacked on PR #13.
+
+### Added
+- ORCS-T11 cross-domain dependency discovery exercise spanning HARKT, ORCS implementation records, BAII brain/Frontier energy, and BAII video/transcript provenance.
+- Explicit classification of direct evidence, methodological, implementation/administrative, contextual, and non-supporting relationships.
+- Recorded gaps involving version-pinned dependencies, incomplete cross-branch scope, and legacy independent-review wording in the HARKT example claim map.
+
+### Result
+- Limited partial pass within the bounded manual sample.
+- No archive-wide completeness, automation, or independent review claimed.
+- No scientific conclusions changed.
+
+## 2026-12-08 — Operational handoff and record-level QA
+
+**Status:** Draft branch work; PR #14 remains open and unmerged, stacked on PR #13.
+
+### Added and corrected
+- Bounded record-level QA check applied to six BAII source records, five mapped claims, and the operational handoff reconstruction report.
+- Corrected a minor internal count mismatch in the handoff report: the original limited pattern scan covered eight files, not six.
+- Added optional quantitative measurement metadata to the source-record template: quantity category, measurement/accounting boundary, included/excluded components, temporal basis, operating condition, method, source location, and comparability cautions.
+
+### QA result
+- Limited pass within the stated sample and checks; same-collaborator only.
+- No scientific conclusions were changed.
+- Existing source records were not retroactively restructured or certified by the template enhancement.
+- No independent review, full repository audit, or system validation is claimed.
+
 ## 2026-12-08 — v0.1 refinement work
 
 **Status:** Draft branch work; pull request #13 remains open and unmerged.
@@ -41,3 +70,20 @@ This log records material changes to the ORCS document package. It is not a subs
 - Added initial HARKT source and claim examples and bounded onboarding report.
 - Recorded BAII brain/Frontier energy and video/transcript provenance pilots with explicit limitations.
 - Documented PAMCS retirement boundary and separation from ORCS.
+
+
+## 2026-12-08 — Continuity recovery and reconstruction (ORCS-T12)
+
+**Status:** Draft branch work; PR #14 remains open and unmerged, stacked on PR #13.
+
+### Added
+- Finite recovery packet, reconstruction template, separate evaluator baseline, and reconstruction report for ORCS-T12.
+- Coverage of project objective, chronology, decisions, evidence/dependency relationships, corrections, uncertainty, epistemic status, and safe continuation/approval gates.
+
+### Result and limitations
+- Limited procedural pass for packet structure and coverage.
+- Genuine cold-start was not tested because the examiner had existing conversation and continuity context; no independent reviewer or separate AI system was engaged.
+- Packet and baseline are separate files but both public; this does not enforce blinding.
+- Version-pinned source references, finer-grained chronology, and explicit decision/approval provenance remain improvement priorities.
+- No canonical UARPF/BAII scientific conclusion changed; no private material or PAMCS content used.
+- ORCS remains manual and document-based, not validated or automated.
