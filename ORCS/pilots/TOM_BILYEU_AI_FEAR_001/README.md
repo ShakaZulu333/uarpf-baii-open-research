@@ -139,3 +139,61 @@ Additional source records registered after the second pass:
 - [ORCS-SRC-2026-018 — Wall Street Journal report on Coxon's resignation](SOURCE_018_WSJ_COXON_FIRST_REPORT.md)
 - [ORCS-SRC-2026-019 — Reported David Sacks amplification allegation](SOURCE_019_SACKS_AMPLIFICATION_ALLEGATION.md)
 - [ORCS-SRC-2026-020 — AI Futures Project funding disclosure](SOURCE_020_AI_FUTURES_PROJECT_FUNDING.md)
+
+
+## Senate testimony, RAND influence, and the Biden executive order — 7 December 2026
+
+The next verification pass used the official U.S. Government Publishing Office transcript of the 16 May 2023 Senate hearing, the Federal Register text of Executive Order 14110, the 2024 BIS proposed reporting rule, POLITICO's reporting on RAND's drafting role, and the official rescission order.
+
+### 1. Sam Altman's 2023 licensing position is confirmed, but the surrounding context matters
+
+The official hearing transcript confirms that Altman publicly supported:
+- a new agency to license AI development above a capability threshold;
+- authority for that agency to revoke a license for noncompliance;
+- independent safety evaluations and audits.
+
+The same transcript also records Altman saying a new law should not stop innovation by smaller companies, open-source models, and smaller-scale researchers. He said regulatory pressure should focus on the small number of frontier developers, not impose burdens that large firms could absorb but smaller competitors could not. Gary Marcus explicitly warned in the same hearing that excessive burdens could exclude small players while leaving regulatory capture unaddressed.
+
+This is not evidence that Altman's proposal was free of incumbent advantages. It is evidence that his stated position included both licensing of frontier systems and protections against disproportionate burdens on startups and open source. The transcript also shows that he described the licensed category by capability threshold, not as all AI developers.
+
+### 2. What the 2023 Biden executive order actually did
+
+Executive Order 14110, Section 4.2, required reporting to the Department of Commerce for certain high-compute dual-use foundation models and large computing clusters. Its interim model threshold was greater than 10^26 computational operations, with a lower threshold for certain biological-sequence training. It also specified a compute-cluster threshold.
+
+The order did not itself create a general licensing system or require government approval before every model could be developed or released. Its Section 2(b) also stated that federal policy should promote a fair, open, and competitive AI marketplace so small developers and entrepreneurs could continue to innovate.
+
+The distinction is material: mandatory reporting and government access to information can raise legitimate privacy, security, and concentration-of-power concerns, but they are not the same legal mechanism as licensing or preclearance.
+
+### 3. The 2024 proposed rule narrowed the expected scope
+
+The Commerce Department's 11 September 2024 proposed rule estimated that zero to fifteen companies exceeded the model and compute-cluster thresholds at that time, and said all such entities were well-resourced technology companies. It stated that the thresholds required vast compute capacity not typically available to small entities.
+
+That was a proposed rule, not a final regulation. It provides useful evidence about the intended reach of the reporting framework, but it does not show that government licensing was imposed.
+
+### 4. RAND's role and Open Philanthropy's funding
+
+POLITICO reported that RAND personnel, including Jeff Alstott, provided substantial assistance in drafting Section 4 reporting requirements and other parts of Executive Order 14110. A RAND spokesperson confirmed RAND's participation. POLITICO also reported more than $15 million in 2023 discretionary grants from Open Philanthropy to RAND for AI and biosecurity work.
+
+The same reporting recorded RAND's response: its spokesperson said the funding had no bearing on RAND's recommendations and that funders could not influence RAND's analysis or outcomes. POLITICO did not establish improper conduct.
+
+This is a legitimate institutional-independence and conflict-of-interest question. It is not proof that the donor directed RAND's work or that the order was designed to benefit Anthropic or any other company.
+
+### 5. The executive order is historical, not current
+
+Executive Order 14110 was revoked on 20 January 2025 by Executive Order 14148. The 2023 order should therefore be described as a historical policy instrument, not a currently operative executive order in December 2026. The rescission does not, by itself, determine the status of every separate regulation, contract, or statutory authority.
+
+### Refined conclusion
+
+The video is right that Sam Altman publicly advocated a licensing agency for the most capable systems and that RAND played a documented role in drafting parts of Biden's AI executive order while receiving substantial Open Philanthropy funding. Those facts warrant scrutiny of conflicts, institutional independence, and the design of reporting and licensing regimes.
+
+However, the video compresses several different things—licensing proposals, mandatory reporting, compute thresholds, agency oversight, and government “control”—into one narrative. The primary records show important distinctions: Altman also advocated protections for startups and open source; EO 14110 established reporting requirements rather than general licensing; the 2024 rule was only proposed and expected to cover at most a small number of well-resourced firms; and EO 14110 was revoked in 2025.
+
+See source records 021–025.
+
+
+Additional source records registered in the Senate testimony and executive-order audit:
+- [ORCS-SRC-2026-021 — Official GPO transcript of the 2023 Altman Senate hearing](SOURCE_021_OFFICIAL_SENATE_ALTMAN_TESTIMONY.md)
+- [ORCS-SRC-2026-022 — Executive Order 14110](SOURCE_022_EXECUTIVE_ORDER_14110.md)
+- [ORCS-SRC-2026-023 — 2024 BIS proposed reporting rule](SOURCE_023_BIS_2024_PROPOSED_REPORTING_RULE.md)
+- [ORCS-SRC-2026-024 — POLITICO reporting on RAND's role and funding](SOURCE_024_POLITICO_RAND_BIDEN_EO.md)
+- [ORCS-SRC-2026-025 — Executive Order 14148 rescission of EO 14110](SOURCE_025_EXECUTIVE_ORDER_14148_RESCISSION.md)
