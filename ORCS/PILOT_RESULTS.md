@@ -19,6 +19,7 @@
 | ORCS-T08 — Failure reporting | Partial exercise: failed video/player access documented; controlled failure test not performed | pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md |
 | ORCS-T09 — Bounded research handoff and reconstruction | Limited pass for reconstructing central Frontier and PNAS distinctions from a bounded packet and reopened primary sources; same-collaborator exercise, not independent validation; two source pages not freshly accessible | pilots/ORCS_OPERATIONAL_HANDOFF_001/README.md; HANDOFF_PACKET.md; RECONSTRUCTION_REPORT.md |
 | ORCS-T10 — Bounded record-level quality check | Limited pass: six source records, five claims, handoff report, and source template examined; one minor wording defect corrected and one template enhancement added | QA_CHECK_2026-12-08.md |
+| ORCS-T11 — Cross-domain dependency discovery | Limited partial pass: distinguished evidence, methodological, procedural, contextual, and explicit non-supporting relationships across HARKT/ORCS and two BAII pilots; identified missing/version-ambiguous edges | CROSS_DOMAIN_DEPENDENCY_MAP_2026-12-08.md |
 
 ## Findings
 
@@ -38,6 +39,10 @@
 ## Real-record dependency impact exercise
 
 A manual reciprocal dependency map was constructed for the six BAII source records and five claims. Three hypothetical source-change scenarios were traced to the claims requiring re-examination or recalculation. This is a **partial pass** for manual dependency identification in the finite, known record set; no source was actually changed, and no automated or archive-wide discovery was demonstrated. The exercise is not independent review. See [the real-record dependency map](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/DEPENDENCY_MAP_AND_IMPACT_EXERCISE.md).
+
+## Cross-domain dependency discovery exercise
+
+A bounded manual map was constructed across HARKT, ORCS implementation records, the BAII brain/Frontier energy pilot, and the BAII video/transcript provenance pilot. The map distinguishes principle-to-implementation relationships, source-to-claim evidence dependencies, procedural dependencies, contextual links, and explicit non-supporting relationships. It found that the two BAII pilots are related by project context but that the video/transcript materials do not support the energy pilot's numerical claims. It also identified version-specific edge gaps and legacy independent-review wording in the HARKT example claim map. Result: **limited partial pass**; not archive-wide or automated discovery. See [ORCS cross-domain dependency map](CROSS_DOMAIN_DEPENDENCY_MAP_2026-12-08.md).
 
 ## Limitations
 
