@@ -28,3 +28,16 @@ This was an initial manual exercise by one AI assistant using selected public re
 
 ## Next test milestone
 Select one bounded UARPF or BAII research claim with publicly accessible primary sources. Complete source registration and evidence mapping, then ask a separate reviewer to reproduce the source locations and assess the claim independently. Record both agreement and disagreement without pressure to reach a predetermined conclusion.
+
+
+## Additional BAII evidence-mapping pilot
+
+**ORCS-PILOT-BAII-ENERGY-001 — Human brain and Frontier supercomputer energy use**
+
+- Initial source registration completed for a neuroscience reference chapter, a peer-reviewed PNAS brain-energy audit, an ORNL Frontier operational-energy report, and an ORNL Frontier architecture presentation.
+- Five claims mapped, including whole-brain metabolic power, Frontier operational power, the 21 MW/EF unit clarification, methodological limits of direct comparison, and derived ratios.
+- Independent review checklist prepared; no independent review has yet been completed.
+- Key correction: ORNL's 2022 presentation labels 21 MW/EF as an energy-efficiency metric and separately lists 29 MW system power consumption. ORNL's 2023 technical report gives measured 2022 monthly average system power of 6.5–16.5 MW and peak 27.9 MW.
+- The comparison is limited to power magnitudes. It does not establish equivalent tasks, intelligence, or energy efficiency for equivalent cognitive work.
+
+See [the BAII energy pilot folder](pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md).
