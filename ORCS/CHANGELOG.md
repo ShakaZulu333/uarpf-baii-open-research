@@ -2,6 +2,20 @@
 
 This log records material changes to the ORCS document package. It is not a substitute for Git commit history, and entries do not imply human approval, publication, or validation.
 
+## 2026-12-08 — Cross-domain dependency discovery
+
+**Status:** Draft branch work; PR #14 remains open and unmerged, stacked on PR #13.
+
+### Added
+- ORCS-T11 cross-domain dependency discovery exercise spanning HARKT, ORCS implementation records, BAII brain/Frontier energy, and BAII video/transcript provenance.
+- Explicit classification of direct evidence, methodological, implementation/administrative, contextual, and non-supporting relationships.
+- Recorded gaps involving version-pinned dependencies, incomplete cross-branch scope, and legacy independent-review wording in the HARKT example claim map.
+
+### Result
+- Limited partial pass within the bounded manual sample.
+- No archive-wide completeness, automation, or independent review claimed.
+- No scientific conclusions changed.
+
 ## 2026-12-08 — Operational handoff and record-level QA
 
 **Status:** Draft branch work; PR #14 remains open and unmerged, stacked on PR #13.
