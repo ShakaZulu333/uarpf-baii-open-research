@@ -95,7 +95,7 @@ The map now includes a third-party ASR transcript of the original video and addi
 |---|---|---|---|---|
 | TB-15 | Bilyeu presented the coordinated-fear theory as proven fact from the outset. | Podintel ASR transcript, 2:01–2:30 and 25:14–25:40. | **Qualified.** He called it an early, forming hypothesis and later said the evidence did not prove Coxon was a plant. | His later rhetoric makes stronger causal assertions; assess the whole argument, not isolated caveats. |
 | TB-16 | Coxon had a financial incentive to inflate Anthropic's valuation. | Axios interview, 9 September 2026. | **Material counterevidence.** Coxon said his Anthropic equity had not vested and he had nothing to gain from juicing its valuation. | He retained equity in OpenAI; this is his own account, not proof of all financial interests. |
-| TB-17 | Coxon coordinated with advocacy organizations before posting. | Washington Post interview, 10 September 2026. | **Not supported; Coxon's account weighs against it.** He said he had no organizational promotion arranged before posting and formed a sharing group chat afterward. | The account is reported journalism; it does not reveal every private communication. |
+| TB-17 | Coxon coordinated with advocacy organizations or influential advocates before posting. | Washington Post interview, 10 September 2026; Coxon's 18 November PBD interview transcript; FTI analysis. | **Partly supported, with a material correction.** The later first-person account says he planned the announcement, had three or four initial retweeters, and identifies influential Encode-associated friends among the early amplifiers. | The evidence supports personal pre-arrangement with friends/associates, but does not establish formal authorization by Encode as an institution, donor direction, or payment. |
 | TB-18 | The WSJ interview was published exactly 18 minutes before the X post. | Bilyeu ASR transcript; Washington Post says WSJ first reported the resignation and Coxon spoke to a WSJ reporter before posting. | **Pre-publication contact supported; exact 18-minute interval unverified.** | Need publisher-level publication metadata and original X timestamps to establish exact interval. |
 | TB-19 | Three advocacy groups amplified Coxon's post within 15 minutes and all were funded by the same two Anthropic investors. | Bilyeu transcript; Benzinga account of Sacks's claim; Washington Post interview; SFF 2025 grant table. | **Rapid amplification and some donor overlap supported; blanket funding claim overbroad.** | SFF lists Jaan Tallinn as funder and grants to Encode AI and AI Futures Project; it lists AI Policy Institute, not AI Policy Network. No evidence here that recipients coordinated in advance with Coxon. |
 | TB-20 | Sanders/Casar announced a bill five days before Coxon's post. | Official Sanders press release, 3 September 2026; later official bill records. | **Supported as an announcement.** | Formal Senate introduction was 23 September and House introduction 24 September. Do not conflate announcement and introduction. |
@@ -233,3 +233,32 @@ Do not infer from later DEY. booking activity that DEY. directed the initial res
 - Everything-PR, 26 September 2026; updated 14 November: https://everything-pr.com/dey-jacob-coxon-whistleblower-pr  
 - DEY. official website: https://www.dey.nyc/  
 - InfluenceWatch timestamp discussion: https://www.influencewatch.org/for-profit/dey-ideas-influence/
+
+
+## First-person publicity planning and Encode funding/lobbying — 7 December 2026
+
+| ID | Proposition | Evidence examined | Updated outcome | Limitation |
+|---|---|---|---|---|
+| TB-42 | Coxon planned his resignation announcement in advance and pre-briefed the Wall Street Journal. | 18 November 2026 PBD interview transcript, approximately 1:52:14–1:54:00. | **Supported by Coxon's later first-person account.** He says he delayed quitting about a week to prepare, sought to be strategic, had a WSJ connection, spoke to the Journal, and wrote the X thread. | Transcript is third-party and not directly checked against the video in this pass. This does not show improper editorial coordination. |
+| TB-43 | Coxon had a small group of initial retweeters, including influential Encode-associated friends. | Same interview, approximately 1:54:39–1:55:00 and 1:57:51–1:58:37; Encode official team page; FTI analysis. | **Supported as a first-person account, with identity spelling qualification.** Coxon describes three or four core initial retweeters, names Nathan Calvin and a transcript-rendered name likely referring to Encode founder Sneha Revanur, and describes them as friends associated with Encode. | Audio should be checked for proper names. This establishes personal involvement as described by Coxon, not a board-approved or organization-wide Encode campaign. |
+| TB-44 | Encode is a funded advocacy organization with disclosed philanthropic and individual support. | Encode official team and donation pages. | **Supported by Encode's own public disclosures.** | Pages do not provide a complete donor ledger or amounts and are not an independent audit. No donor-to-Coxon payment path is shown. |
+| TB-45 | Encode had significant federal lobbying expenditures in 2026. | Official Q1, Q2, and Q3 2026 LDA filings; public index aggregating outside-firm records. | **Supported.** Official filings report $110,000 Q1, $120,000 Q2, and $130,000 Q3 in Encode's own reported lobbying expenses. | Lobbying expenditure is not creator funding or social-media spending. The Q3 filing names token-tax, preemption, and chatbot legislation discussions; it does not establish spending on Coxon's post. |
+| TB-46 | Donors or Encode's institutional leadership directed Coxon's publicity effort. | Coxon's interview, Encode disclosures, LDA filings, FTI analysis. | **Not established.** The evidence supports personal pre-planning and rapid amplification by Encode-associated people. | No board authorization, campaign instruction, donor communication, payment, contract, or common command structure has been located. |
+
+### Reconciliation and correction
+
+The September 10 Washington Post account said Coxon described organizing a sharing group after posting and denied working with organizations to promote the announcement before posting. In the November 18 PBD interview, Coxon gave a fuller account: he planned the public announcement, delayed quitting to prepare, spoke to the WSJ beforehand, had a small group of initial retweeters, and later asked additional friends to share the post in group chats.
+
+The later account materially changes the earlier conclusion. It is no longer accurate to say the evidence weighs against all pre-publication coordination. The better-supported description is that Coxon personally arranged publicity assistance with friends and influential people associated with Encode before and immediately after publication. What remains unproven is whether Encode formally authorized the activity as an organization, whether a donor directed or paid for it, or whether the publicity was part of a larger valuation or regulatory-capture plan.
+
+### Source records
+
+- [ORCS-SRC-2026-032 — Coxon's first-person account of publicity planning](SOURCE_032_COXON_PBD_INTERVIEW_PUBLICITY_PLANNING.md)
+- [ORCS-SRC-2026-033 — Encode's public funding disclosures](SOURCE_033_ENCODE_PUBLIC_FUNDING_DISCLOSURES.md)
+- [ORCS-SRC-2026-034 — Encode's federal lobbying disclosures](SOURCE_034_ENCODE_FEDERAL_LOBBYING_DISCLOSURES.md)
+- PBD interview transcript: https://ceointerviews.ai/interview/3425816/
+- Encode official team and funder disclosures: https://encodeai.org/who-we-are/
+- Official Q3 2026 LDA filing: https://lda.gov/filings/public/filing/3849773b-d50d-45a5-adc7-86c54a3da52e/print/
+- FTI Consulting: https://www.fticonsulting.com/insights/articles/unknown-viral-ai-narrative-seeding
+
+**Updated assessment:** The evidence now supports deliberate pre-planned publicity assistance and a small initial retweet group that included influential Encode-associated friends. It does not establish a formally authorized Encode campaign, donor direction, payment, or the broader claim that a coordinated fear campaign was designed to inflate Anthropic's valuation or capture regulators.
