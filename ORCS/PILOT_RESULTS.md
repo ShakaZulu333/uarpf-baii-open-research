@@ -14,7 +14,7 @@
 | ORCS-T03 — Claim-to-evidence mapping | Example and BAII pilot claim maps created; same-collaborator review only | examples/CLAIM_MAP_HARKT.md; pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/CLAIM_MAP.md |
 | ORCS-T04 — Transcript provenance | Partial pass: event metadata, minutes, platform listing metadata, and uploader's lecture-start marker distinguished; video playback/caption acquisition not completed | pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md |
 | ORCS-T05 — Independent review | Not performed. Optional additional quality layer; not a prerequisite for routine ORCS continuation. Same-collaborator second-pass verification is not independent. | pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SECOND_PASS_VERIFICATION_2026-12-08.md |
-| ORCS-T06 — Provenance and revision | Partial pass: a simulated single-author correction exercise demonstrates version history, defect severity, impact assessment, and supersession; multi-collaborator exercise not performed | examples/RECORD_LIFECYCLE_EXERCISE.md; pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SECOND_PASS_VERIFICATION_2026-12-08.md |
+| ORCS-T06 — Provenance and revision | Partial pass: simulated single-record and multi-record exercises demonstrate correction history, direct/transitive dependency identification, downstream updates, and supersession within a small known record set; large-scale and multi-collaborator tests not performed | examples/RECORD_LIFECYCLE_EXERCISE.md; examples/DEPENDENCY_PROPAGATION_EXERCISE.md |
 | ORCS-T07 — Privacy check | Preliminary limited pattern scan passed; full review not performed | PRIVACY_SCAN_2026-12-07.md |
 | ORCS-T08 — Failure reporting | Partial exercise: failed video/player access documented; controlled failure test not performed | pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md |
 
@@ -36,11 +36,15 @@ These are manual exercises by one AI assistant using selected public sources. Th
 ## Next improvement priorities
 
 1. Apply the new [Quality Assurance and Record Lifecycle Standard](QUALITY_ASSURANCE_STANDARD.md) to a small number of existing ORCS records and record any defects found.
-2. Extend the simulated correction exercise into a multi-record dependency test, then record whether affected downstream records are found and corrected.
+2. Test dependency discovery against a larger set of real, authorized research records and record the limits of manual search.
 3. Expand privacy review beyond a limited pattern scan, without collecting or reproducing private material.
 4. Continue the video/transcript test only if a lawful, accessible transcript or captions source becomes available; do not mislabel event minutes as a transcript.
 
 These priorities are improvement work, not prerequisites for continuing ordinary research.
+
+### Multi-record dependency exercise
+
+A synthetic upstream correction from 100 cm to 120 cm was propagated through a dependent calculation (1.00 m to 1.20 m) and a downstream summary (approximately 1 m to approximately 1.2 m). Both direct and transitive dependencies were identified and updated within the deliberately small, explicit record set. The exercise is a **partial pass**: it demonstrates the procedure but does not establish complete dependency discovery in a large archive, across repositories, or where dependency metadata is missing. No automation or independent review was involved. See [the exercise record](examples/DEPENDENCY_PROPAGATION_EXERCISE.md).
 
 ## Additional BAII evidence-mapping pilot
 
