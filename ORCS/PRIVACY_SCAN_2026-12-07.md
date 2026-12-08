@@ -1,27 +1,41 @@
-# ORCS Preliminary Privacy Scan Record
+# ORCS Preliminary Privacy Pattern Scan Record
 
 **Record ID:** ORCS-PRIV-2026-001  
-**Date:** 7 December 2026  
-**Scope:** Fifteen ORCS documents created on branch orcs-foundation-v0.1, including the four BAII energy-pilot documents  
-**Status:** Preliminary automated pattern scan; not a full privacy or security audit
+**Initial scan date:** 7 December 2026  
+**Updated scan date:** 8 December 2026  
+**Branch examined:** `orcs-foundation-v0.1`  
+**Status:** Limited retrieved-text pattern scan; not a full privacy or security audit
 
-## Files examined
+## Scope
 
-- ORCS/README.md
-- ORCS/ONBOARDING_STANDARD.md
-- ORCS/SOURCE_RECORD_TEMPLATE.md
-- ORCS/EVIDENCE_REVIEW_PROTOCOL.md
-- ORCS/PROVENANCE_CHANGE_STANDARD.md
-- ORCS/PRIVACY_GOVERNANCE_STANDARD.md
-- ORCS/PILOT_TEST_PLAN.md
-- ORCS/PILOT_RESULTS.md
-- ORCS/examples/SOURCE_RECORD_HARKT.md
-- ORCS/examples/CLAIM_MAP_HARKT.md
-- ORCS/examples/ONBOARDING_REPORT_2026-12-07.md
-- ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md
-- ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SOURCE_RECORDS.md
-- ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/CLAIM_MAP.md
-- ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/REVIEW_CHECKLIST.md
+Twenty-four retrieved text files were examined: the ORCS architecture and standards, pilot plan and results, example records and exercises, BAII pilot records, the video/transcript pilot, and the repository-level README and START_HERE instructions.
+
+### Files examined
+
+- `ORCS/README.md`
+- `ORCS/ONBOARDING_STANDARD.md`
+- `ORCS/SOURCE_RECORD_TEMPLATE.md`
+- `ORCS/EVIDENCE_REVIEW_PROTOCOL.md`
+- `ORCS/PROVENANCE_CHANGE_STANDARD.md`
+- `ORCS/PRIVACY_GOVERNANCE_STANDARD.md`
+- `ORCS/PILOT_TEST_PLAN.md`
+- `ORCS/PILOT_RESULTS.md`
+- `ORCS/QUALITY_ASSURANCE_STANDARD.md`
+- `ORCS/PRIVACY_SCAN_2026-12-07.md`
+- `ORCS/examples/CLAIM_MAP_HARKT.md`
+- `ORCS/examples/ONBOARDING_REPORT_2026-12-07.md`
+- `ORCS/examples/SOURCE_RECORD_HARKT.md`
+- `ORCS/examples/RECORD_LIFECYCLE_EXERCISE.md`
+- `ORCS/examples/DEPENDENCY_PROPAGATION_EXERCISE.md`
+- `ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/README.md`
+- `ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SOURCE_RECORDS.md`
+- `ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/CLAIM_MAP.md`
+- `ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/REVIEW_CHECKLIST.md`
+- `ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/EXTERNAL_REVIEWER_PACKET.md`
+- `ORCS/pilots/BAII_BRAIN_AND_FRONTIER_ENERGY/SECOND_PASS_VERIFICATION_2026-12-08.md`
+- `ORCS/pilots/BAII_VIDEO_TRANSCRIPT_PROVENANCE_001/README.md`
+- `README.md`
+- `START_HERE.md`
 
 ## Checks performed
 
@@ -33,15 +47,18 @@ The retrieved text of each listed file was scanned for:
 
 ## Result
 
-No matches were found for the four tested pattern categories in the fifteen inspected files.
+**No matches were found** in the 24 examined text files for the four tested pattern categories.
 
 ## Limitations
 
-This was a narrow pattern scan. It cannot establish that the files contain no personal information, secrets, confidential material, or other privacy risks. It does not inspect GitHub metadata, commit author metadata, prior commits, pull-request discussion, forks, caches, external copies, rendered attachments, or any file outside the listed scope. Pattern scans can produce false negatives and are not a substitute for human review.
+This is a narrow pattern scan, not a human privacy audit or security assessment. It cannot establish that the files contain no personal information, secrets, confidential material, or other privacy risks. It does not inspect GitHub account or commit metadata, prior commit history, pull-request discussion, forks, caches, external copies, binary attachments, images, generated pages, or any file outside the stated scope. Pattern scans can produce false negatives and are not a substitute for contextual review.
+
+This scan also does not establish that historical repository content or external copies have been erased. It only reports on the retrieved text of the listed files at the examined branch revision.
 
 ## Outcome
 
-**Preliminary scan: PASS within the limited tested scope.**  
-**Full privacy review: NOT COMPLETED.**
+**Pattern scan: PASS within the limited tested scope.**  
+**Full privacy review: NOT COMPLETED.**  
+**Historical repository / external-copy audit: NOT PERFORMED.**
 
-No claim of comprehensive privacy or security clearance is made.
+No claim of comprehensive privacy, security, or deletion clearance is made.
