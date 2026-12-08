@@ -15,6 +15,8 @@ The **[Human–AI Research Continuity and Knowledge Transfer Principle (HARKT)](
 
 The **[Open Research Continuity System (ORCS)](ORCS/README.md)** provides the proposed practical procedures for onboarding, source registration, evidence mapping, provenance, privacy, and independent review. Its initial manual pilot results are explicitly limited and do not claim full system validation.
 
+The ORCS video and transcript research design is available [here](ORCS/VIDEO_AND_TRANSCRIPT_RESEARCH_CAPABILITY.md). It describes a provider-neutral method for examining original public videos, transcript provenance, and timestamped evidence. It is a design proposal only; no connector or automated retrieval system is approved or claimed to be operational.
+
 ## Instructions for Human Readers
 
 If you are accessing this archive as a human researcher, collaborator, or interested individual, you are encouraged to use your preferred AI assistant or language model to help you navigate its contents.
