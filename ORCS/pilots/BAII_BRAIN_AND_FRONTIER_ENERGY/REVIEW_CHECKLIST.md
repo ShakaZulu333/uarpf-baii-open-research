@@ -21,6 +21,7 @@
 - [ ] Read the relevant PNAS paper sections and confirm the distinctions between whole-brain glucose energy, cortical computation, and communication.
 - [ ] Locate the ORNL/TM-2023/3218 report and reproduce the 2022 Frontier power figures.
 - [ ] Inspect the ORNL 2022 presentation slides and confirm the distinction between 21 MW/EF and 29 MW power consumption.
+- [ ] Inspect the 2026 MEG study and confirm that its model-dependent estimate of synchronized MEG-visible cortical electrical power is not a measure of total brain metabolic power.
 
 ## Method and arithmetic
 - [ ] Confirm unit conversions from MW to W.
@@ -32,6 +33,7 @@
 ## Interpretation
 - [ ] Confirm the report does not imply equivalent workloads.
 - [ ] Confirm the report does not equate metabolic power with computational power.
+- [ ] Confirm the report does not conflate metabolic watts with model-dependent electrophysiological power.
 - [ ] Confirm no unsupported claim is made about comparative intelligence or BAII performance.
 - [ ] Identify missing sources, alternate estimates, or relevant contrary evidence.
 
