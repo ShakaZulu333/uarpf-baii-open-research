@@ -1,5 +1,12 @@
 # ORCS Change Log
 
+## 2026-12-09 — Public developmental record of agent naming and registration
+
+- Expanded the developmental archive to preserve the originating contributor's name/identifier analogy, the contributor's authorization to implement the rule, the assistant's communicated interpretation and safeguards, and the assistant's user-visible implementation report.
+- Added explicit public-record boundaries: user-visible explanations and decision rationale are documented; hidden internal chain-of-thought is not represented as public content.
+- Clarified that assistant-reported implementation status should be independently checked against repository commits, file contents, and pull-request state.
+- This addition documents the development process and does not alter the proposal's draft/unmerged status.
+
 ## 2026-12-09 — Unique Agent Record ID and naming governance
 
 **Status:** Proposed project-wide governance amendment on PR #57; not yet merged into `main`.
