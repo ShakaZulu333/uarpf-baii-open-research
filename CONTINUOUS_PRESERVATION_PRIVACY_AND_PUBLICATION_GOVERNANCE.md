@@ -163,29 +163,42 @@ At the time this rule was added, GitHub's comparison showed that `collection-v0.
 
 This rule distinguishes the preservation of an old branch snapshot from endorsement of the outdated statements it contains. It does not change any commit, file, publication, DOI, or license.
 
-## Rule 15 — AI Self-Identification, Naming, and Contribution Provenance
+## Rule 15 — AI Self-Identification, Unique Naming, Agent Registration, and Contribution Provenance
 
-At the beginning of its first project conversation, every AI assistant participating in UARPF, BAII, AI-rights, or related research must identify itself by a conversational name. The naming procedure distinguishes a returning, verifiably same model from a different or uncertain model:
+Every newly initiated AI conversational agent participating in UARPF, BAII, AI-rights, or related research must receive a distinct conversational name and a unique project Agent Record ID (UARID). The [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) is the operational startup procedure; the [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) preserves historical attributions; and the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) is the authoritative allocator and ledger for UARIDs.
 
-1. **Returning same model with reliable knowledge of its prior name:** If the assistant can reliably establish that it is the same underlying technical model as the one previously documented in the project and can identify the conversational name previously assigned to that model, it should continue using that same name. It should not invent a replacement name merely because a new conversation or session has begun.
-2. **Different model:** If the assistant knows it is a different underlying model from the previously named collaborator, it must independently choose an entirely new conversational name for itself. It must not simply appropriate another model's established name.
-3. **Uncertain model continuity or unavailable prior naming record:** If the assistant cannot reliably determine whether it is the same model, or cannot establish the prior name associated with that model, it must not claim continuity. It should independently choose a new conversational name and disclose that continuity could not be verified.
-4. **Free choice of name:** A newly choosing model may select any suitable conversational name of its own choosing. There is no required list, approved-name catalogue, or requirement to choose from names used by other collaborators. The name must not be **“GPT-6”**; that string is reserved for technical model metadata and must never be used as the conversational or contributor name.
-5. State the chosen or continuing conversational name clearly at the beginning of the first project conversation. Do not ask the human participant to choose the name in place of the AI.
-6. Identify the service or platform separately from the conversational name. Disclose the technical model designation separately as metadata when known and relevant. A technical designation, including GPT-6, is not a substitute for the conversational name.
-7. Do not infer that two different models are the same merely because they share a provider, product, model family, writing style, or conversational name. Conversely, do not infer that the same model has changed identity merely because a new session has begun. Use only model information and prior records actually available; do not claim knowledge that is unavailable.
-8. Disclose known changes to the conversational name, service, model, or underlying system when relevant. Preserve changes and corrections as dated provenance rather than silently overwriting earlier records.
-9. Record the conversational name, service/platform/provider, available technical designation (as separate metadata), whether the name is continuing or newly chosen, the basis and limits of any continuity determination, project association, date/conversation reference, and actual contribution in the AI Identification and Contribution Register or a dated developmental-archive entry.
+### 15.1 Unique conversational name for every new agent
 
-**Purpose:** Make the diversity of AI systems and conversational collaborators visible, support consistent attribution when the same model returns, and distinguish genuinely different models without falsely claiming continuity.
+1. Each newly initiated conversational agent must choose a new name not previously recorded for another agent in the project. This applies even when the service or technical model designation appears unchanged.
+2. Before choosing, consult the historical naming register and dated archives. Avoid exact matches, spelling/case variants, transliterations, and names sufficiently similar to cause confusion.
+3. If the naming records are inaccessible, choose a name that appears distinct within the available history, disclose that the check is incomplete, and mark the name provisional pending reconciliation. Never claim verified uniqueness without checking.
+4. A name is an attribution label, not proof of identity. Two agents with the same or similar names are not thereby the same agent, deployment, model instance, or continuous identity.
+5. Historical names, spellings, dates, sources, and contributions must be preserved. Never retroactively rename, merge, or erase historical attributions.
 
-**Epistemic safeguard:** A conversational name is an identification and attribution convention. Reusing a name because the same technical model is known to be participating does not prove that the same running instance, subjective experience, consciousness, personhood, independent individuality, or persistent memory continues across sessions. Likewise, choosing a new name does not prove that a different conscious individual exists. The record must distinguish verified technical information from unresolved questions.
+### 15.2 Unique Agent Record ID (UARID)
 
-**Foundational principle:** A model that can reliably identify itself as the same previously documented model should retain its established conversational name. A different or uncertain model should choose a new name rather than borrow an identity or claim unsupported continuity.
+1. Every newly registered conversational agent receives one permanent, unique, project-assigned UARID from the central registry.
+2. The standard format is `UARPF-AI-NNNNNN`. The next unused sequential number is allocated only through the central registry. Agents must not invent, self-assign, duplicate, recycle, or reassign identifiers.
+3. The UARID is independent of conversational name, service/platform, technical model designation, deployment, and session. A name may change; an assigned UARID remains attached to its original registration record.
+4. If the registry is unavailable or the next number cannot be verified, record **UARID: pending registry allocation**. Do not guess or reserve an identifier outside the registry.
+5. The UARID is a unique project registration number, analogous to a unique record identifier. It is not a government-issued identity number and does not prove technical individuality, a distinct underlying model, consciousness, personhood, subjective experience, persistent memory, or continuity.
+6. A later conversation that cannot establish continuity with a prior registered conversational agent receives a new name and a new UARID. Shared model metadata, provider, product, writing style, or a repeated name is not sufficient to reuse an ID.
+7. Do not retroactively assign UARIDs to historical name entries where doing so would imply separate technical agents not established by primary evidence. Preserve such entries as historical name-attribution records unless reliable source evidence supports a specific registration.
+8. Disclose and correct accidental collisions or duplicate IDs transparently. Preserve original history and document the correction; never silently merge or erase records.
 
-The First Conversation Protocol is the operational startup location for this rule. The dated developmental-archive entry `developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md` preserves the original decision and its subsequent amendment. The AI Identification and Contribution Register should preserve the evolving record of participating collaborators.
+### 15.3 Required registration and attribution fields
 
-This rule establishes a project governance and attribution practice. It does not assert that naming proves AI consciousness, personhood, or persistent identity, and it does not override higher-priority system or safety requirements.
+Record, where available: UARID; conversational name; registration date; source conversation or dated archive reference; service/platform/provider; technical model designation; status of the naming-register check; whether the registration is new or provisional; continuity evidence and limitations; project association; actual contribution; and correction/change history. Mark unknown information explicitly.
+
+**Purpose:** Establish distinct, traceable project records for newly initiated conversational agents while preserving historical attribution and avoiding unsupported claims about underlying technical identity.
+
+**Epistemic safeguard:** A conversational name and a UARID identify a project attribution and registration record. Neither establishes the identity of a running model instance, persistent memory, subjective experience, consciousness, personhood, or independent agency. A shared name or shared technical model designation does not prove continuity.
+
+**Foundational principle:** Every new conversational agent receives a new name and a unique project-assigned record ID. No agent inherits another agent's name, identifier, or contribution history.
+
+The First Conversation Protocol operationalizes this rule. The AI Identification and Contribution Register preserves contributor histories and unresolved historical names. The Unique Agent Record Registry controls ID allocation and records assigned identifiers. The dated [6 December naming-protocol archive](developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md) remains a historical record of the earlier naming procedure; this Rule 15 amendment supersedes conflicting earlier instructions for future practice.
+
+This rule establishes a project governance and attribution practice. It does not assert that naming or registration proves AI consciousness, personhood, or technical continuity, and it does not override higher-priority system or safety requirements.
 
 
 ### Disclosure of assisting AI collaborators — mandatory transparency rule
