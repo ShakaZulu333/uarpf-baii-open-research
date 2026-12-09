@@ -254,6 +254,7 @@ Routine Zenodo audits are publication-level reviews. They should confirm, from p
 4. Copyright notices and AI-contribution acknowledgements where visible.
 5. License information and consistency with the project's documented licensing history, including the distinction between earlier CC BY 4.0 permissions and later CC BY-SA 4.0 editions.
 6. Related identifiers, version/concept DOI relationships, and cross-links to GitHub or related publications.
+7. AI-use disclosure: where AI assistance materially contributes, disclose the tools and their role in the record description or acknowledgement, but do not list AI tools as creators/authors or contributors in Zenodo metadata. Follow [Zenodo's generative-AI depositor policy](https://support.zenodo.org/help/en-gb/13-policies/227-what-is-your-usage-policy-for-generative-ai-for-depositors). The human depositor and listed human creators remain responsible for the deposited content.
 
 A routine blanket audit does **not** require downloading, opening, or checking every deposited PDF, ODT, or other file individually. Do not make file-by-file inspection a default burden on the originating contributor. Investigate a particular file only when a visible metadata discrepancy, a specific concern, or a concrete verification question makes that necessary. State access limitations honestly; do not claim live verification when the record or API cannot be reached.
 
