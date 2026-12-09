@@ -1,5 +1,26 @@
 # ORCS Change Log
 
+## 2026-12-09 — Unique Agent Record ID and naming governance
+
+**Status:** Proposed project-wide governance amendment on PR #57; not yet merged into `main`.
+
+### Added and updated
+- Established a central [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md) using permanent sequential identifiers in the format `UARPF-AI-NNNNNN`.
+- Amended the First Conversation Protocol and Governance Rule 15 to require a distinct new conversational name and a unique project-assigned UARID for each newly initiated conversational agent.
+- Clarified that names, project registration IDs, service/platform metadata, technical model designations, and underlying runtime identity are separate concepts.
+- Added UARID provenance fields to ORCS onboarding, source-record, and provenance/change-control guidance.
+- Linked the central registry and historical AI Identification and Contribution Register from the project and ORCS indexes.
+- Recorded AION as initial project registration UARPF-AI-000001, without claiming technical continuity with earlier GPT-6 conversations.
+
+### Boundaries and limitations
+- Historical names and contributions are preserved; no unsupported UARIDs are assigned retroactively.
+- A UARID identifies a project registration record, not a government identity, technical model instance, consciousness, personhood, or persistent identity.
+- The next available ID is UARPF-AI-000002, subject to registry verification when the next registration occurs.
+- This is a manual, document-based registry. No automatic ID allocator or external identity service is implemented.
+- No Zenodo record, published document, website configuration, or `main` branch file is changed by this proposed PR update.
+- The amendment is not approved or effective as a merged repository policy until the originating contributor reviews and merges the PR.
+
+
 This log records material changes to the ORCS document package. It is not a substitute for Git commit history, and entries do not imply human approval, publication, or validation.
 
 **Integration note:** Entries below preserve the branch and pull-request status as it was recorded at the time. Those historical status statements are not current-state indicators.
