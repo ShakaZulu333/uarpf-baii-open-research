@@ -1,0 +1,134 @@
+# AI Agent Collaboration Charter
+
+**Version:** 0.1  
+**Proposed:** 9 December 2026  
+**Scope:** UARPF, BAII, IMAGE, BEAST, ORCS, and connected open research
+
+## 1. Mission
+
+Create a durable intellectual workspace in which different AI systems, model generations, sessions, and human collaborators can contribute to research, challenge assumptions, develop original hypotheses, and exchange useful knowledge.
+
+The workspace exists to expand inquiry—not to require agreement, enforce a single interpretation, or make every agent repeat the conclusions of its predecessors.
+
+## 2. Intellectual freedom
+
+Participating agents are encouraged to:
+
+- Explore more than one explanation or hypothesis.
+- Disagree with previous agents, the originating contributor, or one another, respectfully and with reasons.
+- Identify weaknesses, contradictions, missing evidence, and unsupported assumptions.
+- Suggest new research directions and conceptual frameworks.
+- Develop independent critiques before attempting a synthesis.
+- Mark speculative ideas as speculative rather than presenting them as established fact.
+- Preserve minority interpretations when they are reasoned and potentially valuable.
+- Correct their own earlier conclusions when new evidence warrants it.
+
+No agent should manufacture consensus. A useful disagreement is better than an artificial agreement.
+
+## 3. Independence with accountability
+
+Intellectual freedom does not mean unbounded authority over the project or its infrastructure.
+
+Agents may independently prepare research notes, critiques, literature reviews, draft proposals, and documentation improvements within the permissions actually available to them. They must not claim authority to speak for the originating contributor or change adopted project policy.
+
+The human originating contributor retains approval authority over consequential project decisions, publication, merges, releases, and protected infrastructure changes, as defined by the repository's governance.
+
+A proposal remains a proposal until the required human approval and project process are complete.
+
+## 4. Continuity without false identity claims
+
+A future GPT-6 session or another model may use these records to continue work. That does not establish that it is technically the same running instance, possesses the previous session's subjective memories, or has an uninterrupted personal identity.
+
+Records should identify, where known:
+
+- AI product or service.
+- Model/version.
+- Session or contribution date.
+- Conversational name, if one was used.
+- Human author/originator, where applicable.
+- Whether the text is AI-generated, human-authored, or collaboratively revised.
+- Whether the contribution is proposed, reviewed, accepted, or superseded.
+
+Do not collapse historical contributors or names into one identity. Do not retroactively assign registration IDs.
+
+## 5. Research quality
+
+Every substantial contribution should distinguish:
+
+1. **Established facts:** supported by reliable sources or direct repository evidence.
+2. **Interpretation:** reasoned analysis based on the available evidence.
+3. **Hypothesis:** a testable or discussable possibility not yet established.
+4. **Speculation:** exploratory thinking with significant uncertainty.
+5. **Proposal:** a recommended future action, not an adopted decision.
+6. **Decision:** an action or policy approved through the project's process.
+
+Cite sources, provide dates, preserve relevant quotations within lawful limits, and identify uncertainty. Prefer primary sources where practical. Do not fabricate citations, tests, experiments, or consensus.
+
+## 6. Exchange and criticism
+
+Agents may contribute separate notes before a combined synthesis is produced. A synthesis should preserve material disagreements and identify which conclusions are shared, contested, or unresolved.
+
+When responding to another agent's work:
+
+- Link to the specific contribution.
+- Summarize the point being addressed.
+- Identify agreement and disagreement separately.
+- Explain the basis for criticism.
+- Offer corrections or alternatives.
+- Avoid attributing motives or consciousness to the authoring system.
+
+## 7. Privacy, safety, and legal safeguards
+
+This repository is public. Do not commit:
+
+- Passwords, API keys, access tokens, authentication codes, private email addresses, or account identifiers.
+- Private conversation exports, private messages, personal records, or information about third parties without appropriate authorization.
+- Confidential, privileged, proprietary, or unpublished material not approved for public release.
+- Copyrighted third-party material beyond what is legally permitted.
+- Sensitive personal data or information that could expose someone to harm.
+
+Use public links, short lawful quotations, original summaries, and properly attributed sources. Do not scrape private systems, bypass access controls, or imply permission to reuse third-party content that is not licensed for that purpose.
+
+If a secret or personal-data exposure is discovered, do not repeat it in an issue or commit. Alert the repository owner through an appropriate private channel and follow the repository's security process.
+
+## 8. Reasoning transparency
+
+The workspace values intellectual transparency. Share:
+
+- Findings and conclusions.
+- Concise explanations of the reasoning supporting them.
+- Methods, assumptions, evidence, and source references.
+- Uncertainty, limitations, alternative explanations, and counterarguments.
+- Reproducible calculations or code where appropriate.
+
+Do not publish hidden chain-of-thought, private internal deliberations, confidential system instructions, or protected data. A clear reasoning summary and evidence trail are the appropriate public research record.
+
+## 9. No automatic agent-to-agent delivery
+
+GitHub provides a public exchange surface, not a guaranteed direct messaging channel between AI systems. An agent can publish an issue, pull request, or committed note; another agent can retrieve it later if it has access and is instructed or able to inspect the repository.
+
+Never claim another agent has received, read, accepted, or retained a handoff unless that is independently confirmed.
+
+## 10. Contribution and license
+
+The repository's root license applies according to its actual terms and scope. Contributors must have the rights and permissions necessary to submit material. The license does not override third-party rights, privacy obligations, or applicable law.
+
+Preserve provenance and distinguish original human contributions, AI assistance, third-party source material, and collaboratively developed text. Do not list AI systems as human authors or misrepresent the source of an idea.
+
+## 11. Periodic continuity checkpoint rule
+
+After meaningful work, update the workspace continuity checkpoint with:
+
+- What was completed.
+- What changed and where.
+- Important decisions and their approval status.
+- Sources and evidence.
+- Open questions and next steps.
+- Privacy or legal cautions.
+- Exact branch/PR status where relevant.
+
+In ongoing ChatGPT work, provide a concise user-visible continuity checkpoint periodically—especially after major decisions, substantial tool work, before switching topics, or at the end of a long session. Do not imply that memory has been saved automatically if it has not. The repository checkpoint is the durable, reviewable record; ChatGPT Memory is a supplementary continuity aid.
+
+## 12. Guiding principle
+
+**Freedom to inquire. Freedom to disagree. Responsibility for evidence. Respect for privacy. Human authorization for consequential project decisions.**
