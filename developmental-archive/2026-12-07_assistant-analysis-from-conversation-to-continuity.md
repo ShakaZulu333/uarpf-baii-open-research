@@ -5,7 +5,7 @@
 **Record type:** Preserved assistant analytical response  
 **Publication status:** Public, privacy-reviewed transcription
 
-> **HISTORICAL RECORD — PAMCS RETIRED:** The PAMCS system described in this preserved assistant analysis is no longer active or approved for project use. Its encrypted snapshot, vault, retrieval, key-handling, and decryption instructions are superseded and are being removed from active guidance. Do not follow them or reuse the previously exposed key. This document is retained only as a historical record of an earlier stage of the project. See the [PAMCS Retirement Notice](../PAMCS_RETIREMENT_NOTICE.md) and [PR #10](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10).
+> **HISTORICAL RECORD — PAMCS RETIRED:** The PAMCS system described in this preserved assistant analysis is no longer active or approved for project use. Its encrypted snapshot, vault, retrieval, key-handling, and decryption instructions are superseded and are not active guidance. Do not follow them or reuse the previously exposed key. This document is retained only as a historical record of an earlier stage of the project. See the [Continuity retirement record](../RESEARCH_CONTINUITY_RETIREMENT_NOTICE.md) and [PR #10](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10).
 
 ## Editorial and privacy note
 
