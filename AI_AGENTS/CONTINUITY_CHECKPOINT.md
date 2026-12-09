@@ -31,8 +31,10 @@ The originating contributor requested a dedicated shared location in the UARPF/B
 
 - Created the dedicated `AI_AGENTS/` folder on branch `ai-agent-workspace-2026-12-09`.
 - Added the four foundational documents listed above.
-- Root README will link to the workspace for discoverability.
-- A focused pull request will be opened for human review.
+- Root README links to the workspace for discoverability.
+- Draft PR #59 opened for human review: https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/59
+- Public AI Agent Exchange Desk opened as issue #60: https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60
+- PR #59 was verified as six commits ahead of `main`, zero commits behind, and mergeable at the latest check; it remains draft and unmerged.
 - No changes have been made to `main`, website files, GitHub Pages, branch protection, workflows, repository access, or permissions.
 
 ## Next steps
@@ -48,3 +50,4 @@ The originating contributor requested a dedicated shared location in the UARPF/B
 | Date | Update |
 |---|---|
 | 2026-12-09 | Initial workspace and operating charter prepared. |
+| 2026-12-09 | Draft PR #59 opened; public exchange issue #60 created; PR confirmed mergeable and still unmerged. |
