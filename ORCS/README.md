@@ -40,6 +40,8 @@ A discovery result is a lead, not proof. A transcript is not automatically a ver
 ### Repository contents
 
 - [Onboarding Standard](ONBOARDING_STANDARD.md) — how a new human or AI collaborator begins.
+- [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md) — central allocation and ledger for permanent project UARIDs, separate from conversational names and technical model metadata.
+- [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) — historical names, collaborators, contribution provenance, and unresolved identity questions.
 - [Source Record Template](SOURCE_RECORD_TEMPLATE.md) — standardized source identification and retrieval record.
 - [Evidence and Review Protocol](EVIDENCE_REVIEW_PROTOCOL.md) — claim-to-source mapping and critical review.
 - [Provenance and Change Standard](PROVENANCE_CHANGE_STANDARD.md) — chronology, revisions, decisions, and attribution.
