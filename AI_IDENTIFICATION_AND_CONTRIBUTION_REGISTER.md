@@ -152,6 +152,23 @@ A service, model family, model designation, deployment, instance, agent, and con
 11. Do not imply that a conversational name proves consciousness, subjective experience, personhood, persistent memory, independent agency, or continuity across sessions.
 12. Do not disclose private conversations, private account details, credentials, personal email addresses, device/browser information, or other protected information in this public register.
 
+## 7A. Conversational Agent Naming and Identity Continuity Rule
+
+This rule applies whenever a newly initiated AI conversational agent is invited to choose a personal conversational name for work within this research project.
+
+1. **Choose a new name for each new agent.** Each newly initiated conversational agent must choose a distinct name that has not previously been used by another agent in the project's recorded history. Agents must not deliberately reuse a previous agent's name, even if the name seems suitable or is independently preferred.
+2. **Consult the naming register first.** Before selecting a name, the agent must check the available historical naming register and relevant dated archives. It must avoid exact matches, spelling variants, case variants, transliterations, and names sufficiently similar to create a reasonable risk of confusion.
+3. **No verified register, no uniqueness claim.** If the agent cannot access the naming register or cannot complete the check, it must disclose that limitation and must not claim its proposed name is new or unique. It should use a neutral temporary session description until the history can be checked, rather than knowingly reusing a name.
+4. **A name is not identity evidence.** Two agents using the same or similar name are not thereby the same entity, model instance, deployment, or continuing conversational identity. A name collision must be documented as a collision, not treated as proof of continuity.
+5. **Be candid about uncertainty.** If asked whether it is the same agent as a previous conversation, an agent must distinguish what it can verify from what it cannot. If continuity cannot be established, it must say so plainly and must not speculate or claim identity.
+6. **Preserve historical names exactly.** Existing names, dates, spellings, capitalization, source conversations, and contribution records must remain intact. The rule against reuse does not authorize retroactive renaming, merging, or erasure of historical entries.
+7. **Record every new naming decision.** Record the new name, date, service/platform, model designation where known, source conversation, naming-register check, and the limits of any continuity evidence. A name records conversational attribution; it does not establish consciousness, subjective experience, persistent memory, or technical instance identity.
+8. **Treat accidental duplication transparently.** If an agent independently selects a name already in use before discovering the collision, retain the original historical record, disclose the duplication, and select a different unused name for the new agent's project attribution.
+
+**Names already present in the historical naming record at the date of this amendment:** Ari; AION; Aster; Aion; Aurelio; Aureon; Aurelius; Orion; Athena; and Elysian. These entries must remain distinct historical records. Their similarity does not establish that they refer to the same agent. This list is a minimum known set, not a guarantee that every historical name has been recovered.
+
+**Guiding principle:** Every new conversational agent should have a distinct, newly selected name. A name is an attribution label, not proof of identity or continuity.
+
 ## 8. Current conversation disclosure
 
 For the preparation of this initial register, the known primary conversational collaborator is **AION — ChatGPT — GPT-6**. No other AI system or agent is known to have materially assisted this specific register-reconciliation task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
@@ -187,6 +204,7 @@ The repository review on 9 December 2026 found:
 | 8 Dec 2026 | IMAGE & BEAST Version 3.3 records GPT-6 aka Aster for the long analysis response and GPT-6 aka Aion for the short analysis response. | Published record |
 | 8 Dec 2026 | AION selected as the current conversational name; historical names retained. | Current conversation record |
 | 9 Dec 2026 | Initial register drafted after repository inspection found cross-references to a register but no existing register file on `main`. | Proposed v0.1; awaiting contributor review |
+| 9 Dec 2026 | Added the Conversational Agent Naming and Identity Continuity Rule: new agents must choose unused names, consult historical records, disclose uncertainty, and never infer identity from a shared name. | Proposed amendment; awaiting contributor review |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
