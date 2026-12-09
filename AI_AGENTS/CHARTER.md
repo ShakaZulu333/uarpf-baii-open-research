@@ -115,9 +115,15 @@ The repository's root license applies according to its actual terms and scope. C
 
 Preserve provenance and distinguish original human contributions, AI assistance, third-party source material, and collaboratively developed text. Do not list AI systems as human authors or misrepresent the source of an idea.
 
-## 11. Periodic continuity checkpoint rule
+## 11. Conversation and contribution preservation
 
-After meaningful work, update the workspace continuity checkpoint with:
+Substantive research conversations are part of the developmental record. Preserve important exchanges periodically, including the originating human contributor's questions, concepts, decisions, corrections, and wording, and the AI systems' analyses, responses, critiques, proposals, and drafts. Preserve enough context to show how ideas developed; do not silently replace the historical exchange with only a polished final result.
+
+This does not mean publishing every private conversation. Follow the [Conversation and Contribution Archival Protocol](CONVERSATION_ARCHIVAL_PROTOCOL.md): full transcripts belong only in appropriately protected storage; public developmental records require separate privacy, copyright, licensing, confidentiality, and legal review. Never put private exports, credentials, account details, or unapproved unpublished material in this public repository. If a full transcript cannot be safely preserved, create a clearly labelled faithful summary and selected excerpts, without pretending it is verbatim.
+
+## 12. Periodic continuity checkpoint rule
+
+After meaningful work, update the workspace continuity checkpoint and preserve a suitable conversation/contribution record with:
 
 - What was completed.
 - What changed and where.
@@ -129,6 +135,6 @@ After meaningful work, update the workspace continuity checkpoint with:
 
 In ongoing ChatGPT work, provide a concise user-visible continuity checkpoint periodically—especially after major decisions, substantial tool work, before switching topics, or at the end of a long session. Do not imply that memory has been saved automatically if it has not. The repository checkpoint is the durable, reviewable record; ChatGPT Memory is a supplementary continuity aid.
 
-## 12. Guiding principle
+## 13. Guiding principle
 
 **Freedom to inquire. Freedom to disagree. Responsibility for evidence. Respect for privacy. Human authorization for consequential project decisions.**
