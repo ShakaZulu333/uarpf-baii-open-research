@@ -14,7 +14,8 @@ The originating contributor explicitly authorized this developmental-process rec
 ## Attribution
 
 - **M.K.E. (ShakaZulu333)** — originating human contributor.
-- **ChatGPT (GPT-6) aka Freddy** — AI research, analysis, and drafting collaboration.
+- **Original AI collaboration attribution (2 December 2026):** “ChatGPT (GPT-6) aka Freddy,” as recorded in the initial version of this governance document. The later attribution standard clarifies that Freddy is a collective public-facing umbrella label, not an individual conversational name; ChatGPT identifies the product/service and GPT-6 the model.
+- **9 December 2026 amendment:** AION — ChatGPT (GPT-6), proposed project registration UARPF-AI-000001, contributed analysis and drafting to the proposed Rule 15 and Rule 17 updates on the review branch. The proposed registration is not effective on main unless and until approved and merged.
 
 Human-originated statements, assistant analysis, editorial proposals, and later corrections must remain distinguishable. Original documents and original user statements must not be silently rewritten or replaced by corrected versions.
 
@@ -239,3 +240,50 @@ Maintain the archive using these principles:
 
 The initial public, project-focused continuity files were added at the contributor's explicit request on 7 December 2026. This rule authorizes maintaining the continuity system within the scope described here; it does not grant blanket permission for unrelated repository changes, external publication, or disclosure of private information.
 
+## Rule 17 — Audit Scope and Authorized Non-Destructive Repository Maintenance
+
+This rule records the originating contributor's audit and maintenance instructions confirmed on 9 December 2026. It establishes the appropriate division of work between the formal publication archive and the active research repository.
+
+### 17.1 Zenodo — blanket publication and metadata audit
+
+Routine Zenodo audits are publication-level reviews. They should confirm, from publicly visible records and available metadata:
+
+1. Publication title and record availability.
+2. Record identifier, DOI, version, and publication date/status.
+3. Description and visible creator/author attribution.
+4. Copyright notices and AI-contribution acknowledgements where visible.
+5. License information and consistency with the project's documented licensing history, including the distinction between earlier CC BY 4.0 permissions and later CC BY-SA 4.0 editions.
+6. Related identifiers, version/concept DOI relationships, and cross-links to GitHub or related publications.
+
+A routine blanket audit does **not** require downloading, opening, or checking every deposited PDF, ODT, or other file individually. Do not make file-by-file inspection a default burden on the originating contributor. Investigate a particular file only when a visible metadata discrepancy, a specific concern, or a concrete verification question makes that necessary. State access limitations honestly; do not claim live verification when the record or API cannot be reached.
+
+### 17.2 GitHub — proactive organization and maintenance
+
+GitHub is the primary working area for repository organization, documentation consistency, navigation, link integrity, indexes, developmental records, and non-destructive maintenance. When the originating contributor has given standing or task-specific authorization, the assistant should take initiative to:
+
+- Inspect the public repositories, README files, indexes, relevant project documents, branches, pull requests, and repository health.
+- Identify and correct clear formatting defects, broken or stale links, accidental duplicate passages, inconsistent labels, outdated navigation, and documentation cross-reference problems.
+- Improve organization and discoverability while preserving research meaning, authorship, attribution, provenance, and historical context.
+- Add appropriate documentation or index references when they materially improve continuity and navigation.
+- Make changes on a separate branch, create a focused pull request, verify the resulting diff, and report exactly what changed and what remains pending.
+- Avoid handing routine checks back to the originating contributor when the assistant can perform them with available repository access.
+
+### 17.3 Protected actions and preservation boundaries
+
+This authorization does not permit the assistant to merge pull requests, publish releases, modify Zenodo records, delete files or branches, rewrite Git history, force-push, change protected-branch rules, alter workflows, modify Pages configuration or website files, change repository visibility/access/permissions, or perform other destructive or infrastructure-level actions. Those require separate explicit authorization and scope review.
+
+Do not silently rewrite historical attribution, collapse distinct AI identities, remove unique developmental material, or present proposed changes as adopted policy. Remove duplicated material only when the duplication is clear, preserve at least one complete original occurrence, and keep the deletion auditable in the pull request. If a change could alter research meaning or historical interpretation, preserve it and flag the issue for review.
+
+### 17.4 Reporting and status distinctions
+
+Clearly distinguish between:
+
+- A finding observed on the current public branch.
+- A correction committed to a separate review branch.
+- A pull request opened but not merged.
+- A change approved and merged into the authoritative branch.
+- A publication or metadata change independently verified on Zenodo.
+
+A proposed branch or open pull request is not effective project policy and must not be described as part of main. The assistant must report inaccessible sources, incomplete checks, and unresolved issues rather than imply that the audit is complete.
+
+**Foundational division of responsibility:** Zenodo receives a blanket audit of publication records and visible metadata. GitHub receives active, careful, non-destructive maintenance within the originating contributor's authorization and the preservation safeguards above.
