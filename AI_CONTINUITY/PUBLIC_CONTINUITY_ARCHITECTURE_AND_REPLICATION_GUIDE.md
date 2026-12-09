@@ -5,7 +5,7 @@
 **Initial release:** 7 December 2026  
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 
-> **CURRENT STATUS NOTICE — 7 December 2026:** The project's former PAMCS encrypted continuity archive and snapshot workflow are retired and are being removed from active guidance. Section 5 below is retained as historical/general technical discussion only; it is **not** part of the current UARPF/BAII operating architecture and must not be used to recreate or operate PAMCS. Do not reuse or request the previously exposed key. Current project continuity relies on approved source records, provenance, and explicit verification—not encrypted snapshots. See the [PAMCS Retirement Notice](../PAMCS_RETIREMENT_NOTICE.md).
+> **CURRENT STATUS NOTICE — 7 December 2026:** The project's former PAMCS encrypted continuity archive and snapshot workflow are retired and are being removed from active guidance. Section 5 below is retained as historical/general technical discussion only; it is **not** part of the current UARPF/BAII operating architecture and must not be used to recreate or operate PAMCS. Do not reuse or request the previously exposed key. Current project continuity relies on approved source records, provenance, and explicit verification—not encrypted snapshots. See the [Continuity retirement record](../RESEARCH_CONTINUITY_RETIREMENT_NOTICE.md).
 
 ## Purpose
 
