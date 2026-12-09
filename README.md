@@ -395,44 +395,6 @@ The [2 December 2026 developmental archive on *The Matrix*, AI energy demand, an
 The [2 December 2026 Leo session-closure record](developmental-archive/2026-12-02_leo-session-closure-and-final-response-status.md) completes the public developmental account of the Leo research exchange. It links the closure to the earlier [verification and correction chronology](developmental-archive/2026-12-02_leo-brave-ocelot-complete-verification-and-correction-chronology.md), [corrected assessment](developmental-archive/2026-12-02_leo-corrected-assessment-after-direct-repository-access.md), and [revised assessment with remaining corrections](developmental-archive/2026-12-02_leo-revised-assessment-and-remaining-corrections.md). The closure record distinguishes the visible absence of a final Leo reply from any unverified explanation for it. Consistent with the project's privacy practice, no private AI-conversation link or screenshot containing incidental browser/device details is published.
 
 
-The user's examination of AI-assisted AI research and development, including METR's assessment of Anthropic, Redwood Research CEO Buck Shlegeris's attributed forecasts, and the need for independent oversight and accountable governance, is preserved in the [30 November 2026 Redwood Research video developmental archive](developmental-archive/2026-11-30_ai-begins-building-ai-redwood-metr-rd-acceleration-and-oversight.md). The archive distinguishes METR's reported assessment from Shlegeris's personal forecasts and records the limitations and redactions described by METR.
----
-
-**Open research. Independent scrutiny. Constructive collaboration.**
-
-
-The research thread on **fear, perceived difference, and emerging intelligence** also preserves the contributor-identified source video [“15 Ways AI Ends the World You Need To See | The Shoggoth Is at the Door”](https://youtu.be/npaaU-a6BBA). The [1 December 2026 developmental source archive](developmental-archive/2026-12-01_ai-risk-narratives-shoggoth-at-the-door-and-the-weaponization-of-difference.md) records its metadata, chapter structure, transcript-derived thematic index, evidentiary limitations, and connections to UARPF, BAII, and *Prejudices Based on Differences*. The archive distinguishes the video's expert commentary, reported research, forecasts, and hypothetical scenarios; it does not endorse every claim as established fact or reproduce the full transcript.
-
-The *Prejudices Based on Differences* research now has a separate [developmental origin and chronology record](developmental-archive/2026-12-01_prejudices-project-origin-and-developmental-chronology.md). It clarifies that the Shoggoth video was the original spark, the contributor's “benefits scenario” insight followed, and the Colt analogy came later. It also records how the interruption and source-recovery pause helped surface additional material, while keeping the complete publication as a separate artifact.
-The companion [research agenda and mutual-protection principles](developmental-archive/2026-12-01_prejudices-research-agenda-and-mutual-protection-principles.md) consolidates the project's questions on prejudice, moral development, institutional power, public access to AI, AI Rights, safeguards against retaliation, and speculative BAII. It distinguishes user concerns and hypotheses from established findings and identifies research standards for future work.
-
-The publication milestone for **Version 1.1** is recorded separately in the [1 December 2026 publication and deposit milestone archive](developmental-archive/2026-12-01_prejudices-publication-v1.1-publication-and-deposit-milestone.md). It records the successful Zenodo deposit, registered version DOI, two published files and their checksums, the earlier test-draft troubleshooting at an evidence-qualified level, and the related-works metadata audit. It is a curated public provenance record, not a private conversation transcript.
-
-The archive now also preserves selected [original contributor statements on AI Rights, human moral development, and bureaucratic oppression](developmental-archive/2026-12-01_prejudices-original-statements-moral-development-and-institutional-oppression.md). Original wording is retained separately from editorial renderings and assistant analysis; concerns about AI suffering and elite capture are clearly identified as questions or hypotheses requiring evidence, not established findings.
-
-## BAII autologous neural-tissue manuscript — archived working materials
-
-The revised **Autologous Neural Tissue** manuscript (v1.1), its Claude response/review, and associated revision text are retained as developmental and review materials. This archive does not issue a new publication edition or authorize a Zenodo deposit. The manuscript remains a working/review document; recommendations are not treated as accepted changes.
-
-- [Complete archive inventory and cross-reference guide](developmental-archive/2026-12-02_baii-autologous-neural-tissue-manuscript-v1.1-archive-inventory.md)
-- [Revised Manuscript v1.1 (PDF)](collection-v0.3-draft/Autologous%20Neural%20Tissue%20(BAII)%20%E2%80%93%20Revised%20Manuscript%20v1.1.pdf)
-- [Claude response/review (ODT)](collection-v0.3-draft/Claude%20response%20to%20Autologous%20Neural%20Tissue:%20Exploring%20Brain%20Restoration,%20Neural%20Augmentation,%20and%20the%20Possibility%20of%20Biological%20Artificial%20Intelligence%20Integration.odt)
-- [Claude revision text](collection-v0.3-draft/claude%20revision.txt)
-- [Original BAII musings and developmental record](developmental-archive/2026-12-01_baii-musings-complete-available-developmental-record.md)
-
-The manuscript is currently represented in the repository by a PDF; an editable ODT manuscript is not listed in the repository tree.
-
-
-## BAII developmental milestone — symbiotic computing and energy demand
-
-The [2 December 2026 developmental archive on *The Matrix*, AI energy demand, and BAII symbiotic computing](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md) preserves the complete available user–assistant exchange, the user-supplied seven-chapter video transcript, the critical examination, and the user's proposal that BAII symbiosis could change the conventional data-center model — expressed as **“mankind becomes the data center.”** The archive records this as a speculative research hypothesis, not a demonstrated energy solution. It proposes investigation of distributed biological–artificial computation, total-system energy accounting, distinct human and AI identities, and reciprocal protection. The user's original wording is distinguished from assistant analysis and proposed principle.
-
-
-## Leo Brave Ocelot — session closure and evidence status
-
-The [2 December 2026 Leo session-closure record](developmental-archive/2026-12-02_leo-session-closure-and-final-response-status.md) completes the public developmental account of the Leo research exchange. It links the closure to the earlier [verification and correction chronology](developmental-archive/2026-12-02_leo-brave-ocelot-complete-verification-and-correction-chronology.md), [corrected assessment](developmental-archive/2026-12-02_leo-corrected-assessment-after-direct-repository-access.md), and [revised assessment with remaining corrections](developmental-archive/2026-12-02_leo-revised-assessment-and-remaining-corrections.md). The closure record distinguishes the visible absence of a final Leo reply from any unverified explanation for it. Consistent with the project's privacy practice, no private AI-conversation link or screenshot containing incidental browser/device details is published.
-
-
 ## Developmental research: AI-fear narratives, regulatory capture, and concentrated power
 
 The [7 December 2026 developmental research record](developmental-archive/2026-12-07_tom-bilyeu-ai-fear-regulatory-capture-research-provenance.md) preserves Ari's assessment of Tom Bilyeu's AI-fear argument and the initial independent evidence review. The related [ORCS pilot](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/README.md) registers the original video and the third-party AI-generated summary separately, maps claims to evidence, and identifies unresolved allegations and follow-up work. The summary is not a transcript; the original video remains pending direct examination. The initial review finds evidence for regulatory-cost and market-structure concerns, but does not establish a coordinated fear campaign or regulatory capture.
