@@ -173,3 +173,16 @@ This archive records that as the assistant's communicated report. The repository
 
 This archive preserves the contributor's stated analogy and authorizations, the assistant's user-visible explanations and implementation report, the communicated decision rationale, the safeguards, and the resulting document changes. It does not claim to expose hidden internal chain-of-thought, private model computations, or inaccessible internal deliberations. It does not convert assistant statements into independent evidence: factual implementation claims should be checked against repository commits, file contents, and PR state.
 
+
+
+## 9.8 Audit-scope and non-destructive maintenance amendments — 9 December 2026
+
+Following the originating contributor's instruction to complete a blanket Zenodo audit and take responsibility for appropriate GitHub maintenance, the proposed governance package was expanded to define the division of work:
+
+- **Zenodo:** routine audits are publication-level metadata checks—titles, record identifiers, DOIs, versions, dates, descriptions, visible creator/copyright attribution, licensing, related identifiers, and GitHub cross-links. Individual deposited files are not to be opened or checked by default; a particular file is examined only when a concrete discrepancy or question makes it necessary.
+- **GitHub:** the assistant is authorized by the contributor's task-specific instruction to carry out appropriate non-destructive documentation and organizational corrections on separate branches, verify the diffs, and submit focused pull requests.
+- **Preservation boundary:** the authorization does not include merging, publishing, deleting, rewriting history, force-pushing, altering protected-branch rules, workflows, Pages, website files, repository access, or permissions. Those actions remain subject to separate explicit approval.
+
+The First Conversation Protocol was amended to reflect the metadata-level Zenodo audit and the distinction between a read-only startup inspection and separately authorized GitHub maintenance. Governance Rule 17 was added to document these boundaries. The claim that UARIDs are globally unique was corrected to say that they are unique within the project's central registry. Historical attributions were clarified without renaming or erasing earlier contributors; the register's stray parenthetical typo was corrected; and ORCS documentation was updated to describe Ari's contributions as historical while pointing to the central attribution register.
+
+These amendments remain on the PR #57 review branch. They are proposals until reviewed and merged; they do not change the authoritative `main` branch or any Zenodo record. The assistant's user-visible implementation actions are independently verifiable from the PR branch commits and pull-request diff.
