@@ -27,6 +27,10 @@ Each substantial research record should identify, where known:
 
 Do not invent missing authorship, dates, or model identity. Mark unknown fields explicitly.
 
+### Agent identity and registration metadata
+
+When AI collaborators materially contribute, record the conversational name and UARID separately from the service/platform and technical model designation. Include the registry reference, registration date, source conversation or archive reference, naming-check status, and limits of any continuity evidence. A UARID identifies a project registration record; it does not prove a distinct technical model or persistent identity. If no verified UARID is available, state **pending registry allocation** rather than inventing one. Do not retroactively assign IDs to historical names in a way that asserts unsupported distinct identities.
+
 ## 3. Change history
 
 For each meaningful revision, record:
