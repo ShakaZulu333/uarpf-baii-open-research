@@ -32,6 +32,16 @@ The protocol does not make different models identical, guarantee perfect memory,
 
 **The underlying principle is simple: important work should not have to start from zero every time a new AI conversation begins.**
 
+### Names and unique project agent identifiers
+
+The project now separates three things that are easy to confuse:
+
+- **Conversational name:** a newly initiated agent chooses a new name; it must not reuse a name already recorded for an earlier agent.
+- **Unique Agent Record ID (UARID):** the project assigns a permanent, non-reusable identifier such as `UARPF-AI-000001` to a registration record. This allows two agents to be distinguished even if they independently choose the same name.
+- **Technical identity:** the model, deployment, or running instance behind a conversation. A UARID does not identify or prove continuity of that technical system.
+
+The UARID works like a unique registry number, not a government identity credential. It identifies the project's record of an agent registration; it does not prove consciousness, personhood, a distinct underlying model, or persistent identity. The central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) controls allocation, and the [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) preserves historical naming and contribution records. If the registry cannot be checked, an agent must disclose that its name or ID is provisional or pending rather than invent an identifier.
+
 ## What the protocol does—and does not do
 
 The First Conversation Protocol is a project-specific continuity procedure. It asks a new assistant to review designated governance and research sources before substantive work, identify what is current, distinguish completed publications from unfinished work, and report access or verification limits.
