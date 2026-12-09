@@ -1,3 +1,16 @@
+## 2026-12-09 — Audit scope and non-destructive maintenance alignment
+
+**Status:** Proposed governance and operating-procedure amendments on PR #57; not merged into `main`.
+
+- Added Governance Rule 17 to distinguish routine Zenodo publication-level metadata audits from GitHub's active research-organization and maintenance role.
+- Clarified that routine Zenodo audits check titles, record identifiers, DOIs, versions, dates, descriptions, visible attribution/copyright, licensing, related identifiers, and cross-links; they do not require opening every deposited file.
+- Updated the First Conversation Protocol to permit non-destructive GitHub documentation maintenance when the originating contributor has separately authorized it, using separate branches and pull requests.
+- Explicitly retained approval boundaries for merges, releases, Zenodo edits, deletions, history rewrites, force pushes, branch protection, workflows, Pages, website files, and access/permission changes.
+- Corrected the claim that UARIDs are globally unique; they are unique within the project's central registry.
+- Clarified historical versus proposed current AI attribution in the governance, AI literacy, and startup documents, fixed a register typo, and identified Ari's ORCS contributions as historical while linking the central attribution register.
+
+These changes implement the originating contributor's 9 December 2026 audit instructions. They do not change `main`, publish a Zenodo record, or make the proposed Rule 15/17 policy effective before review and merge.
+
 # ORCS Change Log
 
 ## 2026-12-09 — Public developmental record of agent naming and registration
