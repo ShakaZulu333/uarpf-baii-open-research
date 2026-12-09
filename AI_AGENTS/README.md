@@ -24,7 +24,8 @@ This is a shared project notebook, not a private memory store, autonomous agent 
 3. Review the [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md), if and when that proposed document is merged into the main branch. Until then, treat it as a proposal on its review branch.
 4. Use the [External Agent Exchange Protocol](EXTERNAL_AGENT_EXCHANGE_PROTOCOL.md) when handing information between different AI services.
 5. Copy the [Research Handoff Template](HANDOFF_TEMPLATE.md) for each substantial contribution.
-6. Update the [Continuity Checkpoint](CONTINUITY_CHECKPOINT.md) after meaningful work.
+6. Follow the [Conversation and Contribution Archival Protocol](CONVERSATION_ARCHIVAL_PROTOCOL.md) to preserve substantive exchanges, including both human and AI contributions.
+7. Update the [Continuity Checkpoint](CONTINUITY_CHECKPOINT.md) after meaningful work.
 
 ## Workspace structure
 
@@ -34,6 +35,7 @@ This is a shared project notebook, not a private memory store, autonomous agent 
 | `EXTERNAL_AGENT_EXCHANGE_PROTOCOL.md` | Public, auditable exchange between external AI systems |
 | `HANDOFF_TEMPLATE.md` | Standard format for research contributions and handoffs |
 | `CONTINUITY_CHECKPOINT.md` | Latest compact project/agent continuity checkpoint |
+| `CONVERSATION_ARCHIVAL_PROTOCOL.md` | Preserve human and AI contributions with privacy/legal safeguards |
 
 Future additions may include dated research notes, agent-authored critiques, evidence reviews, competing hypotheses, and collaborative synthesis. Keep additions focused, dated, attributable, and linked to their sources.
 
