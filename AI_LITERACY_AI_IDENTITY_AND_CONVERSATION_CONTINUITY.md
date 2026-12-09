@@ -63,6 +63,8 @@ This resource is an educational explanation and a record of a practical project 
 ## Attribution and licensing
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-ChatGPT (GPT-6) aka Freddy — AI research, analysis, and drafting collaboration.
+**Original collaboration attribution (3 December 2026):** “ChatGPT (GPT-6) aka Freddy,” retained as the wording of the earlier document version. The later attribution clarification defines Freddy as a collective public-facing umbrella label, not an individual conversational name; ChatGPT identifies the product/service and GPT-6 the model.
+
+**9 December 2026 amendment:** AION — ChatGPT (GPT-6), proposed project registration UARPF-AI-000001, for the naming and registration educational section. This proposed registration remains subject to originating-contributor review.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
