@@ -1,11 +1,11 @@
-# PAMCS Retirement Notice
+# Research Continuity Retirement Notice
 
 **Effective date:** 7 December 2026  
-**Status:** Retired; removal and historical-document correction in progress.
+**Status:** Retired; implementation files removed from the `main` branch on 8 December 2026. This notice is retained as a historical governance record.
 
 The Persistent AI Continuity Memory System (PAMCS), including its encrypted snapshot workflow, is **no longer active, supported, or approved for project use**. Do not retrieve, decrypt, update, create, or rely on PAMCS snapshots, the former continuity vault, the snapshot index, or the associated refresh/versioning procedures. The former decryption key was intentionally entered into a ChatGPT conversation by the project owner as a deliberate shortcut while preparing to delete the PAMCS archive. Because the archive was about to be deleted, the project owner did not consider preserving the key's secrecy necessary at that point. This was an intentional disclosure—not a report of hacking or unauthorized access. The key belongs to the retired workflow and must not be reused or circulated.
 
-PAMCS-specific files are being removed from active development branches. Historical documents may temporarily retain descriptions of the former design so the project's development history is not silently erased. Those passages are historical records only—not operating instructions. They are being marked as superseded and corrected. Old Git commits, pull-request discussions, forks, caches, and external copies may continue to display historical references.
+The former PAMCS implementation files—including the encrypted snapshot, vault instructions, snapshot index, and refresh-policy file—were removed from the current `main` branch on 8 December 2026. This notice and selected historical documents are retained to preserve an accurate account of the project's development. Historical references are records only, not operating instructions. Older commits, closed pull requests, retained branches, forks, caches, and external copies may continue to contain references to the retired system.
 
 
 ## Why the concept was retained but the implementation was retired
