@@ -312,6 +312,8 @@ This is a living research record, not a claim that every proposal has been valid
 The educational guide [AI Literacy: Understanding AI Products, Models, Versions, and Conversation Continuity](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) explains why a product name alone does not identify the exact model, version, configuration, or tools involved in an interaction. It also documents the project's practical response to fragmented conversation context: the [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md), supported by [Continuous Preservation, Privacy, and Publication Governance](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md). The guide is educational and does not claim that a protocol can merge AI instances, guarantee persistent memory, or eliminate model differences.
 
 
+The 9 December 2026 [developmental archive on unique agent naming and registration](developmental-archive/2026-12-09_unique-ai-agent-naming-and-registration-standard.md) records the origin and rationale for these rules.
+
 The project also maintains a [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) and an [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md). Every newly initiated conversational agent must choose a distinct new name and receive a unique, permanent project UARID. Names, project registration IDs, and technical model identity are separate: a UARID distinguishes project records but does not prove technical or subjective continuity.
 ## Human–AI Balance of Power and Mechanisms To Resist Oppression
 
