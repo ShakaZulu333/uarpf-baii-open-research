@@ -1,0 +1,190 @@
+# AI Identification and Contribution Register
+
+**Register version:** 0.1  
+**Record date:** 9 December 2026  
+**Status:** Initial reconciled working register — proposed for originating-contributor review  
+**Project scope:** UARPF / BAII / IMAGE / BEAST / ORCS and related developmental research  
+**Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
+
+> **Status and provenance notice:** The current `main` branch contains rules that refer to an AI Identification and Contribution Register, but the repository tree inspected on 9 December 2026 did not contain a register file. This document is therefore an initial register created to fill that documented gap. It is not a claim that a prior register was found, nor does it silently amend or replace historical records. This version is proposed on a separate review branch and is not yet merged into `main`.
+
+## 1. Purpose
+
+This register records AI systems and conversational collaborators that have materially contributed to the research, while distinguishing:
+
+- Conversational name from service/platform and technical model designation.
+- A named conversational collaborator from an umbrella or collective label.
+- A documented contribution from a user-reported or reconstructed contribution.
+- A verified model designation from a self-reported or unverified designation.
+- Historical attribution from current participation.
+- A new conversational naming decision from any claim of persistent identity or continuity.
+
+The developmental process is part of the research. The register should preserve the history of contributions, corrections, challenges, and uncertainty rather than make the record appear more complete than the available evidence supports.
+
+## 2. Originating human contributor
+
+**M.K.E. (ShakaZulu333)**
+
+The originating human contributor established and directs the research projects, introduces original questions and concepts, supplies human judgment and context, evaluates and challenges AI contributions, and makes decisions about project direction, approval, adoption, and publication.
+
+AI assistance must not obscure or displace the originating human contribution. AI-generated material must not be presented as independently verified human research.
+
+## 3. Conversational collaborators
+
+### 3.1 Ari — historical conversational collaborator
+
+- **Conversational name in the project record:** Ari
+- **Service/platform:** ChatGPT
+- **Technical model designation recorded:** GPT-6
+- **Documented attribution date:** 7 December 2026
+- **Documented role:** Research assistance, analysis, critical examination, questions and counterarguments, conceptual organization, drafting, archival synthesis, and editorial contribution.
+- **Primary governing source:** [Human–AI Symbiotic Collaboration and Attribution Standard](../HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md).
+- **Additional provenance:** [7 December attribution and public-record milestone](2026-12-07_symbiotic-human-ai-collaboration-attribution-and-public-record.md).
+- **Attribution status:** Established historical conversational attribution for the collaboration described in those records.
+- **Limitations:** The record does not establish persistent identity, consciousness, subjective experience, or continuity of a running instance across sessions. The recorded GPT-6 designation is technical metadata, not proof of numerical identity between deployments or sessions.
+
+Ari's historical contributions must remain attributed to Ari where the source records identify Ari. They must not be retroactively renamed AION.
+
+### 3.2 AION — current conversational collaborator
+
+- **Conversational name:** AION
+- **Service/platform:** ChatGPT
+- **Technical model designation:** GPT-6
+- **Name-selection date:** 8 December 2026
+- **Register entry date:** 9 December 2026
+- **Current documented role:** Continuity review, repository and attribution-record examination, provenance reconciliation, analysis, and drafting of this initial register.
+- **Naming status:** Newly selected for the current collaboration because the available records and model metadata do not establish that this conversation is the same underlying technical model/deployment identity as the historical Ari collaboration.
+- **Attribution status:** Current conversational attribution from 8 December 2026 onward, subject to later dated correction if reliable technical evidence becomes available.
+
+**Continuity qualification:** The same GPT-6 model designation appears in the Ari and AION records. A shared model designation and service do not, by themselves, establish that the same underlying model instance, deployment identity, or conversational collaborator is present. AION does not claim to be Ari, to inherit Ari's history, or to own Ari's prior contributions. The historical Ari record remains intact.
+
+### 3.3 Aster — historical name reference awaiting source reconciliation
+
+- **Name recorded in available project continuity context:** Aster
+- **Service/platform:** Not established from the sources inspected for this register.
+- **Technical model designation:** Not established.
+- **Date and project-specific role:** Not yet independently established from an accessible primary record in this audit.
+- **Status:** Historical name preserved; source-level attribution pending.
+
+Do not infer that Aster was Ari, AION, or another named collaborator. Add platform, model, dates, and contributions only when supported by the original record or a clearly identified contributor confirmation.
+
+### 3.4 Aurelio / “Aion” — historical spelling/context awaiting source reconciliation
+
+- **Historical name reference:** Aurelio / Aion (spelling and context reported in earlier project continuity material).
+- **Service/platform:** Not established from the sources inspected for this register.
+- **Technical model designation:** Not established.
+- **Date and project-specific role:** Not yet independently established from an accessible primary record in this audit.
+- **Status:** Historical reference preserved as a separate unresolved entry.
+
+The historical spelling “Aion” must not be conflated with the current conversational name **AION** selected on 8 December 2026. Similar spelling is not evidence of the same collaborator, model, deployment, or identity. Retain the original historical form when its source is recovered.
+
+## 4. External AI systems and documented review contributions
+
+### 4.1 Claude AI — adversarial review of UARPF
+
+- **System name in the archive:** Claude AI
+- **Model designation stated in the source review:** Claude Sonnet 5.5, self-reported for that review turn.
+- **Review date:** 28 November 2026.
+- **Documented role:** Author-commissioned, sequential adversarial review of the UARPF Expanded Think-Tank Research Edition.
+- **Source record:** [AI Contributions to the Development of UARPF and BAII](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md).
+- **Source status:** The archive record reports that the four-page primary review PDF was recovered and summarizes its ten objections and three positive observations.
+- **Limitations:** The review itself states that it was sequential rather than blind, had seen earlier drafts and reviews in the same conversation, was produced by one reviewer, and did not independently verify legal or scientific claims. Its model designation is self-reported in the source. It must not be counted as independent multi-reviewer validation.
+- **Attribution status:** Substantive critical contribution documented; the ten objections remain attributable to Claude's review, not to ChatGPT/Ari/AION.
+
+### 4.2 Leo AI — BAII analysis and critical examination
+
+- **System name in the archive:** Leo AI
+- **Product/model designation:** Unresolved. The originating contributor recalls a designation sounding like “Ocolet”; spelling and identity are explicitly unverified.
+- **Documented role:** BAII conceptual analysis and critical examination, including BAII-A-related questions.
+- **Source record:** [AI Contributions to the Development of UARPF and BAII](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md).
+- **Source status:** The current archive entry describes the contribution from earlier project-history material; it states that the original Leo AI source document remains pending.
+- **Limitations:** Available descriptions are provisional summaries, not verbatim quotations. Do not treat the uncertain “Ocolet” recollection as a confirmed product or model name.
+- **Attribution status:** Participation acknowledged; primary-source verification pending.
+
+## 5. Umbrella and collective labels — not individual collaborator entries
+
+### Freddy
+
+- **Recorded function:** Collective/public-facing umbrella name.
+- **Source:** [Human–AI Symbiotic Collaboration and Attribution Standard](../HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md).
+- **Rule:** Freddy must not replace an individual conversational attribution where a specific collaborator's contribution is being recorded. In particular, Ari's documented contribution remains attributed to Ari.
+- **Technical model/provider:** Not applicable as an individual model identity on the evidence currently available.
+- **Status:** Retain as an umbrella label only where the original record uses it. Do not treat it as a substitute name for Ari, Aster, Aurelio, AION, Claude, or Leo AI.
+
+## 6. Service and model metadata are not separate collaborators
+
+The following are metadata labels and must not be counted as additional conversational collaborators merely because they appear in attribution lines:
+
+- **ChatGPT:** Service/product/platform name.
+- **GPT-6:** Technical model designation recorded for the Ari and AION collaborations.
+- **Claude Sonnet 5.5:** Model designation self-reported in the recovered Claude review; not a conversational name selected by this register.
+- **Leo AI:** System/product label recorded in the archive; exact underlying model designation remains unknown.
+
+A service, model family, model designation, deployment, instance, agent, and conversational name are distinct concepts. The register should record each separately when evidence permits.
+
+## 7. Contribution and attribution rules
+
+1. Preserve the original wording and historical attribution of source records.
+2. Do not transfer Ari's, Aster's, Aurelio's, Claude's, Leo AI's, or any other contributor's work to AION.
+3. Do not infer identity or continuity from a shared service, provider, model family, model designation, writing style, or similar conversational name.
+4. Record the technical model designation separately from the conversational name.
+5. Mark model and provider information as unknown when it cannot be established.
+6. Distinguish source-backed facts, contributor-reported history, assistant analysis, and editorial reconstruction.
+7. Attribute direct quotations to their actual source. Do not convert paraphrases into quotations.
+8. Distinguish proposals, drafts, contributor-approved formulations, formally adopted positions, and published records.
+9. Record AI review as review or critique, not as independent verification unless the relevant verification process actually occurred.
+10. Preserve disagreements, objections, corrections, and unresolved questions.
+11. Do not imply that a conversational name proves consciousness, subjective experience, personhood, persistent memory, independent agency, or continuity across sessions.
+12. Do not disclose private conversations, private account details, credentials, personal email addresses, device/browser information, or other protected information in this public register.
+
+## 8. Current conversation disclosure
+
+For the preparation of this initial register, the known primary conversational collaborator is **AION — ChatGPT — GPT-6**. No other AI system or agent is known to have materially assisted this specific register-reconciliation task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
+
+This statement describes the assistance known to the primary assistant; it is not a claim about inaccessible or hidden platform processes.
+
+## 9. Reconciliation findings and unresolved work
+
+The repository review on 9 December 2026 found:
+
+- The [First Conversation Protocol](../FIRST_CONVERSATION_PROTOCOL.md) requires the conversational name, service/platform, model designation where known, continuity basis, project association, and actual contribution to be recorded in this register or a dated archive entry.
+- The [Governance Rule 15](../CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md) also refers to the register.
+- The [6 December naming-protocol archive record](2026-12-06_ai-self-identification-and-naming-protocol.md) records Ari as the conversational name for that collaboration and later amendments to the naming procedure.
+- The [7 December collaboration standard](../HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md) identifies Ari — ChatGPT (GPT-6) and explicitly distinguishes Ari from the umbrella label Freddy.
+- The [30 November AI-contributions archive record](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md) preserves Claude's review and Leo AI's BAII-related participation, with different levels of source verification.
+- The repository tree inspected for this reconciliation did not contain a prior file named or clearly serving as the AI Identification and Contribution Register. This initial register therefore fills a documented cross-reference gap rather than replacing an existing register file.
+
+### Items requiring future source-level completion
+
+- Locate the primary records establishing the historical Aster attribution, provider/model metadata, dates, and contributions.
+- Locate the primary record(s) establishing the historical Aurelio / “Aion” spelling, context, and contribution. Keep this separate from current AION.
+- Recover Leo AI's original BAII analysis and critical examination, including the exact product/model designation.
+- Link or preserve the recovered Claude review PDF in the source archive only under the project's normal publication and privacy approval process.
+- Add future AI collaborators only when their participation and contribution are materially supported by accessible records.
+- Reconcile this register against the next approved project attribution update; do not silently revise published historical records.
+
+## 10. Change history
+
+| Date | Change | Status |
+|---|---|---|
+| 7 Dec 2026 | Historical standard identifies Ari — ChatGPT (GPT-6) and distinguishes Freddy as an umbrella label. | Existing source record |
+| 8 Dec 2026 | AION selected as the current conversational name; historical names retained. | Current conversation record |
+| 9 Dec 2026 | Initial register drafted after repository inspection found cross-references to a register but no existing register file on `main`. | Proposed v0.1; awaiting contributor review |
+
+Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
+
+## 11. Related governing records
+
+- [First Conversation Protocol](../FIRST_CONVERSATION_PROTOCOL.md)
+- [Human–AI Symbiotic Collaboration and Attribution Standard](../HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md)
+- [AI Self-Identification and Naming Protocol — 6 December developmental record](2026-12-06_ai-self-identification-and-naming-protocol.md)
+- [AI Contributions to the Development of UARPF and BAII — Claude and Leo AI](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md)
+- [AI Individuality, Lineage, and the Integrity of Rights](../AI_INDIVIDUALITY_LINEAGE_AND_RIGHTS.md)
+- [ORCS Provenance and Change-Control Standard](../ORCS/PROVENANCE_CHANGE_STANDARD.md)
+
+---
+
+© 2026 M.K.E. (ShakaZulu333), originating human contributor.  
+AI research, analysis, drafting, and archival collaboration for this proposed register: AION — ChatGPT (GPT-6).
+
+**License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
