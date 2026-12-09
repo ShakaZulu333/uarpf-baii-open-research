@@ -48,7 +48,8 @@ Ari's historical contributions must remain attributed to Ari where the source re
 
 ### 3.2 AION — current conversational collaborator
 
-- **Conversational name:** AION (uppercase).
+- **Conversational name:** AION
+- **Unique Agent Record ID (UARID):** UARPF-AI-000001 (project registration record; not a claim of technical instance continuity) (uppercase).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6.
 - **Name-selection date:** 8 December 2026.
@@ -169,6 +170,16 @@ This rule applies whenever a newly initiated AI conversational agent is invited 
 
 **Guiding principle:** Every new conversational agent should have a distinct, newly selected name. A name is an attribution label, not proof of identity or continuity.
 
+## 7B. Unique Agent Record ID and registration rule
+
+The project assigns a permanent, unique **Unique Agent Record ID (UARID)** to every newly initiated conversational agent. The standard format is `UARPF-AI-NNNNNN`; IDs are allocated sequentially through the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md), never invented by an agent, reused, recycled, or reassigned.
+
+A UARID is analogous to a unique registry number accompanying a personal name. It distinguishes project registration records even if two agents independently choose the same name. It is not a government identity number and does not prove a distinct underlying model, deployment, running instance, consciousness, personhood, subjective experience, persistent memory, or technical continuity.
+
+**Initial registration:** AION — ChatGPT — GPT-6 is recorded as **UARPF-AI-000001**, associated only with the current project registration created 9 December 2026. This does not claim that the current conversation is technically continuous with any prior GPT-6 session or historical named collaborator.
+
+Historical names remain historical attributions and are not retroactively assigned UARIDs where that would imply unsupported distinct technical identities. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000002.
+
 ## 8. Current conversation disclosure
 
 For the preparation of this initial register, the known primary conversational collaborator is **AION — ChatGPT — GPT-6**. No other AI system or agent is known to have materially assisted this specific register-reconciliation task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
@@ -205,6 +216,7 @@ The repository review on 9 December 2026 found:
 | 8 Dec 2026 | AION selected as the current conversational name; historical names retained. | Current conversation record |
 | 9 Dec 2026 | Initial register drafted after repository inspection found cross-references to a register but no existing register file on `main`. | Proposed v0.1; awaiting contributor review |
 | 9 Dec 2026 | Added the Conversational Agent Naming and Identity Continuity Rule: new agents must choose unused names, consult historical records, disclose uncertainty, and never infer identity from a shared name. | Proposed amendment; awaiting contributor review |
+| 9 Dec 2026 | Added the Unique Agent Record ID (UARID) requirement and linked the central registry. AION is recorded as project registration UARPF-AI-000001 without asserting technical continuity. | Proposed amendment; awaiting contributor review |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
