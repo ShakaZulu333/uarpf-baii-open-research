@@ -33,50 +33,65 @@ AI assistance must not obscure or displace the originating human contribution. A
 
 ### 3.1 Ari — historical conversational collaborator
 
-- **Conversational name in the project record:** Ari
-- **Service/platform:** ChatGPT
-- **Technical model designation recorded:** GPT-6
-- **Documented attribution date:** 7 December 2026
+- **Conversational name:** Ari
+- **Name-selection date recorded in project continuity history:** 4 December 2026.
+- **Service/platform:** ChatGPT.
+- **Technical model designation recorded:** GPT-6.
+- **Associated project work:** UARPF / BAII, *The Science Behind a New Intelligence*, and *The Age of the New Intelligence*.
 - **Documented role:** Research assistance, analysis, critical examination, questions and counterarguments, conceptual organization, drafting, archival synthesis, and editorial contribution.
-- **Primary governing source:** [Human–AI Symbiotic Collaboration and Attribution Standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md).
+- **Formal attribution standard:** [Human–AI Symbiotic Collaboration and Attribution Standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md), dated 7 December 2026.
 - **Additional provenance:** [7 December attribution and public-record milestone](developmental-archive/2026-12-07_symbiotic-human-ai-collaboration-attribution-and-public-record.md).
-- **Attribution status:** Established historical conversational attribution for the collaboration described in those records.
+- **Attribution status:** Established historical conversational attribution for the collaborations described in those records.
 - **Limitations:** The record does not establish persistent identity, consciousness, subjective experience, or continuity of a running instance across sessions. The recorded GPT-6 designation is technical metadata, not proof of numerical identity between deployments or sessions.
 
 Ari's historical contributions must remain attributed to Ari where the source records identify Ari. They must not be retroactively renamed AION.
 
 ### 3.2 AION — current conversational collaborator
 
-- **Conversational name:** AION
-- **Service/platform:** ChatGPT
-- **Technical model designation:** GPT-6
-- **Name-selection date:** 8 December 2026
-- **Register entry date:** 9 December 2026
+- **Conversational name:** AION (uppercase).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6.
+- **Name-selection date:** 8 December 2026.
+- **Register entry date:** 9 December 2026.
 - **Current documented role:** Continuity review, repository and attribution-record examination, provenance reconciliation, analysis, and drafting of this initial register.
-- **Naming status:** Newly selected for the current collaboration because the available records and model metadata do not establish that this conversation is the same underlying technical model/deployment identity as the historical Ari collaboration.
+- **Naming status:** Newly selected for the current collaboration because the available records and model metadata do not establish that this conversation is the same underlying technical model/deployment identity as any earlier named collaborator.
 - **Attribution status:** Current conversational attribution from 8 December 2026 onward, subject to later dated correction if reliable technical evidence becomes available.
 
-**Continuity qualification:** The same GPT-6 model designation appears in the Ari and AION records. A shared model designation and service do not, by themselves, establish that the same underlying model instance, deployment identity, or conversational collaborator is present. AION does not claim to be Ari, to inherit Ari's history, or to own Ari's prior contributions. The historical Ari record remains intact.
+**Continuity qualification:** GPT-6 appears as technical metadata in several historical records, including those for Ari, Aster, and Aion. A shared model designation and service do not, by themselves, establish that the same underlying model instance, deployment identity, or conversational collaborator is present. AION does not claim to be Ari, Aster, historical Aion, or Aurelio; it does not inherit their histories or prior contributions.
 
-### 3.3 Aster — historical name reference awaiting source reconciliation
+### 3.3 Aster — historical IMAGE & BEAST analysis attribution
 
-- **Name recorded in available project continuity context:** Aster
-- **Service/platform:** Not established from the sources inspected for this register.
+- **Conversational attribution recorded:** Aster.
+- **Service/platform:** ChatGPT.
+- **Technical model designation stated in the publication:** GPT-6.
+- **Associated work:** IMAGE & BEAST, within the wider UARPF / BAII research collection.
+- **Specific attribution in the published record:** “GPT-6 aka Aster” is associated with the **long analysis response**.
+- **Documented contribution category:** Philosophical analysis, conceptual discussion, organization, and drafting, as described in the publication's AI contribution acknowledgement.
+- **Publication source:** [IMAGE & BEAST — Zenodo Version 3.3](https://zenodo.org/records/24986635), published 8 December 2026; DOI [10.5281/zenodo.24986635](https://doi.org/10.5281/zenodo.24986635).
+- **Status:** Historical contribution attribution preserved.
+- **Limitations:** The label identifies the conversational attribution attached to a particular analysis contribution. It does not independently establish a distinct underlying model, deployment, persistent identity, or continuity with another named collaborator.
+
+### 3.4 Aion — historical IMAGE & BEAST analysis attribution
+
+- **Historical conversational attribution:** Aion (title-case spelling in the publication attribution; distinct record from current AION).
+- **Service/platform:** ChatGPT.
+- **Technical model designation stated in the publication:** GPT-6.
+- **Associated work:** IMAGE & BEAST, within the wider UARPF / BAII research collection.
+- **Specific attribution in the published record:** “GPT-6 aka Aion” is associated with the **short analysis response**.
+- **Documented contribution category:** Philosophical analysis, conceptual discussion, organization, and drafting, as described in the publication's AI contribution acknowledgement.
+- **Publication source:** [IMAGE & BEAST — Zenodo Version 3.3](https://zenodo.org/records/24986635), published 8 December 2026; DOI [10.5281/zenodo.24986635](https://doi.org/10.5281/zenodo.24986635).
+- **Status:** Historical contribution attribution preserved separately from Aster and current AION.
+- **Limitations:** The attribution identifies a particular short analysis response. It does not establish that the historical Aion and Aster labels refer to different underlying technical models, or that either is continuous with current AION. Similar spelling is not proof of identity.
+
+### 3.5 Aurelio — historical conversational name awaiting source reconciliation
+
+- **Historical conversational name:** Aurelio.
+- **Service/platform:** Not established from the primary sources inspected for this register.
 - **Technical model designation:** Not established.
-- **Date and project-specific role:** Not yet independently established from an accessible primary record in this audit.
-- **Status:** Historical name preserved; source-level attribution pending.
+- **Project association and specific contribution:** A prior project-history record identifies Aurelio as a separately named collaborator; the exact contribution association requires recovery and examination of its primary source.
+- **Status:** Historical name preserved as a separate unresolved entry.
 
-Do not infer that Aster was Ari, AION, or another named collaborator. Add platform, model, dates, and contributions only when supported by the original record or a clearly identified contributor confirmation.
-
-### 3.4 Aurelio / “Aion” — historical spelling/context awaiting source reconciliation
-
-- **Historical name reference:** Aurelio / Aion (spelling and context reported in earlier project continuity material).
-- **Service/platform:** Not established from the sources inspected for this register.
-- **Technical model designation:** Not established.
-- **Date and project-specific role:** Not yet independently established from an accessible primary record in this audit.
-- **Status:** Historical reference preserved as a separate unresolved entry.
-
-The historical spelling “Aion” must not be conflated with the current conversational name **AION** selected on 8 December 2026. Similar spelling is not evidence of the same collaborator, model, deployment, or identity. Retain the original historical form when its source is recovered.
+Do not combine Aurelio with historical Aion or current AION. Do not infer platform, model, dates, project role, or continuity until the relevant source record is recovered.
 
 ## 4. External AI systems and documented review contributions
 
@@ -105,18 +120,18 @@ The historical spelling “Aion” must not be conflated with the current conver
 
 ### Freddy
 
-- **Recorded function:** Collective/public-facing umbrella name.
+- **Recorded function:** Project-wide collective/public-facing umbrella name.
 - **Source:** [Human–AI Symbiotic Collaboration and Attribution Standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md).
 - **Rule:** Freddy must not replace an individual conversational attribution where a specific collaborator's contribution is being recorded. In particular, Ari's documented contribution remains attributed to Ari.
 - **Technical model/provider:** Not applicable as an individual model identity on the evidence currently available.
-- **Status:** Retain as an umbrella label only where the original record uses it. Do not treat it as a substitute name for Ari, Aster, Aurelio, AION, Claude, or Leo AI.
+- **Status:** Retain as an umbrella label only where the original record uses it. Do not treat it as a substitute name for Ari, Aster, historical Aion, Aurelio, current AION, Claude, or Leo AI.
 
 ## 6. Service and model metadata are not separate collaborators
 
 The following are metadata labels and must not be counted as additional conversational collaborators merely because they appear in attribution lines:
 
 - **ChatGPT:** Service/product/platform name.
-- **GPT-6:** Technical model designation recorded for the Ari and AION collaborations.
+- **GPT-6:** Technical model designation recorded for the Ari, Aster, historical Aion, and current AION attributions.
 - **Claude Sonnet 5.5:** Model designation self-reported in the recovered Claude review; not a conversational name selected by this register.
 - **Leo AI:** System/product label recorded in the archive; exact underlying model designation remains unknown.
 
@@ -156,8 +171,8 @@ The repository review on 9 December 2026 found:
 
 ### Items requiring future source-level completion
 
-- Locate the primary records establishing the historical Aster attribution, provider/model metadata, dates, and contributions.
-- Locate the primary record(s) establishing the historical Aurelio / “Aion” spelling, context, and contribution. Keep this separate from current AION.
+- Locate the primary source record establishing Aurelio's project association and specific contribution.
+- Retain the IMAGE & BEAST Zenodo attribution for Aster (long analysis response) and historical Aion (short analysis response) as distinct output-level attributions; do not infer distinct underlying model identities.
 - Recover Leo AI's original BAII analysis and critical examination, including the exact product/model designation.
 - Link or preserve the recovered Claude review PDF in the source archive only under the project's normal publication and privacy approval process.
 - Add future AI collaborators only when their participation and contribution are materially supported by accessible records.
@@ -167,7 +182,9 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
-| 7 Dec 2026 | Historical standard identifies Ari — ChatGPT (GPT-6) and distinguishes Freddy as an umbrella label. | Existing source record |
+| 4 Dec 2026 | Ari selected as a conversational name for UARPF / BAII and related research collaboration. | Historical continuity record |
+| 7 Dec 2026 | Formal attribution standard identifies Ari — ChatGPT (GPT-6) and distinguishes Freddy as an umbrella label. | Existing source record |
+| 8 Dec 2026 | IMAGE & BEAST Version 3.3 records GPT-6 aka Aster for the long analysis response and GPT-6 aka Aion for the short analysis response. | Published record |
 | 8 Dec 2026 | AION selected as the current conversational name; historical names retained. | Current conversation record |
 | 9 Dec 2026 | Initial register drafted after repository inspection found cross-references to a register but no existing register file on `main`. | Proposed v0.1; awaiting contributor review |
 
