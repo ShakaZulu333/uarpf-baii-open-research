@@ -5,7 +5,7 @@
 **Status:** Historical developmental record — superseded; not current operating guidance  
 **Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
 
-> **RETIREMENT NOTICE — 7 December 2026:** PAMCS and its encrypted continuity-snapshot workflow are no longer active or approved for use and are being removed from active branches. This document preserves a historical account only. Do not follow its former snapshot schedules, vault-selection, encryption, key-handling, retrieval, or decryption procedures. The old key must never be reused. See the [PAMCS Retirement Notice](../PAMCS_RETIREMENT_NOTICE.md) and [PR #10](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10).
+> **RETIREMENT NOTICE — 7 December 2026:** PAMCS and its encrypted continuity-snapshot workflow are no longer active or approved for use; the implementation files were removed from the current main branch on 8 December 2026. This document preserves a historical account only. Do not follow its former snapshot schedules, vault-selection, encryption, key-handling, retrieval, or decryption procedures. The old key must never be reused. See the [Continuity retirement record](../RESEARCH_CONTINUITY_RETIREMENT_NOTICE.md) and [PR #10](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10).
 
 ## 1. Originating problem
 
