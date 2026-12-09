@@ -19,6 +19,7 @@ The originating contributor requested a dedicated shared location in the UARPF/B
 7. Preserve third-party rights and comply with repository licensing and applicable law.
 8. Respect human approval for consequential decisions, merges, releases, publications, and protected infrastructure.
 9. Periodically update this checkpoint after meaningful work and provide the user with concise continuity summaries during long sessions.
+10. Preserve substantive conversations and both human and AI contributions. Keep full transcripts only in appropriately protected storage; publish sanitized developmental records only after separate privacy and rights review.
 
 ## Initial contents
 
@@ -26,6 +27,7 @@ The originating contributor requested a dedicated shared location in the UARPF/B
 - `EXTERNAL_AGENT_EXCHANGE_PROTOCOL.md` — public cross-agent handoff routes.
 - `HANDOFF_TEMPLATE.md` — reusable research contribution format.
 - `CONTINUITY_CHECKPOINT.md` — current state and future checkpoint history.
+- `CONVERSATION_ARCHIVAL_PROTOCOL.md` — standing rule to preserve substantive human–AI exchanges and both sides' contributions, subject to privacy, legal, and publication safeguards.
 
 ## Initial implementation status
 
@@ -45,9 +47,14 @@ The originating contributor requested a dedicated shared location in the UARPF/B
 4. Add dated research notes as useful questions and collaborations arise.
 5. Keep this checkpoint current; do not treat it as a substitute for the full research archive.
 
+## New standing archival rule
+
+Substantive exchanges are part of the research record. Preserve the user's original contributions and the AI systems' substantive responses, analysis, criticisms, drafts, and proposals. Record development and disagreement, not only final outcomes. The detailed rules are in [Conversation and Contribution Archival Protocol](CONVERSATION_ARCHIVAL_PROTOCOL.md). This public repository is not a private transcript vault; do not publish raw conversations or exports without a separate review and authorization.
+
 ## Checkpoint history
 
 | Date | Update |
 |---|---|
 | 2026-12-09 | Initial workspace and operating charter prepared. |
 | 2026-12-09 | Draft PR #59 opened; public exchange issue #60 created; PR confirmed mergeable and still unmerged. |
+| 2026-12-09 | Added conversation archival protocol: preserve substantive human and AI contributions, while separating private source transcripts from reviewed public developmental records. |
