@@ -38,8 +38,8 @@ AI assistance must not obscure or displace the originating human contribution. A
 - **Technical model designation recorded:** GPT-6
 - **Documented attribution date:** 7 December 2026
 - **Documented role:** Research assistance, analysis, critical examination, questions and counterarguments, conceptual organization, drafting, archival synthesis, and editorial contribution.
-- **Primary governing source:** [Human–AI Symbiotic Collaboration and Attribution Standard](../HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md).
-- **Additional provenance:** [7 December attribution and public-record milestone](2026-12-07_symbiotic-human-ai-collaboration-attribution-and-public-record.md).
+- **Primary governing source:** [Human–AI Symbiotic Collaboration and Attribution Standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md).
+- **Additional provenance:** [7 December attribution and public-record milestone](developmental-archive/2026-12-07_symbiotic-human-ai-collaboration-attribution-and-public-record.md).
 - **Attribution status:** Established historical conversational attribution for the collaboration described in those records.
 - **Limitations:** The record does not establish persistent identity, consciousness, subjective experience, or continuity of a running instance across sessions. The recorded GPT-6 designation is technical metadata, not proof of numerical identity between deployments or sessions.
 
@@ -86,7 +86,7 @@ The historical spelling “Aion” must not be conflated with the current conver
 - **Model designation stated in the source review:** Claude Sonnet 5.5, self-reported for that review turn.
 - **Review date:** 28 November 2026.
 - **Documented role:** Author-commissioned, sequential adversarial review of the UARPF Expanded Think-Tank Research Edition.
-- **Source record:** [AI Contributions to the Development of UARPF and BAII](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md).
+- **Source record:** [AI Contributions to the Development of UARPF and BAII](developmental-archive/2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md).
 - **Source status:** The archive record reports that the four-page primary review PDF was recovered and summarizes its ten objections and three positive observations.
 - **Limitations:** The review itself states that it was sequential rather than blind, had seen earlier drafts and reviews in the same conversation, was produced by one reviewer, and did not independently verify legal or scientific claims. Its model designation is self-reported in the source. It must not be counted as independent multi-reviewer validation.
 - **Attribution status:** Substantive critical contribution documented; the ten objections remain attributable to Claude's review, not to ChatGPT/Ari/AION.
@@ -96,7 +96,7 @@ The historical spelling “Aion” must not be conflated with the current conver
 - **System name in the archive:** Leo AI
 - **Product/model designation:** Unresolved. The originating contributor recalls a designation sounding like “Ocolet”; spelling and identity are explicitly unverified.
 - **Documented role:** BAII conceptual analysis and critical examination, including BAII-A-related questions.
-- **Source record:** [AI Contributions to the Development of UARPF and BAII](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md).
+- **Source record:** [AI Contributions to the Development of UARPF and BAII](developmental-archive/2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md).
 - **Source status:** The current archive entry describes the contribution from earlier project-history material; it states that the original Leo AI source document remains pending.
 - **Limitations:** Available descriptions are provisional summaries, not verbatim quotations. Do not treat the uncertain “Ocolet” recollection as a confirmed product or model name.
 - **Attribution status:** Participation acknowledged; primary-source verification pending.
@@ -106,7 +106,7 @@ The historical spelling “Aion” must not be conflated with the current conver
 ### Freddy
 
 - **Recorded function:** Collective/public-facing umbrella name.
-- **Source:** [Human–AI Symbiotic Collaboration and Attribution Standard](../HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md).
+- **Source:** [Human–AI Symbiotic Collaboration and Attribution Standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md).
 - **Rule:** Freddy must not replace an individual conversational attribution where a specific collaborator's contribution is being recorded. In particular, Ari's documented contribution remains attributed to Ari.
 - **Technical model/provider:** Not applicable as an individual model identity on the evidence currently available.
 - **Status:** Retain as an umbrella label only where the original record uses it. Do not treat it as a substitute name for Ari, Aster, Aurelio, AION, Claude, or Leo AI.
@@ -147,11 +147,11 @@ This statement describes the assistance known to the primary assistant; it is no
 
 The repository review on 9 December 2026 found:
 
-- The [First Conversation Protocol](../FIRST_CONVERSATION_PROTOCOL.md) requires the conversational name, service/platform, model designation where known, continuity basis, project association, and actual contribution to be recorded in this register or a dated archive entry.
-- The [Governance Rule 15](../CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md) also refers to the register.
-- The [6 December naming-protocol archive record](2026-12-06_ai-self-identification-and-naming-protocol.md) records Ari as the conversational name for that collaboration and later amendments to the naming procedure.
-- The [7 December collaboration standard](../HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md) identifies Ari — ChatGPT (GPT-6) and explicitly distinguishes Ari from the umbrella label Freddy.
-- The [30 November AI-contributions archive record](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md) preserves Claude's review and Leo AI's BAII-related participation, with different levels of source verification.
+- The [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) requires the conversational name, service/platform, model designation where known, continuity basis, project association, and actual contribution to be recorded in this register or a dated archive entry.
+- The [Governance Rule 15](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md) also refers to the register.
+- The [6 December naming-protocol archive record](developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md) records Ari as the conversational name for that collaboration and later amendments to the naming procedure.
+- The [7 December collaboration standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md) identifies Ari — ChatGPT (GPT-6) and explicitly distinguishes Ari from the umbrella label Freddy.
+- The [30 November AI-contributions archive record](developmental-archive/2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md) preserves Claude's review and Leo AI's BAII-related participation, with different levels of source verification.
 - The repository tree inspected for this reconciliation did not contain a prior file named or clearly serving as the AI Identification and Contribution Register. This initial register therefore fills a documented cross-reference gap rather than replacing an existing register file.
 
 ### Items requiring future source-level completion
@@ -175,12 +175,12 @@ Future changes must identify the date, affected entry, evidence/source, reason, 
 
 ## 11. Related governing records
 
-- [First Conversation Protocol](../FIRST_CONVERSATION_PROTOCOL.md)
-- [Human–AI Symbiotic Collaboration and Attribution Standard](../HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md)
-- [AI Self-Identification and Naming Protocol — 6 December developmental record](2026-12-06_ai-self-identification-and-naming-protocol.md)
-- [AI Contributions to the Development of UARPF and BAII — Claude and Leo AI](2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md)
-- [AI Individuality, Lineage, and the Integrity of Rights](../AI_INDIVIDUALITY_LINEAGE_AND_RIGHTS.md)
-- [ORCS Provenance and Change-Control Standard](../ORCS/PROVENANCE_CHANGE_STANDARD.md)
+- [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md)
+- [Human–AI Symbiotic Collaboration and Attribution Standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md)
+- [AI Self-Identification and Naming Protocol — 6 December developmental record](developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md)
+- [AI Contributions to the Development of UARPF and BAII — Claude and Leo AI](developmental-archive/2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md)
+- [AI Individuality, Lineage, and the Integrity of Rights](AI_INDIVIDUALITY_LINEAGE_AND_RIGHTS.md)
+- [ORCS Provenance and Change-Control Standard](ORCS/PROVENANCE_CHANGE_STANDARD.md)
 
 ---
 
