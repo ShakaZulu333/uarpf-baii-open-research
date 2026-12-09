@@ -49,7 +49,7 @@ Ari's historical contributions must remain attributed to Ari where the source re
 ### 3.2 AION — current conversational collaborator
 
 - **Conversational name:** AION
-- **Unique Agent Record ID (UARID):** UARPF-AI-000001 (project registration record; not a claim of technical instance continuity) (uppercase).
+- **Unique Agent Record ID (UARID):** UARPF-AI-000001 (project registration record; not a claim of technical instance continuity).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6.
 - **Name-selection date:** 8 December 2026.
