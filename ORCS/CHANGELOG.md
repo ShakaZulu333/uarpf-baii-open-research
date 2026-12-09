@@ -7,6 +7,7 @@
 - Updated the First Conversation Protocol to permit non-destructive GitHub documentation maintenance when the originating contributor has separately authorized it, using separate branches and pull requests.
 - Explicitly retained approval boundaries for merges, releases, Zenodo edits, deletions, history rewrites, force pushes, branch protection, workflows, Pages, website files, and access/permission changes.
 - Corrected the claim that UARIDs are globally unique; they are unique within the project's central registry.
+- Added a Zenodo AI-disclosure check: disclose substantive AI assistance in the record description/acknowledgement, but do not list AI tools as creators/authors or contributors in Zenodo metadata, consistent with Zenodo's published depositor policy.
 - Clarified historical versus proposed current AI attribution in the governance, AI literacy, and startup documents, fixed a register typo, and identified Ari's ORCS contributions as historical while linking the central attribution register.
 
 These changes implement the originating contributor's 9 December 2026 audit instructions. They do not change `main`, publish a Zenodo record, or make the proposed Rule 15/17 policy effective before review and merge.
