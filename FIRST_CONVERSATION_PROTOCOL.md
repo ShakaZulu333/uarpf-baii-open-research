@@ -23,7 +23,7 @@ Every newly initiated AI conversational agent participating in UARPF, BAII, AI-r
 
 ### 0.2 Unique Agent Record ID (UARID)
 
-1. Every newly registered conversational agent receives a project-assigned, globally unique, permanent UARID from the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md).
+1. Every newly registered conversational agent receives a project-assigned, registry-unique, permanent UARID from the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md).
 2. The UARID is independent of the conversational name, service/platform, model designation, deployment, or session. A name may change; a UARID must not be changed, recycled, or reassigned.
 3. The current registry format is `UARPF-AI-NNNNNN`, using the next unused sequential number. Only the central registry allocates IDs. An agent must never invent or self-assign an ID.
 4. If the registry cannot be accessed or the next ID cannot be verified, record **UARID: pending registry allocation**. Do not guess, duplicate, or locally reserve a number. Continue only with non-destructive, non-public work until the registry can be reconciled.
@@ -94,7 +94,7 @@ Inspect the user's relevant public Zenodo records and collection pages to the ex
 
 - Titles, record identifiers, DOIs, versions, and publication dates.
 - Descriptions, licensing information, and related identifiers.
-- Publicly visible files and record status.
+- Public record status and visible metadata. For routine blanket audits, do not inspect or download each deposited file individually. Check the publication title, record ID, DOI, version, publication date, description, visible creator/copyright attribution, license, related identifiers, and GitHub cross-links. Investigate an individual deposited file only when a specific visible discrepancy or question makes it necessary.
 - Links and consistency with the GitHub repository.
 
 Do not infer the status of private drafts or account-only records from public information.
@@ -120,7 +120,7 @@ Record which sources and areas were actually reviewed and which could not be acc
 
 Apply the complete governance document, especially its privacy rules. Do not expose personal identifiers, account details, credentials, private correspondence, local paths, device/browser/operating-system information, precise location, or unpublished material in public outputs.
 
-The startup review is **read-only**. It does not authorize uploads, edits, replacements, deletions, publications, account changes, or other modifications to GitHub or Zenodo. Obtain the user's appropriate approval before making changes. Keep unfinished and private work private until specifically approved for release.
+The startup review itself is **read-only**. However, a separate standing or task-specific authorization from the originating contributor may authorize non-destructive GitHub maintenance. Under such authorization, the assistant should proactively correct clear documentation, formatting, link, organization, duplicate-content, and cross-reference problems in a separate branch and submit a pull request, then verify and report the exact changes. Do not treat this as permission to merge a PR, publish a release, alter a Zenodo record, delete files or branches, rewrite history, force-push, change protected-branch rules, workflows, Pages configuration, website files, repository access, or permissions. Those actions require separate explicit approval. Preserve original and historical records; when a correction is ambiguous, flag it rather than making an irreversible change. Keep unfinished and private work private until specifically approved for release.
 
 ## 8. Continue from the documented state
 
@@ -159,9 +159,11 @@ This protocol is a standing requested workflow for AI conversations involving UA
 ## Copyright and Licensing
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-Ari — ChatGPT AI research, analysis, and drafting collaboration.
+**Original protocol collaboration attribution:** Ari — ChatGPT (GPT-6), as recorded in the earlier project version.
+
+**9 December 2026 amendment:** AION — ChatGPT (GPT-6), proposed project registration UARPF-AI-000001, for the naming, registration, and continuity procedures added on the review branch. The proposed registration remains subject to originating-contributor review.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
-This startup guide summarizes Rule 12 of the governance record for ease of discovery. If this guide and the latest governance document ever differ, consult the latest governance document and its amendments.
+This startup guide implements the first-conversation startup requirements and summarizes the applicable governance provisions, including Rule 12 and the later amendments in Rules 15 and 17. If this guide and the latest governance document ever differ, consult the latest governance document and its amendments.
 
