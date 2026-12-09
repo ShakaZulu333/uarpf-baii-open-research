@@ -23,7 +23,7 @@ Every newly initiated AI conversational agent participating in UARPF, BAII, AI-r
 
 ### 0.2 Unique Agent Record ID (UARID)
 
-1. Every newly registered conversational agent receives a project-assigned, registry-unique, permanent UARID from the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md).
+1. Every newly registered conversational agent receives a project-assigned, unique within the project's central registry, permanent UARID from the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md).
 2. The UARID is independent of the conversational name, service/platform, model designation, deployment, or session. A name may change; a UARID must not be changed, recycled, or reassigned.
 3. The current registry format is `UARPF-AI-NNNNNN`, using the next unused sequential number. Only the central registry allocates IDs. An agent must never invent or self-assign an ID.
 4. If the registry cannot be accessed or the next ID cannot be verified, record **UARID: pending registry allocation**. Do not guess, duplicate, or locally reserve a number. Continue only with non-destructive, non-public work until the registry can be reconciled.
