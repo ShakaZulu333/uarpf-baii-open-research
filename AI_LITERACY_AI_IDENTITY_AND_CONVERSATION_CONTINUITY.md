@@ -4,7 +4,7 @@
 **Status:** Public educational and developmental resource  
 **Project:** UARPF / BAII Open Research Collection
 
-> **Continuity update — 7 December 2026:** The former PAMCS encrypted continuity archive is retired and is being removed from active project guidance. The toolkit linked below contains a clearly marked historical section on encrypted storage; that section is not current project instructions. The current approach is source-based continuity with provenance and explicit verification. See the [PAMCS Retirement Notice](PAMCS_RETIREMENT_NOTICE.md).
+> **Continuity update — 7 December 2026:** The former PAMCS encrypted continuity archive is retired and is no longer part of active project guidance. The toolkit linked below contains a clearly marked historical section on encrypted storage; that section is not current project instructions. The current approach is source-based continuity with provenance and explicit verification. See the [Continuity retirement record](RESEARCH_CONTINUITY_RETIREMENT_NOTICE.md).
 
 ## The important distinction
 
