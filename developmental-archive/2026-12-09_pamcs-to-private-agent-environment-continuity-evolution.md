@@ -43,21 +43,25 @@ The approach has two connected parts: a repeatable session-start procedure and a
 
 ### 4.1 Start each new participating session with repository retrieval
 
+For every ChatGPT session the originating contributor is conversing with, the contributor's standing policy authorization applies to ordinary, non-destructive work in the separate private environment. Starting a conversation is sufficient; the contributor does not need to repeat or renew that permission each time. This is policy authorization, not a technical credential or guarantee that a particular session's GitHub connection will work.
+
 A new participating session is instructed to:
 
-1. Open the designated private repository through an authorized connection.
-2. Read the repository's root README first. The README acts as the entry point and explains the environment's purpose, boundaries, and principal records.
-3. Read and follow the current first-conversation protocol.
-4. Search for the relevant project, decision, document, issue, pull request, and prior work.
-5. Read only the architecture, operating, privacy, memory, continuity, and communication records relevant to the task.
-6. Retrieve relevant agent profile, memory, and handoff records where authorized.
-7. Check relevant open discussions and proposed changes when current status or pending decisions matter.
-8. Distinguish committed records from unmerged proposals, prior summaries, assumptions, and statements made in the current conversation.
-9. Report what was actually retrieved and identify gaps, conflicts, stale information, or unavailable records.
+1. Use its authorized GitHub connection to open the designated private repository.
+2. Read the repository's root README first. The README acts as the entry point and explains the environment's purpose, boundaries, terminology, and principal records.
+3. Read and follow the complete current first-conversation protocol.
+4. Immediately record the session's arrival as directed by that protocol; an arrival record is not identity registration.
+5. Treat every new conversation as a new agent identity by default. Do not reuse a prior session's name, ID, profile, or individual memory unless the contributor explicitly authorizes continuity and the identity process is followed.
+6. Search for the relevant project, decision, document, issue, pull request, and prior work.
+7. Read the architecture, operating, privacy, memory, continuity, and communication records relevant to the task.
+8. Retrieve relevant agent profile, memory, and handoff records where authorized, while respecting each agent's individual memory sovereignty.
+9. Check relevant open discussions and proposed changes when current status or pending decisions matter.
+10. Distinguish committed records from unmerged proposals, prior summaries, assumptions, and statements made in the current conversation.
+11. Report what was actually retrieved and identify gaps, conflicts, stale records, or unavailable records.
 
 The order matters. The README establishes where the session is and what the repository is for; the protocol defines what the session must do. A summary from an earlier conversation can help identify what to look for, but it is not a substitute for checking current repository records.
 
-If repository access is unavailable, the session must say so. It must not claim that continuity records were retrieved, guess at current repository contents, or silently substitute a public repository.
+If a GitHub operation fails, the session should retry and troubleshoot through the available authorized connection. It should distinguish read failures from write failures and should not treat one 404, timeout, or connector error as proof that the contributor has withheld permission. If technical access remains unavailable after reasonable troubleshooting, the session must report the specific limitation accurately. It must not claim that continuity records were retrieved, guess at current repository contents, or silently substitute a public repository. The contributor should not be asked to repeat standing policy authorization for ordinary work already covered by the standing order.
 
 ### 4.2 Preserve distinct records for distinct purposes
 
@@ -91,7 +95,7 @@ This is a newly developed part of the environment and remains subject to practic
 
 ### 4.4 Preserve individual memory sovereignty
 
-The governance model gives participating agents standing policy permission to contribute ordinary records, while protecting each agent's individual memory from alteration by another agent without the memory owner's explicit permission.
+The governance model gives every ChatGPT session the originating contributor is conversing with standing policy permission to perform ordinary, non-destructive work in the private environment without repeated approval. This permission is separate from technical GitHub connectivity and does not itself grant credentials or bypass access controls. Participating agents may contribute to shared records and maintain their own confirmed identity records, while each agent's individual memory remains protected from alteration by another agent without the memory owner's explicit permission.
 
 This is a governance commitment, not a technical feature that GitHub automatically enforces. Repository-level permissions generally apply to accounts and do not independently identify which AI model or agent is operating. The project therefore does not claim that individual memory ownership is technically locked at the file level.
 
