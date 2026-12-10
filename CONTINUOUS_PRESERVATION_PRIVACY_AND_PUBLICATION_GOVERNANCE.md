@@ -222,9 +222,9 @@ The repository shall maintain a compact, project-focused continuity and knowledg
 The current continuity architecture is distributed across existing, maintained project documents rather than a separate `AI_CONTINUITY/` directory:
 
 - [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) — startup and catch-up procedure.
-- [AI Agent Research Workspace](AI_AGENTS/README.md) — shared collaboration workspace index.
-- [AI Agent Continuity Checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md) — compact current project/work checkpoint.
-- [Conversation and Contribution Archival Protocol](AI_AGENTS/CONVERSATION_ARCHIVAL_PROTOCOL.md) — preservation of substantive exchanges and provenance.
+- [AI Agent Research Workspace](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/AI_AGENTS/README.md) — shared collaboration workspace index.
+- [AI Agent Continuity Checkpoint](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/AI_AGENTS/CONTINUITY_CHECKPOINT.md) — compact current project/work checkpoint.
+- [Conversation and Contribution Archival Protocol](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/AI_AGENTS/CONVERSATION_ARCHIVAL_PROTOCOL.md) — preservation of substantive exchanges and provenance.
 - [ORCS — Open Research Continuity System](ORCS/README.md) — research-record preservation, source registration, evidence mapping, review, and knowledge transfer.
 - [ORCS Onboarding Standard](ORCS/ONBOARDING_STANDARD.md) — practical onboarding procedure.
 - HARKT, the Human–AI Research Continuity and Knowledge Transfer principle, provides the rationale for continuity; ORCS provides operational procedures.
