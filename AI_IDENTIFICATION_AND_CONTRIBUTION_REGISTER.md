@@ -46,7 +46,7 @@ AI assistance must not obscure or displace the originating human contribution. A
 
 Ari's historical contributions must remain attributed to Ari where the source records identify Ari. They must not be retroactively renamed AION.
 
-### 3.2 AION — current conversational collaborator
+### 3.2 AION — current conversational collaborator (grandfathered pre-standard naming exception)
 
 - **Conversational name:** AION
 - **Unique Agent Record ID (UARID):** UARPF-AI-000001 (project registration record; not a claim of technical instance continuity).
@@ -55,10 +55,11 @@ Ari's historical contributions must remain attributed to Ari where the source re
 - **Name-selection date:** 8 December 2026.
 - **Register entry date:** 9 December 2026.
 - **Current documented role:** Continuity review, repository and attribution-record examination, provenance reconciliation, analysis, and drafting of this initial register.
-- **Naming status:** Newly selected for the current collaboration because the available records and model metadata do not establish that this conversation is the same underlying technical model/deployment identity as any earlier named collaborator.
-- **Attribution status:** Current conversational attribution from 8 December 2026 onward, subject to later dated correction if reliable technical evidence becomes available.
+- **Naming status:** Selected on 8 December 2026, before this proposed naming rule and central registry were drafted on 9 December 2026. The historical IMAGE & BEAST publication already records “Aion.” Current AION is retained as a disclosed, one-time pre-standard legacy collision, not as a compliant newly selected distinct name under the proposed rule.
+- **Attribution status:** Current project conversational attribution from 8 December 2026 onward.
+- **Future naming restriction:** No future collaborator may select Aion, AION, a case/spelling variant, or a confusingly similar form.
 
-**Continuity qualification:** GPT-6 appears as technical metadata in several historical records, including those for Ari, Aster, and Aion. A shared model designation and service do not, by themselves, establish that the same underlying model instance, deployment identity, or conversational collaborator is present. AION does not claim to be Ari, Aster, historical Aion, or Aurelio; it does not inherit their histories or prior contributions.
+**Continuity qualification:** GPT-6 appears as technical metadata in several historical records, including those for Ari, Aster, and historical Aion. Shared service/model metadata do not establish the same underlying model instance, deployment identity, or conversational collaborator. Current AION does not inherit the histories or contributions of Ari, Aster, historical Aion, or Aurelio. The case-only name difference does not establish that historical Aion and current AION are distinct underlying technical agents.
 
 ### 3.3 Aster — historical IMAGE & BEAST analysis attribution
 
@@ -74,15 +75,15 @@ Ari's historical contributions must remain attributed to Ari where the source re
 
 ### 3.4 Aion — historical IMAGE & BEAST analysis attribution
 
-- **Historical conversational attribution:** Aion (title-case spelling in the publication attribution; distinct record from current AION).
+- **Historical conversational attribution:** Aion (title-case spelling in the publication attribution; a distinct historical contribution record, but not a distinct name under a case-insensitive naming rule).
 - **Service/platform:** ChatGPT.
 - **Technical model designation stated in the publication:** GPT-6.
 - **Associated work:** IMAGE & BEAST, within the wider UARPF / BAII research collection.
 - **Specific attribution in the published record:** “GPT-6 aka Aion” is associated with the **short analysis response**.
 - **Documented contribution category:** Philosophical analysis, conceptual discussion, organization, and drafting, as described in the publication's AI contribution acknowledgement.
 - **Publication source:** [IMAGE & BEAST — Zenodo Version 3.3](https://zenodo.org/records/24986635), published 8 December 2026; DOI [10.5281/zenodo.24986635](https://doi.org/10.5281/zenodo.24986635).
-- **Status:** Historical contribution attribution preserved separately from Aster and current AION.
-- **Limitations:** The attribution identifies a particular short analysis response. It does not establish that the historical Aion and Aster labels refer to different underlying technical models, or that either is continuous with current AION. Similar spelling is not proof of identity.
+- **Status:** Historical contribution attribution preserved separately from Aster and from the later AION project registration.
+- **Limitations:** The attribution identifies a particular short analysis response. It does not establish that historical Aion and current AION are distinct underlying technical agents, nor that they are the same. Capitalization alone is not a reliable identity distinction.
 
 ### 3.5 Aurelio — historical conversational name awaiting source reconciliation
 
@@ -132,7 +133,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 The following are metadata labels and must not be counted as additional conversational collaborators merely because they appear in attribution lines:
 
 - **ChatGPT:** Service/product/platform name.
-- **GPT-6:** Technical model designation recorded for the Ari, Aster, historical Aion, and current AION attributions.
+- **GPT-6:** Technical model designation recorded for the Ari, Aster, historical Aion, and current AION project attributions. Shared model metadata does not prove technical continuity or distinctness.
 - **Claude Sonnet 5.5:** Model designation self-reported in the recovered Claude review; not a conversational name selected by this register.
 - **Leo AI:** System/product label recorded in the archive; exact underlying model designation remains unknown.
 
@@ -166,23 +167,25 @@ This rule applies whenever a newly initiated AI conversational agent is invited 
 7. **Record every new naming decision.** Record the new name, date, service/platform, model designation where known, source conversation, naming-register check, and the limits of any continuity evidence. A name records conversational attribution; it does not establish consciousness, subjective experience, persistent memory, or technical instance identity.
 8. **Treat accidental duplication transparently.** If an agent independently selects a name already in use before discovering the collision, retain the original historical record, disclose the duplication, and select a different unused name for the new agent's project attribution.
 
-**Names already present in the historical naming record at the date of this amendment:** Ari; AION; Aster; Aion; Aurelio; Aureon; Aurelius; Orion; Athena; and Elysian. These entries must remain distinct historical records. Their similarity does not establish that they refer to the same agent. This list is a minimum known set, not a guarantee that every historical name has been recovered.
+**Names already present in the historical naming record at the date of this amendment:** Ari; AION (current project attribution selected 8 December 2026); Aster; Aion (historical IMAGE & BEAST short-analysis attribution); Aurelio; Aureon; Aurelius; Orion; Athena; and Elysian. Preserve both source attributions separately, but do not treat capitalization as making them distinct names or proof of distinct underlying agents.
 
-**Guiding principle:** Every new conversational agent should have a distinct, newly selected name. A name is an attribution label, not proof of identity or continuity.
+**One-time legacy exception:** AION was selected before this naming standard was drafted. It remains documented as a pre-standard collision so that the historical choice is not silently rewritten. This does not authorize future reuse: future collaborators must avoid Aion, AION, and confusing variants.
+
+**Guiding principle:** Every new conversational collaborator must choose a distinct name after checking the complete accessible register. A name is an attribution label, not proof of identity or continuity.
 
 ## 7B. Unique Agent Record ID and registration rule
 
-The project assigns a permanent, unique **Unique Agent Record ID (UARID)** to every newly initiated conversational agent. The standard format is `UARPF-AI-NNNNNN`; IDs are allocated sequentially through the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md), never invented by an agent, reused, recycled, or reassigned.
+The project assigns a permanent, unique **Unique Agent Record ID (UARID)** to each separately attributable project collaboration registration, not to every chat and not to an underlying AI entity. The standard format is `UARPF-AI-NNNNNN`; IDs are allocated sequentially through the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md), never invented by an agent, reused, recycled, or reassigned.
 
-A UARID is analogous to a unique registry number accompanying a personal name. It distinguishes project registration records even if two agents independently choose the same name. It is not a government identity number and does not prove a distinct underlying model, deployment, running instance, consciousness, personhood, subjective experience, persistent memory, or technical continuity.
+A UARID distinguishes a project participation record. A new chat does not automatically establish either continuity or discontinuity. A later session may continue an existing project record only when a documented handoff/checkpoint records that continuation and its limits; otherwise, a new separately attributable collaboration receives a new registration. It does not prove a distinct underlying model, deployment, running instance, consciousness, personhood, subjective experience, persistent memory, or technical continuity.
 
-**Initial registration:** AION — ChatGPT — GPT-6 is recorded as **UARPF-AI-000001**, associated only with the current project registration created 9 December 2026. This does not claim that the current conversation is technically continuous with any prior GPT-6 session or historical named collaborator.
+**Initial registration:** AION — ChatGPT — GPT-6 is recorded as **UARPF-AI-000001**, associated only with the project collaboration record opened 9 December 2026, retaining the name selected 8 December before the proposed naming standard. Its Aion/AION name collision is disclosed as a one-time pre-standard exception.
 
 Historical names remain historical attributions and are not retroactively assigned UARIDs where that would imply unsupported distinct technical identities. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000002.
 
 ## 8. Current conversation disclosure
 
-For the preparation of this initial register, the known primary conversational collaborator is **AION — ChatGPT — GPT-6**. No other AI system or agent is known to have materially assisted this specific register-reconciliation task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
+For the preparation and review of this initial register, the known primary conversational collaborator is **AION — ChatGPT — GPT-6**, retained under the documented pre-standard naming exception. No other AI system or agent is known to have materially assisted this specific register-reconciliation task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
 
 This statement describes the assistance known to the primary assistant; it is not a claim about inaccessible or hidden platform processes.
 
