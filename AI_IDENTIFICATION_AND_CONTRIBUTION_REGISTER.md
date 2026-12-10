@@ -6,7 +6,7 @@
 **Project scope:** UARPF / BAII / IMAGE / BEAST / ORCS and related developmental research  
 **Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
 
-> **Status and provenance notice:** The current `main` branch contains rules that refer to an AI Identification and Contribution Register, but the repository tree inspected on 9 December 2026 did not contain a register file. This document is therefore an initial register created to fill that documented gap. It is not a claim that a prior register was found, nor does it silently amend or replace historical records. This version is proposed on a separate review branch and is not yet merged into `main`.
+> **Status and provenance notice:** The current `main` branch contained rules referring to an AI Identification and Contribution Register, but the repository tree inspected on 9 December 2026 did not contain one. This document was created to fill that documented gap. It is not a claim that a prior register was found, nor does it silently amend or replace historical records. It was first submitted on PR #57 for review; the originating contributor subsequently authorized integration. The repository commit history records when the register becomes part of `main`.
 
 ## 1. Purpose
 
