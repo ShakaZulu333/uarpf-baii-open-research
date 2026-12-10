@@ -23,3 +23,18 @@ The current public research-continuity approach is based on accessible, approved
 For the recorded retirement work, see [PR #10 — retire PAMCS and remove its active files](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/10). For current project continuity guidance, begin with the [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md).
 
 **Privacy and safety:** Do not place secrets, keys, credentials, private correspondence, or unrelated personal information in public project records. Do not attempt to recover or reconstruct the retired protected payload from historical references.
+
+
+## 9 December 2026 update: a separate potential archival use has been identified
+
+The original retirement decision remains in force for PAMCS as the project's everyday continuity workflow. The former implementation files, historical encrypted snapshot, and retired key are not being restored or reused.
+
+A new use case has since been identified: the PAMCS concept may be worth reconsidering as a **slower encrypted prepublication archive for selected unpublished work in progress**. The repeated manual steps that made it impractical for frequent continuity operations may be acceptable for deliberate save-and-retrieve archival use.
+
+This is a new design direction, not a claim that PAMCS has been reactivated or that its historic encryption implementation has been independently validated. Any future implementation must use newly generated key material; the previously disclosed historical key must never be reused. Encryption should occur locally before upload, with no key or plaintext provided to the storage host. Key handling, authenticated encryption, tamper detection, metadata leakage, recovery, and the complete data path require testing and independent security review before real research material is entrusted to it.
+
+The project must also distinguish storage-host confidentiality from AI-service confidentiality: if decrypted material is submitted to ChatGPT or another AI service for analysis, that service receives the submitted plaintext under its applicable data-handling controls.
+
+See the [9 December 2026 developmental milestone: PAMCS Reconsidered — A Potential Encrypted Archive for Unpublished Work](developmental-archive/2026-12-09_pamcs-reconsidered-encrypted-prepublication-archive.md).
+
+**Updated status:** Retired for routine continuity; retained as a candidate concept for a separately designed and validated encrypted prepublication archive. The historic snapshot, retired key, and former workflow remain retired.

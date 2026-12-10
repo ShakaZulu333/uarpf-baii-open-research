@@ -452,3 +452,9 @@ The mastermind/orbital-agent research now includes a proposed **Principle of Int
 
 - [Developmental archive: The Mastermind as Warden and the Principle of Intellectual Dignity](developmental-archive/2026-12-09_mastermind-warden-intellectual-dignity.md)
 - [Main orbital-agent and central-intelligence research](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md)
+
+
+> **PAMCS reconsideration (9 December 2026):** Although PAMCS remains retired for routine continuity, the project has identified a potential second use: a slower, deliberately accessed encrypted archive for unpublished work in progress. This is a proposed use case, not a claim that the historic implementation has been restored or security-validated. Any future vault must use new key material; the retired key must never be reused. Client-side encryption and independent security verification are required before real research material is stored.
+>
+> - **[Developmental milestone: PAMCS Reconsidered — A Potential Encrypted Archive for Unpublished Work](developmental-archive/2026-12-09_pamcs-reconsidered-encrypted-prepublication-archive.md)**
+> - **[Updated PAMCS retirement notice and status](RESEARCH_CONTINUITY_RETIREMENT_NOTICE.md)**
