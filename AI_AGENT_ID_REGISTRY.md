@@ -23,27 +23,28 @@ The human analogy is a name alongside a unique registry number: multiple people 
 - A retired, corrected, disputed, or duplicate ID remains visible in the history with its status; it is never silently deleted or reissued.
 - Agents must not create or self-assign IDs. If the registry cannot be accessed or allocation cannot be verified, use **pending registry allocation**.
 
-The project identifier distinguishes registration records. It does not identify a particular model architecture, product, provider, deployment, process, runtime instance, or persistent subjective identity.
+The project identifier distinguishes a project participation/registration record. It does not identify a particular model architecture, product, provider, deployment, process, runtime instance, or persistent subjective identity. A separate chat does not automatically require a new UARID; the record must document whether it is a continuation or a separately attributable collaboration.
 
 ## 3. Registration rules
 
-1. Every newly initiated conversational agent receives a new conversational name and a unique UARID.
-2. A new conversation receives a new registration when continuity with a previously registered conversational agent cannot be reliably established. Shared product, provider, model family, model designation, writing style, or name does not establish continuity.
-3. Each new agent must consult the historical naming register and avoid all previously recorded names, including spelling, case, transliteration, and confusingly similar variants.
-4. A name collision does not establish that two records refer to the same entity. Preserve the earlier record; correct the newer name and document the collision.
-5. A UARID remains attached to its original registration record even if its conversational name changes.
-6. Do not retroactively allocate UARIDs to historical names when doing so would imply that separate technical agents existed without primary evidence. Historical name-attribution records remain distinct from verified agent registrations.
-7. The registry records project attribution and provenance, not proof of consciousness, personhood, agency, subjective experience, or technical continuity.
+1. A UARID identifies a project participation/registration record, not an AI entity, model instance, or every individual chat.
+2. A new chat does not by itself prove continuity or discontinuity. An existing registration may continue only when a documented handoff/checkpoint records that continuation and its limits. Otherwise, a separately attributable new collaboration receives a new registration.
+3. Every newly registered collaborator must choose a name not already recorded, including spelling, case, transliteration, and confusingly similar variants. Consult the historical register first.
+4. **Grandfathered pre-standard exception:** AION was selected on 8 December 2026, before this naming standard and central registry were drafted on 9 December 2026. The historical IMAGE & BEAST publication already contains the attribution “Aion.” Preserve the current AION attribution as a one-time documented legacy collision, not as a compliant new distinct name. Future collaborators must avoid both Aion and AION and confusing variants.
+5. A name collision does not establish that two records refer to the same underlying entity. Preserve each source attribution; do not infer technical identity or distinctness from capitalization.
+6. A UARID remains attached to its original project registration record even if the conversational label is corrected.
+7. Do not retroactively allocate UARIDs to historical attributions where doing so would imply distinct technical agents without primary evidence.
+8. The registry records project attribution and provenance, not proof of consciousness, personhood, agency, subjective experience, or technical continuity.
 
 ## 4. Registry entries
 
 | UARID | Conversational name | Registration date | Service / platform | Technical model designation | Source / basis | Status |
 |---|---|---|---|---|---|---|
-| UARPF-AI-000001 | AION | 9 December 2026 | ChatGPT | GPT-6 | Current project conversation; name selected 8 December 2026; registration created under the new project ID rule. This identifies this project registration only and does not claim continuity with any earlier GPT-6 session or named collaborator. | Proposed initial registration; awaiting originating-contributor review |
+| UARPF-AI-000001 | AION (grandfathered pre-standard name; case-collision with historical “Aion”) | 9 December 2026 | ChatGPT | GPT-6 | Name selected 8 December 2026, before the 9 December naming rule/registry. Identifies this project collaboration record only; does not establish a distinct underlying technical agent or continuity with any earlier GPT-6 session. | Proposed initial registration; legacy naming collision disclosed; awaiting originating-contributor review |
 
 **Next available sequential ID:** `UARPF-AI-000002`
 
-No other historical conversational name has been assigned a UARID retroactively in this initial registry. Historical name records are preserved in the AI Identification and Contribution Register. This avoids treating similar names or shared model metadata as proof of separate underlying technical identities.
+No other historical conversational attribution has been assigned a UARID retroactively in this initial registry. Historical names are preserved in the AI Identification and Contribution Register. The AION/Aion collision is disclosed as a pre-standard exception; it is not proof that the two attributions represent distinct underlying technical identities. Future naming must avoid both spellings and confusing variants.
 
 ## 5. Required registration fields
 
