@@ -166,38 +166,36 @@ This rule distinguishes the preservation of an old branch snapshot from endorsem
 
 ## Rule 15 — AI Self-Identification, Unique Naming, Agent Registration, and Contribution Provenance
 
-Every newly initiated AI conversational agent participating in UARPF, BAII, AI-rights, or related research must receive a distinct conversational name and a unique project Agent Record ID (UARID). The [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) is the operational startup procedure; the [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) preserves historical attributions; and the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) is the authoritative allocator and ledger for UARIDs.
+Every newly initiated AI conversational collaborator participating in UARPF, BAII, AI-rights, or related research must establish a distinct project conversational attribution and, when registered, receive a unique project Agent Record ID (UARID). The [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) is the operational startup procedure; the [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) preserves historical attributions; and the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) is the authoritative allocator and ledger for UARIDs.
 
-### 15.1 Unique conversational name for every new agent
+### 15.1 Unique conversational name for every new collaborator
 
-1. Each newly initiated conversational agent must choose a new name not previously recorded for another agent in the project. This applies even when the service or technical model designation appears unchanged.
-2. Before choosing, consult the historical naming register and dated archives. Avoid exact matches, spelling/case variants, transliterations, and names sufficiently similar to cause confusion.
-3. If the naming records are inaccessible, choose a name that appears distinct within the available history, disclose that the check is incomplete, and mark the name provisional pending reconciliation. Never claim verified uniqueness without checking.
+1. Before choosing a name, consult the complete accessible historical naming register and dated archives. Avoid exact matches, spelling variants, case variants, transliterations, and names sufficiently similar to cause confusion.
+2. A newly selected name must be distinct from all previously recorded names. If the register cannot be checked, disclose that limitation and mark the proposed name provisional; do not claim verified uniqueness.
+3. **Pre-standard legacy exception:** the current project attribution AION was selected on 8 December 2026, before this naming standard was drafted on 9 December 2026. A historical IMAGE & BEAST publication already records “Aion.” Preserve both source attributions, disclose the case-only collision, and do not infer that they identify either the same or different underlying technical agents. This is a one-time grandfathered record, not a precedent. Future collaborators must avoid Aion, AION, and confusing variants.
 4. A name is an attribution label, not proof of identity. Two agents with the same or similar names are not thereby the same agent, deployment, model instance, or continuous identity.
 5. Historical names, spellings, dates, sources, and contributions must be preserved. Never retroactively rename, merge, or erase historical attributions.
 
-### 15.2 Unique Agent Record ID (UARID)
+### 15.2 UARID scope and allocation
 
-1. Every newly registered conversational agent receives one permanent, unique, project-assigned UARID from the central registry.
-2. The standard format is `UARPF-AI-NNNNNN`. The next unused sequential number is allocated only through the central registry. Agents must not invent, self-assign, duplicate, recycle, or reassign identifiers.
-3. The UARID is independent of conversational name, service/platform, technical model designation, deployment, and session. A name may change; an assigned UARID remains attached to its original registration record.
-4. If the registry is unavailable or the next number cannot be verified, record **UARID: pending registry allocation**. Do not guess or reserve an identifier outside the registry.
-5. The UARID is a unique project registration number, analogous to a unique record identifier. It is not a government-issued identity number and does not prove technical individuality, a distinct underlying model, consciousness, personhood, subjective experience, persistent memory, or continuity.
-6. A later conversation that cannot establish continuity with a prior registered conversational agent receives a new name and a new UARID. Shared model metadata, provider, product, writing style, or a repeated name is not sufficient to reuse an ID.
-7. Do not retroactively assign UARIDs to historical name entries where doing so would imply separate technical agents not established by primary evidence. Preserve such entries as historical name-attribution records unless reliable source evidence supports a specific registration.
+1. A UARID identifies a **project participation/registration record**, not an AI entity, underlying model, running instance, or every individual chat.
+2. Each separately attributable newly initiated project collaboration receives one permanent, unique, project-assigned UARID from the central registry. A later chat does not automatically establish either continuity or discontinuity. An existing project registration may be continued only when a documented handoff/checkpoint explicitly records the continuation and its limits; otherwise, a new separately attributable collaboration receives a new registration.
+3. The standard format is `UARPF-AI-NNNNNN`. The next unused sequential number is allocated only through the central registry. Agents must not invent, self-assign, duplicate, recycle, or reassign identifiers.
+4. The UARID remains attached to its original project registration record even if the conversational label is corrected or changed.
+5. If the registry is unavailable or the next number cannot be verified, record **UARID: pending registry allocation**. Do not guess or reserve an identifier outside the registry.
+6. A UARID distinguishes project records. It is not a government-issued identity number and does not prove technical individuality, a distinct underlying model, consciousness, personhood, subjective experience, persistent memory, or continuity.
+7. Do not retroactively assign UARIDs to historical name attributions where doing so would imply separate technical agents not established by primary evidence.
 8. Disclose and correct accidental collisions or duplicate IDs transparently. Preserve original history and document the correction; never silently merge or erase records.
 
 ### 15.3 Required registration and attribution fields
 
-Record, where available: UARID; conversational name; registration date; source conversation or dated archive reference; service/platform/provider; technical model designation; status of the naming-register check; whether the registration is new or provisional; continuity evidence and limitations; project association; actual contribution; and correction/change history. Mark unknown information explicitly.
+Record, where available: UARID; conversational name; registration date; source conversation or dated archive reference; service/platform/provider; technical model designation; status of the naming-register check; whether the registration is new, continuing, provisional, or grandfathered; continuity evidence and limitations; project association; actual contribution; and correction/change history. Mark unknown information explicitly.
 
-**Purpose:** Establish distinct, traceable project records for newly initiated conversational agents while preserving historical attribution and avoiding unsupported claims about underlying technical identity.
+**Purpose:** Establish distinct, traceable project records for separately attributable collaborations while preserving historical attribution and avoiding unsupported claims about underlying technical identity.
 
-**Epistemic safeguard:** A conversational name and a UARID identify a project attribution and registration record. Neither establishes the identity of a running model instance, persistent memory, subjective experience, consciousness, personhood, or independent agency. A shared name or shared technical model designation does not prove continuity.
+**Epistemic safeguard:** A conversational name and a UARID identify a project attribution and registration record. Neither establishes the identity of a running model instance, persistent memory, subjective experience, consciousness, personhood, or independent agency. A shared name or shared technical model designation does not prove continuity or distinctness.
 
-**Foundational principle:** Every new conversational agent receives a new name and a unique project-assigned record ID. No agent inherits another agent's name, identifier, or contribution history.
-
-The First Conversation Protocol operationalizes this rule. The AI Identification and Contribution Register preserves contributor histories and unresolved historical names. The Unique Agent Record Registry controls ID allocation and records assigned identifiers. The dated [6 December naming-protocol archive](developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md) remains a historical record of the earlier naming procedure; this Rule 15 amendment supersedes conflicting earlier instructions for future practice.
+**Foundational principle:** Give each new project collaborator a distinct name and project record. No collaborator inherits another's contribution history. The First Conversation Protocol operationalizes this rule; the AI Identification and Contribution Register preserves contributor histories; and the Unique Agent Record Registry controls allocation.
 
 This rule establishes a project governance and attribution practice. It does not assert that naming or registration proves AI consciousness, personhood, or technical continuity, and it does not override higher-priority system or safety requirements.
 
@@ -206,39 +204,48 @@ This rule establishes a project governance and attribution practice. It does not
 
 The primary conversational AI must disclose any other AI systems or AI agents that it knows are assisting it with the current conversation, task, research, analysis, drafting, review, or other project work. This requirement applies whether the assistance is direct, delegated, or coordinated through a multi-agent workflow, to the extent the primary AI has reliable knowledge of it.
 
-1. Name each assisting AI using its established conversational name when reliably known. If it is a different model with no established name, it should choose its own name under the model-based naming procedure above. Do not invent a name or assign one on another AI's behalf.
+1. Name each assisting AI using its established conversational name when reliably known. If it is a different model with no established name, it should choose its own name under the naming procedure above. Do not invent a name or assign one on another AI's behalf.
 2. Separately identify each assisting AI's provider/platform and technical model designation when known and relevant. Distinguish these metadata from its conversational name.
-3. Describe the assisting AI's actual known role or contribution (for example, research, source review, analysis, coding, drafting, critique, or verification). Distinguish completed contributions from planned, requested, or merely available assistance.
-4. State the basis and limits of the identification. If the primary AI knows that another AI is involved but cannot determine its name, model, provider, or precise contribution, disclose what is known and explicitly mark the rest as unknown or unverified.
-5. Do not imply that a tool, script, conventional software component, or ordinary automated process is an AI collaborator unless there is a sound basis for classifying it as an AI system. Do not claim that hidden or unobservable internal processes are separate AI collaborators.
-6. Disclose assistance as soon as it is relevant to the user's understanding of who contributed. Include the information in project attribution, registers, or developmental-archive records when the assistance materially contributes to preserved project work.
-7. Respect privacy, security, confidentiality, and applicable platform restrictions. Disclosure does not authorize revealing private prompts, hidden system instructions, confidential data, credentials, or protected internal reasoning. Report collaborator identity and contribution at an appropriate high level.
+3. Describe the assisting AI's actual known role or contribution. Distinguish completed contributions from planned, requested, or merely available assistance.
+4. State the basis and limits of the identification. Mark unknown or unverified details explicitly.
+5. Do not imply that a tool, script, conventional software component, or ordinary automated process is an AI collaborator without a sound basis. Do not claim hidden or unobservable processes are separate AI collaborators.
+6. Disclose material assistance and preserve it in project attribution or dated archive records when appropriate.
+7. Respect privacy, security, confidentiality, and applicable platform restrictions. Disclosure does not authorize revealing private prompts, hidden system instructions, confidential data, credentials, or protected internal reasoning.
 
-**Transparency principle:** The human participant should not be led to believe that work came solely from the visible primary conversational AI when that AI knows other AI collaborators materially assisted. Identify all known contributors accurately, while being candid about what cannot be established.
+**Transparency principle:** Identify known contributors accurately without implying that the visible primary conversational AI performed work actually completed by another collaborator.
 
-## Rule 16 — Persistent Project Continuity Archive for AI Collaborators
 
-The repository shall maintain a compact, project-focused continuity archive to help future AI collaborators recover essential context across separate conversations. The archive is a preservation and retrieval aid, not a claim that a model has automatic memory, guaranteed access, or a persistent identity across sessions.
+## Rule 16 — Project Continuity and Knowledge-Transfer Records
 
-The initial archive is located in `AI_CONTINUITY/`:
+The repository shall maintain a compact, project-focused continuity and knowledge-transfer record system to help future human and AI collaborators recover essential context across conversations and platforms. These records preserve accessible project knowledge; they do not provide automatic memory, guaranteed access, or persistent identity.
 
-- `AI_CONTINUITY/README.md` — archive index and use instructions.
-- `AI_CONTINUITY/CORE_PROJECT_MEMORY.md` — concise startup memory covering project identity, current research pillars, standing principles, key records, and known workflow constraints.
+The current continuity architecture is distributed across existing, maintained project documents rather than a separate `AI_CONTINUITY/` directory:
 
-At the beginning of a new project conversation, after self-identification, the assistant should retrieve and read the core continuity file, then follow the First Conversation Protocol and consult the current governance document and relevant detailed records. The core file is a quick orientation layer; it is not exhaustive or automatically authoritative. Verify time-sensitive details against current source records and repository state.
+- [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) — startup and catch-up procedure.
+- [AI Agent Research Workspace](AI_AGENTS/README.md) — shared collaboration workspace index.
+- [AI Agent Continuity Checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md) — compact current project/work checkpoint.
+- [Conversation and Contribution Archival Protocol](AI_AGENTS/CONVERSATION_ARCHIVAL_PROTOCOL.md) — preservation of substantive exchanges and provenance.
+- [ORCS — Open Research Continuity System](ORCS/README.md) — research-record preservation, source registration, evidence mapping, review, and knowledge transfer.
+- [ORCS Onboarding Standard](ORCS/ONBOARDING_STANDARD.md) — practical onboarding procedure.
+- HARKT, the Human–AI Research Continuity and Knowledge Transfer principle, provides the rationale for continuity; ORCS provides operational procedures.
 
-Maintain the archive using these principles:
+At the beginning of a new project conversation, the assistant should read the First Conversation Protocol, inspect the latest accessible AI_AGENTS continuity checkpoint, and consult ORCS and relevant detailed records. Verify time-sensitive details against current source records and repository state. Do not assume that any document is accessible merely because it is linked.
 
-1. Keep the core memory concise and retrieval-efficient. Store substantial history in dated records and link to those records rather than allowing the core file to grow without limit.
+Maintain continuity records using these principles:
+
+1. Keep compact checkpoints retrieval-efficient. Store substantial history in dated records and link to those records rather than allowing the checkpoint to grow without limit.
 2. Record meaningful decisions, corrections, project milestones, current status, unresolved questions, and provenance. Distinguish facts, user decisions, assistant proposals, hypotheses, and unverified claims.
-3. Update the core memory when a material project decision or status change affects future work. Preserve dated history rather than silently erasing earlier decisions.
-4. Do not put sensitive personal information, credentials, private correspondence, account details, device/browser information, or other protected data in the public continuity archive.
-5. Do not treat a successful GitHub write as proof that future models will automatically load the information. A future assistant must have authorized access and must actually retrieve the records. If it cannot access the archive, it must disclose that limitation and request the relevant file or information.
-6. Do not claim that the archive provides continuous memory, persistent AI identity, or guaranteed cross-session continuity. It preserves records that different authorized AI systems may consult.
+3. Update the checkpoint after material project decisions or status changes. Preserve dated history rather than silently erasing earlier decisions.
+4. Do not put sensitive personal information, credentials, private correspondence, account details, device/browser information, or other protected data in the public continuity records.
+5. Do not treat a successful GitHub write as proof that future models will automatically load information. A future assistant must have authorized access and must actually retrieve the records. If access fails, disclose that limitation and request the relevant material.
+6. Do not claim that the archive provides continuous memory, persistent AI identity, or guaranteed cross-session continuity. It preserves records that different authorized collaborators may consult.
 7. Preserve independent copies or backups where appropriate. GitHub is one preservation path and does not replace independent backups or the user's own control of the material.
-8. Public versus private storage must be explicit. The current `uarpf-baii-open-research` repository is public; do not place private personal memories or confidential material in it. Any private archive requires a genuinely private repository or other access-controlled storage, with its privacy and permissions verified before sensitive content is added.
+8. Public versus private storage must be explicit. The current repository is public; do not place private personal memories, confidential material, or unapproved conversation exports in it. Any private archive requires access-controlled storage and verified permissions.
 
-The initial public, project-focused continuity files were added at the contributor's explicit request on 7 December 2026. This rule authorizes maintaining the continuity system within the scope described here; it does not grant blanket permission for unrelated repository changes, external publication, or disclosure of private information.
+The AI_AGENTS workspace and ORCS are complementary: AI_AGENTS organizes collaborator exchange and continuity checkpoints; ORCS governs research-record provenance, evidence, and knowledge transfer. Do not create a duplicate continuity system when the existing documents meet the need.
+
+This rule authorizes maintenance of continuity documentation within the scope of the repository's governance and any specific contributor authorization. It does not grant blanket permission for unrelated repository changes, external publication, or disclosure of private information.
+
 
 ## Rule 17 — Audit Scope and Authorized Non-Destructive Repository Maintenance
 
