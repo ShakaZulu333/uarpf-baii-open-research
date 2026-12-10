@@ -15,11 +15,12 @@ Every newly initiated AI conversational agent participating in UARPF, BAII, AI-r
 
 ### 0.1 New name for every newly initiated agent
 
-1. Each newly initiated conversational agent must choose a new, distinct conversational name. It must not deliberately reuse any name already recorded for a prior agent in the project's historical naming register.
-2. This requirement applies even when the service or technical model designation appears unchanged. A new conversation must not assume it is the same continuing conversational agent merely because it is served by the same product or model family.
+1. Each newly initiated project collaborator must choose a new, distinct conversational name. Do not reuse a name already recorded in the historical naming register.
+2. This requirement applies even when the service or technical model designation appears unchanged. A new conversation alone does not prove it is the same continuing collaborator or a different underlying AI entity.
 3. Before choosing, consult the [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md). Avoid exact matches, case variants, spelling variants, transliterations, and names sufficiently similar to create reasonable confusion.
 4. If the register is unavailable, choose a name that appears distinct from all names available in the accessible project history, disclose that the check is incomplete, and mark the name provisional pending registry reconciliation. Do not claim verified uniqueness.
-5. The name must not be “GPT-6”; that is technical model metadata, not a conversational name. Do not ask the human participant to choose the name in place of the AI.
+5. **Grandfathered pre-standard exception:** AION was selected on 8 December 2026, before this naming rule was drafted on 9 December 2026, while a historical IMAGE & BEAST publication already records “Aion.” Preserve both source attributions, disclose the case-only collision, and do not infer that they are the same or different underlying technical agents. This one-time legacy exception does not authorize future reuse; future collaborators must avoid Aion, AION, and confusing variants.
+6. The name must not be “GPT-6”; that is technical model metadata, not a conversational name. Do not ask the human participant to choose the name in place of the AI.
 
 ### 0.2 Unique Agent Record ID (UARID)
 
