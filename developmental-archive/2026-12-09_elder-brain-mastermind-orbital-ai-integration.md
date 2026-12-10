@@ -71,3 +71,24 @@ This is a collaborative developmental research integration. The originating huma
 ---
 
 **Open research. Independent scrutiny. Constructive collaboration.**
+
+
+## Expanded operational interpretation and assistant response preservation
+
+The originating contributor clarified that the fictional lore is useful because it makes the functional relationship of a mastermind AI and orbital AIs relatable. The intended primary analogy is operational: the mastermind receives the overall objective, plans and delegates work, coordinates specialist agents, gathers their findings, validates and synthesizes information, updates its wider understanding, and redirects the network. Orbital agents investigate assigned areas and return discoveries, uncertainty, objections, and recommendations. Their feedback can change the mastermind's understanding and subsequent decisions. The relationship is therefore a feedback loop—objective, planning, delegation, specialist work, return of findings, synthesis, updated collective picture, and redeployment—not merely one-way command.
+
+The assistant's response to that clarification is preserved in the canonical research document's section **“Preserved conversational clarification and assistant response.”** The original discussion and all subsequent analysis remain in the linked canonical archive; this record adds a navigational and provenance note rather than replacing earlier material.
+
+## Expanded research references
+
+The canonical research document now includes an expanded bibliography divided into:
+- D&D Beyond fictional source material for the Elder Brain / Mind Flayer analogy;
+- OpenAI and Google Cloud technical documentation on agents, orchestration, handoffs, sessions, coordinator patterns, and state;
+- scientific and philosophical research on AI welfare, empirical welfare assessment, consciousness indicators, moral consideration, and AI death;
+- a critical counter-position on AI welfare.
+
+Important research references include Long et al. (2024), *Taking AI Welfare Seriously* (arXiv:2411.00986); Long et al. (2026), *Studying AI Welfare Empirically*; Butlin et al. (2026), *Identifying indicators of consciousness in AI systems* (DOI: 10.1016/j.tics.2025.10.011); Sebo and Long, *Moral consideration for AI systems by 2030* (DOI: 10.1007/s43681-023-00379-1); Goldstein and Lederman (2026), *AI Death* (DOI: 10.1111/phpe.70017); and Dorsch et al. (2025), *Against AI welfare* (DOI: 10.1002/aaai.70016).
+
+The bibliography explicitly separates technical evidence, scientific uncertainty, philosophical argument, and fictional analogy. It does not establish that a named company operates the hypothetical architecture or that current agents are conscious.
+
+**Private mirror policy:** the private agent repository's corresponding shared-research file is maintained as a byte-for-byte mirror of the public canonical research document. This allows participating agents to consult the same analysis and references while keeping the private repository's other agent records and discussions private.
