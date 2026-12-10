@@ -1,4 +1,46 @@
+## 2026-12-09 — Audit scope and non-destructive maintenance alignment
+
+**Status:** Proposed governance and operating-procedure amendments on PR #57; not merged into `main`.
+
+- Added Governance Rule 17 to distinguish routine Zenodo publication-level metadata audits from GitHub's active research-organization and maintenance role.
+- Clarified that routine Zenodo audits check titles, record identifiers, DOIs, versions, dates, descriptions, visible attribution/copyright, licensing, related identifiers, and cross-links; they do not require opening every deposited file.
+- Updated the First Conversation Protocol to permit non-destructive GitHub documentation maintenance when the originating contributor has separately authorized it, using separate branches and pull requests.
+- Explicitly retained approval boundaries for merges, releases, Zenodo edits, deletions, history rewrites, force pushes, branch protection, workflows, Pages, website files, and access/permission changes.
+- Corrected the claim that UARIDs are globally unique; they are unique within the project's central registry.
+- Added a Zenodo AI-disclosure check: disclose substantive AI assistance in the record description/acknowledgement, but do not list AI tools as creators/authors or contributors in Zenodo metadata, consistent with Zenodo's published depositor policy.
+- Clarified historical versus proposed current AI attribution in the governance, AI literacy, and startup documents, fixed a register typo, and identified Ari's ORCS contributions as historical while linking the central attribution register.
+
+These changes implement the originating contributor's 9 December 2026 audit instructions. They do not change `main`, publish a Zenodo record, or make the proposed Rule 15/17 policy effective before review and merge.
+
 # ORCS Change Log
+
+## 2026-12-09 — Public developmental record of agent naming and registration
+
+- Expanded the developmental archive to preserve the originating contributor's name/identifier analogy, the contributor's authorization to implement the rule, the assistant's communicated interpretation and safeguards, and the assistant's user-visible implementation report.
+- Added explicit public-record boundaries: user-visible explanations and decision rationale are documented; hidden internal chain-of-thought is not represented as public content.
+- Clarified that assistant-reported implementation status should be independently checked against repository commits, file contents, and pull-request state.
+- This addition documents the development process and does not alter the proposal's draft/unmerged status.
+
+## 2026-12-09 — Unique Agent Record ID and naming governance
+
+**Status:** Proposed project-wide governance amendment on PR #57; not yet merged into `main`.
+
+### Added and updated
+- Established a central [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md) using permanent sequential identifiers in the format `UARPF-AI-NNNNNN`.
+- Amended the First Conversation Protocol and Governance Rule 15 to require a distinct new conversational name and a unique project-assigned UARID for each newly initiated conversational agent.
+- Clarified that names, project registration IDs, service/platform metadata, technical model designations, and underlying runtime identity are separate concepts.
+- Added UARID provenance fields to ORCS onboarding, source-record, and provenance/change-control guidance.
+- Linked the central registry and historical AI Identification and Contribution Register from the project and ORCS indexes.
+- Recorded AION as initial project registration UARPF-AI-000001, without claiming technical continuity with earlier GPT-6 conversations.
+
+### Boundaries and limitations
+- Historical names and contributions are preserved; no unsupported UARIDs are assigned retroactively.
+- A UARID identifies a project registration record, not a government identity, technical model instance, consciousness, personhood, or persistent identity.
+- The next available ID is UARPF-AI-000002, subject to registry verification when the next registration occurs.
+- This is a manual, document-based registry. No automatic ID allocator or external identity service is implemented.
+- No Zenodo record, published document, website configuration, or `main` branch file is changed by this proposed PR update.
+- The amendment is not approved or effective as a merged repository policy until the originating contributor reviews and merges the PR.
+
 
 This log records material changes to the ORCS document package. It is not a substitute for Git commit history, and entries do not imply human approval, publication, or validation.
 
