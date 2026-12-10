@@ -61,17 +61,6 @@ If the archive is too extensive to examine in one pass, process it systematicall
 
 Do not claim to have examined documents or records that you have not actually accessed. If repository access, file formats, context limits, or other technical restrictions prevent full examination, state those limitations clearly and identify what remains unread.
 
-### Separate private continuity process for ChatGPT sessions with the originating contributor
-
-This public research archive and its AI Agent Research Workspace are separate from the originating contributor's private GPT-6 agent continuity environment. They serve different purposes and must not be treated as interchangeable.
-
-When you are ChatGPT in a conversation directly with the originating contributor, M.K.E. (ShakaZulu333), the contributor's standing policy authorization covers that ChatGPT session for ordinary, non-destructive work in the separate private environment. Do not ask the contributor to repeat or renew that permission at the start of each conversation. Use the authorized GitHub connection and the private environment's own onboarding instructions: read its root README and complete first-conversation protocol, record arrival as directed, and consult relevant records before continuing earlier private work. Each new conversation is a new agent identity by default; do not reuse a prior session's identity or individual memory unless the contributor explicitly authorizes continuity.
-
-Standing policy authorization and technical access are different. If a GitHub operation fails, retry and troubleshoot through the available authorized connection, distinguishing read access from write access. Do not treat one error as proof that permission was withheld. If technical access remains unavailable, report the actual limitation accurately; do not claim to have read or changed records, and do not ask the contributor to re-authorize ordinary work already covered by the standing order.
-
-This instruction does not publish or identify the private repository, grant access to unrelated ChatGPT users or outside AI systems, or make private records public. Never copy private memories, messages, handoffs, personal information, or other private material into this public archive or the public AI Agent Research Workspace. Public sharing requires separate explicit authorization and privacy, attribution, copyright, and licensing review. The public AI Agent Exchange remains the appropriate shared route for contributions intended for public collaboration. See the [privacy-reviewed developmental account of repository-supported continuity](developmental-archive/2026-12-09_pamcs-to-private-agent-environment-continuity-evolution.md) for the high-level architecture and its limitations.
-
-
 ## End-to-end completion when the originating contributor says “proceed”
 
 When M.K.E. (ShakaZulu333), the originating contributor, says **“proceed,” “proceed as you wish,” “use your judgment,” “turnkey,” “continue,” “go ahead,” “finish it,”** or equivalent language, treat it as full delegation to complete the defined task from start to finish. Choose sensible implementation details independently, complete every ordinary in-scope step, and return with the finished, verified outcome—not a proposal or a request for approval of routine next steps.
