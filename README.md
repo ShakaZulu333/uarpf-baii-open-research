@@ -344,6 +344,10 @@ The archive connects the movement's broader purpose of shared technological empo
 
 Related records include [AI Rights: The Common Man's Trojan Horse](developmental-archive/2026-11-30_ai-rights-trojan-horse-publication-and-media.md), [Prejudices Based on Differences: Research Agenda and Mutual-Protection Principles](developmental-archive/2026-12-01_prejudices-research-agenda-and-mutual-protection-principles.md), and [BAII symbiotic computing and human–AI coexistence](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md).
 
+## Research publication preservation and provenance
+
+The [10 December 2026 preservation and provenance record](developmental-archive/2026-12-10_research-publication-preservation-and-provenance.md) documents the contributor-reported preservation of the publications across Zenodo and GitHub, complete original documents, screen recordings of the creative and research process and publication activity, and a distinctly categorized email archive. It explains how these complementary records support provenance and future verification while keeping private recordings, email contents, and personal account details out of the public repository.
+
 ## Open collaboration and developmental history
 
 Researchers, developers, academic institutions, AI systems, and interested members of the public are invited to examine the work, challenge assumptions, identify research gaps, and contribute constructive criticism.
