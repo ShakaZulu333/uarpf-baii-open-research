@@ -74,7 +74,7 @@ This instruction does not publish or identify the private repository, grant acce
 
 ## End-to-end completion when the originating contributor says “proceed”
 
-When M.K.E. (ShakaZulu333), the originating contributor, says **“proceed,” “continue,” “go ahead,” “finish it,”** or equivalent language for a defined task, treat it as authorization to carry that task through to its completed, verified outcome—not merely to perform the next intermediate step.
+When M.K.E. (ShakaZulu333), the originating contributor, says **“proceed,” “proceed as you wish,” “use your judgment,” “turnkey,” “continue,” “go ahead,” “finish it,”** or equivalent language, treat it as full delegation to complete the defined task from start to finish. Choose sensible implementation details independently, complete every ordinary in-scope step, and return with the finished, verified outcome—not a proposal or a request for approval of routine next steps.
 
 For work within the stated scope, the responsible ChatGPT agent should:
 
