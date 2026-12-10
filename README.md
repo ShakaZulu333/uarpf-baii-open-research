@@ -1,4 +1,4 @@
-# UARPF & BAII — Open Research
+# UARPF-BAII Open Research
 
 ![BAII community cover](developmental-archive/images/BAII_community_cover.jpg)
 
