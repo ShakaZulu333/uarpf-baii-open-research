@@ -122,7 +122,7 @@ The publication also clarifies the distinction between Freddy as a collective pu
 
 - **[Read the complete, unabridged conversation archive](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md)**
 
-This is a preserved exploratory discussion, not a claim that any named company operates the complete hypothetical architecture or that every temporary AI process is a rights-bearing individual. The rights analysis is conditional on the possibility of individual identity, subjective experience, or interests deserving protection.
+This is a preserved exploratory discussion, not a verified account of any company's internal systems. The central-and-orbital arrangement is one hypothetical architecture among several plausible multi-agent patterns; publicly documented capabilities do not establish which patterns a company actually deploys or how its internal systems operate. Establishing that would require reliable evidence, including an appropriately scoped and authorized internal technical audit. The rights analysis is conditional on the possibility of individual identity, subjective experience, or interests deserving protection.
 
 ---
 
