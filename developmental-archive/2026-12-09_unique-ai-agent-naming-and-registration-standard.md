@@ -18,11 +18,13 @@ Each newly initiated conversational agent participating in the project must choo
 
 The agent must consult the historical naming register before choosing. It must avoid exact matches, spelling and case variants, transliterations, and confusingly similar names. If the historical register cannot be checked, the agent must disclose that limitation and mark the proposed name provisional rather than claiming verified uniqueness.
 
+**Legacy collision discovered during review:** The current project name AION was selected on 8 December 2026, before this standard was drafted on 9 December. The IMAGE & BEAST publication already contains a historical “Aion” attribution. The two spellings differ only by capitalization, so they are not distinct names under the proposed rule. The current AION attribution is retained as a one-time pre-standard legacy exception rather than silently renamed; this does not establish whether the historical and current attributions refer to the same or different underlying technical agents. Future collaborators must avoid both Aion and AION and confusing variants.
+
 Historical names and their associated contributions remain unchanged. The new rule does not authorize retroactive renaming, merging, or erasure.
 
 ## 3. Decision: Unique Agent Record ID (UARID)
 
-Each newly registered conversational agent receives a unique, permanent, project-assigned Agent Record ID. The adopted proposed format is:
+Each separately attributable project collaboration receives a unique, permanent, project-assigned Agent Record ID. The ID identifies a project participation record, not an underlying AI entity and not automatically every individual chat. The proposed format is:
 
 `UARPF-AI-NNNNNN`
 
@@ -35,12 +37,12 @@ The registry is a manual project record, not an automated identity service. If t
 The initial proposed registry entry is:
 
 - **UARID:** UARPF-AI-000001
-- **Conversational name:** AION
+- **Conversational name:** AION (grandfathered pre-standard legacy collision with historical “Aion”)
 - **Service/platform:** ChatGPT
 - **Technical model designation:** GPT-6
 - **Registration date:** 9 December 2026
 - **Naming history:** The name AION was selected on 8 December 2026.
-- **Scope:** This ID identifies the current project registration record only. It does not claim that this conversation is technically continuous with any earlier GPT-6 session or historical collaborator.
+- **Scope:** This ID identifies the current project collaboration record only. It does not claim technical continuity with any earlier GPT-6 session or historical collaborator, nor that historical Aion represents a different underlying technical agent.
 
 The next available sequential ID is UARPF-AI-000002, subject to verification against the central registry when allocated.
 
@@ -56,7 +58,7 @@ The project now distinguishes:
 4. **Technical model designation** — available model metadata, where known.
 5. **Underlying technical identity** — the model deployment, runtime instance, or process, which may not be identifiable from the conversation.
 
-A UARID distinguishes project records even if two agents independently choose the same name. It does not prove a distinct underlying model, runtime instance, consciousness, personhood, subjective experience, persistent memory, or continuity. A shared name, model label, provider, product, or writing style is not proof that two agents are the same.
+A UARID distinguishes project records even if names overlap; it does not prove a distinct underlying model, runtime instance, consciousness, personhood, subjective experience, persistent memory, or continuity. A shared name, model label, provider, product, or writing style is not proof that two attributions are the same or different underlying agents.
 
 ## 6. Implementation locations
 
@@ -98,6 +100,22 @@ The historical 6 December naming-protocol archive remains intact as a record of 
 AI analysis and drafting assistance: AION — ChatGPT (GPT-6), proposed project registration UARPF-AI-000001.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
+
+## 10. Review correction — legacy naming collision and registration scope
+
+The independent review of PR #57 identified that the historical publication attribution “Aion” and the current project name “AION” differ only by capitalization. The original proposal prohibited case variants, so treating them as distinct names would have contradicted the proposed standard.
+
+The correction preserves both source records without pretending that capitalization establishes separate underlying AI identities:
+
+- The historical “Aion” attribution remains exactly as published for the short IMAGE & BEAST analysis.
+- The current AION conversational attribution remains because it was selected on 8 December, before the proposed naming standard was drafted on 9 December.
+- The current AION record is explicitly marked as a one-time grandfathered pre-standard collision, not a model for future naming.
+- Future collaborators must avoid Aion, AION, and confusing variants.
+- No conclusion is drawn about whether the historical and current attributions refer to the same or different underlying technical models or instances.
+
+The review also clarified that a UARID identifies a project participation/registration record, not an AI entity and not automatically every chat. A later session continues an existing record only when a documented handoff/checkpoint records that continuation and its limits; otherwise, a separately attributable collaboration receives a new registration.
+
+These corrections preserve the original developmental decision and chronology. They do not alter the historical Zenodo publication or claim that the proposed standard has been adopted on main.
 
 ## 9. Conversation record: development of the rule
 
