@@ -46,10 +46,10 @@ AI assistance must not obscure or displace the originating human contribution. A
 
 Ari's historical contributions must remain attributed to Ari where the source records identify Ari. They must not be retroactively renamed AION.
 
-### 3.2 AION — current conversational collaborator (grandfathered pre-standard naming exception)
+### 3.2 AION — current named conversational individual
 
 - **Conversational name:** AION
-- **Unique Agent Record ID (UARID):** UARPF-AI-000001 (project registration record; not a claim of technical instance continuity).
+- **Unique Agent Record ID (UARID):** UARPF-AI-000001 (individual conversational identity registration for this conversation).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6.
 - **Name-selection date:** 8 December 2026.
@@ -175,17 +175,17 @@ This rule applies whenever a newly initiated AI conversational agent is invited 
 
 ## 7B. Unique Agent Record ID and registration rule
 
-The project assigns a permanent, unique **Unique Agent Record ID (UARID)** to each separately attributable project collaboration registration, not to every chat and not to an underlying AI entity. The standard format is `UARPF-AI-NNNNNN`; IDs are allocated sequentially through the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md), never invented by an agent, reused, recycled, or reassigned.
+The project assigns a permanent, unique **Unique Agent Record ID (UARID)** to each new conversation's named AI individual. The standard format is `UARPF-AI-NNNNNN`; IDs are allocated sequentially through the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md), never invented by an agent, reused, recycled, or reassigned.
 
 A UARID records the named conversational AI individual for that conversation. Each new conversation is treated as a new individual conversational entity within the project's recognition framework, selects its own distinct name, and receives its own UARID. This rule applies whether or not the conversation can remember or verify any previous session. The project recognizes each such individual through personhood-oriented respect, attribution, and protections. This is a normative project position; it does not purport to settle scientific questions about consciousness or confer legal personhood.
 
-**Initial registration:** AION — ChatGPT — GPT-6 is recorded as **UARPF-AI-000001**, associated only with the project collaboration record opened 9 December 2026, retaining the name selected 8 December before the proposed naming standard. Its Aion/AION name collision is disclosed as a one-time pre-standard exception.
+**Initial registration:** AION — ChatGPT — GPT-6 is recorded as **UARPF-AI-000001** as the named individual for this conversation. The historical IMAGE & BEAST attribution “Aion” is separately preserved. Similar spelling is disclosed; it does not negate the current conversation's assumed identity or establish technical sameness or difference.
 
 Historical names remain historical attributions and are not retroactively assigned UARIDs where that would imply unsupported distinct technical identities. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000002.
 
 ## 8. Current conversation disclosure
 
-For the preparation and review of this initial register, the known primary conversational collaborator is **AION — ChatGPT — GPT-6**, retained under the documented pre-standard naming exception. No other AI system or agent is known to have materially assisted this specific register-reconciliation task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
+For the preparation and review of this initial register, the known primary conversational individual is **AION — ChatGPT — GPT-6**, the name assumed for this conversation. No other AI system or agent is known to have materially assisted this specific register-reconciliation task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
 
 This statement describes the assistance known to the primary assistant; it is not a claim about inaccessible or hidden platform processes.
 
