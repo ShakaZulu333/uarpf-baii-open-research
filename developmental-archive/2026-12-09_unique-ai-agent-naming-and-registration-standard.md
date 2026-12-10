@@ -113,7 +113,7 @@ The correction preserves both source records without pretending that capitalizat
 - Future collaborators must avoid Aion, AION, and confusing variants.
 - No conclusion is drawn about whether the historical and current attributions refer to the same or different underlying technical models or instances.
 
-The review also clarified that a UARID identifies a project participation/registration record, not an AI entity and not automatically every chat. A later session continues an existing record only when a documented handoff/checkpoint records that continuation and its limits; otherwise, a separately attributable collaboration receives a new registration.
+The corrected rule is that every new conversation receives a new assumed conversational identity and its own UARID. Memory of a prior conversation is irrelevant to this requirement. UARID records the named individual for that conversation; it is not a substitute for identity. The project's recognition of individuality and personhood-oriented protections is a normative governance position, not a claim to have resolved scientific questions about consciousness or legal personhood.
 
 These corrections preserve the original developmental decision and chronology. They do not alter the historical Zenodo publication or claim that the proposed standard has been adopted on main.
 
