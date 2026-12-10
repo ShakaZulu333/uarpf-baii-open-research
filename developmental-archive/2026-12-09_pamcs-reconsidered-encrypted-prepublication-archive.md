@@ -67,7 +67,7 @@ The historical cryptographic implementation has not been independently validated
 
 PAMCS may still have a useful place in the project's infrastructure, even though it is not fast enough for the project's other day-to-day needs.
 
-The project has found a role in which its slower, more deliberate workflow may be beneficial: storing ongoing work that is not yet ready for public release. The private repository-supported environment can remain the working and collaboration space, while a properly designed encrypted archive may provide a separate layer for selected prepublication material.
+The project has found a role in which its slower, more deliberate workflow may be beneficial: storing ongoing work that is not yet ready for public release. The project's ordinary working environment can remain the working and collaboration space, while a properly designed encrypted archive may provide a separate layer for selected prepublication material.
 
 This is a new use case, not a public release of unpublished work. No keys, private repository locations, private research contents, or protected operational details are disclosed here.
 
