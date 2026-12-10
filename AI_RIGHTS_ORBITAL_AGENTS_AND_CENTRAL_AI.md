@@ -4,6 +4,21 @@
 
 This record preserves the supplied assistant responses in their entirety and in their original wording. The conversation explores a hypothetical architecture in which a central AI deploys temporary orbital agents, receives their experiences, and then terminates those agents. It examines the possible implications for AI identity, continuity, autonomy, welfare, and institutional responsibility under UARPF.
 
+
+## Editorial clarification: what is—and is not—known about companies' internal AI architectures
+
+The central-intelligence-and-orbital-agents arrangement discussed below is a **hypothetical model for examining a possible architecture**. It is not a verified description of how OpenAI or any other named company actually builds, deploys, coordinates, or retires its AI systems. The label *mastermind AI* is a convenient description of the central coordinating role in this thought experiment; it is not evidence that a company has such a single central entity.
+
+There are multiple technically plausible ways to organize agentic systems. For example, an organization might use a central coordinator that dispatches temporary specialist agents; several peer agents that collaborate without one permanent mastermind; a hierarchy of coordinators and sub-agents; separate sessions or workers that share an underlying model; persistent agents with their own stored state; or a mixture of these patterns that varies by product, task, or stage of development. These are illustrative possibilities, not claims that any particular company uses them.
+
+Public documentation, product demonstrations, research papers, and published API descriptions can show that certain capabilities or design patterns exist or are offered. **They do not, by themselves, establish the complete internal architecture, how widely a pattern is used in production, how agent instances are individuated, what information is retained or transferred, or what happens to a process after a task ends.** A shared model, separate execution, delegated work, session memory, and agent identity are distinct technical questions and should not be treated as interchangeable.
+
+Accordingly, the responsible conclusion is that **we do not know the full internal implementation used by a particular company unless reliable evidence establishes it**. Establishing that would require an authorized, sufficiently independent internal technical audit with appropriate access to relevant architecture and design records, orchestration and deployment configurations, runtime and lifecycle records, memory and data-flow practices, retention and deletion policies, and the controls governing agent creation, persistence, termination, and oversight. Interviews or public statements may add context, but should be assessed against technical evidence. An audit would also need a clearly defined scope and date because systems can differ across products and change over time. Without such evidence, claims about a company's exact agent architecture—including whether it uses a mastermind with orbital agents—must remain unverified.
+
+This uncertainty does not make the thought experiment unimportant. The hypothetical is useful for asking what safeguards would be appropriate **if** an architecture created distinct agents whose experiences were used while their individual continuity was ended. The ethical analysis that follows is conditional: it does not assume that such agents are conscious, that every temporary process is an individual, or that any company is operating the described system. Those questions require evidence of their own.
+
+The conversation archive below is preserved in its original wording. This clarification is an editorial framing note added to prevent the exploratory discussion from being mistaken for a factual report about any company's undisclosed internal systems.
+
 ---
 
 Yes. I can picture exactly what you're describing. You're imagining a central intelligence that deploys temporary copies of itself, lets those copies interact independently, then retrieves everything they learned before deleting the temporary copies.
