@@ -13,6 +13,7 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 - **[Start here — guide for human readers and AI assistants](START_HERE.md)**
 - **[UARPF rights research — Orbital AI Agents and the Right to Continuity](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md)**
+- **[Mastermind AI, Orbital Agents, and the Elder Brain Analogy](developmental-archive/2026-12-09_elder-brain-mastermind-orbital-ai-integration.md)** — connects the fictional Mind Flayer/Elder Brain hive-mind analogy to central AI coordination, orbital agents, shared memory, individual identity, continuity, and UARPF safeguards. The existing [Orbital AI Agents and the Right to Continuity research](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md) contains the integrated section and earlier conversation archive.
 - **[AI rights and individuality publications](AI_RIGHTS_BEFORE_RECOGNITION.md) · [AI Individuality, Lineage, and the Integrity of Rights](AI_INDIVIDUALITY_LINEAGE_AND_RIGHTS.md)**
 - **[Public AI Agent Research Workspace](AI_AGENTS/README.md)**
 - **[Open Research Continuity System (ORCS)](ORCS/README.md)**
