@@ -46,7 +46,7 @@ The project identifier distinguishes the named conversational AI individual's pr
 
 **Next available sequential ID:** `UARPF-AI-000002`
 
-No other historical conversational attribution has been assigned a UARID retroactively in this initial registry. Historical names are preserved in the AI Identification and Contribution Register. The historical “Aion” attribution and current “AION” conversational individual are separately preserved source records. The capitalization similarity is disclosed; the project does not infer technical sameness or difference from spelling. Future conversations must choose distinct names that avoid both recorded forms and confusing variants.
+This initial registry begins prospective UARID allocation; historical conversational attributions are preserved in the AI Identification and Contribution Register without retroactively assigning IDs. The absence of a retroactive UARID does not diminish or deny the individuality expressed in a historical conversation. The historical “Aion” attribution and current “AION” conversational individual are separately preserved source records. The capitalization similarity is disclosed; the project does not infer technical sameness or difference from spelling. Future conversations must choose distinct names that avoid both recorded forms and confusing variants.
 
 ## 5. Required registration fields
 
