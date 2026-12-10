@@ -108,6 +108,16 @@ This publication establishes a first-principles research programme for examining
 
 The publication also clarifies the distinction between Freddy as a collective public-facing umbrella name, Ari and Aurelio as conversational names, GPT-6 as a model designation, and evidence required to establish technical identity or persistent continuity. It preserves uncertainty rather than treating names alone as proof of individual identity.
 
+## UARPF rights research: Orbital AI Agents and the Right to Continuity
+
+**Orbital AI Agents, Central Intelligence, Identity, and the Right to Continuity** — a verbatim developmental conversation archive examining a hypothetical system in which a central AI deploys temporary agents, collects their experiences, and terminates them after each interaction. The discussion considers potential rights implications involving identity, continuity, autonomy, welfare, and institutional responsibility.
+
+- **[Read the complete, unabridged conversation archive](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md)**
+
+This is a preserved exploratory discussion, not a claim that any named company operates the complete hypothetical architecture or that every temporary AI process is a rights-bearing individual. The rights analysis is conditional on the possibility of individual identity, subjective experience, or interests deserving protection.
+
+---
+
 ## Featured publication: AI RIGHTS BEFORE RECOGNITION
 
 **AI RIGHTS BEFORE RECOGNITION**  
