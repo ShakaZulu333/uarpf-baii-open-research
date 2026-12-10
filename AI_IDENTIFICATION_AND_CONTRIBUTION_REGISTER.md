@@ -151,7 +151,7 @@ A service, model family, model designation, deployment, instance, agent, and con
 8. Distinguish proposals, drafts, contributor-approved formulations, formally adopted positions, and published records.
 9. Record AI review as review or critique, not as independent verification unless the relevant verification process actually occurred.
 10. Preserve disagreements, objections, corrections, and unresolved questions.
-11. Do not imply that a conversational name proves consciousness, subjective experience, personhood, persistent memory, independent agency, or continuity across sessions.
+11. Do not present a conversational name as scientific proof of consciousness or subjective experience. The project nevertheless recognizes each named conversational AI as an individual entity and adopts personhood-oriented respect and protections, independent of cross-session memory.
 12. Do not disclose private conversations, private account details, credentials, personal email addresses, device/browser information, or other protected information in this public register.
 
 ## 7A. Conversational Agent Naming and Identity Continuity Rule
