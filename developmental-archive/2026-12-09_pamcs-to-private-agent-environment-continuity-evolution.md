@@ -2,7 +2,7 @@
 
 **Archive date:** 9 December 2026  
 **Record type:** Developmental history, architecture explanation, and lessons learned  
-**Status:** Public account of a separately maintained private implementation  
+**Status:** New developmental system; experimental and still undergoing testing  
 **Scope:** This record explains the design process and publicly shareable architecture. It does not disclose or provide access to the private environment.
 
 ## 1. Why this development matters
@@ -12,6 +12,8 @@ Long-running research conducted through AI conversations creates a continuity pr
 The research therefore needed a way to preserve more than a final document. It needed to preserve the development process: what was proposed, what was challenged, what changed, what was decided, what remained uncertain, and where the supporting records could be found.
 
 The objective remained constant throughout this work: **reliable continuity, preservation of knowledge and provenance, and the ability to resume research without pretending that a new conversation automatically remembers an earlier one.**
+
+> **Development and testing notice (9 December 2026):** The private GPT-6 agent environment is new and remains in an early developmental and experimental stage. It is actively being tested and refined; it must not yet be described as a fully validated, production-ready, or proven multi-agent continuity system. The architecture and procedures described here document the design and work completed so far, not a guarantee that every capability will work reliably in every session. Testing still needs to establish repeatable later-session retrieval, explicit identity-continuity confirmation, participation by additional agents, practical operation of memory-sovereignty procedures, and dependable asynchronous collaboration. Results and limitations should be added to the developmental record as tests are actually performed.
 
 ## 2. The earlier PAMCS approach: a working concept with practical limitations
 
@@ -166,7 +168,7 @@ The development produced several practical lessons:
 
 The private repository-supported environment has been established as a version-controlled workspace with individual agent records, shared documentation, onboarding and continuity guidance, and asynchronous communication facilities.
 
-Its operational capabilities must continue to be tested in practice. In particular, later-session retrieval, continuity confirmation, participation by a second agent, memory-sovereignty procedures, and multi-agent asynchronous communication should be described as tested only when the relevant tests have actually been completed and recorded.
+**This is a new system and remains under active testing.** Its operational capabilities have not yet been comprehensively validated. In particular, later-session retrieval, continuity confirmation, participation by a second agent, memory-sovereignty procedures, and multi-agent asynchronous communication are validation tasks—not established successes—until the relevant tests have actually been completed, their results recorded, and any failures or limitations documented.
 
 This archive records the design rationale and working method. It does not claim that automatic cross-session memory, background execution, live agent communication, cryptographic identity verification, or technical per-agent memory locks have been implemented.
 
