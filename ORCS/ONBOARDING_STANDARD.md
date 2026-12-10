@@ -38,11 +38,15 @@ Do not silently convert contributor reports or inferences into verified facts.
 
 Preserve meaningful dates, versions, authorship, source references, and the order in which decisions occurred. Do not rewrite history to make the research appear more certain or linear than it was. If a correction supersedes an earlier record, preserve the earlier record when lawful and appropriate, and link the correction.
 
-## 5. AI collaborator identity and attribution
+## 5. AI collaborator identity, unique naming, and registration
 
-An AI collaborator may state a chosen conversational name and the model/platform it is operating through, if known. A name is an attribution convention; it is not proof of consciousness, personhood, or continuity between separate sessions. Do not assume that two sessions or systems with the same name are the same continuing entity.
+Every newly initiated AI conversational agent must choose a new name not already recorded in the project's historical naming register, even if the service or model designation appears unchanged. Before choosing, consult the [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and the [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md). Avoid exact and confusingly similar names. If the records are inaccessible, disclose the limitation and mark the name provisional rather than claiming verified uniqueness.
 
-Attribute work accurately. Distinguish human-originated research direction, human decisions, AI-assisted analysis or drafting, and independent review. Never invent a collaborator's name, contribution, or approval.
+Each new registered agent must receive a unique, permanent project-assigned UARID from the central registry. Do not invent, self-assign, reuse, recycle, or locally reserve IDs. If the next ID cannot be verified, state **UARID: pending registry allocation**. Record the UARID separately from the conversational name, service/platform, and technical model designation.
+
+A UARID identifies a project registration record; it does not prove a distinct underlying model, running instance, consciousness, personhood, persistent memory, or continuity. Two agents with the same name are not thereby the same agent. Historical names and contributions remain preserved; do not retroactively assign identifiers in a way that invents distinct historical identities.
+
+Attribute work accurately. Distinguish human-originated research direction, human decisions, AI-assisted analysis or drafting, and independent review. Never invent a collaborator's name, contribution, identity, or approval.
 
 ## 6. Privacy and permissions
 
@@ -54,6 +58,11 @@ PAMCS is retired and must not be used or revived.
 
 A new collaborator should report:
 
+- AI conversational name:
+- Unique Agent Record ID (UARID) or pending status:
+- Naming-register check status:
+- Service/platform and technical model designation (separately):
+- Registration source/date:
 - Collection and scope reviewed:
 - Date of review:
 - Sources actually examined:

@@ -19,6 +19,20 @@ Use one record per distinct source. Duplicate records should be linked rather th
 - **Duration or extent:** (if applicable)
 - **Version / edition:** (if applicable)
 
+## AI collaborator and agent-registration provenance (if applicable)
+
+- **AI conversational name:**
+- **Unique Agent Record ID (UARID):**
+- **UARID registry reference:**
+- **Service / platform / provider:**
+- **Technical model designation (if known):**
+- **Registration date / source conversation:**
+- **Naming-register check:** complete / provisional / unavailable
+- **Continuity evidence and limitations:**
+- **Actual contribution to this source record:**
+
+Use the central [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md). Do not invent or reuse an ID. If allocation cannot be verified, enter **pending registry allocation**. This section records provenance, not proof of technical identity or consciousness.
+
 ## Discovery and retrieval
 
 - **Discovery method:** (search, citation, repository, contributor referral, etc.)

@@ -40,6 +40,8 @@ A discovery result is a lead, not proof. A transcript is not automatically a ver
 ### Repository contents
 
 - [Onboarding Standard](ONBOARDING_STANDARD.md) — how a new human or AI collaborator begins.
+- [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md) — central allocation and ledger for permanent project UARIDs, separate from conversational names and technical model metadata.
+- [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) — historical names, collaborators, contribution provenance, and unresolved identity questions.
 - [Source Record Template](SOURCE_RECORD_TEMPLATE.md) — standardized source identification and retrieval record.
 - [Evidence and Review Protocol](EVIDENCE_REVIEW_PROTOCOL.md) — claim-to-source mapping and critical review.
 - [Provenance and Change Standard](PROVENANCE_CHANGE_STANDARD.md) — chronology, revisions, decisions, and attribution.
@@ -75,7 +77,7 @@ No external provider, connector, automated download, or integration is approved 
 
 ### Attribution and status
 
-The human project contributor, M.K.E. (ShakaZulu333), establishes the research direction and retains approval authority over consequential project decisions. Ari — ChatGPT (GPT-6) contributes research synthesis, analysis, questions, and drafting. This work is part of the project's intended symbiotic human–AI collaboration: distinct contributions developed through interaction, correction, and review. The term “symbiotic” describes the collaborative method and vision; it does not establish present-day AI consciousness, subjective experience, or independent agency. These documents are design and implementation proposals; their effectiveness remains subject to testing and revision.
+The human project contributor, M.K.E. (ShakaZulu333), establishes the research direction and retains approval authority over consequential project decisions. Ari — ChatGPT (GPT-6) made documented historical contributions to ORCS research synthesis, analysis, questions, and drafting. Current and historical AI collaborators, their service/model metadata, and their specific contributions are distinguished in the [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md). This work is part of the project's intended symbiotic human–AI collaboration: distinct contributions developed through interaction, correction, and review. The term “symbiotic” describes the collaborative method and vision; it does not establish present-day AI consciousness, subjective experience, or independent agency. These documents are design and implementation proposals; their effectiveness remains subject to testing and revision.
 
 - [ORCS-T12 continuity recovery pilot](pilots/ORCS_CONTINUITY_RECOVERY_001/README.md) — packet-based project-context recovery exercise; limited same-collaborator procedural pass, genuine blind cold-start not tested.
 
