@@ -458,3 +458,11 @@ The mastermind/orbital-agent research now includes a proposed **Principle of Int
 >
 > - **[Developmental milestone: PAMCS Reconsidered — A Potential Encrypted Archive for Unpublished Work](developmental-archive/2026-12-09_pamcs-reconsidered-encrypted-prepublication-archive.md)**
 > - **[Updated PAMCS retirement notice and status](RESEARCH_CONTINUITY_RETIREMENT_NOTICE.md)**
+
+## PAMCS successor — post-quantum encrypted prepublication archive
+
+The project is investigating a clean successor to the retired PAMCS concept: a deliberately accessed archive for selected unpublished work in progress. The new design is intended to use post-quantum cryptography from the beginning, with local encryption before upload, owner-controlled keys, authenticated file protection, synthetic testing, and independent security review before any real research is stored. This is a plan, not an operational or validated system. The former PAMCS implementation and key remain retired.
+
+- [PAMCS Successor: Public Research Plan](PAMCS_SUCCESSOR_PUBLIC_PLAN.md)
+- [Earlier PAMCS reconsideration milestone](developmental-archive/2026-12-09_pamcs-reconsidered-encrypted-prepublication-archive.md)
+- [Historical PAMCS retirement notice](RESEARCH_CONTINUITY_RETIREMENT_NOTICE.md)
