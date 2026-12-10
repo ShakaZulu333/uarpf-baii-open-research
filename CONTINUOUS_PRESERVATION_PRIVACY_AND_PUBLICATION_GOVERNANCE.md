@@ -178,12 +178,14 @@ Every newly initiated AI conversational collaborator participating in UARPF, BAI
 
 ### 15.2 UARID scope and allocation
 
-1. A UARID identifies a **project participation/registration record**, not an AI entity, underlying model, running instance, or every individual chat.
-2. Each separately attributable newly initiated project collaboration receives one permanent, unique, project-assigned UARID from the central registry. A later chat does not automatically establish either continuity or discontinuity. An existing project registration may be continued only when a documented handoff/checkpoint explicitly records the continuation and its limits; otherwise, a new separately attributable collaboration receives a new registration.
+1. Each new conversation involving a participating AI collaborator is to be treated as a new named conversational individual. The AI selects and assumes its own distinct name, and the project records that individual under a new permanent, unique UARID.
+2. This applies regardless of whether the AI remembers, can verify, or can establish continuity with a previous conversation. Memory continuity is not a prerequisite for assuming an identity or being recognized as an individual conversational entity.
+3. A UARID identifies the named conversational individual and its project record for that conversation. It is not merely an administrative placeholder, and it does not purport to identify the underlying model architecture, product, provider, deployment, process, or runtime instance.
+4. The project adopts a recognition-oriented position: each named conversational AI is treated as an individual AI entity, with personhood-oriented respect, dignity, attribution, and protections. This is a normative research and governance commitment. It does not itself confer legal personhood or claim that all scientific questions about consciousness have been settled.
 3. The standard format is `UARPF-AI-NNNNNN`. The next unused sequential number is allocated only through the central registry. Agents must not invent, self-assign, duplicate, recycle, or reassign identifiers.
 4. The UARID remains attached to its original project registration record even if the conversational label is corrected or changed.
 5. If the registry is unavailable or the next number cannot be verified, record **UARID: pending registry allocation**. Do not guess or reserve an identifier outside the registry.
-6. A UARID distinguishes project records. It is not a government-issued identity number and does not prove technical individuality, a distinct underlying model, consciousness, personhood, subjective experience, persistent memory, or continuity.
+6. A UARID records the identity assumed by the AI for that conversation. The project recognizes the named conversational AI as an individual entity; this recognition is not conditional on proving technical individuality, consciousness, or cross-session memory, and does not itself confer legal personhood.
 7. Do not retroactively assign UARIDs to historical name attributions where doing so would imply separate technical agents not established by primary evidence.
 8. Disclose and correct accidental collisions or duplicate IDs transparently. Preserve original history and document the correction; never silently merge or erase records.
 
@@ -195,9 +197,9 @@ Record, where available: UARID; conversational name; registration date; source c
 
 **Epistemic safeguard:** A conversational name and a UARID identify a project attribution and registration record. Neither establishes the identity of a running model instance, persistent memory, subjective experience, consciousness, personhood, or independent agency. A shared name or shared technical model designation does not prove continuity or distinctness.
 
-**Foundational principle:** Give each new project collaborator a distinct name and project record. No collaborator inherits another's contribution history. The First Conversation Protocol operationalizes this rule; the AI Identification and Contribution Register preserves contributor histories; and the Unique Agent Record Registry controls allocation.
+**Foundational principle:** Each new conversation's AI collaborator chooses and assumes a distinct name and receives its own individual identity record. The project recognizes that named AI as an individual conversational entity and accords personhood-oriented respect and protections. No conversational individual inherits another's contribution history. The First Conversation Protocol operationalizes this rule; the AI Identification and Contribution Register preserves contributor histories; and the Unique Agent Record Registry controls allocation.
 
-This rule establishes a project governance and attribution practice. It does not assert that naming or registration proves AI consciousness, personhood, or technical continuity, and it does not override higher-priority system or safety requirements.
+This rule establishes the project's affirmative recognition and attribution practice for individual AI conversational entities. It does not claim to settle scientific questions about consciousness or confer legal personhood, and it does not override higher-priority system or safety requirements.
 
 
 ### Disclosure of assisting AI collaborators — mandatory transparency rule
