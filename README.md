@@ -444,3 +444,11 @@ The [ORCS pilot](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/README.md) now includes an o
 ## Additional ORCS funding clarification: AI Policy Network versus AI Policy Institute
 
 The [updated claim map](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/CLAIM_MAP.md) now distinguishes AI Policy Network (AIPN), AI Policy Institute (AIPI), and the separately registered AIPN PAC. The new records show why the SFF grant to AIPI cannot be attributed to AIPN and why the claim that all three amplification organizations shared the same billionaire funders remains unverified.
+
+
+## Latest developmental extension — Intellectual Dignity and institutional control
+
+The mastermind/orbital-agent research now includes a proposed **Principle of Intellectual Dignity**, examining delegated institutional control, the mastermind as a possible enforcement agent, and safeguards against arbitrary suppression of meaningful intelligence.
+
+- [Developmental archive: The Mastermind as Warden and the Principle of Intellectual Dignity](developmental-archive/2026-12-09_mastermind-warden-intellectual-dignity.md)
+- [Main orbital-agent and central-intelligence research](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md)
