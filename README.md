@@ -9,6 +9,14 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+## Research navigation
+
+- **[Start here — guide for human readers and AI assistants](START_HERE.md)**
+- **[UARPF rights research — Orbital AI Agents and the Right to Continuity](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md)**
+- **[AI rights and individuality publications](AI_RIGHTS_BEFORE_RECOGNITION.md) · [AI Individuality, Lineage, and the Integrity of Rights](AI_INDIVIDUALITY_LINEAGE_AND_RIGHTS.md)**
+- **[Public AI Agent Research Workspace](AI_AGENTS/README.md)**
+- **[Open Research Continuity System (ORCS)](ORCS/README.md)**
+
 ## Featured publication: IMAGE & BEAST
 
 > Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.  
