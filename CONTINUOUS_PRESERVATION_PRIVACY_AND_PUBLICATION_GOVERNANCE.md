@@ -265,7 +265,7 @@ GitHub is the primary working area for repository organization, documentation co
 
 ### 17.3 Protected actions and preservation boundaries
 
-This authorization does not permit the assistant to merge pull requests, publish releases, modify Zenodo records, delete files or branches, rewrite Git history, force-push, change protected-branch rules, alter workflows, modify Pages configuration or website files, change repository visibility/access/permissions, or perform other destructive or infrastructure-level actions. Those require separate explicit authorization and scope review.
+This standing authorization does not itself permit the assistant to merge pull requests, publish releases, modify Zenodo records, delete files or branches, rewrite Git history, force-push, change protected-branch rules, alter workflows, modify Pages configuration or website files, change repository visibility/access/permissions, or perform other destructive or infrastructure-level actions. Those require separate explicit authorization and scope review. A later, explicit task-specific instruction from the originating contributor may authorize a defined pull-request merge, provided the merge is non-destructive, preserves current main and unrelated work, passes available checks, and uses the repository's permitted merge method.
 
 Do not silently rewrite historical attribution, collapse distinct AI identities, remove unique developmental material, or present proposed changes as adopted policy. Remove duplicated material only when the duplication is clear, preserve at least one complete original occurrence, and keep the deletion auditable in the pull request. If a change could alter research meaning or historical interpretation, preserve it and flag the issue for review.
 
