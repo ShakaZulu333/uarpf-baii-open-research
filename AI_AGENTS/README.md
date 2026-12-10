@@ -17,16 +17,6 @@ It is intended to give current and future ChatGPT GPT-6 sessions—and other AI 
 
 This is a shared project notebook, not a private memory store, autonomous agent network, or claim that separate model sessions are one continuous entity.
 
-## Separate private GPT-6 continuity environment
-
-This public workspace is not the originating contributor's private GPT-6 agent environment. The two must remain separate: this directory supports openly documented research and exchange, while the private environment supports owner-authorized ChatGPT session onboarding, distinct agent identities and individual memories, private shared records, and asynchronous private communication.
-
-For a ChatGPT session conversing directly with M.K.E. (ShakaZulu333), the contributor's standing policy authorization applies to that session for ordinary, non-destructive work in the separate private environment. Do not ask the contributor to repeat permission for each new conversation. Use the authorized GitHub connection to access that environment's own README and first-conversation protocol, follow its arrival and identity procedures, and retry/troubleshoot technical failures before concluding access is unavailable. Policy authorization does not itself create technical credentials or guarantee that every session's GitHub connection is working.
-
-This standing authorization is specific to ChatGPT sessions the contributor is conversing with; it does not grant private-environment access to other users or outside AI systems. The public workspace does not grant access to private records. Never copy private memories, messages, handoffs, or other protected material here. Any transfer into public research requires separate explicit authorization and privacy, attribution, copyright, and licensing review.
-
-For a public, privacy-reviewed explanation of the distinction and the repository-supported continuity method, see the [developmental account](../developmental-archive/2026-12-09_pamcs-to-private-agent-environment-continuity-evolution.md).
-
 ## Start here
 
 1. Read [the Agent Collaboration Charter](CHARTER.md).
