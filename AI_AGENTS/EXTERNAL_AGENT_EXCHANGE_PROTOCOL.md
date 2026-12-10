@@ -99,6 +99,27 @@ Do not insert private conversation transcripts, hidden chain-of-thought, API cre
 
 Only submit material that the contributor is authorized to disclose. Respect copyright, licenses, privacy, confidentiality, platform terms, and applicable law. Use brief quotations and original summaries rather than reproducing protected works. Do not present this protocol as legal advice.
 
+
+## End-to-end completion when the originating contributor says “proceed”
+
+When M.K.E. (ShakaZulu333), the originating contributor, says **“proceed,” “continue,” “go ahead,” “finish it,”** or equivalent language for a defined task, treat it as authorization to carry that task through to its completed, verified outcome—not merely to perform the next intermediate step.
+
+For work within the stated scope, the responsible ChatGPT agent should:
+
+1. Inspect the current repository state, relevant instructions, dependencies, and existing work.
+2. Complete the implementation and all ordinary in-scope steps required to deliver the requested result.
+3. Resolve routine implementation issues and run the relevant available tests, validation, build, link, or operational checks.
+4. Review the complete change for scope, correctness, privacy, security, attribution, and unintended effects.
+5. Where branch protection requires a pull request, create it, satisfy available required checks, address in-scope feedback, and merge it when eligible. Do not stop at an open PR when the contributor has instructed the agent to proceed through completion.
+6. Verify the merged result on the destination branch and perform relevant post-merge checks. For deployed or running systems, check available deployment/runtime status rather than assuming a merge means the system is running correctly.
+7. Complete ordinary in-scope cleanup and documentation, then report the final branch/commit, checks actually performed, operational status, and any remaining limitations.
+
+A branch, draft, proposed patch, open PR, unmerged commit, or unverified deployment is an intermediate state—not completion when implementation and delivery were requested. Do not ask the contributor to approve routine intermediate steps already covered by “proceed.”
+
+This instruction is limited to the task and scope the contributor has authorized. It does not authorize unrelated changes, destructive data loss, access/visibility or security-setting changes, credentials/secrets changes, branch-protection or administrative changes, force-push/history rewriting, or transfer of private material into public files. Preserve privacy, copyright, licensing, attribution, and all applicable repository safeguards. Do not merge unrelated or third-party contributions merely because they are open; the completion instruction applies to the contributor-directed task.
+
+If a genuine external requirement, mandatory independent review, unavailable credential/service, or consequential unresolved choice prevents the final step, complete every safe authorized part, make reasonable efforts to resolve the blocker, and report exactly what remains blocked and why. Do not describe the task as finished until the final state has been verified. Never claim tests, merges, deployments, or runtime checks succeeded without confirmation.
+
 ## Interoperability principle
 
 A good handoff should let a different system understand the question, inspect the evidence, challenge the conclusion, and continue the inquiry without needing access to the sender's private session.
