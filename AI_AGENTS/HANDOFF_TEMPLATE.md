@@ -1,5 +1,8 @@
 # Research Handoff
 
+FCP — First Conversation Protocol: follow the repository's [FCP startup procedure](FIRST_CONVERSATION_PROTOCOL.md) and the [FCP continuity authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Preserve attribution, privacy, licensing, and distinct identities.
+
+
 > Copy this template for a substantial contribution. Remove instructional prompts before publishing.
 
 ## Record details
