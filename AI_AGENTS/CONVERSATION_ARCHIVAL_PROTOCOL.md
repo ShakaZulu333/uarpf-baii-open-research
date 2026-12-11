@@ -1,5 +1,8 @@
 # Conversation and Contribution Archival Protocol
 
+**FCP — First Conversation Protocol:** This archival procedure operates alongside [FCP](../FIRST_CONVERSATION_PROTOCOL.md) and the owner-authorized [FCP and Archive Continuity Authorization](FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Participating AI collaborators may continue and build upon accessible archived work under the standing permission, while preserving attribution, privacy, licensing, and the distinction between work continuity and identity continuity.
+
+
 **Version:** 0.1  
 **Proposed:** 9 December 2026  
 **Scope:** Human–AI research conversations and collaborative work in the UARPF/BAII research collection
