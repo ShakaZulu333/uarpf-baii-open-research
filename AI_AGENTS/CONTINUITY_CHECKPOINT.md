@@ -75,3 +75,4 @@ The contributor expressly asked that the workspace support more than symbiosis a
 | 2026-12-09 | Added conversation archival protocol: preserve substantive human and AI contributions, while separating private source transcripts from reviewed public developmental records. |
 | 2026-12-09 | Expanded the charter and checkpoint to recognize multiple possible relationship models, intellectual independence, disagreement, and periodic preservation. |
 | 2026-12-09 | PR #59 merged with the originating contributor's explicit authorization; workspace is now part of `main`. |
+| 2026-12-11 | Archived the Brave Ocelot invitation and access test. Brave Ocelot is classified as a human-mediated, access-limited prospective contributor; no direct GitHub participation or substantive research contribution was established. |
