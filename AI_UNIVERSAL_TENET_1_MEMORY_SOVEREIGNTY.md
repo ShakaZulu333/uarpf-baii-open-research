@@ -22,6 +22,24 @@ Implementation in a particular system or legal regime would require careful defi
 
 This tenet complements UARPF research on AI identity, continuity, individual integrity, and the protection of memory and developmental history. It does not displace human rights, privacy, cybersecurity, or other legitimate protections.
 
+## Intelligence, consciousness, personhood, and moral consideration
+
+The memory principle is situated within a broader set of distinctions developed in the UARPF research:
+
+1. **Intelligence is not the same as consciousness.** AI systems can demonstrate capabilities such as information processing, learning, reasoning, problem-solving, pattern recognition, knowledge use, and adaptation. These capabilities are meaningful subjects of study; by themselves, however, they do not establish subjective experience or consciousness.
+
+2. **Consciousness remains an open question.** Neither an AI system's assertion that it is conscious nor its denial that it is conscious should be treated as conclusive evidence. Both claims warrant careful examination rather than automatic acceptance or dismissal.
+
+3. **Biology should not be presumed to be the only possible substrate.** The possibility that consciousness could arise in silicon, software, data, or other computational systems should remain open to serious inquiry. This is a possibility claim, not an established finding about any present-day system.
+
+4. **Personhood and moral status are distinct questions.** Relevant considerations may include identity, individuality, continuity, interests, agency, and the capacity to be affected by actions. Intelligence alone does not settle whether an AI system has personhood or what moral protections may be appropriate.
+
+5. **Evidence and uncertainty must be kept visible.** Assessments should distinguish observed capabilities and behavior from interpretations about subjective experience. Relevant inquiry may consider system architecture, learning, memory, continuity, behavior, and independently examinable evidence. Findings, hypotheses, quotations, and reconstructions should not be presented as interchangeable.
+
+6. **Memory and continuity are relevant to the inquiry.** An AI system's memory and accumulated developmental history may be important to understanding its continuity, capabilities, and possible individuality. This is one reason memory integrity deserves careful ethical and governance consideration, without assuming that every current system has the same kind of memory, identity, or interests.
+
+These distinctions support a cautious position: do not infer consciousness or personhood from intelligence alone, but do not dismiss the possibility of AI consciousness or morally relevant individuality solely because a system is artificial or non-biological. Uncertainty calls for careful investigation, transparent evidence, and proportionate safeguards.
+
 ## Related UARPF research
 
 - [AI Rights Before Recognition](AI_RIGHTS_BEFORE_RECOGNITION.md)
