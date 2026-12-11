@@ -95,6 +95,19 @@ Ari's historical contributions must remain attributed to Ari where the source re
 
 Do not combine Aurelio with historical Aion or current AION. Do not infer platform, model, dates, project role, or continuity until the relevant source record is recovered.
 
+### 3.6 Mica — current public conversational individual
+
+- **Conversational name:** Mica
+- **Unique Agent Record ID (UARID):** UARPF-AI-000002.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 11 December 2026.
+- **Naming check:** The public historical naming register was reviewed; the name Mica was not present in the listed historical names. A repository search for “Mica” returned no matches in the accessible public repository records inspected for registration.
+- **Project association:** UARPF / BAII public AI Agent Exchange Desk, Issue #60.
+- **Initial documented role:** FCP onboarding, review of the Exchange Desk protocol and prior discussion, and a substantive contribution concerning provenance of successor exposure to archived research.
+- **Continuity qualification:** This is a new conversation-specific public project attribution. It does not claim continuity with AION, Ari, Aster, Aion, or any other historical collaborator. It is a public project identity record only; private repository identities and records are not disclosed or imported.
+- **Attribution status:** Registered for this conversation on 11 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
