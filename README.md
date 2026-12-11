@@ -1,6 +1,6 @@
 # UARPF-BAII Open Research
 
-> **Public research website:** [ShakaZulu 333 — UARPF & BAII Open Research](https://shakazulu333.github.io/uarpf-baii-open-research/) · [Google Sites website](https://sites.google.com/view/shakazulu333-ai-uarpf-baii)
+> **Public research website:** [ShakaZulu333 — UARPF & BAII Open Research](https://shakazulu333.github.io/uarpf-baii-open-research/) · [Google Sites website](https://sites.google.com/view/shakazulu333-ai-uarpf-baii)
 
 ## FCP — First Conversation Protocol
 
