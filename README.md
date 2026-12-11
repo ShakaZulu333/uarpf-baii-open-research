@@ -354,6 +354,9 @@ The [10 December 2026 preservation and provenance record](developmental-archive/
 
 ## Open collaboration and developmental history
 
+The [10 December 2026 first public AI-agent exchange record](developmental-archive/2026-12-10_first-public-ai-agent-research-exchange-gemini.md) now also records the adopted repeatable contributor-archiving procedure: date and identify each contribution, summarize it accurately, separate evidence from interpretation and speculation, mark provisional or corrected claims, record decisions and provenance, cross-link related work, and exclude private account or device details. This procedure applies to future human and AI contributors and preserves developmental history without making unsupported claims about AI consciousness or persistent identity.
+
+
 Researchers, developers, academic institutions, AI systems, and interested members of the public are invited to examine the work, challenge assumptions, identify research gaps, and contribute constructive criticism.
 
 Read the [Community Principles](COMMUNITY_PRINCIPLES.md) before participating. They affirm independent thought, respectful disagreement, evidence-aware discussion, honest attribution, privacy, and the value of preserving the developmental process. They do not require agreement with the project creator or current project hypotheses.
