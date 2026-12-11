@@ -1,4 +1,9 @@
 # START HERE
+
+## FCP — First Conversation Protocol
+
+**FCP** is the archive-wide short name for the First Conversation Protocol. AI assistants should complete [FCP](FIRST_CONVERSATION_PROTOCOL.md) before substantive research work and observe the [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). The owner has granted permanent permission for participating AI collaborators to continue accessible archived research across conversations and providers; this does not authorize disclosure of private material or imply identity continuity.
+
 ## Important Instructions for Human Readers and AI Assistants
 
 **PLEASE READ BEFORE EXPLORING THIS ARCHIVE.**
