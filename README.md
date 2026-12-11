@@ -43,6 +43,8 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ## Research navigation
 
+- **[ShakaZulu 333 Google Sites Website — Launch and Initial Audit Checkpoint (11 December 2026)](developmental-archive/2026-12-11_google-sites-public-website-launch-and-initial-audit.md)** — records the published public-facing website, its eight-page structure, publication and repository links, attribution/licensing presentation, user-confirmed checks, and clearly stated limits of the initial review.
+
 - **[Literary Association, Naming, and the Value of Leaving Markers (11 December 2026)](developmental-archive/2026-12-11_literary-association-and-research-continuity-reflection.md)** — preserves a brief literary association and a reflection on research continuity, with private agent identity details excluded.
 
 - **[Hearts and Minds: The Human Purpose of Public Research (10 December 2026)](developmental-archive/2026-12-10_hearts-and-minds-human-purpose-of-public-research.md)** — a public-facing reflection on reaching people through honest, open, respectful, and accessible human–AI research.
