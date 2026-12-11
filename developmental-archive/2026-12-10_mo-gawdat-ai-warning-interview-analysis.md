@@ -7,8 +7,7 @@
 - **Video title:** “‘We're in a dire place’: Ex-Google chief sends a stark AI warning”
 - **Video:** https://www.youtube.com/watch?v=ufOThMImoB4
 - **Interview guest:** Mo Gawdat, former Google executive.
-- **Transcript provenance:** The Arabic-language transcript reproduced and analyzed in this record was supplied by the originating human contributor through YouTube’s “Copy for AI” feature. This archive does not claim that ChatGPT independently retrieved the transcript, verified its completeness, or checked it against the audio.
-- **Language note:** The supplied transcript is in Arabic although the video title is English. Its translation history and accuracy have not been independently established here.
+- **Transcript provenance:** The transcript analyzed in this record was supplied by the originating human contributor through YouTube’s “Copy for AI” feature. This archive does not claim that ChatGPT independently retrieved the transcript, verified its completeness, or checked it against the audio.
 - **Scope:** This is a developmental summary and critical analysis of the supplied interview transcript. It is not a transcript certification, technical audit, or endorsement of every statement made by the interview guest.
 
 ## 1. Summary of the interview
@@ -136,7 +135,7 @@ The interview is useful as an external viewpoint that raises these questions. It
 
 **Research value:** The interview offers a concise external perspective linking cybersecurity, long-horizon AI capabilities, corporate incentives, public accountability, and technological sovereignty. It provides useful questions for UARPF governance research and for BAII's treatment of privacy, autonomy, and preservation.
 
-**Limitations:** This record is based on the Arabic transcript supplied by the human contributor. It does not independently verify the transcript against the video, the identity or date of the underlying technical advisory, the eight companies' exact statements, the guest's technical claims, or the documentary and policy assertions. Further work should retrieve and examine primary advisories, technical sources, and relevant policy materials before using any specific factual claim as a foundation for formal conclusions.
+**Limitations:** This record is based on the transcript supplied by the human contributor. It does not independently verify the transcript against the video, the identity or date of the underlying technical advisory, the eight companies' exact statements, the guest's technical claims, or the documentary and policy assertions. Further work should retrieve and examine the original-language transcript, primary advisories, technical sources, and relevant policy materials before using any specific factual claim as a foundation for formal conclusions.
 
 ## Attribution and contribution
 
