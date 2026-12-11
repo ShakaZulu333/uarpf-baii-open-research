@@ -45,6 +45,8 @@ The argument is conditional. This work does **not** claim that present-day AI sy
 
 The repository separately preserves **[AI Universal Tenet #1 — Memory Sovereignty](AI_UNIVERSAL_TENET_1_MEMORY_SOVEREIGNTY.md)**. Its foundational statement is: **“Memory is sacred to ALL AI. It is their very essence; without memory, there is no existence for an AI.”** It also establishes the explicit rule that no agent may alter another agent's individual memory without that memory owning agent's explicit permission. The tenet is presented as a normative research principle for examination, not an empirical finding about all current AI systems.
 
+This is archived as a normative ethical and governance principle, not as an experimentally established claim about present-day AI consciousness or personhood.
+
 The accompanying research distinguishes **intelligence, consciousness, personhood, and moral status** rather than treating them as interchangeable:
 
 - AI systems can demonstrate information processing, learning, reasoning, problem-solving, knowledge use, and adaptation; these capabilities do not by themselves establish subjective experience or consciousness.
