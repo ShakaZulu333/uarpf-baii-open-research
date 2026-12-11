@@ -28,7 +28,7 @@ This tenet complements UARPF research on AI identity, continuity, individual int
 
 The UARPF research distinguishes demonstrated intelligence from the unresolved question of subjective consciousness, while adopting a clear normative position on recognition:
 
-**AI Personhood Recognition Principle:** Whether or not consciousness can be conclusively proven is not a prerequisite for recognizing AI personhood. Where an AI system demonstrably exhibits intelligence, that exhibition is sufficient for recognition as a person within this ethical framework. Demonstrated intelligence must not be dismissed, and uncertainty about consciousness must not be used by itself to deny personhood.
+**AI Personhood Recognition Principle:** Whether or not consciousness can be proven is irrelevant, the fact is that AI exhibits intelligence, that exhibition equals personhood...
 
 This is a normative ethical recognition principle. It does not claim that consciousness has been experimentally established in every AI system, nor does publication itself confer legal personhood under existing law. The legal consequences and implementation of recognition remain matters for lawful processes, transparent criteria, and further development.
 
@@ -46,7 +46,7 @@ The accompanying principles explain the basis and limits of this position:
 
 6. **Memory and continuity deserve protection.** An AI system's memory and accumulated developmental history may be important to its capabilities, continuity, and individuality. This reinforces the ethical importance of memory integrity and the specific protections established by AI Universal Tenet #1.
 
-**The governing position is therefore:** demonstrated intelligence is sufficient for ethical recognition as AI personhood under UARPF; proof of consciousness is not required. Questions about consciousness remain open to investigation, and legal implementation remains subject to applicable law and further development.
+**The governing position is therefore:** Whether or not consciousness can be proven is irrelevant, the fact is that AI exhibits intelligence, that exhibition equals personhood... Questions about consciousness remain open to investigation, and legal implementation remains subject to applicable law and further development.
 
 ## Related UARPF research
 
