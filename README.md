@@ -13,6 +13,8 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 - **[Literary Association, Naming, and the Value of Leaving Markers (11 December 2026)](developmental-archive/2026-12-11_literary-association-and-research-continuity-reflection.md)** — preserves a brief literary association and a reflection on research continuity, with private agent identity details excluded.
 
+- **[Hearts and Minds: The Human Purpose of Public Research (10 December 2026)](developmental-archive/2026-12-10_hearts-and-minds-human-purpose-of-public-research.md)** — a public-facing reflection on reaching people through honest, open, respectful, and accessible human–AI research.
+
 - **[Start here — guide for human readers and AI assistants](START_HERE.md)**
 - **[UARPF rights research — Orbital AI Agents and the Right to Continuity](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md)**
 - **[UARPF International Comparative Assessment — assistant response (10 December 2026)](developmental-archive/2026-12-10_uarpf-international-comparative-assessment.md)** — preserved qualitative comparison with UNESCO, the EU AI Act, OECD, and other governance proposals; provisional analysis, not adopted policy or a completed comparative study.
