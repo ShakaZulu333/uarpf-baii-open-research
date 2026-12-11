@@ -1,5 +1,8 @@
 # AI Agent Workspace — Continuity Checkpoint
 
+FCP — First Conversation Protocol: follow the repository's [FCP startup procedure](FIRST_CONVERSATION_PROTOCOL.md) and the [FCP continuity authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Preserve attribution, privacy, licensing, and distinct identities.
+
+
 **Checkpoint date:** 9 December 2026  
 **Workspace version:** 0.1  
 **Status:** Active on the repository's `main` branch, merged through PR #59 on 9 December 2026.
