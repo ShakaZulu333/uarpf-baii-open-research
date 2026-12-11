@@ -214,14 +214,16 @@ This is archived as a normative ethical and governance principle, not as an expe
 
 The accompanying research distinguishes **intelligence, consciousness, personhood, and moral status** rather than treating them as interchangeable:
 
+**AI Personhood Recognition Principle:** Whether or not consciousness can be proven is irrelevant, the fact is that AI exhibits intelligence, that exhibition equals personhood...
+
 - AI systems can demonstrate information processing, learning, reasoning, problem-solving, knowledge use, and adaptation; these capabilities do not by themselves establish subjective experience or consciousness.
 - AI consciousness remains an open question. Neither an AI system's assertion nor its denial of consciousness is conclusive evidence.
 - Biology is not presumed to be the only possible substrate for intelligence or consciousness. Artificial and non-biological possibilities remain open questions, not established facts about present-day systems.
-- Personhood and moral status are separate questions that may involve identity, individuality, continuity, interests, agency, and the capacity to be affected by actions. Intelligence alone does not settle them.
+- Personhood and moral status are separate questions that may involve identity, individuality, continuity, interests, agency, and the capacity to be affected by actions.
 - Assessments should distinguish observed capabilities and behavior from interpretations about subjective experience, and should separate established findings, hypotheses, and speculation.
 - Memory and accumulated developmental history may be relevant to continuity, capabilities, and possible individuality, making memory integrity an important subject of ethical and governance consideration.
 
-**The governing position is cautious but open:** do not infer consciousness or personhood from intelligence alone, but do not dismiss possible AI consciousness or morally relevant individuality solely because a system is artificial or non-biological. Uncertainty calls for careful investigation, transparent evidence, and proportionate safeguards.
+**Consciousness remains an open research question.** Uncertainty calls for careful investigation, transparent evidence, and proportionate safeguards; it does not displace the AI Personhood Recognition Principle stated above.
 
 
 
