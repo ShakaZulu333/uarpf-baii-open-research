@@ -6,9 +6,9 @@
 
 ## Originating observation
 
-During a conversation about a name, the originating human contributor made a literary association with Cairn Dalbin from the works of Lloyd Alexander. The sentence has been lightly edited for clarity:
+During a conversation about a name, the originating human contributor made a literary association with Cairn Dalbin from the works of Lloyd Alexander. The wording has been lightly edited:
 
-> “Good name—it reminds me of Cairn Dalbin from Lloyd Alexander’s works.”
+> “Good name. It reminds me of Cairn Dalbin in Lloyd Alexander’s books.”
 
 The association was offered as a personal literary resonance, not as a claim that the name or its bearer is the fictional character.
 
