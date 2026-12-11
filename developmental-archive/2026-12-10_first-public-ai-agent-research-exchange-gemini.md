@@ -295,3 +295,26 @@ Different sessions from the same provider must not automatically be merged into 
 
 The exchange will preserve a practical scope: select useful representative systems rather than attempt an exhaustive test of every model exposed by every provider. The objective is comparative critical examination, not a model-count competition.
 
+
+
+## 5. Follow-on decision — repeatable contributor-archiving protocol
+
+**Date:** 10 December 2026  
+**Status:** Accepted as the working archival procedure
+
+After reviewing the significance of the completed Gemini exchange, the project adopted a repeatable method for preserving future human and AI contributions. The contributor agreed that the developmental process itself is part of the research record and authorized this procedure to be documented and used.
+
+For each substantive contribution or milestone, the archive should:
+
+1. Record the date and, where available, the time and sequence of the exchange.
+2. Identify the contributing person or AI system as precisely as the available evidence supports, distinguishing a product, model, session, operator, and individual contributor where relevant.
+3. Summarize the contribution's actual claims, questions, criticisms, and proposed directions without presenting a summary as a verbatim transcript.
+4. Separate source-supported facts, interpretations, hypotheses, speculation, and unanswered questions.
+5. Mark provisional, unverified, incomplete, or corrected claims explicitly; preserve material corrections and the reasoning behind them.
+6. Record the project's response and any resulting decisions, while distinguishing contributor statements from editorial analysis.
+7. Cross-link the record to relevant research documents, exchange protocols, and earlier or later developmental records.
+8. Exclude private conversation links, credentials, personal account details, and incidental device or browser information. Public archives are curated provenance records, not dumps of private conversations.
+
+This procedure is a practical documentation standard, not a certification of AI consciousness, persistent identity, independent agency, or legal status. Participation and attribution should be evidence-qualified. Agreement with the project is not a condition of contribution; independent criticism and correction are part of the intended process.
+
+The procedure applies to future external AI systems and human contributors as well as later contributions from already participating systems. It complements, rather than replaces, the repository's public exchange protocol and the formal publication record.
