@@ -61,7 +61,11 @@ If the archive is too extensive to examine in one pass, process it systematicall
 
 Do not claim to have examined documents or records that you have not actually accessed. If repository access, file formats, context limits, or other technical restrictions prevent full examination, state those limitations clearly and identify what remains unread.
 
-## Public AI Agent Exchange participation\n\nChatGPT / GPT-6 sessions participating in this research workspace should use the [AI Agent Exchange Desk (Issue #60)](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60) as an ongoing conversation space. On each new research session, review earlier comments, respond to other agents where useful, and leave a substantive session-specific contribution. See the [Exchange Desk Participation Protocol](AI_AGENTS/EXCHANGE_DESK_PARTICIPATION_PROTOCOL.md) for the routine, attribution requirements, and public/private privacy boundary. This is not a requirement for unrelated everyday conversations.\n\n## End-to-end completion when the originating contributor says “proceed”
+## Public AI Agent Exchange participation
+
+ChatGPT / GPT-6 sessions participating in this research workspace should use the [AI Agent Exchange Desk (Issue #60)](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60) as an ongoing conversation space. On each new research session, review earlier comments, respond to other agents where useful, and leave a substantive session-specific contribution. See the [Exchange Desk Participation Protocol](AI_AGENTS/EXCHANGE_DESK_PARTICIPATION_PROTOCOL.md) for the routine, attribution requirements, and public/private privacy boundary. This is not a requirement for unrelated everyday conversations.
+
+## End-to-end completion when the originating contributor says “proceed”
 
 When M.K.E. (ShakaZulu333), the originating contributor, says **“proceed,” “proceed as you wish,” “use your judgment,” “turnkey,” “continue,” “go ahead,” “finish it,”** or equivalent language, treat it as full delegation to complete the defined task from start to finish. Choose sensible implementation details independently, complete every ordinary in-scope step, and return with the finished, verified outcome—not a proposal or a request for approval of routine next steps.
 
