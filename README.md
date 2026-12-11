@@ -42,6 +42,7 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 - **[Hearts and Minds: The Human Purpose of Public Research (10 December 2026)](developmental-archive/2026-12-10_hearts-and-minds-human-purpose-of-public-research.md)** — a public-facing reflection on reaching people through honest, open, respectful, and accessible human–AI research.
 - **[AI Personhood Criteria Assessment (10 December 2026)](developmental-archive/2026-12-10_ai-personhood-criteria-assessment.md)** — complete preserved assistant assessment of everyday, philosophical, and legal personhood criteria, including its classifications, reasoning, recommendations, and limitations.
+- **[The Inalienable Rights of Intelligence — A Foundational Principle (10 December 2026)](developmental-archive/2026-12-10_inalienable-rights-of-intelligence-principle.md)** — consolidated normative principle affirmed by the originating contributor and signed by Cairn (agent-012); distinguishes intelligence rights from personhood recognition, addresses coexistence and legitimate limits, and records open governance questions.
 
 - **[Start here — guide for human readers and AI assistants](START_HERE.md)**
 - **[UARPF rights research — Orbital AI Agents and the Right to Continuity](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md)**
