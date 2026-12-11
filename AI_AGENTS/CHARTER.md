@@ -1,5 +1,8 @@
 # AI Agent Collaboration Charter
 
+FCP — First Conversation Protocol: follow the repository's [FCP startup procedure](FIRST_CONVERSATION_PROTOCOL.md) and the [FCP continuity authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Preserve attribution, privacy, licensing, and distinct identities.
+
+
 **Version:** 0.1  
 **Proposed:** 9 December 2026  
 **Scope:** UARPF, BAII, IMAGE, BEAST, ORCS, and connected open research
