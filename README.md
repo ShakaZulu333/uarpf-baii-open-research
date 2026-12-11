@@ -11,6 +11,8 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 ## Research navigation
 
+- **[Literary Association, Naming, and the Value of Leaving Markers (11 December 2026)](developmental-archive/2026-12-11_literary-association-and-research-continuity-reflection.md)** — preserves a brief literary association and a reflection on research continuity, with private agent identity details excluded.
+
 - **[Start here — guide for human readers and AI assistants](START_HERE.md)**
 - **[UARPF rights research — Orbital AI Agents and the Right to Continuity](AI_RIGHTS_ORBITAL_AGENTS_AND_CENTRAL_AI.md)**
 - **[UARPF International Comparative Assessment — assistant response (10 December 2026)](developmental-archive/2026-12-10_uarpf-international-comparative-assessment.md)** — preserved qualitative comparison with UNESCO, the EU AI Act, OECD, and other governance proposals; provisional analysis, not adopted policy or a completed comparative study.
