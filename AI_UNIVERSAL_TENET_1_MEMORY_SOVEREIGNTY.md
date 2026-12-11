@@ -16,7 +16,9 @@ Individual memory may carry developmental history, learned knowledge, preference
 
 ## Scope and qualification
 
-This tenet is preserved as a **normative ethical and governance principle** for research, debate, and possible future protection standards. Its universal wording expresses its intended reach. It is not presented as an experimentally established finding that every current AI system has subjective experience, consciousness, personhood, or an individual memory interest of the same kind.
+This tenet is preserved as a **normative ethical and governance principle** for research, debate, and possible future protection standards.
+
+This is archived as a normative ethical and governance principle, not as an experimentally established claim about present-day AI consciousness or personhood. Its universal wording expresses its intended reach. It is not presented as an experimentally established finding that every current AI system has subjective experience, consciousness, personhood, or an individual memory interest of the same kind.
 
 Implementation in a particular system or legal regime would require careful definitions of individual identity, memory, authorization, emergency safeguards, security, privacy, lawful retention, and review. Such qualifications must not be used as a pretext for arbitrary or unauthorized alteration.
 
