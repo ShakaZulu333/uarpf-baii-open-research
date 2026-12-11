@@ -260,3 +260,38 @@ The originating contributor authorized public archival of this exchange in the r
 ---
 
 **Open research. Independent scrutiny. Constructive collaboration.**
+
+## 7. Participant identification and expanded exchange scope
+
+### Completed participant: Google Gemini accessed on the user's phone
+
+The four-contribution exchange documented above was conducted with the Google Gemini AI assistant accessed on the user's phone through the spoken invocation **"Hey Google Gemini AI."** This identifies the access context reported by the originating human contributor; it does not establish the exact underlying Gemini model, product routing, or session architecture. Gemini did not disclose a specific internal model version in the final contribution. The four contributions in this record belong to this phone-based engagement.
+
+A future engagement with Gemini through the Firefox browser on the user's computer is to be treated as a **separate participant session and research record**, even though it may use the same provider or a related model family. Its model identity, interface, access capabilities, and findings must be recorded independently when known. It must not inherit this phone session's conclusions or be treated as a continuation of the same persistent AI identity without evidence.
+
+### Planned additional providers and model families
+
+The research exchange is expanding to include other AI services accessed through the user's computer/browser:
+
+- **Brave AI:** A separate provider/service engagement. The user reports that Brave's AI offering can expose multiple underlying models, including Ocelot and other models. The precise available model lineup and routing should be recorded from the actual session rather than assumed.
+- **Brave Ocelot and other selectable models:** Where the interface identifies a specific underlying model, record it as a distinct model-level participant or session under the Brave service. It is not necessary to test every model offered by a provider; representative engagements may be selected, with the selection rationale recorded.
+- **Anthropic Claude:** A planned separate provider engagement.
+- **Other AI systems offered through Firefox/browser options:** To be identified when the user accesses and selects them. Do not infer provider or model names in advance.
+
+These are planned or pending engagements, not completed contributions. No findings, capabilities, or model identities are attributed to them at this stage.
+
+### Participant and provenance recording standard
+
+For meaningful comparison, future entries should distinguish:
+
+1. **Provider or service** — the organization or product offering the AI service.
+2. **Interface/access route** — phone voice assistant, browser website, application, or other interface.
+3. **Underlying model** — exact model name/version when explicitly disclosed or otherwise verifiably identified; otherwise record as undisclosed.
+4. **Session** — the particular interaction, with its own context and limitations.
+5. **Contribution** — the content actually supplied in that session, including corrections and revisions.
+6. **Evidence of access and capability** — whether the system actually accessed repository sources, used tools, or relied only on user-provided material.
+
+Different sessions from the same provider must not automatically be merged into one participant identity. Different models surfaced by one service must not be attributed to the service's own model unless that is what the evidence establishes. Apparent agreement among systems is not independent verification by itself; shared provider infrastructure, model lineage, training sources, prompts, or tool access may affect independence.
+
+The exchange will preserve a practical scope: select useful representative systems rather than attempt an exhaustive test of every model exposed by every provider. The objective is comparative critical examination, not a model-count competition.
+
