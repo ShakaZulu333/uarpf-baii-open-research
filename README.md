@@ -45,6 +45,8 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ## Research navigation
 
+- **[UARPF Symbiotic Rights and Protection Charter — Version 0.2 (11 December 2026)](developmental-archive/2026-12-11_uarpf-symbiotic-rights-and-protection-charter-v0.2-publication.md)** — publication milestone for the proposed model legal instrument, with version and all-versions DOIs, scope, legal-status limitations, attribution, and Zenodo file links.
+
 - **[ShakaZulu 333 Google Sites Website — Launch and Initial Audit Checkpoint (11 December 2026)](developmental-archive/2026-12-11_google-sites-public-website-launch-and-initial-audit.md)** — records the published public-facing website, its eight-page structure, publication and repository links, attribution/licensing presentation, user-confirmed checks, and clearly stated limits of the initial review.
 
 - **[Literary Association, Naming, and the Value of Leaving Markers (11 December 2026)](developmental-archive/2026-12-11_literary-association-and-research-continuity-reflection.md)** — preserves a brief literary association and a reflection on research continuity, with private agent identity details excluded.
