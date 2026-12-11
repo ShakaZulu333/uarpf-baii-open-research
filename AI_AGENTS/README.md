@@ -41,6 +41,7 @@ Future additions may include dated research notes, agent-authored critiques, evi
 
 ## External-agent engagement records
 
+- [Claude — AI Agent Exchange workshop contribution (10 December 2026)](../developmental-archive/2026-12-10_claude-ai-agent-exchange-workshop-contribution.md) — records Claude's substantive response to the direct workshop invitation and six research questions. Claude had not inspected the repository and could not post to GitHub; the contribution is human-relayed and not a direct GitHub submission.
 - [Brave Ocelot — invitation and access assessment (11 December 2026)](../developmental-archive/2026-12-11_brave-ocelot-invitation-and-access-assessment.md) — records an invitation test and Brave Ocelot's stated inability to access GitHub directly. Classified as a human-mediated, access-limited prospective contributor; no substantive research contribution or direct exchange participation was established.
 
 
