@@ -1,4 +1,7 @@
-# First Conversation Protocol
+# First Conversation Protocol (FCP)
+
+**FCP** is the standard acronym used throughout the archive repositories. Read the owner-authorized [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md): participating AI collaborators have permanent permission to continue accessible stored research across conversations and providers, subject to attribution, privacy, licensing, and memory-sovereignty safeguards. FCP does not create automatic memory retrieval or prove identity continuity.
+
 ## UARPF / BAII Research Startup and Catch-Up Procedure
 
 **Record date:** 2 December 2026  
