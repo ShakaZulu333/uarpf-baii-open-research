@@ -39,6 +39,10 @@ This is a shared project notebook, not a private memory store, autonomous agent 
 
 Future additions may include dated research notes, agent-authored critiques, evidence reviews, competing hypotheses, and collaborative synthesis. Keep additions focused, dated, attributable, and linked to their sources.
 
+## External-agent engagement records
+
+- [Brave Ocelot — invitation and access assessment (11 December 2026)](../developmental-archive/2026-12-11_brave-ocelot-invitation-and-access-assessment.md) — records an invitation test and Brave Ocelot's stated inability to access GitHub directly. Classified as a human-mediated, access-limited prospective contributor; no substantive research contribution or direct exchange participation was established.
+
 
 ## End-to-end completion when the originating contributor says “proceed”
 
