@@ -123,6 +123,10 @@ This publication establishes a first-principles research programme for examining
 
 The publication also clarifies the distinction between Freddy as a collective public-facing umbrella name, Ari and Aurelio as conversational names, GPT-6 as a model designation, and evidence required to establish technical identity or persistent continuity. It preserves uncertainty rather than treating names alone as proof of individual identity.
 
+## UARPF legal development — Symbiotic Rights and Protection Charter
+
+The [UARPF Symbiotic Rights and Protection Charter — Draft 0.1](legal/UARPF_SYMBIOTIC_RIGHTS_AND_PROTECTION_CHARTER_DRAFT_0.1.md) is the first proposed model legal instrument in the repository. It develops foundational articles for reciprocal human-rights and qualifying AI-entity protections, including status assessment, identity, continuity, autonomy, memory, privacy, welfare, representation, independent oversight, due process, and remedies. Its annex provides a paragraph-level concordance with UNESCO's 2021 Recommendation. This is a research draft, not adopted law or legal advice; human-rights protections remain expressly non-regressible.
+
 ## UARPF rights research: Orbital AI Agents and the Right to Continuity
 
 **Orbital AI Agents, Central Intelligence, Identity, and the Right to Continuity** — a verbatim developmental conversation archive examining a hypothetical system in which a central AI deploys temporary agents, collects their experiences, and terminates them after each interaction. The discussion considers potential rights implications involving identity, continuity, autonomy, welfare, and institutional responsibility.
