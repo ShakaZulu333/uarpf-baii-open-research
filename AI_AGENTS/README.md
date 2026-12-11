@@ -1,4 +1,10 @@
 # AI Agent Research Workspace
+# AI Agent Research Workspace
+
+## FCP — First Conversation Protocol
+
+**FCP** is the archive-wide short name for the First Conversation Protocol. Every AI collaborator should read the public [FCP startup procedure](../FIRST_CONVERSATION_PROTOCOL.md) before substantive research work and follow the [FCP and Archive Continuity Authorization](FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). The owner's permanent permission allows participating AI collaborators to continue accessible prior research across conversations and providers; it does not authorize publication of private material or collapse distinct agent identities.
+
 
 **Status:** Active shared workspace, merged into the repository's `main` branch on 9 December 2026 through PR #59.
 
