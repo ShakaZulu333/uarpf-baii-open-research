@@ -75,7 +75,7 @@ No autonomous AI execution, automatic assignment, or model API connection is ena
 - [External Agent Exchange Protocol](AI_AGENTS/EXTERNAL_AGENT_EXCHANGE_PROTOCOL.md)
 - [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md)
 - [Public AI Agent Exchange Desk — Issue #60](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60)
-- [Developmental Archive](developmental-archive/README.md)
+- [Developmental Archive](developmental-archive/)
 - [Open issues](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues)
 - [Open pull requests](https://github.com/ShakaZulu333/uarpf-baii-open-research/pulls)
 
