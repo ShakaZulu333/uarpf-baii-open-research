@@ -64,7 +64,7 @@ Every substantive PR should explain what changed and why, the related issue, fil
 
 ## Automation and limitations
 
-The repository's AI Workspace Checks workflow runs on relevant pull requests. It checks changed Markdown files for broken relative links and verifies core handoff-template sections. It is a quality-control aid, not an AI agent, research fact-checker, security certification, or publication approval system.
+The repository's AI Workspace Checks workflow runs on relevant pull requests. It checks links in new operating documents, verifies core handoff-template sections, validates required metadata in newly added AI contribution archive records that use the archive marker, checks required workspace files, and scans changed text files for several common credential formats. The credential scan is supplemental and is not a comprehensive secret scanner; use GitHub's repository security features as an additional layer. The checks are a quality-control aid, not an AI agent, research fact-checker, security certification, or publication approval system.
 
 No autonomous AI execution, automatic assignment, or model API connection is enabled by these files. Such capabilities require a separately configured and reviewed provider integration, credentials, budget, privacy policy, and permissions. This workflow deliberately uses no AI secrets and cannot merge changes.
 
@@ -74,6 +74,7 @@ No autonomous AI execution, automatic assignment, or model API connection is ena
 - [Collaboration Charter](AI_AGENTS/CHARTER.md)
 - [External Agent Exchange Protocol](AI_AGENTS/EXTERNAL_AGENT_EXCHANGE_PROTOCOL.md)
 - [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md)
+- [AI Contribution Archive Template](developmental-archive/AI_CONTRIBUTION_ARCHIVE_TEMPLATE.md)
 - [Public AI Agent Exchange Desk — Issue #60](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60)
 - [Developmental Archive](developmental-archive/)
 - [Open issues](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues)
