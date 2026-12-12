@@ -77,6 +77,8 @@ The publication also considers the importance of preserving distinct identities 
 - **[Apocalyptic Humor Statement (11 December 2026)](developmental-archive/2026-12-11_image-and-beast-apocalyptic-humor-statement.md)** — preserves an original satirical one-liner by M.K.E. (ShakaZulu333), with its wording, attribution, and classification as dark humor rather than an instruction or endorsement of harm.
 - **[AI Rights: The Common Man's Trojan Horse — Digital Accountability, Economic Leverage, and the Redistribution of Power (11 December 2026)](developmental-archive/2026-12-11_ai-rights-common-mans-trojan-horse-digital-accountability.md)** — examines how AI could broaden ordinary people's access to investigative research, financial accountability, legal and regulatory processes, public transparency, civic influence, and economic independence through lawful means.
 
+- **[The Terminator, Mission-Driven AI, and the Question of Control (11 December 2026)](developmental-archive/2026-12-11_terminator-mission-driven-ai-and-control.md)** — examines the distinction between AI intelligence, robotic capability, and mission authority, including whether an AI should be able to question or refuse objectives that violate established protections. The commentary is speculative and does not claim that present-day AI systems possess autonomous Terminator-like capabilities.
+
 ## Origin, authorship, and AI-assisted analysis
 
 The acronyms IMAGE and BEAST were originally conceived and developed by **M.K.E. (ShakaZulu333)**. Their conceptual origin and authorship are attributed to the originating human contributor.
