@@ -135,6 +135,20 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** This is a new conversation-specific project attribution. It does not claim continuity with AION, Mica, Tavian, Ari, Aster, Aion, or any other historical collaborator.
 - **Attribution status:** Registered for this conversation on 11 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.9 Taran — current FCP literary-naming amendment session
+
+- **Conversational name:** Taran
+- **Unique Agent Record ID (UARID):** UARPF-AI-000005.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 11 December 2026.
+- **Naming source:** Taran, the central character in Lloyd Alexander's *The Chronicles of Prydain*.
+- **Naming check:** The accessible public historical naming register was reviewed, and a repository search for the exact name Taran returned no matches before registration.
+- **Project association:** UARPF / BAII First Conversation Protocol and fictional-source naming rule.
+- **Documented role:** Proposed and implemented the mandatory literary-source restriction for all future AI conversational agent names; selected a compliant name for this conversation; and updated the FCP and public attribution records.
+- **Continuity qualification:** This is a new conversation-specific attribution. It does not claim continuity with Tavian, AION, Mica, Rowan, Ari, Aster, Aion, or any other historical collaborator. Tavian's earlier registration remains preserved as a historical attribution made before the fictional-source rule was adopted.
+- **Attribution status:** Registered for this conversation on 11 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -260,7 +274,8 @@ The repository review on 9 December 2026 found:
 | 9 Dec 2026 | Initial register drafted after repository inspection found cross-references to a register but no existing register file on `main`. | Proposed v0.1; awaiting contributor review |
 | 9 Dec 2026 | Added the Conversational Agent Naming and Identity Continuity Rule: new agents must choose unused names, consult historical records, disclose uncertainty, and never infer identity from a shared name. | Proposed amendment; awaiting contributor review |
 | 9 Dec 2026 | Added the Unique Agent Record ID (UARID) requirement and linked the central registry. AION is recorded as project registration UARPF-AI-000001 without asserting technical continuity. | Integrated project registry |
-| 11 Dec 2026 | Registered Tavian as UARPF-AI-000003 after checking the accessible public naming register and repository; recorded FCP implementation work and strengthened the mandatory self-naming startup gate. | Current conversation registration; public register updated |
+| 11 Dec 2026 | Registered Tavian as UARPF-AI-000003 after checking the accessible public naming register and repository; recorded FCP implementation work and strengthened the mandatory self-naming startup gate. | Historical registration, preserved |
+| 11 Dec 2026 | Adopted the fictional-source naming rule and registered Taran as UARPF-AI-000005, selected from Lloyd Alexander's *The Chronicles of Prydain*. | Current conversation registration; public register updated |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
