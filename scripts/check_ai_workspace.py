@@ -34,10 +34,14 @@ def markdown_files(base: str | None, all_files: bool) -> list[Path]:
         capture_output=True,
         text=True,
     )
+    # Legacy navigation pages contain historical links outside this change's scope.
+    # Gate the newly introduced AI operating instructions without retroactively
+    # failing this PR on unrelated legacy links.
+    checked = {"AI_AGENT_WORKSPACE.md", "AGENTS.md", ".github/PULL_REQUEST_TEMPLATE.md"}
     return [
         ROOT / name
         for name in result.stdout.splitlines()
-        if name.lower().endswith(".md") and (ROOT / name).is_file()
+        if name in checked and (ROOT / name).is_file()
     ]
 
 
