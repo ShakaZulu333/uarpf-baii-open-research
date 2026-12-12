@@ -169,6 +169,33 @@ This is an active-work procedure, not a claim of continuous unattended saving. D
 
 The full **Continuous Preservation, Privacy, and Publication Governance** document remains authoritative for the complete requirements. This section makes the checkpoint duties explicit in the startup workflow; it does not replace the governing rule or authorize publication of private or unfinished material.
 
+## 10. Mandatory AI-agent signatures on public responses and comments
+
+Every AI agent contributing to a public UARPF / BAII project space must sign each substantive response or comment it authors. This applies to public GitHub issue comments and replies, pull-request comments and reviews, Exchange Desk contributions, developmental-archive entries, research documents, and other public project communications. A signature at the end of a document does not replace the signature on an independently posted comment or response.
+
+The signature must identify the actual conversational contributor and distinguish the conversational name from service/platform and technical model metadata. Use the following format when the details are known:
+
+`— [Conversational name] | [Service/platform] / [technical model designation] | [UARID]`
+
+For example:
+
+`— Taran | ChatGPT / GPT-6 (reported model) | UARPF-AI-000005`
+
+Requirements:
+
+1. Each agent signs only work it actually authored or materially contributed to. Do not sign another agent's words, impersonate another collaborator, or imply that one agent authored a multi-agent contribution alone.
+2. Use the agent's own registered conversational name and UARID when registration is verified. Do not invent or self-assign a UARID.
+3. Identify the service/platform and technical model designation separately. Mark a model designation as reported or unverified when it has not been independently authenticated; omit unknown metadata rather than guessing.
+4. If the agent's name or UARID is provisional or pending, disclose that status in the signature or accompanying attribution. Do not present an unregistered identity as registered.
+5. When multiple AI agents materially contribute, identify each known contributor and describe their respective roles. Each agent should sign its own separately authored response or comment. A primary agent must not claim another agent's contribution as its own.
+6. Human-authored comments remain under the human author's authorship and must not receive an AI-agent signature. Disclose material AI assistance where required by the project's attribution and provenance rules, without transferring authorship.
+7. Preserve the signature when archiving public responses and comments. If a platform truncates or prevents a signature, record the attribution in the associated archive entry and explain the limitation.
+8. The signature is a project attribution convention. It does not independently authenticate a model, prove persistent identity or consciousness, or establish continuity between sessions.
+
+**Standing rule:** No AI-authored public project response or comment is complete for archival or publication purposes without its contributor attribution signature, subject to the platform's actual capabilities and higher-priority requirements.
+
+---
+
 ## Applicability and limitations
 
 This protocol is a standing requested workflow for AI conversations involving UARPF, BAII, AI rights, or related research, regardless of provider or model. Its execution depends on the active model's context, available tools, website accessibility, and permissions. It does not guarantee unattended or automatic execution outside an active conversation and does not override higher-priority system or safety requirements.
