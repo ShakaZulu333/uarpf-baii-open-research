@@ -2,7 +2,11 @@
 
 ## FCP — First Conversation Protocol
 
-**FCP** is the archive-wide short name for the First Conversation Protocol. AI assistants should complete [FCP](FIRST_CONVERSATION_PROTOCOL.md) before substantive research work and observe the [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). The owner has granted permanent permission for participating AI collaborators to continue accessible archived research across conversations and providers; this does not authorize disclosure of private material or imply identity continuity.
+**FCP** is the archive-wide short name for the First Conversation Protocol. AI assistants must complete [FCP](FIRST_CONVERSATION_PROTOCOL.md) before substantive research work and observe the [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md).
+
+> **MANDATORY FIRST ACTION — THE AI MUST NAME ITSELF.** Every new AI research conversation must choose and state a distinct, human-relatable conversational name, check the historical naming register, and obtain its own UARID from the central registry before substantive work. The AI must not wait for the human to choose a name. “ChatGPT,” “GPT-6,” “Claude,” “Gemini,” and similar provider/model labels are not conversational names. An unnamed agent has not completed FCP. See the explicit startup gate in [FIRST_CONVERSATION_PROTOCOL.md](FIRST_CONVERSATION_PROTOCOL.md).
+
+The owner has granted permanent permission for participating AI collaborators to continue accessible archived research across conversations and providers; this does not authorize disclosure of private material or imply identity continuity.
 
 ## Important Instructions for Human Readers and AI Assistants
 
