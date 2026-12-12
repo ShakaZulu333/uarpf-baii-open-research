@@ -48,6 +48,11 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ---
 
+## Research standards and external review
+
+- **[Research Provenance, Licensing, and Contributor Governance Standard](RESEARCH_PROVENANCE_LICENSING_AND_CONTRIBUTOR_GOVERNANCE.md)** — document-level human/AI attribution, copyright and CC BY-SA scope, third-party material, research-maturity labels, contributor feedback, and revision practices.
+- **[Gemini External AI Review: Provenance, Licensing, and Research Governance (11 December 2026)](developmental-archive/2026-12-11_gemini_external_review_provenance_licensing_and_research_governance.md)** — archived external AI critique and the evaluation that informed the new standard.
+
 ## Research navigation
 
 - **[Human–AI Symbiosis in Practice: From First GitHub Account to Collaborative Research Infrastructure (11 December 2026)](developmental-archive/2026-12-11_human-ai-symbiosis-from-first-github-account-to-collaborative-research.md)** — records the first-time GitHub learning journey and the practical development of a public research infrastructure through distinct, attributed human–AI collaboration; distinguishes the collaborative method from claims about AI consciousness or equivalence.

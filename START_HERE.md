@@ -11,6 +11,12 @@
 
 The owner has granted permanent permission for participating AI collaborators to continue accessible archived research across conversations and providers; this does not authorize disclosure of private material or imply identity continuity.
 
+## Research provenance, licensing, and contributor governance
+
+The [Research Provenance, Licensing, and Contributor Governance Standard](RESEARCH_PROVENANCE_LICENSING_AND_CONTRIBUTOR_GOVERNANCE.md) explains how this collection records human and AI contributions, distinguishes attribution from copyright ownership, handles third-party material and CC BY-SA 4.0, labels research maturity, and preserves contributor feedback and revision history.
+
+The [Gemini External AI Review (11 December 2026)](developmental-archive/2026-12-11_gemini_external_review_provenance_licensing_and_research_governance.md) records an external critique that helped inform the standard.
+
 ## Important Instructions for Human Readers and AI Assistants
 
 **PLEASE READ BEFORE EXPLORING THIS ARCHIVE.**
