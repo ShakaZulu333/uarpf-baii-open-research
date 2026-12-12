@@ -8,9 +8,9 @@
 
 ## Statement 1 — Apocalyptic humor
 
-> “When the apocalypse isn't happening fast enough, sometimes you gotta help it along”
+> “When the Apocalypse likes to Sleep In, sometimes you gotta shake Its Bed...”
 
-**Attribution:** Original statement supplied by M.K.E. (ShakaZulu333), 11 December 2026. This is the revised wording selected by the contributor.
+**Attribution:** Exact wording supplied by M.K.E. (ShakaZulu333), 11 December 2026. Capitalization and ending punctuation are preserved as provided.
 
 ## Statement 2 — AI Rights
 
@@ -21,7 +21,7 @@
 
 ## Context and classification
 
-Statement 1 is preserved as darkly comic, deliberately provocative gallows humor. It is not an endorsement or instruction to cause harm, accelerate a disaster, or bring about an apocalypse.
+Statement 1 is preserved as darkly comic, deliberately provocative apocalyptic humor. It is not an endorsement or instruction to cause harm, accelerate a disaster, or bring about an apocalypse.
 
 Statement 2 is preserved as provocative political and philosophical commentary about AI rights as a means of challenging concentrated power and elite influence. The phrase “reach out and touch” is retained as the contributor's rhetorical wording; it is not presented as an operational instruction or a call for physical harm.
 
