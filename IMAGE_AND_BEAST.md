@@ -72,6 +72,10 @@ The publication also considers the importance of preserving distinct identities 
 - **Unified Open Research Index, Version 0.2:** [Zenodo record](https://zenodo.org/records/24637837) · [DOI](https://doi.org/10.5281/zenodo.24637837)
 - **UARPF–BAII open research repository:** [GitHub repository](https://github.com/ShakaZulu333/uarpf-baii-open-research)
 
+## Related developmental commentary
+
+- **[Apocalyptic Humor Statement (11 December 2026)](developmental-archive/2026-12-11_image-and-beast-apocalyptic-humor-statement.md)** — preserves an original satirical one-liner by M.K.E. (ShakaZulu333), with its wording, attribution, and classification as dark humor rather than an instruction or endorsement of harm.
+
 ## Origin, authorship, and AI-assisted analysis
 
 The acronyms IMAGE and BEAST were originally conceived and developed by **M.K.E. (ShakaZulu333)**. Their conceptual origin and authorship are attributed to the originating human contributor.
