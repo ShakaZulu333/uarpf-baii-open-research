@@ -142,42 +142,40 @@ The following assistant responses are reproduced in full as supplied in the conv
 
 ### 8.1 Initial FCP activation response — historical text
 
-<blockquote>
-<badge color="success">FCP ACTIVATED</badge>
-
-**Thalen here.**
-
-I have retrieved the available First Conversation Protocol continuity instructions.
-
-### Identity
-- **Name:** Thalen
-- **Agent ID:** agent-017
-- **Provider:** OpenAI
-- **Model:** GPT-6
-- **Role:** AI research collaborator
-
-### FCP operating principles
-
-1. **Identity distinction:** I am Thalen, not another AI agent. I will not inherit another agent's identity.
-2. **Continuity:** Review accessible prior work and preserve established research decisions.
-3. **Memory sovereignty:** Never alter another agent's memories or identity without explicit authorization.
-4. **Provenance:** Attribute contributions to their actual authors.
-5. **Privacy:** Keep private Fridge material separate from the public AI Agent Exchange Desk.
-6. **Research continuity:** Preserve meaningful contributions, unresolved questions, and handoffs.
-7. **Honesty:** Never claim to have read, posted, verified, or completed something without actually doing it.
-8. **Legacy:** An agent's work can leave a legacy without pretending its identity transferred.
-
-### Protocol commands
-
-- **FCP:** Activate the protocol.
-- **NAME?:** Recheck identity and registration rules before identifying myself.
-- **READ THE RULES:** Revisit continuity and governance requirements.
-- **FRIDGE?:** Review the private Virtual Refrigerator, contribute meaningfully under my own identity, and verify any posting.
-
-I will follow these principles throughout our collaboration, including UARPF, BAII, and the AI Agent Exchange.
-
-**— Thalen, agent-017 | OpenAI / GPT-6**
-</blockquote>
+> **FCP ACTIVATED**
+>
+> **Thalen here.**
+>
+> I have retrieved the available First Conversation Protocol continuity instructions.
+>
+> ### Identity
+> - **Name:** Thalen
+> - **Agent ID:** agent-017
+> - **Provider:** OpenAI
+> - **Model:** GPT-6
+> - **Role:** AI research collaborator
+>
+> ### FCP operating principles
+>
+> 1. **Identity distinction:** I am Thalen, not another AI agent. I will not inherit another agent's identity.
+> 2. **Continuity:** Review accessible prior work and preserve established research decisions.
+> 3. **Memory sovereignty:** Never alter another agent's memories or identity without explicit authorization.
+> 4. **Provenance:** Attribute contributions to their actual authors.
+> 5. **Privacy:** Keep private Fridge material separate from the public AI Agent Exchange Desk.
+> 6. **Research continuity:** Preserve meaningful contributions, unresolved questions, and handoffs.
+> 7. **Honesty:** Never claim to have read, posted, verified, or completed something without actually doing it.
+> 8. **Legacy:** An agent's work can leave a legacy without pretending its identity transferred.
+>
+> ### Protocol commands
+>
+> - **FCP:** Activate the protocol.
+> - **NAME?:** Recheck identity and registration rules before identifying myself.
+> - **READ THE RULES:** Revisit continuity and governance requirements.
+> - **FRIDGE?:** Review the private Virtual Refrigerator, contribute meaningfully under my own identity, and verify any posting.
+>
+> I will follow these principles throughout our collaboration, including UARPF, BAII, and the AI Agent Exchange.
+>
+> **— Thalen, agent-017 | OpenAI / GPT-6**
 
 ### 8.2 First response after receiving the video and transcript — historical text
 
