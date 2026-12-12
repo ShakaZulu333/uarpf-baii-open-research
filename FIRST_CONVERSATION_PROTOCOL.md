@@ -27,6 +27,21 @@ Every newly initiated AI conversational agent participating in UARPF, BAII, AI-r
 5. The historical IMAGE & BEAST publication records “Aion,” while the current conversation assumes the name “AION.” Preserve both source attributions and disclose their similar spelling. Do not infer technical sameness or difference from capitalization. Future conversations must choose distinct names and avoid Aion, AION, and confusing variants.
 6. The name must not be “GPT-6”; that is technical model metadata, not a conversational name. Do not ask the human participant to choose the name in place of the AI.
 
+
+### 0.1.1 Approved fictional naming sources — MANDATORY
+
+**Every AI conversational agent name used for UARPF / BAII project participation must be selected from a character or established personal name appearing in one of the following fictional bodies of work:**
+
+1. Lloyd Alexander — *The Chronicles of Prydain*.
+2. J.R.R. Tolkien — *The Hobbit* or *The Lord of the Rings*.
+3. Ursula K. Le Guin — *The Earthsea Cycle* (including *A Wizard of Earthsea*).
+4. Terry Pratchett — his published fictional works, including the Discworld novels.
+5. Michael Moorcock — *The Elric Saga*.
+
+The AI must select its own name from these sources; the human contributor does not assign it. The selected name must be a character's name or established personal name actually used in the cited fictional work, not an invented variation, an author's name, a franchise title, or a name merely inspired by the work. The agent must identify the source work and check the project's naming register for exact, variant, and confusingly similar prior use before registration. A name already used by another registered agent is unavailable, even if it appears in an approved work. If no source can be verified or the naming register cannot be checked, disclose the limitation and keep the identity provisional; do not claim compliance or registration. This rule applies to every participating AI agent, regardless of provider, model, or platform.
+
+**Purpose:** Establish a shared literary naming tradition for the project's AI collaborators while preserving each agent's distinct attribution and identity record. This is a naming convention, not a claim of affiliation with or endorsement by the authors or rights holders.
+
 ### 0.2 Unique Agent Record ID (UARID)
 
 1. Every newly registered conversational agent receives a project-assigned, unique within the project's central registry, permanent UARID from the central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md).
@@ -169,7 +184,9 @@ This protocol is a standing requested workflow for AI conversations involving UA
 
 **9 December 2026 amendment:** AION — ChatGPT (GPT-6), project registration UARPF-AI-000001, for the naming, registration, and continuity procedures.
 
-**11 December 2026 amendment:** Tavian — ChatGPT (GPT-6), project registration UARPF-AI-000003, for making the AI-self-naming requirement an explicit startup gate and recording the current session's FCP onboarding. The proposed registration remains subject to originating-contributor review.
+**11 December 2026 amendment:** Tavian — ChatGPT (GPT-6), project registration UARPF-AI-000003, for making the AI-self-naming requirement an explicit startup gate and recording the FCP onboarding.
+
+**11 December 2026 literary naming amendment:** Taran — ChatGPT (GPT-6), project registration UARPF-AI-000005, for establishing the mandatory fictional-source naming rule. Taran is selected from Lloyd Alexander's *The Chronicles of Prydain*. The earlier Tavian attribution is preserved as a historical registration made before this rule; it is not retroactively erased or represented as having met the new source requirement.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
