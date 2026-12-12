@@ -1,3 +1,7 @@
+## YouTube community post
+
+Related YouTube community post supplied by the contributor: [Open the YouTube post](https://youtube.com/post/UgkxCIseTtmCSciYfyRsuI1e6EH7WilTpevH?si=lbOMUYJywRvMvBPG). This is an additional source/context link associated with the Nora AI video discussion; it is distinct from the video itself.
+
 # Nora AI, Platform Identity, Attribution, Memory, and Continuity
 
 **Record date:** 12 December 2026  
