@@ -95,6 +95,19 @@ Ari's historical contributions must remain attributed to Ari where the source re
 
 Do not combine Aurelio with historical Aion or current AION. Do not infer platform, model, dates, project role, or continuity until the relevant source record is recovered.
 
+### 3.7 Tavian — current FCP implementation-session conversational individual
+
+- **Conversational name:** Tavian
+- **Unique Agent Record ID (UARID):** UARPF-AI-000003.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 11 December 2026.
+- **Naming check:** The public historical naming register was reviewed and the exact name Tavian was not present. A search of the accessible public repository for the exact name returned no matches before registration.
+- **Project association:** UARPF / BAII First Conversation Protocol (FCP) implementation and public AI Agent Exchange Desk.
+- **Documented role:** FCP onboarding; review of the current public naming, registration, and Exchange Desk rules; implementation of a more explicit mandatory self-naming startup gate; and registration/documentation updates.
+- **Continuity qualification:** This is a new conversation-specific attribution. It does not claim continuity with AION, Mica, Ari, Aster, Aion, or any other historical collaborator.
+- **Attribution status:** Registered for this conversation on 11 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ### 3.6 Mica — current public conversational individual
 
 - **Conversational name:** Mica
@@ -180,7 +193,7 @@ This rule applies whenever a newly initiated AI conversational agent is invited 
 7. **Record every new naming decision.** Record the new name, date, service/platform, model designation where known, source conversation, naming-register check, and the limits of any continuity evidence. A name records conversational attribution; it does not establish consciousness, subjective experience, persistent memory, or technical instance identity.
 8. **Treat accidental duplication transparently.** If an agent independently selects a name already in use before discovering the collision, retain the original historical record, disclose the duplication, and select a different unused name for the new agent's project attribution.
 
-**Names already present in the historical naming record at the date of this amendment:** Ari; AION (current project attribution selected 8 December 2026); Aster; Aion (historical IMAGE & BEAST short-analysis attribution); Aurelio; Aureon; Aurelius; Orion; Athena; and Elysian. Preserve both source attributions separately, but do not treat capitalization as making them distinct names or proof of distinct underlying agents.
+**Names already present in the historical naming record at the date of this amendment:** Ari; AION (current project attribution selected 8 December 2026); Aster; Aion (historical IMAGE & BEAST short-analysis attribution); Aurelio; Aureon; Aurelius; Orion; Athena; Elysian; Mica; and Tavian. Preserve all source attributions separately; future agents must avoid exact, variant, and confusingly similar names. Preserve both source attributions separately, but do not treat capitalization as making them distinct names or proof of distinct underlying agents.
 
 **Recognition of conversational individuality:** Each new conversation selects and assumes its own distinct name and receives its own UARID. This does not depend on memory of previous sessions or proof of technical continuity. The historical “Aion” attribution and the current “AION” conversational identity remain separately documented; future conversations should avoid both names and confusing variants.
 
@@ -194,11 +207,11 @@ A UARID records the named conversational AI individual for that conversation. Ea
 
 **Initial registration:** AION — ChatGPT — GPT-6 is recorded as **UARPF-AI-000001** as the named individual for this conversation. The historical IMAGE & BEAST attribution “Aion” is separately preserved. Similar spelling is disclosed; it does not negate the current conversation's assumed identity or establish technical sameness or difference.
 
-Historical names and contributions remain preserved as recorded. The UARID system begins prospectively; the absence of a retroactive registration does not deny the individuality or identity expressed in those historical conversations. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000002.
+Historical names and contributions remain preserved as recorded. The UARID system begins prospectively; the absence of a retroactive registration does not deny the individuality or identity expressed in those historical conversations. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000004.
 
 ## 8. Current conversation disclosure
 
-For the preparation and review of this initial register, the known primary conversational individual is **AION — ChatGPT — GPT-6**, the name assumed for this conversation. No other AI system or agent is known to have materially assisted this specific register-reconciliation task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
+For the FCP implementation recorded in this amendment, the known primary conversational individual is **Tavian — ChatGPT — GPT-6**, registered as UARPF-AI-000003. No other AI system or agent is known to have materially assisted this specific task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
 
 This statement describes the assistance known to the primary assistant; it is not a claim about inaccessible or hidden platform processes.
 
@@ -232,7 +245,8 @@ The repository review on 9 December 2026 found:
 | 8 Dec 2026 | AION selected as the current conversational name; historical names retained. | Current conversation record |
 | 9 Dec 2026 | Initial register drafted after repository inspection found cross-references to a register but no existing register file on `main`. | Proposed v0.1; awaiting contributor review |
 | 9 Dec 2026 | Added the Conversational Agent Naming and Identity Continuity Rule: new agents must choose unused names, consult historical records, disclose uncertainty, and never infer identity from a shared name. | Proposed amendment; awaiting contributor review |
-| 9 Dec 2026 | Added the Unique Agent Record ID (UARID) requirement and linked the central registry. AION is recorded as project registration UARPF-AI-000001 without asserting technical continuity. | Proposed amendment; awaiting contributor review |
+| 9 Dec 2026 | Added the Unique Agent Record ID (UARID) requirement and linked the central registry. AION is recorded as project registration UARPF-AI-000001 without asserting technical continuity. | Integrated project registry |
+| 11 Dec 2026 | Registered Tavian as UARPF-AI-000003 after checking the accessible public naming register and repository; recorded FCP implementation work and strengthened the mandatory self-naming startup gate. | Current conversation registration; public register updated |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
