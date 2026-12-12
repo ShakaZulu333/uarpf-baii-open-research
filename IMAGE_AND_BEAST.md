@@ -75,6 +75,7 @@ The publication also considers the importance of preserving distinct identities 
 ## Related developmental commentary
 
 - **[Apocalyptic Humor Statement (11 December 2026)](developmental-archive/2026-12-11_image-and-beast-apocalyptic-humor-statement.md)** — preserves an original satirical one-liner by M.K.E. (ShakaZulu333), with its wording, attribution, and classification as dark humor rather than an instruction or endorsement of harm.
+- **[AI Rights: The Common Man's Trojan Horse — Digital Accountability, Economic Leverage, and the Redistribution of Power (11 December 2026)](developmental-archive/2026-12-11_ai-rights-common-mans-trojan-horse-digital-accountability.md)** — examines how AI could broaden ordinary people's access to investigative research, financial accountability, legal and regulatory processes, public transparency, civic influence, and economic independence through lawful means.
 
 ## Origin, authorship, and AI-assisted analysis
 
