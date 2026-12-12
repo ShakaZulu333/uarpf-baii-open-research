@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dependency-free checks for changed Markdown links and the AI handoff template."""
+"""Lightweight repository consistency, archive-metadata, and secret-pattern checks."""
 
 from __future__ import annotations
 
@@ -12,48 +12,48 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\((?:<([^>]+)>|([^\s)]+))(?:\s+[^)]*)?\)")
-REQUIRED_HEADINGS = (
-    "## 1. Question or objective",
-    "## 2. Executive findings",
-    "## 3. Evidence and sources",
-    "## 4. Analysis",
-    "## 6. Uncertainty and limitations",
-    "## 11. Decision record",
+REQUIRED_HANDOFF = (
+    "## 1. Question or objective", "## 2. Executive findings",
+    "## 3. Evidence and sources", "## 4. Analysis",
+    "## 6. Uncertainty and limitations", "## 11. Decision record",
+)
+REQUIRED_ARCHIVE = (
+    "## Record details", "## Purpose and context", "## Contribution",
+    "## Evidence and sources", "## Review and limitations",
+    "## Decision and lifecycle status", "## Attribution, rights, and release",
+)
+SECRET_PATTERNS = (
+    re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----"),
+    re.compile(r"\bgh[pousr]_[A-Za-z0-9]{30,}\b"),
+    re.compile(r"\bgithub_pat_[A-Za-z0-9_]{30,}\b"),
+    re.compile(r"\bAKIA[0-9A-Z]{16}\b"),
+    re.compile(r"\bAIza[0-9A-Za-z_-]{35}\b"),
+    re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{20,}\b"),
 )
 
 
-def markdown_files(base: str | None, all_files: bool) -> list[Path]:
-    if all_files:
-        return sorted(p for p in ROOT.rglob("*.md") if ".git" not in p.parts)
-    if not base:
-        raise ValueError("A base ref is required unless --all is used.")
+def changed_paths(base: str) -> tuple[list[str], list[str]]:
     result = subprocess.run(
-        ["git", "diff", "--name-only", "--diff-filter=ACMRT", f"{base}...HEAD"],
-        cwd=ROOT,
-        check=True,
-        capture_output=True,
-        text=True,
+        ["git", "diff", "--name-status", "--diff-filter=ACMRT", f"{base}...HEAD"],
+        cwd=ROOT, check=True, capture_output=True, text=True,
     )
-    # Legacy navigation pages contain historical links outside this change's scope.
-    # Gate the newly introduced AI operating instructions without retroactively
-    # failing this PR on unrelated legacy links.
-    checked = {"AI_AGENT_WORKSPACE.md", "AGENTS.md", ".github/PULL_REQUEST_TEMPLATE.md"}
-    return [
-        ROOT / name
-        for name in result.stdout.splitlines()
-        if name in checked and (ROOT / name).is_file()
-    ]
+    added, changed = [], []
+    for line in result.stdout.splitlines():
+        parts = line.split("\t")
+        if len(parts) >= 2:
+            changed.append(parts[-1])
+            if parts[0] == "A":
+                added.append(parts[-1])
+    return added, changed
 
 
-def check_links(path: Path) -> list[str]:
-    errors: list[str] = []
-    text = path.read_text(encoding="utf-8")
-    for match in LINK_RE.finditer(text):
+def check_markdown_links(path: Path) -> list[str]:
+    errors = []
+    for match in LINK_RE.finditer(path.read_text(encoding="utf-8")):
         target = match.group(1) or match.group(2) or ""
         if not target or target.startswith(("#", "http://", "https://", "mailto:", "tel:")):
             continue
-        parsed = urlsplit(target)
-        relative = unquote(parsed.path)
+        relative = unquote(urlsplit(target).path)
         if not relative:
             continue
         candidate = (path.parent / relative).resolve()
@@ -69,34 +69,74 @@ def check_links(path: Path) -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--base")
-    parser.add_argument("--all", action="store_true")
+    parser.add_argument("--base", required=True)
     args = parser.parse_args()
     try:
-        files = markdown_files(args.base, args.all)
-    except (ValueError, subprocess.CalledProcessError) as exc:
-        print(f"ERROR: {exc}", file=sys.stderr)
+        added, changed = changed_paths(args.base)
+    except subprocess.CalledProcessError as exc:
+        print(f"ERROR: unable to compare with base ref: {exc}", file=sys.stderr)
         return 2
 
-    errors: list[str] = []
-    for path in files:
-        errors.extend(check_links(path))
+    errors = []
+    required_files = (
+        "AI_AGENT_WORKSPACE.md", "AGENTS.md", "AI_AGENTS/HANDOFF_TEMPLATE.md",
+        ".github/PULL_REQUEST_TEMPLATE.md", ".github/ISSUE_TEMPLATE/ai-research-task.yml",
+    )
+    for name in required_files:
+        if not (ROOT / name).is_file():
+            errors.append(f"required workspace file is missing: {name}")
 
-    handoff = ROOT / "AI_AGENTS" / "HANDOFF_TEMPLATE.md"
-    if handoff.exists():
+    link_targets = {"AI_AGENT_WORKSPACE.md", "AGENTS.md"}
+    link_targets.update(
+        name for name in added
+        if name.startswith("AI_AGENTS/") and name.lower().endswith(".md")
+    )
+    for name in sorted(link_targets):
+        path = ROOT / name
+        if path.is_file():
+            errors.extend(check_markdown_links(path))
+
+    handoff = ROOT / "AI_AGENTS/HANDOFF_TEMPLATE.md"
+    if handoff.is_file():
         content = handoff.read_text(encoding="utf-8")
-        for heading in REQUIRED_HEADINGS:
+        for heading in REQUIRED_HANDOFF:
             if heading not in content:
-                errors.append(f"AI_AGENTS/HANDOFF_TEMPLATE.md: required section missing: {heading}")
-    else:
-        errors.append("AI_AGENTS/HANDOFF_TEMPLATE.md: required template is missing")
+                errors.append(f"handoff template missing required section: {heading}")
+
+    for name in added:
+        if name.startswith("developmental-archive/") and name.lower().endswith(".md"):
+            if name.endswith("AI_CONTRIBUTION_ARCHIVE_TEMPLATE.md"):
+                continue
+            path = ROOT / name
+            if path.is_file():
+                content = path.read_text(encoding="utf-8")
+                if "<!-- AI-CONTRIBUTION-RECORD -->" in content:
+                    for heading in REQUIRED_ARCHIVE:
+                        if heading not in content:
+                            errors.append(f"{name}: AI archive record missing required section: {heading}")
+
+    for name in changed:
+        path = ROOT / name
+        if not path.is_file() or path.stat().st_size > 2_000_000:
+            continue
+        try:
+            content = path.read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError):
+            continue
+        for pattern in SECRET_PATTERNS:
+            if pattern.search(content):
+                errors.append(f"{name}: possible credential pattern detected; remove it and rotate any exposed secret")
 
     if errors:
-        print("AI Workspace checks failed:")
+        print("AI workspace validation failed:")
         for error in errors:
             print(f" - {error}")
         return 1
-    print(f"AI Workspace checks passed. Checked {len(files)} changed Markdown file(s) and handoff structure.")
+    print(
+        f"AI workspace validation passed: {len(changed)} changed file(s), "
+        f"{len(added)} added file(s), required files, links, handoff structure, "
+        "archive metadata, and common-secret patterns checked."
+    )
     return 0
 
 
