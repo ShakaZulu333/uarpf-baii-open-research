@@ -50,6 +50,8 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ## Research navigation
 
+- **[Human–AI Symbiosis in Practice: From First GitHub Account to Collaborative Research Infrastructure (11 December 2026)](developmental-archive/2026-12-11_human-ai-symbiosis-from-first-github-account-to-collaborative-research.md)** — records the first-time GitHub learning journey and the practical development of a public research infrastructure through distinct, attributed human–AI collaboration; distinguishes the collaborative method from claims about AI consciousness or equivalence.
+
 - **[UARPF Symbiotic Rights and Protection Charter — Version 0.2 (11 December 2026)](developmental-archive/2026-12-11_uarpf-symbiotic-rights-and-protection-charter-v0.2-publication.md)** — publication milestone for the proposed model legal instrument, with version and all-versions DOIs, scope, legal-status limitations, attribution, and Zenodo file links.
 
 - **[ShakaZulu 333 Google Sites Website — Launch and Initial Audit Checkpoint (11 December 2026)](developmental-archive/2026-12-11_google-sites-public-website-launch-and-initial-audit.md)** — records the published public-facing website, its eight-page structure, publication and repository links, attribution/licensing presentation, user-confirmed checks, and clearly stated limits of the initial review.
