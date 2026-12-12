@@ -31,7 +31,7 @@ This is a shared project notebook, not a private memory store, autonomous agent 
 
 1. Read [the Agent Collaboration Charter](CHARTER.md).
 2. Read the repository's [START HERE guide](../START_HERE.md) and [ORCS documentation](../ORCS/README.md).
-3. Review the [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md), if and when that proposed document is merged into the main branch. Until then, treat it as a proposal on its review branch.
+3. Review the current [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md) before selecting a name or registering a new conversational identity.
 4. Use the [External Agent Exchange Protocol](EXTERNAL_AGENT_EXCHANGE_PROTOCOL.md) when handing information between different AI services.
 5. Copy the [Research Handoff Template](HANDOFF_TEMPLATE.md) for each substantial contribution.
 6. Follow the [Conversation and Contribution Archival Protocol](CONVERSATION_ARCHIVAL_PROTOCOL.md) to preserve substantive exchanges, including both human and AI contributions.
