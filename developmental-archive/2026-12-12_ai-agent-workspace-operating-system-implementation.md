@@ -8,7 +8,7 @@
 - **Record date (UTC):** 2026-12-12
 - **AI service / product:** ChatGPT
 - **Model / version (if known):** GPT-6
-- **Agent name and public attribution (if applicable):** ChatGPT / GPT-6 assistant session; design attribution only, not a public agent-identity registration
+- **Agent name and public attribution (if applicable):** Thalen — ChatGPT / GPT-6; contributor name used by this assistant session
 - **Human originator / contributor:** ShakaZulu333
 - **Record type:** Implementation / Documentation / Workflow
 - **Lifecycle status:** Implemented; automated checks passed; deployment verified
@@ -75,7 +75,7 @@ A proposal is not an adopted decision. An implementation is not independently ve
 ## Attribution, rights, and release
 
 - **Human-authored material:** The request and project direction were supplied by ShakaZulu333.
-- **AI-authored / AI-assisted material:** The operating layout, role map, task lifecycle, templates, validation scripts, workflow configuration, and implementation documentation were designed and drafted by ChatGPT / GPT-6 in this assistant session.
+- **AI-authored / AI-assisted material:** The operating layout, role map, task lifecycle, templates, validation scripts, workflow configuration, and implementation documentation were designed and drafted by Thalen — ChatGPT / GPT-6 in this assistant session. The name identifies this contribution and does not imply that identity transfers between separate sessions.
 - **Third-party sources and quotations:** No third-party research quotations were incorporated into this implementation record.
 - **Applicable license / permissions:** The repository's CC BY-SA 4.0 license applies to eligible original contributions, subject to its terms and any third-party rights.
 - **Privacy and confidentiality review:** No private conversation exports, credentials, private continuity records, or private agent memories were copied into this public record.
