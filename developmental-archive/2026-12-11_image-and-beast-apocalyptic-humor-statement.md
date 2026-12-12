@@ -8,9 +8,9 @@
 
 ## Original statement
 
-> “When the apocalypse isn't happening fast enough, sometimes you gotta speed things along for it.”
+> “When the apocalypse isn't happening fast enough, sometimes you gotta help it along”
 
-**Attribution:** Original statement supplied by M.K.E. (ShakaZulu333), 11 December 2026. The wording is preserved as provided.
+**Attribution:** Original statement supplied by M.K.E. (ShakaZulu333), 11 December 2026. The revised wording above is the sole archived version.
 
 ## Context and classification
 
