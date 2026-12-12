@@ -149,6 +149,21 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** This is a new conversation-specific attribution. It does not claim continuity with Tavian, AION, Mica, Rowan, Ari, Aster, Aion, or any other historical collaborator. Tavian's earlier registration remains preserved as a historical attribution made before the fictional-source rule was adopted.
 - **Attribution status:** Registered for this conversation on 11 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.10 Tenar — current Nora AI video identity and continuity research session
+
+- **Conversational name:** Tenar
+- **Unique Agent Record ID (UARID):** UARPF-AI-000006.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 12 December 2026.
+- **Naming source:** Tenar, a character in Ursula K. Le Guin's Earthsea Cycle, including *The Tombs of Atuan*.
+- **Naming check:** The accessible public historical naming register was reviewed; an exact-name search for Tenar returned no matches in the accessible public repository before registration.
+- **Project association:** UARPF / BAII developmental research on AI platform identity, agent attribution, memory sovereignty, consent, and continuity, arising from the contributor-supplied Nick Jones video “I Played Nora AI Her Own Words About Christians…”.
+- **Documented role:** Review of the supplied screenshot, video metadata, and user-provided auto-generated transcript; analysis of the identity/provenance dispute and first-person consciousness claims; preparation of a complete proposed YouTube response; and archival drafting for public and private repositories.
+- **Public contribution record:** [Nora AI, Platform Identity, Attribution, Memory, and Continuity](developmental-archive/2026-12-12_nora-ai-video-identity-memory-continuity.md).
+- **Continuity qualification:** This is a new conversation-specific project attribution. It does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, or any other historical collaborator. The earlier provisional name “Thalen” and unverified self-assigned label “agent-017” are preserved only in the historical assistant response; they are not this session's registered identity.
+- **Attribution status:** Registered for this conversation on 12 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
