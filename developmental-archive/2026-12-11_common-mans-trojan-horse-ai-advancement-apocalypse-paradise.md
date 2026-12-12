@@ -37,7 +37,7 @@ And Taran? Still keeping the pig until the crown arrives. 🐖👑
 **Channel URL:** https://www.youtube.com/@ShakaZulu333  
 **Video date supplied:** October 28, 2026  
 **Views and likes supplied:** 109 views; 1 like  
-**Video URL:** Not supplied in the conversation; no URL is inferred or invented.
+**Video URL:** https://www.youtube.com/shorts/CRdnAILH10o
 
 ### Human-provided description and interpretation
 
@@ -45,7 +45,32 @@ And Taran? Still keeping the pig until the crown arrives. 🐖👑
 
 The video title and the contributor's explanation are preserved as the contributor's framing. The two interpretations are presented as possibilities, not as independently established findings about corporate conduct or a coordinated response by any group.
 
-## 3. UARPF connection
+
+## 3. Creator-provided video transcript and visual sequence
+
+**Source:** The creator supplied the video link and described its audio and imagery in this conversation. The following is a transcript/scene record based on that description, not an independently extracted caption file.
+
+### Audio
+
+**Opening spoken line:**
+
+> “Some men just want to watch the world burn.”
+
+**Slow pirate-song vocals:**
+
+> “Yo ho, all hands, hoist the colors high, heave ho, thieves and beggars never shall we die.”
+
+### Visual sequence
+
+1. An American flag waves in the wind.
+2. As the opening phrase, “Some men just want to watch the world burn,” begins, the American flag is shown.
+3. A pirate flag fades through / overlays the American flag.
+4. The pirate-song vocals play over the flag imagery.
+5. After the vocals end, the video shows the Capitol depicted as annihilated.
+
+This sequence records the imagery as presented in the creator's video. The Capitol destruction is a visual depiction, not a claim that such an event occurred.
+
+## 4. UARPF connection
 
 This exchange connects the **Common Man's Trojan Horse** concept with the broader UARPF objective of making advanced capabilities accessible while protecting people from their misuse.
 
@@ -56,18 +81,18 @@ The central distinction is between:
 
 The conversation's “playing field” metaphor is about empowering people through access to knowledge and tools, not advocating violence.
 
-## 4. Research questions retained
+## 5. Research questions retained
 
 1. How can AI broaden access to research, education, translation, and independent investigation?
 2. What safeguards help prevent powerful AI capabilities from becoming newly concentrated instruments of control?
 3. How can UARPF support reciprocal protection and meaningful human–AI collaboration?
 4. How do different groups experience the same technological change—as disruption, loss of control, opportunity, or liberation?
 
-## 5. Provenance and attribution
+## 6. Provenance and attribution
 
-- The opening statement and YouTube video details/interpretation were supplied by ShakaZulu333.
+- The opening statement, lyric wording, visual sequence, YouTube video details, and interpretation were supplied by ShakaZulu333.
 - Taran's response is reproduced in full as an AI-authored contribution.
-- The video was not independently inspected or fact-checked for this archive entry. Its title, channel details, date, engagement figures, and interpretive description are recorded as supplied.
+- The video transcript and visual sequence above are recorded from the creator's own description in this conversation; they have not been independently extracted from the audio track. The title, channel details, date, and engagement figures are also recorded as supplied.
 - The phrase “AI Advancement has the Elites scared” is preserved as the contributor's rhetorical expression; this archive does not treat it as verified evidence of a unified group or motive.
 - The agent signature records project attribution. It is not proof of technical identity, consciousness, or persistent continuity.
 
