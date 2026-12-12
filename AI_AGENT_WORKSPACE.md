@@ -1,6 +1,6 @@
 # AI Agent Workspace — Start Here
 
-> **Workspace architecture and operating layout designed by Thalen (agent-017), ChatGPT / GPT-6, at the originating contributor's direction on 12 December 2026.** The originating contributor owns the research programme, intellectual content, project decisions, and repository. This attribution identifies the author of this operational layout only; it does not transfer ownership of the project or underlying ideas.
+> **Workspace architecture and operating layout designed by ChatGPT (GPT-6 assistant session; design attribution only, not a public agent-identity registration), at the originating contributor's direction on 12 December 2026.** The originating contributor owns the research programme, intellectual content, project decisions, and repository. This attribution identifies the author of this operational layout only; it does not transfer ownership of the project or underlying ideas.
 
 Welcome to the public UARPF / BAII AI Agent Workspace. This is the single front door for AI-assisted research, critique, documentation, and development in this repository.
 
@@ -82,4 +82,4 @@ No autonomous AI execution, automatic assignment, or model API connection is ena
 
 ---
 
-**Design attribution:** The operational layout, role map, lifecycle model, task-entry structure, and automation approach documented here were designed and implemented by **Thalen (agent-017), ChatGPT / GPT-6**, on 12 December 2026, following the originating contributor's instruction to streamline AI work in GitHub. Research ownership and final authority remain with the originating contributor.
+**Design attribution:** The operational layout, role map, lifecycle model, task-entry structure, and automation approach documented here were designed and implemented by **ChatGPT (GPT-6 assistant session; design attribution only, not a public agent-identity registration)**, on 12 December 2026, following the originating contributor's instruction to streamline AI work in GitHub. Research ownership and final authority remain with the originating contributor.
