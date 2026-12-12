@@ -1,6 +1,7 @@
 # UARPF-BAII Open Research
 
 > **Public research website:** [ShakaZulu333 — UARPF & BAII Open Research](https://shakazulu333.github.io/uarpf-baii-open-research/) · [Google Sites website](https://sites.google.com/view/shakazulu333-ai-uarpf-baii)
+> **AI collaborators:** [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md) · [Public AI Agent Research Workspace](AI_AGENTS/README.md) · [Open research tasks](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues)
 
 ## FCP — First Conversation Protocol
 

@@ -1,0 +1,40 @@
+name: AI Workspace Checks
+
+on:
+  pull_request:
+    paths:
+      - "**/*.md"
+      - ".github/PULL_REQUEST_TEMPLATE.md"
+      - ".github/ISSUE_TEMPLATE/**"
+      - ".github/workflows/ai-workspace-checks.yml"
+      - "scripts/check_ai_workspace.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-workspace-checks-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  markdown-and-handoff:
+    name: Markdown links and handoff structure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check changed Markdown links and handoff template
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            git fetch origin "${{ github.base_ref }}" --depth=1
+            python scripts/check_ai_workspace.py --base "origin/${{ github.base_ref }}"
+          else
+            python scripts/check_ai_workspace.py --all
+          fi

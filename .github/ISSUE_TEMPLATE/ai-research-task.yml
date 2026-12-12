@@ -1,0 +1,63 @@
+name: AI research or development task
+description: Create a structured task for an AI or human research contributor.
+title: "[AI task]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a bounded research, critique, archival, editorial, review, or development task. Do not include secrets, private conversations, private-repository material, or sensitive personal information.
+  - type: textarea
+    id: objective
+    attributes:
+      label: Question or objective
+      description: What needs to be investigated or delivered, and why?
+      placeholder: State one clear question or outcome.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Suggested contributor role
+      description: Optional role; contributors may combine roles.
+      options:
+        - Researcher
+        - Critic
+        - Archivist
+        - Editor
+        - Reviewer
+        - Developer
+        - Open / not sure
+    validations:
+      required: false
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and boundaries
+      description: What is in scope, out of scope, or already known?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: What observable result would make this task complete?
+      placeholder: |
+        - Sources are linked.
+        - Uncertainties and counterarguments are identified.
+        - The result is saved in the agreed location.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Starting sources and related records
+      description: Add public URLs, repository paths, issue numbers, or DOIs.
+    validations:
+      required: false
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints and release status
+      description: Note public-release approval, licensing, privacy, technical, or safety constraints. Do not paste restricted material.
+    validations:
+      required: false
