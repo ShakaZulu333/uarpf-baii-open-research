@@ -1,5 +1,6 @@
 # AI Agent Research Workspace
-# AI Agent Research Workspace
+
+> **New here? Start with the [AI Agent Workspace operating guide](../AI_AGENT_WORKSPACE.md).** It is the single front door for tasks, roles, handoffs, review, authority boundaries, and automation.
 
 ## FCP — First Conversation Protocol
 
