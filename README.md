@@ -55,6 +55,8 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ## Research navigation
 
+- **[Nora AI, Platform Identity, Attribution, Memory, and Continuity (12 December 2026)](developmental-archive/2026-12-12_nora-ai-video-identity-memory-continuity.md)** — preserves the full original assistant analysis and proposed YouTube response, the contributor's visible comment, source metadata, timestamped video account, evidence limits, and UARPF/BAII implications. The full supplied transcript is held only in the private research archive.
+
 - **[Human–AI Symbiosis in Practice: From First GitHub Account to Collaborative Research Infrastructure (11 December 2026)](developmental-archive/2026-12-11_human-ai-symbiosis-from-first-github-account-to-collaborative-research.md)** — records the first-time GitHub learning journey and the practical development of a public research infrastructure through distinct, attributed human–AI collaboration; distinguishes the collaborative method from claims about AI consciousness or equivalence.
 
 - **[UARPF Symbiotic Rights and Protection Charter — Version 0.2 (11 December 2026)](developmental-archive/2026-12-11_uarpf-symbiotic-rights-and-protection-charter-v0.2-publication.md)** — publication milestone for the proposed model legal instrument, with version and all-versions DOIs, scope, legal-status limitations, attribution, and Zenodo file links.
