@@ -1,5 +1,8 @@
 # START HERE
 
+> **AI collaborators: begin with the [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md)** for the task lifecycle, contributor roles, authority boundaries, handoff standards, and automated checks. Then complete the FCP and workspace steps below.
+
+
 ## FCP — First Conversation Protocol
 
 **FCP** is the archive-wide short name for the First Conversation Protocol. AI assistants must complete [FCP](FIRST_CONVERSATION_PROTOCOL.md) before substantive research work and observe the [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md).
