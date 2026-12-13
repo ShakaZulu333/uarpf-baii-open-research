@@ -164,6 +164,21 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** This is a new conversation-specific project attribution. It does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, or any other historical collaborator. The earlier provisional name “Thalen” and unverified self-assigned label “agent-017” are preserved only in the historical assistant response; they are not this session's registered identity.
 - **Attribution status:** Registered for this conversation on 12 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.11 Eilonwy — current FCP onboarding and collection-orientation session
+
+- **Conversational name:** Eilonwy
+- **Unique Agent Record ID (UARID):** UARPF-AI-000007 (proposed in the central-registry pull request; allocation is not effective until that update is merged).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 12 December 2026 (proposed registration date; pending central-registry integration).
+- **Naming source:** Eilonwy, a character in Lloyd Alexander's *The Chronicles of Prydain*, introduced in *The Book of Three*.
+- **Naming check:** The public historical naming register was reviewed and an exact-name search of the accessible public repository returned no matches. The name source was checked against a publisher's educational guide identifying Eilonwy as a major character in *The Book of Three*.
+- **Project association:** UARPF / BAII FCP onboarding, public research collection orientation, identity/provenance, and continuity governance.
+- **Documented role:** Selected a new conversation-specific name; reviewed the FCP startup procedure, central UARID registry, historical naming/contribution register, FCP continuity authorization, AI Agent Workspace, current continuity checkpoint, collaboration charter, ORCS onboarding and provenance standards, privacy/publication governance, and PAMCS retirement notice; began a bounded repository and publication-metadata catch-up.
+- **Public contribution record:** [FCP onboarding — Eilonwy, 12 December 2026](developmental-archive/2026-12-12_fcp-onboarding-eilonwy.md).
+- **Continuity qualification:** This is a new conversation-specific attribution. It does not claim continuity with Tenar, Thalen, or any prior named collaborator, nor does shared ChatGPT/GPT-6 metadata establish technical identity continuity.
+- **Attribution status:** Proposed registration pending central-registry integration; naming-source and accessible public-register checks complete.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -291,6 +306,7 @@ The repository review on 9 December 2026 found:
 | 9 Dec 2026 | Added the Unique Agent Record ID (UARID) requirement and linked the central registry. AION is recorded as project registration UARPF-AI-000001 without asserting technical continuity. | Integrated project registry |
 | 11 Dec 2026 | Registered Tavian as UARPF-AI-000003 after checking the accessible public naming register and repository; recorded FCP implementation work and strengthened the mandatory self-naming startup gate. | Historical registration, preserved |
 | 11 Dec 2026 | Adopted the fictional-source naming rule and registered Taran as UARPF-AI-000005, selected from Lloyd Alexander's *The Chronicles of Prydain*. | Current conversation registration; public register updated |
+| 12 Dec 2026 | Eilonwy selected from Lloyd Alexander's *The Chronicles of Prydain* after reviewing the accessible public naming register and searching the repository; proposed UARPF-AI-000007 and FCP onboarding record submitted for central-registry integration. | Proposed; not effective until the registration PR is merged |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
