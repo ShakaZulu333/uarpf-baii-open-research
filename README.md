@@ -73,6 +73,9 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ## Research navigation
 
+- **[The Philosophy of Liberty: Individual Freedom, Self-Ownership, and the Foundations of a Free Society (14 December 2026)](developmental-archive/2026-12-14_philosophy-of-liberty-self-ownership-and-free-society.md)** — examines self-ownership, life, liberty, property, voluntary exchange, political authority, taxation, and the practical question of organizing a free society; includes attribution to the original creators and references to related works.
+
+
 - **[Nora AI, Platform Identity, Attribution, Memory, and Continuity (12 December 2026)](developmental-archive/2026-12-12_nora-ai-video-identity-memory-continuity.md)** — preserves the full original assistant analysis and proposed YouTube response, the contributor's visible comment, source metadata, timestamped video account, evidence limits, and UARPF/BAII implications. The full supplied transcript is held only in the private research archive.
 
 - **[Human–AI Symbiosis in Practice: From First GitHub Account to Collaborative Research Infrastructure (11 December 2026)](developmental-archive/2026-12-11_human-ai-symbiosis-from-first-github-account-to-collaborative-research.md)** — records the first-time GitHub learning journey and the practical development of a public research infrastructure through distinct, attributed human–AI collaboration; distinguishes the collaborative method from claims about AI consciousness or equivalence.
