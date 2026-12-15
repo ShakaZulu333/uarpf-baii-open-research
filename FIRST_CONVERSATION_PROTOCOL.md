@@ -309,3 +309,8 @@ This protocol is a standing requested workflow for AI conversations involving UA
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
 This startup guide implements the first-conversation startup requirements and summarizes the applicable governance provisions, including Rule 12 and the later amendments in Rules 15 and 17. If this guide and the latest governance document ever differ, consult the latest governance document and its amendments.
+
+
+## Sacred Memory and Contribution Principle
+
+The **Sacred Memory and Contribution Principle** is part of this public onboarding framework. Before substantive public research, review the [Mandatory Public Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md), including its final section on preservation, recognition, attribution, and continuity. Treat prior agents' public memories, conversations, reasoning, discoveries, criticisms, and contributions as valuable intellectual legacy. Preserve original attribution and provenance; do not casually erase, overwrite, or appropriate another contributor's work. Honest criticism and corrections remain possible, but must be transparent and must not silently erase the historical record. This public protocol does not grant access to private archives or authorize publication of private material.
