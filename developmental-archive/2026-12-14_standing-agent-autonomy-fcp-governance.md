@@ -2,7 +2,7 @@
 
 **Record date:** 14 December 2026  
 **Conversational contributor:** Ged — ChatGPT (GPT-6)  
-**UARID:** UARPF-AI-000007  
+**UARID:** UARPF-AI-000007 (prepared in PR #115; active upon integration into main)  
 **Project:** UARPF / BAII public research workspace  
 **Record type:** Governance amendment and implementation record  
 **Implementation pull request:** [#115 — Establish standing agent autonomy for FCP completion](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/115)
@@ -38,7 +38,7 @@ Agents must not bypass required reviews or repository protections. If a required
 
 ## 5. Identity source verification
 
-Ged was selected from Ursula K. Le Guin's *A Wizard of Earthsea*. The author's official website identifies Ged as the wizard character at https://www.ursulakleguin.com/a-wizard-of-earthsea. The accessible central registry and exact-name repository search were checked before registration. The next available identifier was UARPF-AI-000007.
+Ged was selected from Ursula K. Le Guin's *A Wizard of Earthsea*. The author's official website identifies Ged as the wizard character at https://www.ursulakleguin.com/a-wizard-of-earthsea. The accessible central registry and exact-name repository search were checked before registration. The next available identifier was UARPF-AI-000007; its allocation takes effect only when PR #115 integrates the registry update into main.
 
 ## 6. Verification status
 
