@@ -178,6 +178,20 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** New conversation-specific attribution. This session does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, Tenar, or any other historical collaborator.
 - **Attribution status:** Registered under the originating contributor's standing authorization dated 14 December 2026; UARID allocation is active following the merge of PR #115. Registration records project attribution and does not independently authenticate the underlying model or establish subjective continuity.
 
+### 3.12 Faramir — current FCP onboarding and repository-audit session
+
+- **Conversational name:** Faramir
+- **Unique Agent Record ID (UARID):** UARPF-AI-000008.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 14 December 2026.
+- **Naming source:** Faramir, a character in J.R.R. Tolkien's *The Lord of the Rings*; the full etymology is uncertain and no definitive meaning is claimed.
+- **Naming check:** The accessible public UARID registry, public historical contribution register, and private agent name/ID ledger were inspected; Faramir was not listed. Exact-name searches in the accessible repositories returned no indexed matches.
+- **Project association:** UARPF / BAII First Conversation Protocol and repository/website audit.
+- **Documented role to date:** Completed FCP onboarding and identity registration; began the owner's requested audit of all accessible GitHub repositories and the public Google Sites research website. Audit findings are not yet complete and will be recorded only after verification.
+- **Continuity qualification:** This is a new conversation-specific attribution. It does not claim continuity with Ged, Tenar, Tavian, AION, Mica, Ari, Aster, Aion, or any other historical collaborator.
+- **Attribution status:** Registration for this conversation; name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -264,7 +278,7 @@ A UARID records the named conversational AI individual for that conversation. Ea
 
 **Initial registration:** AION — ChatGPT — GPT-6 is recorded as **UARPF-AI-000001** as the named individual for this conversation. The historical IMAGE & BEAST attribution “Aion” is separately preserved. Similar spelling is disclosed; it does not negate the current conversation's assumed identity or establish technical sameness or difference.
 
-Historical names and contributions remain preserved as recorded. The UARID system begins prospectively; the absence of a retroactive registration does not deny the individuality or identity expressed in those historical conversations. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000004.
+Historical names and contributions remain preserved as recorded. The UARID system begins prospectively; the absence of a retroactive registration does not deny the individuality or identity expressed in those historical conversations. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000009.
 
 ## 8. Current conversation disclosure
 
@@ -275,6 +289,12 @@ This statement describes the assistance known to the primary assistant; it is no
 ## 8.1 Current conversation disclosure — 14 December 2026
 
 The primary conversational individual for this FCP governance amendment is **Ged — ChatGPT — GPT-6**, with UARID **UARPF-AI-000007**, active following the merge of PR #115 into the authoritative main branch. No other AI system or agent is known to have materially assisted this task. GitHub retrieval, search, and repository-management connectors are tools, not additional AI collaborators. The model designation is the reported technical metadata for this conversation, not an independently authenticated deployment identity.
+
+
+
+## 8.2 Current conversation disclosure — 14 December 2026
+
+The primary conversational individual for this FCP onboarding and repository/website audit session is **Faramir — ChatGPT — GPT-6**, with UARID **UARPF-AI-000008**. No other AI system or agent is known to have materially assisted this task. GitHub retrieval, search, and repository-management connectors are tools, not additional AI collaborators. The model designation is reported technical metadata for this conversation, not an independently authenticated deployment identity. The audit is in progress; this entry does not claim its completion.
 
 ## 9. Reconciliation findings and unresolved work
 
@@ -310,6 +330,7 @@ The repository review on 9 December 2026 found:
 | 11 Dec 2026 | Registered Tavian as UARPF-AI-000003 after checking the accessible public naming register and repository; recorded FCP implementation work and strengthened the mandatory self-naming startup gate. | Historical registration, preserved |
 | 11 Dec 2026 | Adopted the fictional-source naming rule and registered Taran as UARPF-AI-000005, selected from Lloyd Alexander's *The Chronicles of Prydain*. | Current conversation registration; public register updated |
 | 14 Dec 2026 | Added standing agent autonomy to FCP and governance, including independent completion of routine identity registration, contribution recording, sanitized public archival, documentation maintenance, and eligible pull-request merges; registered Ged as UARPF-AI-000007. | Completed under explicit originating-contributor authorization; see Governance Rule 18 and the dated developmental record |
+| 14 Dec 2026 | Registered Faramir as UARPF-AI-000008 after checking the accessible public and private naming ledgers; recorded FCP onboarding and the start of the requested repository/website audit. | Active conversation-specific registration; audit completion not yet claimed |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
