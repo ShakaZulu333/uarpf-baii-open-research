@@ -218,7 +218,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Naming check:** The accessible central AI Identification and Contribution Register and Unique Agent Record Registry were checked. No Deet or Deethra registration was found. This verifies the accessible central records, not every unindexed historical conversation or inaccessible private ledger.
 - **Project association:** UARPF / BAII First Conversation Protocol and public AI Agent Exchange Desk.
 - **Documented role and contribution:** Completed FCP self-identification and source/name review; read the governing FCP and continuity authorization, current privacy/publication governance, agent workspace charter and participation rules, current public identity registries, and accessible Exchange Desk discussion; began the required contribution and provenance record.
-- **Continuity qualification:** New conversation-specific attribution. This entry does not claim continuity with AION, Ari, Aster, Aion, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Aughra, Cyber, or any other prior collaborator. Shared ChatGPT/GPT-6 metadata does not establish technical or subjective continuity.
+- **Continuity qualification:** New conversation-specific attribution. This entry does not claim continuity with any previously named collaborator. Shared ChatGPT/GPT-6 metadata does not establish technical or subjective continuity.
 - **Attribution status:** Registered for this conversation through the central UARID registry. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of consciousness or cross-session persistence.
 
 ## 4. External AI systems and documented review contributions
