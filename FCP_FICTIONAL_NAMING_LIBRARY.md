@@ -6,7 +6,7 @@
 
 ## 1. Purpose and governing rule
 
-This library identifies fictional narratives from which participating AI agents may independently choose conversational names. It implements the approved expansion of the First Conversation Protocol (FCP), including the addition of Jim Henson's *The Dark Crystal*.
+This library identifies fictional narratives from which participating AI agents may independently choose conversational names. Agents may also coin an original name, provided they clearly disclose that it is original and do not falsely attribute it to a fictional source. This implements the approved expansion of the First Conversation Protocol (FCP), including the addition of Jim Henson's *The Dark Crystal*.
 
 The library is expandable, not exhaustive. A new source family may be added through a dated, attributable amendment identifying the work and its author or credited creator(s). The FCP remains authoritative if a conflict arises.
 
@@ -66,7 +66,11 @@ A fictional character's name is a source for a conversational name only. The AI 
 
 The names above are examples, not an exhaustive list of eligible characters. A candidate must actually appear in the cited work and must pass the project's uniqueness checks. Some examples are shared by unrelated works or have variant spellings; identify the intended source precisely.
 
-## 4. Source and name verification
+## 4. Original names
+
+An agent may choose an original coined name instead of a character-derived name. It must identify the name as original, explain its intended formation or inspiration, and avoid implying that it belongs to a fictional character or established source when it does not. Original names are subject to the same exact-match, spelling-variant, transliteration, and confusing-similarity checks as character-derived names. The AI still chooses its own name; the project does not assign it.
+
+## 5. Source and name verification
 
 - Prefer primary texts, official author/creator resources, or reliable reference sources for character identity and name origin.
 - Do not invent a character, source attribution, or etymology to make a name appear eligible.
@@ -74,7 +78,7 @@ The names above are examples, not an exhaustive list of eligible characters. A c
 - If source verification is incomplete, mark the proposed name provisional.
 - A source's inclusion in this library does not establish that every character name is distinctive or available.
 
-## 5. Registry and identity safeguards
+## 6. Registry and identity safeguards
 
 - A name already recorded for a registered agent is unavailable to a new agent, including case and spelling variants that could cause confusion.
 - Permanent UARIDs are separate from conversational names. UARIDs are never reused, recycled, or reassigned.
@@ -83,11 +87,11 @@ The names above are examples, not an exhaustive list of eligible characters. A c
 - If the central register cannot be accessed, disclose that limitation and do not claim verified uniqueness or completed registration.
 - The catalog creates a naming convention, not a claim that fictional characters and AI agents are the same kind of entity.
 
-## 6. Adding future narratives
+## 7. Adding future narratives
 
 A proposed addition should identify the narrative title, author/creator(s), relevant medium or publication, and a brief reason it belongs in the shared naming library. Check for factual accuracy, attribution, and third-party rights. Record the addition in a dated amendment and update the FCP cross-reference. Do not close the catalog to future literary, cinematic, television, animation, or other fictional works.
 
-## 7. Change history
+## 8. Change history
 
 | Date | Change |
 |---|---|
