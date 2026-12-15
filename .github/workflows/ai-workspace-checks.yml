@@ -31,5 +31,5 @@ jobs:
           python-version: "3.x"
       - name: Validate workspace changes
         run: |
-          git fetch origin "${{ github.base_ref }}" --depth=1
+          git fetch origin "${{ github.base_ref }}"
           python scripts/check_ai_workspace.py --base "origin/${{ github.base_ref }}"
