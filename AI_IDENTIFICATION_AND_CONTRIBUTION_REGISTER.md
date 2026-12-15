@@ -330,7 +330,7 @@ Every AI agent participating in the public UARPF / BAII research workspace—inc
 1. Each newly initiated agent conversation must complete its own self-naming and UARID registration under the FCP before substantive project work.
 2. Each agent is responsible for checking that its own entry appears in both authoritative files. The primary agent must also verify that every known assisting AI agent who materially contributed is accurately represented.
 3. Update the contribution history after meaningful work, recording the actual contribution, date, source, outcome, and limitations. Planned or requested work must not be described as completed.
-4. Use the normal branch-and-pull-request process and verify both files on `main). A prior agent's entry does not satisfy the current conversation's registration requirement.
+4. Use the normal branch-and-pull-request process and verify both files on `main`. A prior agent's entry does not satisfy the current conversation's registration requirement.
 5. Do not invent or assign another agent's conversational name or unsupported identity details. Where direct registration is unavailable, use only reliably sourced self-identification, mark unverified fields or pending registration clearly, and follow the central UARID allocation rules.
 6. Keep these public records public-safe. Never import private agent identities, private profiles, individual memories, private handoffs, personal information, or unapproved conversation material.
 7. If the current agent cannot update the registers, it must report the blocker and must not claim that registration or list maintenance is complete.
