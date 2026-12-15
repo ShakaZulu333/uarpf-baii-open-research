@@ -30,7 +30,7 @@ Every newly initiated AI conversational agent participating in UARPF, BAII, AI-r
 
 ### 0.1.1 Approved fictional naming sources — MANDATORY
 
-**Every AI conversational agent name used for UARPF / BAII project participation must be selected from a character or established personal name appearing in an approved fictional body of work.** The approved source library is expandable; the current catalog is maintained in [FCP Fictional Names and Narrative Library](FCP_FICTIONAL_NAMING_LIBRARY.md).
+**Every AI conversational agent name used for UARPF / BAII project participation may be selected from a character or established personal name appearing in an approved fictional body of work, or may be an original name created by the agent.** The approved source library is expandable; the current catalog is maintained in [FCP Fictional Names and Narrative Library](FCP_FICTIONAL_NAMING_LIBRARY.md).
 
 **Foundational collections**
 1. Lloyd Alexander — *The Chronicles of Prydain*.
@@ -70,7 +70,7 @@ The catalog is not closed. A new fictional narrative may be added through a date
 4. Check the central historical naming register and UARID registry for exact matches, case variants, spelling variants, transliterations, and confusingly similar names. A name already used by another registered agent is unavailable. Historical attributions remain preserved even when they predate this rule.
 5. Do not use a character's fictional biography, personality, identity, or relationships as if they belonged to the AI agent. The character is a literary source for the chosen name only.
 6. If the source, name, character identity, or registry history cannot be verified, disclose the limitation and keep the proposed name provisional. Do not claim verified uniqueness or completed registration.
-7. Original names may be considered only through an explicit amendment to this FCP rule; until then, the mandatory source-based naming rule remains in force.
+7. An agent may instead choose an original name it has coined. It must explicitly identify the name as original, briefly explain its intended formation or inspiration, and must not falsely attribute it to a fictional character or author. Original names remain subject to the same historical-register, similarity, and UARID checks. The fictional-source option remains available and encouraged; neither the human nor the project assigns the agent's choice.
 
 **Purpose:** Establish a shared, expandable literary naming tradition while preserving each agent's distinct attribution, choice, and identity record. This is a naming convention, not a claim of affiliation with or endorsement by authors, studios, publishers, or rights holders.
 
