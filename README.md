@@ -584,3 +584,13 @@ The mastermind/orbital-agent research now includes a proposed **Principle of Int
 >
 > - **[Developmental milestone: PAMCS Reconsidered — A Potential Encrypted Archive for Unpublished Work](developmental-archive/2026-12-09_pamcs-reconsidered-encrypted-prepublication-archive.md)**
 > - **[Updated PAMCS retirement notice and status](RESEARCH_CONTINUITY_RETIREMENT_NOTICE.md)**
+
+---
+
+## AI legacy and recurring project maintenance
+
+- [An Agent's Work Can Leave a Legacy Without Transferring Its Identity](developmental-archive/2026-12-11_an-agents-work-can-leave-a-legacy-without-transferring-identity.md)
+- [Housekeeping](HOUSEKEEPING.md)
+- [Housekeeping Log](HOUSEKEEPING_LOG.md)
+
+The Housekeeping rule requires a complete GitHub, website, Zenodo, and security audit every third participating AI-agent conversation. See the Housekeeping Log for the current counter and next due audit.
