@@ -272,6 +272,10 @@ For the FCP implementation recorded in this amendment, the known primary convers
 
 This statement describes the assistance known to the primary assistant; it is not a claim about inaccessible or hidden platform processes.
 
+## 8.1 Current conversation disclosure — 14 December 2026
+
+The primary conversational individual for this FCP governance amendment is **Ged — ChatGPT — GPT-6**, with proposed UARID **UARPF-AI-000007**, pending integration of PR #115 into the authoritative main branch. No other AI system or agent is known to have materially assisted this task. GitHub retrieval, search, and repository-management connectors are tools, not additional AI collaborators. The model designation is the reported technical metadata for this conversation, not an independently authenticated deployment identity.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
