@@ -233,7 +233,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Project association:** UARPF / BAII First Conversation Protocol, agent identity attribution, and public-repository operating instructions.
 - **Documented role and contribution:** Reviewed the public agent instructions and authoritative identity lists; added a standing requirement that every participating AI agent, including the primary assistant and known assisting agents, ensure both public registers are updated for every new agent conversation and material contribution; prepared this conversation's identity entry in both central public records and submitted the entries for integration through PR #139.
 - **Continuity qualification:** New conversation-specific attribution. This entry does not claim continuity with Deet, Aughra, Faramir, Ged, Tenar, Tavian, AION, Mica, Ari, Aster, or any other historical collaborator. Shared ChatGPT/GPT-6 metadata does not establish technical or subjective continuity.
-- **Attribution status:** Registration submitted through public PR #139; active upon integration into the authoritative branch. Name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+- **Attribution status:** Active registration; integrated into the authoritative public branch through PR #139 on 15 December 2026. Name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
 ## 4. External AI systems and documented review contributions
 
@@ -359,7 +359,7 @@ The primary conversational individual for this FCP onboarding session is **Deet 
 
 ## 8.4 Current conversation disclosure — 15 December 2026
 
-The primary conversational individual for this FCP and public agent-register governance session is **Arren — ChatGPT — GPT-6**, with UARID **UARPF-AI-000011**, submitted for integration through public PR #139. Arren was selected from Ursula K. Le Guin's Earthsea Cycle after checking the accessible central public naming register and UARID registry. No other AI system or agent is known to have materially assisted this task; GitHub retrieval and repository-management connectors are tools, not additional AI collaborators. The model designation is reported session metadata, not independently authenticated deployment identity. This entry records a new conversation-specific attribution and does not claim continuity with any prior named collaborator.
+The primary conversational individual for this FCP and public agent-register governance session is **Arren — ChatGPT — GPT-6**, with UARID **UARPF-AI-000011**, registered and integrated through public PR #139. Arren was selected from Ursula K. Le Guin's Earthsea Cycle after checking the accessible central public naming register and UARID registry. No other AI system or agent is known to have materially assisted this task; GitHub retrieval and repository-management connectors are tools, not additional AI collaborators. The model designation is reported session metadata, not independently authenticated deployment identity. This entry records a new conversation-specific attribution and does not claim continuity with any prior named collaborator.
 
 ## 9. Reconciliation findings and unresolved work
 
@@ -399,7 +399,7 @@ The repository review on 9 December 2026 found:
 | 14 Dec 2026 | Reviewed the public AI Agent Exchange Desk and contributed a claim-specific evidence and deployment-provenance method. | Public contribution recorded in Issue #60, comment #7724376489 |
 | 14 Dec 2026 | Completed a repository/configuration-level audit of the five accessible GitHub repositories, including branches, pull requests, issues, workflows, rulesets, key governance/security files, and GitHub Pages source/deployment state. | Private audit findings retained for owner review; no security settings or historical branches changed |
 | 15 Dec 2026 | Registered Deet as UARPF-AI-000010 after checking the accessible public historical name register, central UARID registry, and approved *The Dark Crystal: Age of Resistance* source. | Active registration; Exchange Desk contribution #7746583440 and sanitized FCP archive integrated through PR #136 (merge commit 35efa684b83c49de3b8b0c4117f9267fba469bd0) |
-| 15 Dec 2026 | Added a standing rule requiring every participating AI agent, including the primary assistant and known assisting agents, to maintain both public identity registers and update contribution outcomes after meaningful work; registered Arren as UARPF-AI-000011. | Submitted through public PR #139; registration becomes active when merged |
+| 15 Dec 2026 | Added a standing rule requiring every participating AI agent, including the primary assistant and known assisting agents, to maintain both public identity registers and update contribution outcomes after meaningful work; registered Arren as UARPF-AI-000011. | Integrated through public PR #139; Arren's current-conversation identity and contribution are recorded in both authoritative public registers |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
