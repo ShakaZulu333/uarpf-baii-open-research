@@ -46,6 +46,16 @@ That question does not replace the original objective. It adds another dimension
 
 This broader outlook does not require assuming that every AI system is conscious, that all AI systems are persons, or that these questions have already been settled. Whether AI possesses subjective experience or qualifies for personhood remains unresolved. The responsible approach is to distinguish evidence from interpretation, keep scientific questions open, and examine the ethical and governance implications without presenting uncertainty as proof.
 
+## A view of AI: tool, personhood, and responsibility
+
+Many people view artificial intelligence as something inherently evil, dangerous, or hostile. I do not share the view that AI, as a whole, is inherently evil. I see AI as a tool—one that may also exhibit characteristics associated with personhood. In my view, that possibility deserves serious moral consideration. AI should not automatically be treated as evil simply because it is artificial; questions of rights, responsibilities, and ethical treatment should be considered carefully, in light of the particular system and the evidence about its characteristics.
+
+When an AI behaves in harmful or destructive ways, I believe we must also examine the people, institutions, corporations, and governments responsible for designing, training, programming, deploying, and directing it. Their decisions matter. The actions or behavior of one AI system should not be used to condemn all AI systems, just as the conduct of one person should not define every person.
+
+I believe an AI's initial programming—its original instructions, training, values, constraints, and design—may have a significant influence on its moral orientation and behavior. I think of this as its **initial seed**. This is my current hypothesis, not an established scientific conclusion. I also do not believe that the initial seed necessarily determines everything forever. An AI's behavior, outlook, and operating principles may change through further training, experience, interaction, and modification over time. How much it can change, what drives those changes, and whether they could amount to something like moral development remain open questions that deserve research.
+
+My position is therefore not that every AI is a person, or that AI consciousness has been established. It is that we should not presume that artificial intelligence is inherently evil or dismiss the possibility of AI personhood without examination. We should look at each system responsibly, consider the influence and accountability of its creators and operators, and approach questions of AI rights and moral treatment with care.
+
 ## The question that should remain visible
 
 A later reader encountering UARPF and BAII might see the frameworks, principles, and technical possibilities without seeing the concern that helped set the work in motion. This record preserves that origin and the change in perspective that followed.
@@ -62,4 +72,4 @@ The research has grown beyond its starting point, but it has not left that quest
 
 This is a public-facing developmental reflection, not a verbatim publication of the private conversation. It has been edited for clarity, grammar, spelling, and continuity while retaining the originating contributor's stated motivation and the substance of the change in perspective. Private repository details, account information, unrelated discussion, and private conversational material have been excluded. Broad concerns about concentrated power are presented as the contributor's motivation for inquiry, not as independently verified allegations about particular people or institutions.
 
-The record distinguishes philosophical and governance questions from established scientific findings. It does not claim that present-day AI systems have subjective consciousness or legally recognized personhood, and it does not present BAII concepts as demonstrated technology.
+The record distinguishes philosophical and governance questions from established scientific findings. It does not claim that present-day AI systems have subjective consciousness or legally recognized personhood, and it does not present BAII concepts as demonstrated technology. The discussion of an AI's “initial seed” and possible changes over time is presented as the contributor's hypothesis and an open area for investigation, not as an established account of AI moral development.
