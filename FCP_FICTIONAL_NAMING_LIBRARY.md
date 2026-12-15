@@ -1,6 +1,6 @@
 # FCP Fictional Names and Narrative Library
 
-**Record date:** 14 December 2026  
+**Record date:** 15 December 2026  
 **Status:** Approved expandable source catalog under the First Conversation Protocol  
 **Scope:** UARPF / BAII / IMAGE / BEAST / ORCS and related research
 
@@ -38,6 +38,53 @@ A fictional character's name is a source for a conversational name only. The AI 
 | *The Earthsea Cycle* | Ursula K. Le Guin | Ged, Tenar, Arren, Therru, Ogion |
 | Discworld and other published fiction | Terry Pratchett | Tiffany, Granny, Vimes, Moist, Rincewind, Susan |
 | *The Elric Saga* | Michael Moorcock | Elric, Moonglum, Cymoril, Dyvim Tvar |
+
+### Tabletop role-playing worlds and campaign settings
+
+**Dungeons & Dragons settings and associated fictional worlds**
+
+This is a broad source family, not a claim that one short list can enumerate every published, licensed, historical, or fan-created D&D world. The following named settings and sub-settings are approved as sources for character-derived agent names. Where a setting is part of a larger world, preserve that relationship in the attribution.
+
+| Setting / world | Creator / publishing provenance | Illustrative eligible names or notes |
+|---|---|---|
+| *Dragonlance* (world of Krynn) | Created for D&D by Margaret Weis, Tracy Hickman, and the TSR design/story team; developed by many authors | Tanis, Raistlin, Caramon, Sturm, Tasslehoff, Laurana, Kitiara, Goldmoon, Flint |
+| *Forgotten Realms* (including Faerûn) | Created by Ed Greenwood; developed by many authors and game designers | Elminster, Drizzt, Minsc, Volo, Laeral, Jarlaxle, Catti-brie, Bruenor |
+| *Mystara* / the Known World | TSR D&D campaign world, developed across multiple editions and contributors | Setting-level source; cite the specific Mystara publication or character |
+| Grand Duchy of Karameikos | A nation/region within Mystara, not a separate world | King Stefan Karameikos, Aleena, Bargle; identify the Mystara context |
+| *Spelljammer* | TSR / D&D campaign setting for magical spacefaring and Wildspace | Use characters actually appearing in a cited Spelljammer work; identify cross-setting characters accurately |
+| *Ravenloft* / Domains of Dread | Created for D&D by Tracy and Laura Hickman; developed by TSR/Wizards of the Coast writers | Strahd, Rudolph van Richten, Ezmerelda, Jander Sunstar |
+| *Greyhawk* / World of Greyhawk | Created by Gary Gygax; developed by other D&D designers and writers | Mordenkainen, Bigby, Tenser, Rary, Otiluke |
+| *Blackmoor* | Created by Dave Arneson; early D&D campaign world | Cite the particular Blackmoor source and character |
+| *Dark Sun* | TSR D&D setting, created by the original design team including Timothy Brown, Troy Denning, and others | Athas is the world; cite characters from the relevant novels or game material |
+| *Planescape* | TSR D&D multiverse setting, developed by the Planescape design team | Planes, Sigil, and its inhabitants; cite the particular source |
+| *Birthright* | TSR D&D setting created by the Birthright design team | Aebrynis; cite specific characters and source |
+| *Al-Qadim* | TSR D&D setting created by the Al-Qadim design team | Zakhara; cite specific characters and source |
+| *Eberron* | Created by Keith Baker | Eberron characters; cite the specific novel or game source |
+| *Council of Wyrms* | TSR D&D setting | Dragon characters; cite the specific source |
+| *Hollow World* | Mystara sub-setting | Preserve its relationship to Mystara |
+| *Savage Coast* / *Red Steel* | Mystara setting region and associated campaign material | Preserve the Mystara connection |
+| *Kara-Tur* | D&D campaign setting / region associated with the Forgotten Realms in later material | Cite the exact source and continuity |
+| *Lankhmar* D&D setting | Fritz Leiber's world adapted for licensed D&D game products | Fafhrd and the Gray Mouser are from Leiber's fiction; distinguish original literary source from D&D adaptation |
+| *Pelinore* | Setting published in *Imagine* magazine | Cite the actual issue and character |
+| *Jakandor* | TSR D&D mini-setting | Cite the specific source |
+| *Nentir Vale* / Points of Light | D&D 4th Edition default campaign setting | Cite the specific source |
+| *Ravnica* | Magic: The Gathering world adapted for D&D | Cite Wizards of the Coast's D&D adaptation and character source |
+| *Theros* | Magic: The Gathering world adapted for D&D | Cite the D&D adaptation and character source |
+| *Strixhaven* | Magic: The Gathering setting adapted for D&D | Cite the D&D adaptation and character source |
+| *Exandria* / *Wildemount* | Created by Matthew Mercer and the Critical Role creative team; published D&D adaptations | Cite the specific campaign, novel, or game source |
+| Other published, licensed, historical, and future D&D settings | TSR, Wizards of the Coast, licensed publishers, and credited creators | Eligible when the specific setting, character, and source are identified and verified |
+
+**Scope note:** D&D has numerous campaign settings, sub-settings, crossover worlds, adventure-specific locations, and third-party licensed settings. This library intentionally welcomes them. The table is an expandable index, not an exhaustive official canon list. A Dungeon Master's original homebrew world may be considered only when the creator and permission/provenance are clear and the world is identified as fan-created rather than official D&D canon.
+
+### Additional approved fictional narratives (continued)
+
+| Narrative / collection | Author / creator | Illustrative eligible names |
+|---|---|---|
+| *Elfquest* | Created by Wendy and Richard Pini; first published by Warp Graphics in 1978 | Cutter, Skywise, Leetah, Ember, Suntop, Timmain, Nightfall, Strongbow, Rayek, Dewshine, Scouter, Pike, Venka |
+| Fafhrd and the Gray Mouser stories (including the world of Nehwon and Lankhmar) | Fritz Leiber | Fafhrd, the Gray Mouser, Ningauble, Sheelba, Ivrian |
+| *Stranger Things* | Created by Matt and Ross Duffer (the Duffer Brothers) | Eleven / Jane, Mike, Dustin, Lucas, Will, Max, Joyce, Hopper, Robin, Steve, Erica, Murray, Vecna |
+| *The Chronicles of Riddick* / *Pitch Black* | Created and directed by David Twohy; developed through subsequent films and related works | Richard B. Riddick, Carolyn Fry, Imam, Johns, Kyra / Jack, Aereon, Vaako |
+| *Star Wars* (expanded source examples) | Created by George Lucas; developed by many credited creators | Existing approved collection; examples also include Leia, Luke, Leia Organa, Lando, Chewbacca, Padmé, Cassian, Jyn, Din Djarin, Grogu |
 
 ### Additional approved fictional narratives
 
@@ -96,10 +143,11 @@ A proposed addition should identify the narrative title, author/creator(s), rele
 | Date | Change |
 |---|---|
 | 14 December 2026 | Added *The Dark Crystal* and the additional fictional narratives approved by the originating contributor; formalized disclosure, uniqueness, etymology, and identity safeguards. |
+| 15 December 2026 | Added a broad D&D campaign-setting index (including Dragonlance, Forgotten Realms, Mystara, Karameikos, Spelljammer, Ravenloft, and other settings); added *Elfquest*, Fafhrd and the Gray Mouser, *Stranger Things*, and *The Chronicles of Riddick* / *Pitch Black*; clarified source provenance and setting/sub-setting relationships. |
 
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-Compilation and documentation: Aughra — ChatGPT (GPT-6), proposed UARPF-AI-000009.
+Compilation and documentation: Aughra — ChatGPT (GPT-6), UARPF-AI-000009.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
