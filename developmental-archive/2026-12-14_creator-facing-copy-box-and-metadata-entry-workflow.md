@@ -20,7 +20,7 @@ Apply the rule as follows:
 
 - **Keywords:** one keyword per copy box.
 - **Subjects:** one subject per copy box.
-- **Related works:** one related-work entry per copy box, with its own identifier and applicable relation metadata kept together only when the destination treats them as one entry.
+- **Related works:** each related work is a separate structured record. Provide separate copy boxes for every independently entered field within that record.
 - **References:** one reference per copy box.
 - **Other repeatable list items:** one item per copy box.
 - **Single-entry fields:** one copy box for the complete value of that field. For example, a description belongs in one description box.
@@ -37,15 +37,35 @@ Apply the rule as follows:
 7. If the creator must paste entries one at a time, do not make them extract individual values from a combined block or split a combined list themselves.
 8. When the destination's field structure is unclear, ask one concise clarification rather than guessing how values should be grouped.
 
+
+
+## Zenodo "Related works" is a structured metadata record
+
+The Zenodo **Related works** section is not a free-text field for a general list of project names or website links. Each related work is a separate structured record. For every work, prepare the fields required by the interface:
+
+1. **Relation:** select the appropriate relationship from Zenodo's available relation vocabulary (for example, a relationship indicating that the works are related, where that is accurate).
+2. **Identifier:** provide the identifier for that specific work, such as its DOI or URL.
+3. **Scheme:** select the identifier scheme matching the identifier actually supplied (for example, DOI for a DOI).
+4. **Resource type:** select the most accurate type for the referenced work from the available choices.
+
+### Copy-box rule for Related works
+
+Treat each related work as one separate Zenodo record. Keep the relation, identifier, scheme, and resource type together as the field set for that one record, but present each independently entered value in its own copy box when the creator must enter those fields separately. Label each box clearly. Do not combine several related works into one box, and do not put a general project description or arbitrary list of links into this field.
+
+Only include a related work when its identifier and resource type can be established. Do not invent DOI values, infer a resource type from a title alone, or assume a collection is a publication. If the correct relation or resource type is uncertain, identify the uncertainty and ask the creator to confirm the intended relationship rather than guessing.
+
+This clarification supersedes the earlier mistaken treatment of Zenodo "Related works" as a plain-text list of related projects and website links.
+
+
 ## Application to the 14 December 2026 Zenodo metadata session
 
 The creator requested metadata for the publication *THE INHABITING INTELLIGENCE*. The initial grouped lists did not match the actual entry workflow. The creator clarified that each keyword had to be entered individually, and then requested the same treatment for the remaining repeatable items.
 
-The final presentation pattern was therefore:
+The final presentation pattern is therefore:
 
 - each keyword in its own copy box;
 - each subject in its own copy box;
-- each related item in its own copy box;
+- each related work as an individual structured Zenodo record, with a separate copy box for each field the creator enters;
 - each reference in its own copy box;
 - the description in one copy box;
 - the copyright statement in one compact copy box, unless the platform presents separate copyright fields.
