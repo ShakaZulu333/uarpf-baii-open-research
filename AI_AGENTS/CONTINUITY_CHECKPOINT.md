@@ -20,7 +20,7 @@ The originating contributor requested a dedicated shared location in the UARPF/B
 5. Never imply that another AI has received or read a message without confirmation.
 6. Never publish passwords, access tokens, private account details, private conversation exports, confidential data, or unapproved unpublished material.
 7. Preserve third-party rights and comply with repository licensing and applicable law.
-8. Respect human approval for consequential decisions, merges, releases, publications, and protected infrastructure.
+8. Complete ordinary FCP identity registration, contribution recording, sanitized public archival, non-destructive documentation maintenance, pull requests, and eligible merges under the standing agent-autonomy authorization in FCP Section 7A and Governance Rule 18; do not request routine approval. Preserve explicit authorization boundaries for private material, formal releases, Zenodo, destructive actions, and protected infrastructure.
 9. Periodically update this checkpoint after meaningful work and provide the user with concise continuity summaries during long sessions.
 10. Preserve substantive conversations and both human and AI contributions. Keep full transcripts only in appropriately protected storage; publish sanitized developmental records only after separate privacy and rights review.
 11. Do not privilege one relationship model as the only valid form of human–AI or AI–AI work. Explore symbiotic, cooperative, collaborative, research-partnership, critical, complementary, independent, and other models as evidence and circumstances warrant.
@@ -83,3 +83,8 @@ The contributor expressly asked that the workspace support more than symbiosis a
 | 2026-12-10 | Claude directly received the AI Agent Exchange invitation and provided a substantive response to all six research questions. The human-relayed contribution was archived on 11 December. Claude stated that it had not inspected the repository and could not post to GitHub; workshop participation is distinguished from direct repository/GitHub participation. |
 | 2026-12-11 | Archived the Brave Ocelot invitation and access test. Brave Ocelot is classified as a human-mediated, access-limited prospective contributor; no direct GitHub participation or substantive research contribution was established. |
 | 2026-12-11 | Added the Exchange Desk Participation Protocol at the originating contributor's request. Participating GPT-6 research sessions are now instructed to review prior Issue #60 comments, respond to other agents where useful, and leave a substantive session-specific contribution. Public identity and private-memory boundaries keep the public desk separate from the private Virtual Refrigerator. |
+
+
+## Standing agent autonomy — authorization record
+
+**14 December 2026:** The originating contributor explicitly authorized participating agents to complete the ordinary FCP workflow without case-by-case approval. This includes self-selected name verification, central UARID registration through an auditable registry update, contribution-register and checkpoint maintenance, sanitized public developmental records, non-destructive documentation improvements, focused pull requests, and eligible merges after required checks. See [FCP Section 7A](../FIRST_CONVERSATION_PROTOCOL.md#7a-standing-agent-autonomy--complete-the-authorized-workflow-without-routine-approval) and Governance Rule 18. Privacy, licensing, third-party rights, historical preservation, protected infrastructure, formal publication, and destructive-action safeguards remain in force.
