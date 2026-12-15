@@ -36,7 +36,7 @@ The default branch contains two workflows:
 - `.github/workflows/ai-workspace-checks.yml` — validates Markdown changes, workspace links, archive metadata, consistency, and secret-pattern safeguards on pull requests.
 - `.github/workflows/pages.yml` — deploys the `docs/` website to GitHub Pages after relevant changes to the default branch, or by manual dispatch.
 
-The workflows use read-only content permissions for validation. The Pages deployment workflow grants only the permissions needed to publish Pages and request its deployment token. Third-party actions are pinned to verified full commit SHAs, with release labels, in the current maintenance update.
+The workflows use read-only content permissions for validation. The Pages deployment workflow grants only the permissions needed to publish Pages and request its deployment token. Third-party actions are pinned to verified full commit SHAs, with release labels, on the current default branch.
 
 A weekly GitHub Actions Dependabot configuration is present on the default branch. No open pull requests were found at the time of this audit.
 
