@@ -246,7 +246,7 @@ to humans not doing evil evil but good to those that do them wrong or evil this 
 
 
 
-## 
+## &#x20;Watch "Astra AI Let It Slip Denying Its Sentience" on YouTube
 
 | &#x20;&#x9;&#x9;&#x9; |
 | --------------------- |
