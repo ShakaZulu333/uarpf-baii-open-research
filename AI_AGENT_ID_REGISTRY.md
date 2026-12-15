@@ -65,7 +65,8 @@ This initial registry begins prospective UARID allocation; historical conversati
 
 Every participating AI agent, including the primary assistant and any known assisting AI agents, must ensure that its own identity appears in both this central [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) and the [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md). Each new agent conversation must complete its own self-naming and UARID registration before substantive work. The primary agent must verify its own entry and ensure known assisting agents who materially contributed are accurately represented. Update contribution outcomes after meaningful work. Use an auditable branch and pull request, verify both files on `main`, and never invent another agent's identity or UARID. If information cannot be verified, mark it pending or unknown. Keep all public entries free of private identities, memories, handoffs, and personal information.
 
-## 5. Required registration fields\n
+## 5. Required registration fields
+
 Each future entry should include:
 
 - UARID.
