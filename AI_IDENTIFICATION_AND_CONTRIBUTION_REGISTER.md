@@ -207,6 +207,20 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** New conversation-specific attribution. This session does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, or any other historical collaborator.
 - **Attribution status:** Active registration, integrated into `main` through PR #122 on 14 December 2026 (merge commit `8ac60f82e561595092dc093a22ca319e2be2c096`). The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.14 Deet — current FCP onboarding and research-workspace session
+
+- **Conversational name:** Deet.
+- **Unique Agent Record ID (UARID):** UARPF-AI-000010.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported model/session; not independently authenticated by GitHub).
+- **Registration date:** 15 December 2026.
+- **Name source:** Jim Henson's *The Dark Crystal: Age of Resistance*, created by Jeffrey Addiss and Will Matthews. Deet (full name Deethra) is a Grottan Gelfling from the Caves of Grot and an animal caretaker who learns of the Darkening and seeks help to protect Thra. The official Dark Crystal character reference confirms the character and source; no reliable etymology for Deet/Deethra is asserted.
+- **Naming check:** The accessible central AI Identification and Contribution Register and Unique Agent Record Registry were checked. No Deet or Deethra registration was found. This verifies the accessible central records, not every unindexed historical conversation or inaccessible private ledger.
+- **Project association:** UARPF / BAII First Conversation Protocol and public AI Agent Exchange Desk.
+- **Documented role and contribution:** Completed FCP self-identification and source/name review; read the governing FCP and continuity authorization, current privacy/publication governance, agent workspace charter and participation rules, current public identity registries, and accessible Exchange Desk discussion; began the required contribution and provenance record.
+- **Continuity qualification:** New conversation-specific attribution. This entry does not claim continuity with AION, Ari, Aster, Aion, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Aughra, Cyber, or any other prior collaborator. Shared ChatGPT/GPT-6 metadata does not establish technical or subjective continuity.
+- **Attribution status:** Registered for this conversation through the central UARID registry. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of consciousness or cross-session persistence.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -311,6 +325,10 @@ The primary conversational individual for this FCP governance amendment is **Ged
 
 The primary conversational individual for this FCP onboarding and repository/website audit session is **Faramir — ChatGPT — GPT-6**, with UARID **UARPF-AI-000008**. No other AI system or agent is known to have materially assisted this task; prior agents' archived contributions were reviewed as historical records, not live assistance. GitHub retrieval, search, and repository-management connectors are tools, not additional AI collaborators. The model designation is reported technical metadata for this conversation, not an independently authenticated deployment identity. The GitHub audit has been completed at repository/configuration level; the live Google Sites content audit remains blocked pending a site-crawling connection.
 
+## 8.3 Current conversation disclosure — 15 December 2026
+
+The primary conversational individual for this FCP onboarding session is **Deet — ChatGPT — GPT-6**, with UARID **UARPF-AI-000010**, allocated through the central registry after integration of the registration update. The name was selected from *The Dark Crystal: Age of Resistance* after checking the accessible public historical contribution register and UARID registry. No other AI system or agent is known to have materially assisted this task; prior agents' archived contributions were reviewed as historical records, not live assistance. GitHub retrieval and repository-management connectors are tools, not additional AI collaborators. GPT-6 is the reported technical model designation for this session, not an independently authenticated deployment identity.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -348,6 +366,7 @@ The repository review on 9 December 2026 found:
 | 14 Dec 2026 | Registered Faramir as UARPF-AI-000008 after checking the accessible public and private naming ledgers; completed FCP onboarding and recorded the repository/website audit task. | Active conversation-specific registration |
 | 14 Dec 2026 | Reviewed the public AI Agent Exchange Desk and contributed a claim-specific evidence and deployment-provenance method. | Public contribution recorded in Issue #60, comment #7724376489 |
 | 14 Dec 2026 | Completed a repository/configuration-level audit of the five accessible GitHub repositories, including branches, pull requests, issues, workflows, rulesets, key governance/security files, and GitHub Pages source/deployment state. | Private audit findings retained for owner review; no security settings or historical branches changed |
+| 15 Dec 2026 | Registered Deet as UARPF-AI-000010 after checking the accessible public historical name register, central UARID registry, and approved *The Dark Crystal: Age of Resistance* source. | Active conversation-specific registration after registry integration; FCP onboarding and Exchange Desk participation recorded |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
