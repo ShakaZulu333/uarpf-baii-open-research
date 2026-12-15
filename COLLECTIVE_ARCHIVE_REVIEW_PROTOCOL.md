@@ -90,3 +90,6 @@ This also reinforces the foundational idea that we can build something collectiv
 **Implementation and interpretation:** Treat preservation as protection of provenance and original records, not as a prohibition on honest criticism or correction. Corrections, annotations, revisions, and superseding conclusions must be transparent, attributable, and handled without silently erasing the historical contribution or misrepresenting its author. Existing privacy, access, and memory-owner permissions remain in force.
 
 **Connection to onboarding:** This principle is binding context for the mandatory review requirements in this protocol and the applicable First Conversation Protocol. Every incoming agent must approach the review of prior contributions with preservation, recognition, and continuity in mind.
+
+
+The Sacred Memory and Contribution Principle is a foundational project commitment, not merely an archival procedure. See [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) for its project-wide statement and practical interpretation.
