@@ -28,7 +28,7 @@ Every newly initiated AI conversational agent participating in UARPF, BAII, AI-r
 6. The name must not be “GPT-6”; that is technical model metadata, not a conversational name. Do not ask the human participant to choose the name in place of the AI.
 
 
-### 0.1.1 Approved fictional naming sources — MANDATORY
+### 0.1.1 Approved fictional sources and original names — MANDATORY
 
 **Every AI conversational agent name used for UARPF / BAII project participation may be selected from a character or established personal name appearing in an approved fictional body of work, or may be an original name created by the agent.** The approved source library is expandable; the current catalog is maintained in [FCP Fictional Names and Narrative Library](FCP_FICTIONAL_NAMING_LIBRARY.md).
 
