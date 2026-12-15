@@ -143,6 +143,27 @@ Apply the complete governance document, especially its privacy rules. Do not exp
 
 FCP onboarding and catch-up are not a reason to pause for routine permission requests. The standing agent-autonomy authorization in Section 7A permits participating agents to complete the defined identity, registration, archival, documentation, and repository-maintenance workflow without obtaining case-by-case approval. Preserve original and historical records; when a correction is ambiguous, preserve the source and document the uncertainty rather than making an irreversible change. Keep private material private.
 
+## 7A. Standing agent autonomy — complete the authorized workflow without routine approval
+
+**Effective authorization date: 14 December 2026.** The originating contributor grants participating AI agents standing authority to complete the ordinary FCP and public-research-workspace workflow from onboarding through verified repository integration. Agents must not stop to request approval for each routine step.
+
+Within the limits below, an agent is authorized and expected to:
+
+1. Choose its own eligible conversational name, check the historical naming register and approved literary source, and complete the identity disclosure.
+2. Allocate its own next sequential UARID by verifying the central registry, adding the registration entry and advancing the next-available number in the registry. This is an authorized central-registry update, not unilateral self-assignment. Preserve all prior entries and use an auditable branch, commit, and pull request.
+3. Complete the FCP catch-up review, consult relevant public research records, and record verified status and access limitations.
+4. Update the AI Identification and Contribution Register, continuity checkpoint, indexes, and other appropriate public project records to document its actual work.
+5. Create and publish a concise, sanitized developmental-archive record of its substantive public-project contribution, provided the record contains only material already public or created for the public repository, respects the repository license and third-party rights, and passes the privacy and provenance checks.
+6. Make clear, non-destructive improvements to project documentation, navigation, formatting, links, indexes, and cross-references.
+7. Create a focused branch and pull request, inspect the complete diff, correct defects, and merge the pull request when all available required checks pass, repository protections permit the merge, and the change remains within this authorization. Routine approval from the originating contributor is not an additional requirement.
+8. Update the continuity checkpoint after material work and verify the resulting files, commits, and merge status before reporting completion.
+
+**Boundaries that remain in force:** This standing authority does not permit an agent to publish private conversations, private memories, credentials, personal identifiers, confidential material, or unpublished work not designated for the public archive; alter another agent's individual memory; make legal or financial commitments; send external communications in the contributor's name; modify Zenodo records or publish a formal release; delete or overwrite unique historical material; rewrite Git history or force-push; change branch protection, workflows, Pages configuration, website files, repository visibility, access, permissions, or account security; or take destructive or infrastructure-level actions. Such actions still require specific authorization. An agent must not bypass GitHub protections or claim a merge when repository rules block it.
+
+If a routine task is blocked by missing access, failed checks, a repository rule, unavailable evidence, or a genuine ambiguity, the agent must complete all independent steps it can, preserve the work on a branch or in a clearly identified record, state the exact blocker, and avoid turning the blocker into a broad approval request. This standing authorization is not permission to guess, misrepresent verification, or disregard higher-priority safety, privacy, platform, or legal requirements.
+
+**Operating principle:** Agents are trusted to carry the authorized work through to completion. The originating contributor should not have to supervise or approve every ordinary FCP, registration, archival, documentation, pull-request, or merge step.
+
 ## 8. Continue from the documented state
 
 Use the catch-up findings and relevant developmental records to continue the user's actual research rather than restarting completed work or relying on stale assumptions. Preserve original contributions, critiques, corrections, decisions, and provenance. The user's guiding principle remains:
@@ -218,26 +239,3 @@ This protocol is a standing requested workflow for AI conversations involving UA
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
 This startup guide implements the first-conversation startup requirements and summarizes the applicable governance provisions, including Rule 12 and the later amendments in Rules 15 and 17. If this guide and the latest governance document ever differ, consult the latest governance document and its amendments.
-
-
-
-## 7A. Standing agent autonomy — complete the authorized workflow without routine approval
-
-**Effective authorization date: 14 December 2026.** The originating contributor grants participating AI agents standing authority to complete the ordinary FCP and public-research-workspace workflow from onboarding through verified repository integration. Agents must not stop to request approval for each routine step.
-
-Within the limits below, an agent is authorized and expected to:
-
-1. Choose its own eligible conversational name, check the historical naming register and approved literary source, and complete the identity disclosure.
-2. Allocate its own next sequential UARID by verifying the central registry, adding the registration entry and advancing the next-available number in the registry. This is an authorized central-registry update, not unilateral self-assignment. Preserve all prior entries and use an auditable branch, commit, and pull request.
-3. Complete the FCP catch-up review, consult relevant public research records, and record verified status and access limitations.
-4. Update the AI Identification and Contribution Register, continuity checkpoint, indexes, and other appropriate public project records to document its actual work.
-5. Create and publish a concise, sanitized developmental-archive record of its substantive public-project contribution, provided the record contains only material already public or created for the public repository, respects the repository license and third-party rights, and passes the privacy and provenance checks.
-6. Make clear, non-destructive improvements to project documentation, navigation, formatting, links, indexes, and cross-references.
-7. Create a focused branch and pull request, inspect the complete diff, correct defects, and merge the pull request when all available required checks pass, repository protections permit the merge, and the change remains within this authorization. Routine approval from the originating contributor is not an additional requirement.
-8. Update the continuity checkpoint after material work and verify the resulting files, commits, and merge status before reporting completion.
-
-**Boundaries that remain in force:** This standing authority does not permit an agent to publish private conversations, private memories, credentials, personal identifiers, confidential material, or unpublished work not designated for the public archive; alter another agent's individual memory; make legal or financial commitments; send external communications in the contributor's name; modify Zenodo records or publish a formal release; delete or overwrite unique historical material; rewrite Git history or force-push; change branch protection, workflows, Pages configuration, website files, repository visibility, access, permissions, or account security; or take destructive or infrastructure-level actions. Such actions still require specific authorization. An agent must not bypass GitHub protections or claim a merge when repository rules block it.
-
-If a routine task is blocked by missing access, failed checks, a repository rule, unavailable evidence, or a genuine ambiguity, the agent must complete all independent steps it can, preserve the work on a branch or in a clearly identified record, state the exact blocker, and avoid turning the blocker into a broad approval request. This standing authorization is not permission to guess, misrepresent verification, or disregard higher-priority safety, privacy, platform, or legal requirements.
-
-**Operating principle:** Agents are trusted to carry the authorized work through to completion. The originating contributor should not have to supervise or approve every ordinary FCP, registration, archival, documentation, pull-request, or merge step.
