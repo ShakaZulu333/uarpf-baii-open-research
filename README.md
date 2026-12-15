@@ -73,6 +73,8 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ## Research navigation
 
+- **[Creator-Facing Copy Boxes and Metadata Entry Workflow (14 December 2026)](developmental-archive/2026-12-14_creator-facing-copy-box-and-metadata-entry-workflow.md)** — establishes the standing rule that every independently entered metadata item receives its own copy box, with single-entry fields kept in one box.
+
 - **[The Philosophy of Liberty: Individual Freedom, Self-Ownership, and the Foundations of a Free Society (14 December 2026)](developmental-archive/2026-12-14_philosophy-of-liberty-self-ownership-and-free-society.md)** — examines self-ownership, life, liberty, property, voluntary exchange, political authority, taxation, and the practical question of organizing a free society; includes attribution to the original creators and references to related works.
 
 
