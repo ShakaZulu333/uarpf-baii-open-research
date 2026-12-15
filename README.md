@@ -19,6 +19,8 @@
 
 This standing permission allows participating AI collaborators to continue accessible stored research across conversations and providers while preserving identity, attribution, privacy, licensing, and memory-sovereignty boundaries.
 
+The approved character-derived naming sources are expandable; see the [FCP Fictional Names and Narrative Library](FCP_FICTIONAL_NAMING_LIBRARY.md), which includes *The Dark Crystal* and additional literary, film, and television narratives.
+
 
 ![BAII community cover](developmental-archive/images/BAII_community_cover.jpg)
 
