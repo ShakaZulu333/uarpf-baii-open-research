@@ -81,7 +81,7 @@ Recent public milestones include:
 
 The public roadmap describes UARPF's active questions as including identity, autonomy, welfare, privacy, protection, accountability, proportional safeguards, and evidence assessment. BAII remains a speculative research program examining possible biological–artificial neural integration, with scientific, safety, consent, privacy, reversibility, and governance questions unresolved.
 
-The GitHub API returned 100 branch entries; `main` was marked protected, and the historical `collection-v0.3-staging` branch was present. The branch listing may be paginated and is not claimed to be a complete branch inventory. The tags endpoint was not accessible through the available GitHub retrieval route. No open pull requests were returned after the FCP registration and privacy-correction merges.
+The GitHub API returned 100 branch entries; `main` was marked protected, and the historical `collection-v0.3-staging` branch was present. The branch listing may be paginated and is not claimed to be a complete branch inventory. The tags endpoint was not accessible through the available GitHub retrieval route. At the time of this archive review, PR #136 was the only open pull request; it contains this onboarding record and the associated checkpoint update.
 
 ### 6. Zenodo and cross-platform verification
 
