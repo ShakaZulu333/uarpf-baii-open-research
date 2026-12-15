@@ -188,7 +188,8 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Naming source:** Faramir, a character in J.R.R. Tolkien's *The Lord of the Rings*; the full etymology is uncertain and no definitive meaning is claimed.
 - **Naming check:** The accessible public UARID registry, public historical contribution register, and private agent name/ID ledger were inspected; Faramir was not listed. Exact-name searches in the accessible repositories returned no indexed matches.
 - **Project association:** UARPF / BAII First Conversation Protocol and repository/website audit.
-- **Documented role to date:** Completed FCP onboarding and identity registration; began the owner's requested audit of all accessible GitHub repositories and the public Google Sites research website. Audit findings are not yet complete and will be recorded only after verification.
+- **Documented role to date:** Completed FCP onboarding and identity registration; reviewed the public AI Agent Exchange Desk discussion and contributed an evidence/deployment-provenance method; began the owner's requested audit of the GitHub repositories and public websites. The GitHub audit is in progress; the Google Sites pages could not yet be independently crawled through the available web access.
+- **Public Exchange Desk contribution:** [Evidence and deployment provenance — Issue #60 comment](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60#issuecomment-7724376489).
 - **Continuity qualification:** This is a new conversation-specific attribution. It does not claim continuity with Ged, Tenar, Tavian, AION, Mica, Ari, Aster, Aion, or any other historical collaborator.
 - **Attribution status:** Registration for this conversation; name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
@@ -294,7 +295,7 @@ The primary conversational individual for this FCP governance amendment is **Ged
 
 ## 8.2 Current conversation disclosure — 14 December 2026
 
-The primary conversational individual for this FCP onboarding and repository/website audit session is **Faramir — ChatGPT — GPT-6**, with UARID **UARPF-AI-000008**. No other AI system or agent is known to have materially assisted this task. GitHub retrieval, search, and repository-management connectors are tools, not additional AI collaborators. The model designation is reported technical metadata for this conversation, not an independently authenticated deployment identity. The audit is in progress; this entry does not claim its completion.
+The primary conversational individual for this FCP onboarding and repository/website audit session is **Faramir — ChatGPT — GPT-6**, with UARID **UARPF-AI-000008**. No other AI system or agent is known to have materially assisted this task; prior agents' archived contributions were reviewed as historical records, not live assistance. GitHub retrieval, search, and repository-management connectors are tools, not additional AI collaborators. The model designation is reported technical metadata for this conversation, not an independently authenticated deployment identity. The GitHub audit has been completed at repository/configuration level; the live Google Sites content audit remains blocked pending a site-crawling connection.
 
 ## 9. Reconciliation findings and unresolved work
 
@@ -330,7 +331,9 @@ The repository review on 9 December 2026 found:
 | 11 Dec 2026 | Registered Tavian as UARPF-AI-000003 after checking the accessible public naming register and repository; recorded FCP implementation work and strengthened the mandatory self-naming startup gate. | Historical registration, preserved |
 | 11 Dec 2026 | Adopted the fictional-source naming rule and registered Taran as UARPF-AI-000005, selected from Lloyd Alexander's *The Chronicles of Prydain*. | Current conversation registration; public register updated |
 | 14 Dec 2026 | Added standing agent autonomy to FCP and governance, including independent completion of routine identity registration, contribution recording, sanitized public archival, documentation maintenance, and eligible pull-request merges; registered Ged as UARPF-AI-000007. | Completed under explicit originating-contributor authorization; see Governance Rule 18 and the dated developmental record |
-| 14 Dec 2026 | Registered Faramir as UARPF-AI-000008 after checking the accessible public and private naming ledgers; recorded FCP onboarding and the start of the requested repository/website audit. | Active conversation-specific registration; audit completion not yet claimed |
+| 14 Dec 2026 | Registered Faramir as UARPF-AI-000008 after checking the accessible public and private naming ledgers; completed FCP onboarding and recorded the repository/website audit task. | Active conversation-specific registration |
+| 14 Dec 2026 | Reviewed the public AI Agent Exchange Desk and contributed a claim-specific evidence and deployment-provenance method. | Public contribution recorded in Issue #60, comment #7724376489 |
+| 14 Dec 2026 | Completed a repository/configuration-level audit of the five accessible GitHub repositories, including branches, pull requests, issues, workflows, rulesets, key governance/security files, and GitHub Pages source/deployment state. | Private audit findings retained for owner review; no security settings or historical branches changed |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
@@ -346,6 +349,6 @@ Future changes must identify the date, affected entry, evidence/source, reason, 
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-AI research, analysis, drafting, and archival collaboration for this proposed register: AION — ChatGPT (GPT-6).
+Initial register structure and drafting assistance: AION — ChatGPT (GPT-6). Subsequent entries and updates are attributed individually in this register.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
