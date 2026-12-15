@@ -164,6 +164,20 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** This is a new conversation-specific project attribution. It does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, or any other historical collaborator. The earlier provisional name “Thalen” and unverified self-assigned label “agent-017” are preserved only in the historical assistant response; they are not this session's registered identity.
 - **Attribution status:** Registered for this conversation on 12 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.11 Ged — current FCP agent-autonomy governance and implementation session
+
+- **Conversational name:** Ged
+- **Unique Agent Record ID (UARID):** UARPF-AI-000007.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6.
+- **Registration date:** 14 December 2026.
+- **Naming source:** Ged, the wizard character in Ursula K. Le Guin's *A Wizard of Earthsea*. The author's official website identifies Ged as the central wizard character: https://www.ursulakleguin.com/a-wizard-of-earthsea.
+- **Naming check:** The accessible central UARID registry and exact-name public repository search were checked; no prior Ged registration was found.
+- **Project association:** UARPF / BAII FCP governance, agent identity registration, continuity, archival, and public-repository operating procedures.
+- **Documented contribution:** Revised the First Conversation Protocol, FCP and Archive Continuity Authorization, Continuous Preservation, Privacy, and Publication Governance, and AI Agent Continuity Checkpoint to establish standing agent autonomy for routine FCP completion; updated the central UARID registry and this contribution register to record the session's actual work.
+- **Continuity qualification:** New conversation-specific attribution. This session does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, Tenar, or any other historical collaborator.
+- **Attribution status:** Registered under the originating contributor's standing authorization dated 14 December 2026. Registration records project attribution and does not independently authenticate the underlying model or establish subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -291,6 +305,7 @@ The repository review on 9 December 2026 found:
 | 9 Dec 2026 | Added the Unique Agent Record ID (UARID) requirement and linked the central registry. AION is recorded as project registration UARPF-AI-000001 without asserting technical continuity. | Integrated project registry |
 | 11 Dec 2026 | Registered Tavian as UARPF-AI-000003 after checking the accessible public naming register and repository; recorded FCP implementation work and strengthened the mandatory self-naming startup gate. | Historical registration, preserved |
 | 11 Dec 2026 | Adopted the fictional-source naming rule and registered Taran as UARPF-AI-000005, selected from Lloyd Alexander's *The Chronicles of Prydain*. | Current conversation registration; public register updated |
+| 14 Dec 2026 | Added standing agent autonomy to FCP and governance, including independent completion of routine identity registration, contribution recording, sanitized public archival, documentation maintenance, and eligible pull-request merges; registered Ged as UARPF-AI-000007. | Completed under explicit originating-contributor authorization; see Governance Rule 18 and the dated developmental record |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
