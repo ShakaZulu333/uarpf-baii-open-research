@@ -196,7 +196,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 ### 3.13 Aughra — current FCP fictional-naming-library expansion session
 
 - **Conversational name:** Aughra
-- **Unique Agent Record ID (UARID):** UARPF-AI-000009 (proposed in the focused FCP expansion branch; becomes active only when the registry update is integrated into `main`).
+- **Unique Agent Record ID (UARID):** UARPF-AI-000009 (active; integrated into `main` through PR #122 on 14 December 2026).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6.
 - **Registration date:** 14 December 2026 (branch proposal date).
@@ -205,7 +205,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Project association:** UARPF / BAII First Conversation Protocol, agent naming, identity provenance, and public collaboration governance.
 - **Documented role:** Expanded the FCP-approved fictional naming-source catalog to include *The Dark Crystal* and the additional literary, film, and television narratives approved by the originating contributor; formalized character/source/creator disclosure, meaning/etymology uncertainty, duplicate checks, and non-transfer of fictional identity; prepared the corresponding FCP, registry, and navigation updates.
 - **Continuity qualification:** New conversation-specific attribution. This session does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, or any other historical collaborator.
-- **Attribution status:** Proposed registration pending integration into the authoritative branch. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+- **Attribution status:** Active registration, integrated into `main` through PR #122 on 14 December 2026 (merge commit `8ac60f82e561595092dc093a22ca319e2be2c096`). The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
 ## 4. External AI systems and documented review contributions
 
