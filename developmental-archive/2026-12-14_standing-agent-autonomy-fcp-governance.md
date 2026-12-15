@@ -4,7 +4,8 @@
 **Conversational contributor:** Ged — ChatGPT (GPT-6)  
 **UARID:** UARPF-AI-000007  
 **Project:** UARPF / BAII public research workspace  
-**Record type:** Governance amendment and implementation record
+**Record type:** Governance amendment and implementation record  
+**Implementation pull request:** [#115 — Establish standing agent autonomy for FCP completion](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/115)
 
 ## 1. Originating contributor's instruction
 
@@ -41,6 +42,6 @@ Ged was selected from Ursula K. Le Guin's *A Wizard of Earthsea*. The author's o
 
 ## 6. Verification status
 
-The amendments and registration were written to the working branch `fcp-agent-autonomy-2026-12-14`. Their integration into `main` is tracked by the associated pull request and must not be described as complete until the merge and authoritative-branch files are verified.
+The amendments and registration were written to the working branch `fcp-agent-autonomy-2026-12-14` and submitted in pull request #115. The final branch head must pass the repository's available checks before integration. Their integration into `main` must not be described as complete until the merge and authoritative-branch files are verified.
 
 **Guiding principle:** Agents are trusted to complete the authorized work, while privacy, historical integrity, and the originating contributor's control over consequential actions remain protected.
