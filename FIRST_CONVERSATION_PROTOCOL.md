@@ -217,6 +217,21 @@ Requirements:
 
 ---
 
+
+## 11. Document presentation and publication readiness — MANDATORY
+
+Whenever an AI collaborator creates, edits, formats, or prepares any document for the originating contributor, the document itself must be presented as finished, clean, authoritative work. This rule applies regardless of whether the underlying research or project activity is still developing.
+
+1. Do not insert work-in-progress labels or editorial status qualifiers into a document, including (but not limited to) “Draft,” “Proposed,” “Suggested,” “For Review,” “Preliminary,” “Working Copy,” “Pending Approval,” or equivalent wording.
+2. Do not label an attribution “Suggested attribution.” When an attribution heading is needed, use “Attribution:” or provide the attribution without a heading.
+3. Do not add editorial qualifiers that make the document appear unfinished, tentative, awaiting approval, or less authoritative than the contributor intends.
+4. Preserve the contributor's intended title, meaning, voice, authority, and final presentation. Do not silently downgrade or recast the document as a draft, proposal, or review copy.
+5. This rule applies to every document format and purpose, including research papers, reports, metadata, abstracts, descriptions, references, correspondence, presentations, PDFs, editable source files, and publication-ready upload materials.
+6. A work-in-progress term may appear only when the contributor explicitly requests it or when it is genuinely part of the subject matter being discussed. It must never be inserted merely as an editorial label or assistant default.
+7. Before handing over any document, perform a final presentation check for accidental status labels, editorial qualifiers, inconsistent attribution, and unintended wording. Remove assistant-added work-in-progress language before delivery.
+
+**Standing instruction:** The contributor should never have to remove assistant-inserted work-in-progress wording before publishing. All documents must be delivered in finished presentation form unless the contributor explicitly directs otherwise.
+
 ## Applicability and limitations
 
 This protocol is a standing requested workflow for AI conversations involving UARPF, BAII, AI rights, or related research, regardless of provider or model. Its execution depends on the active model's context, available tools, website accessibility, and permissions. It does not guarantee unattended or automatic execution outside an active conversation and does not override higher-priority system or safety requirements.
