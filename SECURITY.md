@@ -2,7 +2,7 @@
 
 ## Scope
 
-This repository is a public research archive. Its contents include research documents, source references, and supporting materials; scripts, workflows, or verification tools may be added as the project develops. This policy covers repository content, any scripts or workflows, downloadable files, and the contribution process.
+This repository is a public research archive. This policy covers repository content, source references, downloadable files, scripts, workflows, and the contribution process.
 
 ## Reporting a security concern
 
@@ -35,3 +35,12 @@ GitHub hosting does not certify every file or executable artifact. Verify publis
 
 ## Privacy
 
+Do not submit private agent memories, private repository contents, credentials, personal contact details, confidential conversations, or unpublished work to this public repository unless the material has been specifically reviewed and authorized for public release.
+
+Public archival permission applies only to the material explicitly approved for publication. It does not authorize disclosure of related private records or the contents of non-public repositories.
+
+If sensitive information is accidentally committed, report it through an appropriate private channel. Removing it in a later commit does not erase it from Git history; credentials must be revoked or rotated, and history remediation may require separate action.
+
+## Supported versions
+
+Security review applies to the current default branch. Historical records are preserved for research provenance and may contain outdated technical guidance; do not assume historical instructions remain current.
