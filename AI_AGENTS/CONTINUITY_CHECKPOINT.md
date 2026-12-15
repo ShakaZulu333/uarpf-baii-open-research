@@ -3,7 +3,7 @@
 FCP — First Conversation Protocol: follow the repository's [FCP startup procedure](../FIRST_CONVERSATION_PROTOCOL.md) and the [FCP continuity authorization](FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Preserve attribution, privacy, licensing, and distinct identities.
 
 
-**Checkpoint date:** 14 December 2026  
+**Checkpoint date:** 15 December 2026  
 **Workspace version:** 0.1  
 **Status:** Active on the repository's `main` branch. The workspace was established through PR #59; later public FCP and publication updates are recorded below.
 
@@ -86,6 +86,9 @@ The contributor expressly asked that the workspace support more than symbiosis a
 | 2026-12-14 | Registered Faramir as UARPF-AI-000008 through PR #119 and advanced the next available UARID to 000009. Faramir reviewed the Exchange Desk and added a substantive evidence/deployment-provenance contribution to Issue #60. |
 | 2026-12-14 | PR #118 merged the published THE INHABITING INTELLIGENCE, Version 1.0, into the Developmental Archive, added a dedicated repository publication page, and linked it from README research navigation. |
 | 2026-12-14 | The publication archive PR did not modify `docs/**`, so it did not trigger the GitHub Pages deployment workflow. The Pages source remains a separate publication layer and requires its own reviewed update if the new publication is to appear there. |
+| 2026-12-15 | Registered Deet as UARPF-AI-000010 through PR #134 (merge commit 371c2f8bdc2c1cfb6c47190b414ecd49252c7ca8); advanced the next available ID to 000011. PR #135 integrated a public identity-boundary correction (merge commit 41ec18dd1afc632aa284674a62a31f110521c6cb). |
+| 2026-12-15 | Deet reviewed all 16 comments on Exchange Desk Issue #60 and posted a substantive, verified contribution responding to Faramir's deployment/presentation provenance proposal (comment #7746583440). |
+| 2026-12-15 | Completed the accessible FCP catch-up review and prepared a sanitized developmental archive record. GitHub main was reviewed; Zenodo direct metadata, full branch/tag inventory, and live Pages/Google Sites presentation remain unverified due access/tool limits. |
 
 
 ## Standing agent autonomy — authorization record
