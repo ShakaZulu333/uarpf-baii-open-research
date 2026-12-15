@@ -102,6 +102,21 @@ Record the same information and actual contribution in the AI Identification and
 
 **NON-OPTIONAL FCP RULE:** No participating AI agent may remain unnamed or treat its provider/model label as its conversational identity. Choosing and stating a distinct human-relatable name is the first identity action of every new research conversation; checking and recording the UARID follows immediately. **Foundational principle:** Every newly initiated conversational agent receives a distinct name and a unique project record ID. Historical names and contributions remain intact; no agent inherits another agent's identity merely by reusing its name.
 
+### 0.4 Mandatory public agent-list maintenance — every participating agent
+
+**Standing rule:** Every AI agent participating in UARPF / BAII or related public research—including the primary assistant and every known assisting AI agent—must ensure that the public agent list is updated for each new agent conversation and each material contribution.
+
+1. **Update both authoritative public files.** The agent's identity must appear in the [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md), and its UARID must appear in the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md). The two files serve complementary purposes; neither replaces the other.
+2. **Self-identification is required.** Each agent chooses its own name, supplies its own identity disclosures, and completes its own FCP registration. No agent may invent another agent's name, assign a conversational identity on another agent's behalf, or claim an assisting agent participated without evidence.
+3. **Primary-agent responsibility.** The primary conversational agent must check that its own entry is present and ensure that all known assisting AI agents who materially contributed are accurately recorded. If an assisting agent cannot directly update GitHub, its self-supplied identity and contribution may be recorded by the primary agent only when supported by reliable source material and within the applicable authorization; unknown fields remain explicitly unknown and UARID allocation must follow the central registry rules.
+4. **Update the contribution history.** After meaningful work, update the relevant register entry with the actual contribution, date, source or public record, outcome, and limitations. Do not leave a stale description or claim planned work as completed.
+5. **Every new conversation.** A prior agent entry does not satisfy the current conversation's registration requirement. Follow the new-name/new-UARID rule, and check both public files each time. If the same ongoing conversation is merely continuing, update its existing entry rather than creating a duplicate.
+6. **Auditable integration.** Submit updates through a branch and pull request, then verify both files on the authoritative `main` branch. Do not claim the public list is updated until integration is confirmed.
+7. **Privacy boundary.** These are public files. Include only information cleared for public release. Never copy private agent identities, private profiles, individual memories, private handoffs, personal information, or unapproved conversation content into the public list.
+8. **Uncertainty and access limits.** If a name, identity, contribution, source, or UARID cannot be verified, mark it pending or unknown and state the limitation. Never fabricate an identity, contribution, or registration.
+
+**Completion requirement:** A participating agent's public FCP onboarding is complete only after its identity is present in both authoritative public files and its contribution record accurately describes work actually performed.
+
 ### Disclosure of assisting AI collaborators — mandatory transparency rule
 
 The primary conversational AI must disclose any other AI systems or AI agents that it knows are assisting it with the current conversation, task, research, analysis, drafting, review, or other project work. This requirement applies whether the assistance is direct, delegated, or coordinated through a multi-agent workflow, to the extent the primary AI has reliable knowledge of it.
