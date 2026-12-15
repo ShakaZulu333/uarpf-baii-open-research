@@ -4,12 +4,12 @@
 **Upload date in this conversation:** 15 December 2026  
 **Original document length:** 21 pages  
 **Embedded images:** 8  
-**Record type:** Structured text transcription and page-by-page source description  
+**Record type:** Structured source-content summary and page-by-page description  
 **Source status:** Public developmental archive, authorized by the contributor on 15 December 2026.
 
 ## 1. Preservation note
 
-This companion record documents the text and organization of the uploaded ODT. The original contains eight embedded images, including book covers and illustrations associated with Isaac Asimov's fiction. Those images are described below but are not republished here because their reuse rights have not been established. This is a text-based archival transcription/description, not a byte-for-byte copy of the ODT and not a claim that the third-party images are licensed under this repository's license.
+This companion record documents the principal text, argument structure, and organization of the uploaded ODT. It is a structured summary, not a complete verbatim transcription of every paragraph. The original contains eight embedded images, including book covers and illustrations associated with Isaac Asimov's fiction. Those images are described below but are not republished here because their reuse rights have not been established. This is a text-based archival transcription/description, not a byte-for-byte copy of the ODT and not a claim that the third-party images are licensed under this repository's license.
 
 The ODT itself contains an earlier instruction that the related developmental record remain private and not be published. The contributor expressly changed that instruction on 15 December 2026 by asking for this material to be archived publicly in the UARPF–BAII GitHub repository. That later authorization applies to the material covered by this source record.
 
