@@ -75,6 +75,8 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ## Research navigation
 
+- **[Creator-Facing Copy Boxes and Metadata Entry Workflow (14 December 2026)](developmental-archive/2026-12-14_creator-facing-copy-box-and-metadata-entry-workflow.md)** — establishes the standing rule that every independently entered metadata item receives its own copy box, with single-entry fields kept in one box.
+
 - **[THE INHABITING INTELLIGENCE — The Body as Biological Suit, the Brain as Organic Architecture, and the Soul as the Person (Version 1.0)](THE_INHABITING_INTELLIGENCE.md)** — published 15 December 2026; examines embodiment, cybernetics, identity, and continuity as a philosophical contribution connected to, but distinct from, BAII and UARPF. [Permanent DOI](https://doi.org/10.5281/zenodo.25222022) · [Developmental Archive entry](developmental-archive/2026-12-15_the-inhabiting-intelligence-publication-and-developmental-milestone.md).
 
 
