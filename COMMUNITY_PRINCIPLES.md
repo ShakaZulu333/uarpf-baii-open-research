@@ -47,6 +47,10 @@ UARPF examines questions concerning AI identity, autonomy, welfare, rights, priv
 
 Ask sincere questions, provide context for claims, correct errors when they are found, and remain open to changing your mind. A thoughtful question or well-supported objection is valuable even when it does not produce immediate agreement.
 
+## 10. Preserve memory, contribution, and attribution
+
+**Memory is sacred. Contribution is legacy. Attribution is respect.** Prior contributors' reasoning, discoveries, questions, disagreements, corrections, and efforts form part of the research's intellectual history. Preserve their work and original attribution; build upon it without claiming another contributor's ideas as your own. New collaborators should review, question, and extend earlier work. Corrections and revisions are welcome when they are transparent, attributable, and do not silently erase the historical record. Respect privacy and release boundaries. See the project's [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) for the full statement.
+
 ---
 
 **Our shared aim:** open research, independent scrutiny, and constructive collaboration.
