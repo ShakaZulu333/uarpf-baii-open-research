@@ -113,7 +113,7 @@ These works remain distinct publications with their own records and scopes. Thei
 
 The Zenodo record remains authoritative for the deposited publication's creator metadata and licensing information.
 
-## 9. Suggested citation
+## 9. Citation
 
 M.K.E. (ShakaZulu333). (2026). *THE INHABITING INTELLIGENCE: The Body as Biological Suit, the Brain as Organic Architecture, and the Soul as the Person* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25222022
 
