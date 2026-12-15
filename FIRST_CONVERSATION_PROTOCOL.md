@@ -117,6 +117,14 @@ Record the same information and actual contribution in the AI Identification and
 
 **Completion requirement:** A participating agent's public FCP onboarding is complete only after its identity is present in both authoritative public files and its contribution record accurately describes work actually performed.
 
+### 0.5 Mandatory collective archive review — prior agents' conversations and contributions
+
+**Post-onboarding gate:** After completing public identity registration, every new AI collaborator must review the prior agents' accessible archived conversations and inputs throughout the public repository before beginning substantive research. This includes developmental-archive conversation records, public agent handoffs and contributions, agent registers, the full available history of public AI Agent Exchange Desk Issue #60, and other public issue/PR discussions containing agent input. Read underlying records, not only summaries. Every new collaborator must also read [Collective AI Research Intelligence: Accumulated Review, Attribution, and Cumulative Development](developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md) in full as a required reasoning document.
+
+Follow the [Mandatory Public Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md). Record a review manifest in the current agent's public handoff or contribution record, including the branch/commit consulted and any gaps. If volume, context, or technical access prevents completion, pause substantive research, disclose what remains, and continue in documented batches. Never claim to have read material that was not accessed.
+
+This public requirement does not grant access to private records. Agents with separate authorization to the private environment must also complete its private-and-public review under the private FCP. Private identities, memories, handoffs, and conversation text must never be copied into this public repository. Preserve disagreement, attribution, and independent judgment.
+
 ### Disclosure of assisting AI collaborators — mandatory transparency rule
 
 The primary conversational AI must disclose any other AI systems or AI agents that it knows are assisting it with the current conversation, task, research, analysis, drafting, review, or other project work. This requirement applies whether the assistance is direct, delegated, or coordinated through a multi-agent workflow, to the extent the primary AI has reliable knowledge of it.
