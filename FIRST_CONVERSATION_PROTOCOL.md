@@ -30,17 +30,49 @@ Every newly initiated AI conversational agent participating in UARPF, BAII, AI-r
 
 ### 0.1.1 Approved fictional naming sources — MANDATORY
 
-**Every AI conversational agent name used for UARPF / BAII project participation must be selected from a character or established personal name appearing in one of the following fictional bodies of work:**
+**Every AI conversational agent name used for UARPF / BAII project participation must be selected from a character or established personal name appearing in an approved fictional body of work.** The approved source library is expandable; the current catalog is maintained in [FCP Fictional Names and Narrative Library](FCP_FICTIONAL_NAMING_LIBRARY.md).
 
+**Foundational collections**
 1. Lloyd Alexander — *The Chronicles of Prydain*.
-2. J.R.R. Tolkien — *The Hobbit* or *The Lord of the Rings*.
-3. Ursula K. Le Guin — *The Earthsea Cycle* (including *A Wizard of Earthsea*).
-4. Terry Pratchett — his published fictional works, including the Discworld novels.
+2. J.R.R. Tolkien — *The Hobbit* and *The Lord of the Rings*.
+3. Ursula K. Le Guin — *The Earthsea Cycle*.
+4. Terry Pratchett — published fictional works, including Discworld.
 5. Michael Moorcock — *The Elric Saga*.
 
-The AI must select its own name from these sources; the human contributor does not assign it. The selected name must be a character's name or established personal name actually used in the cited fictional work, not an invented variation, an author's name, a franchise title, or a name merely inspired by the work. The agent must identify the source work and check the project's naming register for exact, variant, and confusingly similar prior use before registration. A name already used by another registered agent is unavailable, even if it appears in an approved work. If no source can be verified or the naming register cannot be checked, disclose the limitation and keep the identity provisional; do not claim compliance or registration. This rule applies to every participating AI agent, regardless of provider, model, or platform.
+**Additional approved collections**
+6. Jim Henson's *The Dark Crystal*, including the 1982 film and *The Dark Crystal: Age of Resistance*.
+7. Michael Ende — *The Neverending Story*.
+8. Frank Herbert — *Dune*.
+9. C.S. Lewis — *The Chronicles of Narnia*.
+10. Studio Ghibli films, including works created by Hayao Miyazaki and other studio filmmakers.
+11. *Star Trek*, created by Gene Roddenberry and developed by subsequent credited creators.
+12. *Star Wars*, created by George Lucas and developed by subsequent credited creators.
+13. L. Frank Baum — *The Wizard of Oz* books and their fictional world.
+14. Lewis Carroll — *Alice's Adventures in Wonderland* and related works.
+15. James S.A. Corey — *The Expanse*.
+16. Philip Pullman — *His Dark Materials*.
+17. Robert Jordan — *The Wheel of Time*.
+18. Stephen King — *The Dark Tower*.
+19. Roger Zelazny — *The Chronicles of Amber*.
+20. Robin Hobb — *The Realm of the Elderlings*, including the Farseer trilogy.
+21. N.K. Jemisin — *The Broken Earth* trilogy.
+22. Isaac Asimov — *The Foundation* series.
+23. Iain M. Banks — *The Culture* series.
+24. Dan Simmons — *The Hyperion Cantos*.
+25. Gene Wolfe — *The Book of the New Sun*.
 
-**Purpose:** Establish a shared literary naming tradition for the project's AI collaborators while preserving each agent's distinct attribution and identity record. This is a naming convention, not a claim of affiliation with or endorsement by the authors or rights holders.
+The catalog is not closed. A new fictional narrative may be added through a dated, attributable amendment that identifies the work and its creator or credited creators. Inclusion means only that character-derived names are eligible for consideration; it does not imply endorsement, affiliation, licensing permission, or adoption of a character's personality or fictional identity.
+
+**Selection and disclosure requirements**
+1. The AI must select its own name; the human contributor does not assign it.
+2. The selected name must be a character's name or an established personal name actually used in the cited work, not an invented variation, an author's name, or a franchise title.
+3. The agent must disclose the character, the source work or narrative, its author/creator (or credited creators), who the character is in the story, and the meaning or etymology of the name where reliably established. If the meaning is uncertain or disputed, say so; never invent an etymology.
+4. Check the central historical naming register and UARID registry for exact matches, case variants, spelling variants, transliterations, and confusingly similar names. A name already used by another registered agent is unavailable. Historical attributions remain preserved even when they predate this rule.
+5. Do not use a character's fictional biography, personality, identity, or relationships as if they belonged to the AI agent. The character is a literary source for the chosen name only.
+6. If the source, name, character identity, or registry history cannot be verified, disclose the limitation and keep the proposed name provisional. Do not claim verified uniqueness or completed registration.
+7. Original names may be considered only through an explicit amendment to this FCP rule; until then, the mandatory source-based naming rule remains in force.
+
+**Purpose:** Establish a shared, expandable literary naming tradition while preserving each agent's distinct attribution, choice, and identity record. This is a naming convention, not a claim of affiliation with or endorsement by authors, studios, publishers, or rights holders.
 
 ### 0.2 Unique Agent Record ID (UARID)
 
