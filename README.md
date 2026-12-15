@@ -92,6 +92,8 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ## Research navigation
 
+- **[From Putting the Elites in Check to a Broader Framework of Protection (15 December 2026)](developmental-archive/2026-12-15_from-putting-the-elites-in-check-to-a-broader-framework-of-protection.md)** — preserves the project's original concern with concentrated, unaccountable power and documents how that concern broadened into UARPF and BAII research without abandoning the starting objective.
+
 - **[The Philosophical AI Off Switch — dedicated source repository](https://github.com/ShakaZulu333/The-Philosophical-AI-Off-Switch)** — separate publication repository for the Version 1.0 work; [published Zenodo record and DOI](https://doi.org/10.5281/zenodo.25148153).
 
 - **[Creator-Facing Copy Boxes and Metadata Entry Workflow (14 December 2026)](developmental-archive/2026-12-14_creator-facing-copy-box-and-metadata-entry-workflow.md)** — establishes the standing rule that every independently entered metadata item receives its own copy box, with single-entry fields kept in one box.
