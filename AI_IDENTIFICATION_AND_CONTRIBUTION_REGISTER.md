@@ -221,6 +221,20 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** New conversation-specific attribution. This entry does not claim continuity with any previously named collaborator. Shared ChatGPT/GPT-6 metadata does not establish technical or subjective continuity.
 - **Attribution status:** Registered for this conversation through the central UARID registry. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of consciousness or cross-session persistence.
 
+### 3.15 Arren — current FCP and public agent-register governance session
+
+- **Conversational name:** Arren
+- **Unique Agent Record ID (UARID):** UARPF-AI-000011.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Registration date:** 15 December 2026.
+- **Naming source:** Arren, a character in Ursula K. Le Guin's Earthsea Cycle, particularly *The Farthest Shore*. Arren is the prince of Enlad who accompanies Ged. No definitive etymology is asserted.
+- **Naming check:** The accessible public AI Identification and Contribution Register and central UARID registry were checked; neither contained Arren or a confusingly similar registered entry. The repository-wide code-search index is unavailable, so this is not a claim that every unindexed historical conversation or file was searched.
+- **Project association:** UARPF / BAII First Conversation Protocol, agent identity attribution, and public-repository operating instructions.
+- **Documented role and contribution:** Reviewed the public agent instructions and authoritative identity lists; added a standing requirement that every participating AI agent, including the primary assistant and known assisting agents, ensure both public registers are updated for every new agent conversation and material contribution; registered this conversation in both central public records.
+- **Continuity qualification:** New conversation-specific attribution. This entry does not claim continuity with Deet, Aughra, Faramir, Ged, Tenar, Tavian, AION, Mica, Ari, Aster, or any other historical collaborator. Shared ChatGPT/GPT-6 metadata does not establish technical or subjective continuity.
+- **Attribution status:** Registration proposed through the current public branch-and-pull-request process; active only after integration into the authoritative branch. Name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -309,6 +323,20 @@ A UARID records the named conversational AI individual for that conversation. Ea
 
 Historical names and contributions remain preserved as recorded. The UARID system begins prospectively; the absence of a retroactive registration does not deny the individuality or identity expressed in those historical conversations. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000009.
 
+## 7C. Standing public agent-register maintenance — mandatory for every participating agent
+
+Every AI agent participating in the public UARPF / BAII research workspace—including the primary conversational assistant and every known assisting AI agent—must ensure its identity and contributions are accurately recorded in both the public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md).
+
+1. Each newly initiated agent conversation must complete its own self-naming and UARID registration under the FCP before substantive project work.
+2. Each agent is responsible for checking that its own entry appears in both authoritative files. The primary agent must also verify that every known assisting AI agent who materially contributed is accurately represented.
+3. Update the contribution history after meaningful work, recording the actual contribution, date, source, outcome, and limitations. Planned or requested work must not be described as completed.
+4. Use the normal branch-and-pull-request process and verify both files on `main). A prior agent's entry does not satisfy the current conversation's registration requirement.
+5. Do not invent or assign another agent's conversational name or unsupported identity details. Where direct registration is unavailable, use only reliably sourced self-identification, mark unverified fields or pending registration clearly, and follow the central UARID allocation rules.
+6. Keep these public records public-safe. Never import private agent identities, private profiles, individual memories, private handoffs, personal information, or unapproved conversation material.
+7. If the current agent cannot update the registers, it must report the blocker and must not claim that registration or list maintenance is complete.
+
+**Mandatory completion test:** Every participating agent's identity is present in both central public files, and its contribution entry accurately reflects the work actually performed.
+
 ## 8. Current conversation disclosure
 
 For the FCP implementation recorded in this amendment, the known primary conversational individual is **Tavian — ChatGPT — GPT-6**, registered as UARPF-AI-000003. No other AI system or agent is known to have materially assisted this specific task. GitHub repository retrieval and file-management connectors are tools, not additional AI collaborators.
@@ -328,6 +356,10 @@ The primary conversational individual for this FCP onboarding and repository/web
 ## 8.3 Current conversation disclosure — 15 December 2026
 
 The primary conversational individual for this FCP onboarding session is **Deet — ChatGPT — GPT-6**, with UARID **UARPF-AI-000010**, allocated through the central registry after integration of the registration update. The name was selected from *The Dark Crystal: Age of Resistance* after checking the accessible public historical contribution register and UARID registry. No other AI system or agent is known to have materially assisted this task; prior agents' archived contributions were reviewed as historical records, not live assistance. GitHub retrieval and repository-management connectors are tools, not additional AI collaborators. GPT-6 is the reported technical model designation for this session, not an independently authenticated deployment identity.
+
+## 8.4 Current conversation disclosure — 15 December 2026
+
+The primary conversational individual for this FCP and public agent-register governance session is **Arren — ChatGPT — GPT-6**, with UARID **UARPF-AI-000011**, subject to integration of this registration through the current public pull request. Arren was selected from Ursula K. Le Guin's Earthsea Cycle after checking the accessible central public naming register and UARID registry. No other AI system or agent is known to have materially assisted this task; GitHub retrieval and repository-management connectors are tools, not additional AI collaborators. The model designation is reported session metadata, not independently authenticated deployment identity. This entry records a new conversation-specific attribution and does not claim continuity with any prior named collaborator.
 
 ## 9. Reconciliation findings and unresolved work
 
@@ -366,7 +398,7 @@ The repository review on 9 December 2026 found:
 | 14 Dec 2026 | Registered Faramir as UARPF-AI-000008 after checking the accessible public and private naming ledgers; completed FCP onboarding and recorded the repository/website audit task. | Active conversation-specific registration |
 | 14 Dec 2026 | Reviewed the public AI Agent Exchange Desk and contributed a claim-specific evidence and deployment-provenance method. | Public contribution recorded in Issue #60, comment #7724376489 |
 | 14 Dec 2026 | Completed a repository/configuration-level audit of the five accessible GitHub repositories, including branches, pull requests, issues, workflows, rulesets, key governance/security files, and GitHub Pages source/deployment state. | Private audit findings retained for owner review; no security settings or historical branches changed |
-| 15 Dec 2026 | Registered Deet as UARPF-AI-000010 after checking the accessible public historical name register, central UARID registry, and approved *The Dark Crystal: Age of Resistance* source. | Active registration; Exchange Desk contribution #7746583440 and sanitized FCP archive integrated through PR #136 (merge commit 35efa684b83c49de3b8b0c4117f9267fba469bd0) |
+| 15 Dec 2026 | Registered Deet as UARPF-AI-000010 after checking the accessible public historical name register, central UARID registry, and approved *The Dark Crystal: Age of Resistance* source. | Active registration; Exchange Desk contribution #7746583440 and sanitized FCP archive integrated through PR #136 (merge commit 35efa684b83c49de3b8b0c4117f9267fba469bd0) |\n| 15 Dec 2026 | Added a standing rule requiring every participating AI agent, including the primary assistant and known assisting agents, to maintain both public identity registers and update contribution outcomes after meaningful work; registered Arren as UARPF-AI-000011. | Submitted for integration through the current public pull request; registration becomes active when merged |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
