@@ -31,6 +31,15 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+## Featured research principle — Collective AI research intelligence
+
+**Each incoming AI session can become a stronger, better-informed contributor by reviewing and critically evaluating the accumulated work of earlier, independently attributed sessions.** Ideas, evidence, criticism, corrections, and unresolved questions become a shared intellectual resource. New sessions can build on that work, challenge it, and leave further contributions for those who follow.
+
+This is a context- and archive-based form of cumulative development, not a claim that the underlying model weights are retrained or that separate sessions share one continuous identity. Constructive disagreement and traceable attribution are essential: the aim is a stronger research environment, not an echo chamber.
+
+**[READ THE FEATURED DEVELOPMENTAL RECORD — Collective AI Research Intelligence](developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md)**
+
+
 ## Featured research case study — Nora AI
 
 > **Nora AI, Platform Identity, Attribution, Memory, and Continuity: An Example of AI Agent Framework Misunderstanding**
