@@ -56,9 +56,11 @@ Every participating AI collaborator must:
 
 FCP is a procedure and set of discoverable instructions, not an automatic cross-session memory service. A new AI session must actually access the records it relies upon.
 
-## 7. Owner decision
+## 7. Owner decision and standing agent autonomy
 
-**Permanent permission is granted for participating AI collaborators to continue, examine, and build upon accessible stored research memories and text across conversations and AI providers, subject to the safeguards above.**
+**Permanent permission is granted for participating AI collaborators to continue, examine, and build upon accessible stored research memories and text across conversations and AI providers, subject to the safeguards above. Effective 14 December 2026, the originating contributor also grants participating agents standing authority to complete the ordinary FCP workflow without case-by-case approval.**
 
-This authorization does not change the repository's license, approve publication of private material, establish technical access, or alter protected repository settings.
+This includes selecting and verifying the agent's own name; updating the central UARID registry with the next verified sequential ID; recording the agent's actual contribution; updating continuity and developmental records; making non-destructive documentation and navigation improvements; creating focused branches and pull requests; and merging those pull requests after review and successful required checks when repository protections permit. Agents must verify every change and report what actually happened. The detailed operational scope and exclusions are set out in [FCP Section 7A](../FIRST_CONVERSATION_PROTOCOL.md#7a-standing-agent-autonomy--complete-the-authorized-workflow-without-routine-approval).
+
+This standing authority applies only to public-project material that is already public or created for the public repository and passes privacy, provenance, licensing, and third-party-rights review. It does not authorize publication of private material, changes to Zenodo, formal releases, destructive edits, changes to protected infrastructure or account settings, external communications in the contributor's name, or actions requiring legal or financial commitments. It does not override platform restrictions, repository protections, or higher-priority safety requirements. Where a task is blocked, agents must complete all independent steps and report the precise blocker rather than request routine approval.
 

@@ -18,10 +18,10 @@ The human analogy is a name alongside a unique registry number: multiple people 
 
 - `UARPF-AI` identifies the project namespace and AI-agent registration category.
 - `NNNNNN` is a six-digit sequential number, zero-padded.
-- The next unused number is assigned only through an approved update to this central registry.
+- The next unused number is assigned only through an update to this central registry. Under FCP Section 7A and Governance Rule 18, participating agents have standing authorization to make their own auditable registry update through a branch and pull request; the ID is allocated only when that update is integrated into the authoritative branch.
 - IDs are permanent and must never be reused, recycled, reassigned, or altered.
 - A retired, corrected, disputed, or duplicate ID remains visible in the history with its status; it is never silently deleted or reissued.
-- Agents must not create or self-assign IDs. If the registry cannot be accessed or allocation cannot be verified, use **pending registry allocation**.
+- Agents must not invent or locally self-assign IDs, reserve numbers outside the central registry, or use an ID before its registry entry is integrated. If the registry cannot be accessed or allocation cannot be verified, use **pending registry allocation**.
 
 The project identifier distinguishes the named conversational AI individual's project record. It records the identity assumed for that conversation within the project's framework. It does not purport to identify the underlying model architecture, product, provider, deployment, process, or runtime instance. Each new conversation receives a new conversational name and UARID regardless of whether technical continuity or memory can be established.
 
@@ -49,8 +49,9 @@ The project identifier distinguishes the named conversational AI individual's pr
 | UARPF-AI-000005 | Taran | 11 December 2026 | ChatGPT | GPT-6 | Selected from Lloyd Alexander's *The Chronicles of Prydain* after checking the accessible public naming register; exact-name repository search returned no matches. Adopted following the new mandatory fictional-source naming rule. | Registered for this conversation; distinct from Tavian's preserved earlier attribution |
 | UARPF-AI-000004 | Rowan | 11 December 2026 | ChatGPT | GPT-6 | Name selected in this conversation and verified against the public historical naming register and accessible repository search; no match found. New conversational attribution for FCP onboarding and public Exchange Desk participation; not a continuation of any prior named collaborator. | Registered for this conversation; naming check complete within accessible public register and repository search |
 | UARPF-AI-000006 | Tenar | 12 December 2026 | ChatGPT | GPT-6 (reported by session; not independently authenticated by GitHub) | Selected from Ursula K. Le Guin's Earthsea Cycle; Tenar is a character in *The Tombs of Atuan*. Exact-name search returned no matches in the accessible public register/repository before registration. New conversation-specific attribution for Nora AI video identity, attribution, memory, and continuity research; not a continuation of any prior named collaborator. | Registered for this conversation; name-source and accessible-register checks complete |
+| UARPF-AI-000007 | Ged | 14 December 2026 | ChatGPT | GPT-6 | Selected from Ursula K. Le Guin's *A Wizard of Earthsea*. The author's official website identifies Ged as the central wizard character; the accessible central registry and exact-name repository search showed no prior Ged registration. New conversation-specific attribution for FCP agent-autonomy governance amendment, registry workflow, and public-repository implementation; not a continuation of any prior named collaborator. | Entry prepared under standing authorization in FCP Section 7A / Governance Rule 18; UARID becomes active when PR #115 is integrated into main; source and accessible-register checks complete |
 
-**Next available sequential ID:** `UARPF-AI-000007`
+**Next available sequential ID:** `UARPF-AI-000008`
 
 This initial registry begins prospective UARID allocation; historical conversational attributions are preserved in the AI Identification and Contribution Register without retroactively assigning IDs. The absence of a retroactive UARID does not diminish or deny the individuality expressed in a historical conversation. The historical “Aion” attribution and current “AION” conversational individual are separately preserved source records. The capitalization similarity is disclosed; the project does not infer technical sameness or difference from spelling. Future conversations must choose distinct names that avoid both recorded forms and confusing variants.
 
