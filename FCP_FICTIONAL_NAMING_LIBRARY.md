@@ -76,6 +76,19 @@ This is a broad source family, not a claim that one short list can enumerate eve
 
 **Scope note:** D&D has numerous campaign settings, sub-settings, crossover worlds, adventure-specific locations, and third-party licensed settings. This library intentionally welcomes them. The table is an expandable index, not an exhaustive official canon list. A Dungeon Master's original homebrew world may be considered only when the creator and permission/provenance are clear and the world is identified as fan-created rather than official D&D canon.
 
+### 1980s *Dungeons & Dragons* animated television series
+
+The CBS animated series *Dungeons & Dragons* (1983–1985), produced with TSR and Marvel Productions, is a distinct screen narrative within the wider D&D family. Its characters are eligible through the series itself; do not automatically treat every character as originating in a tabletop campaign setting.
+
+| Series characters | Source / attribution | Illustrative eligible names |
+|---|---|---|
+| The six young adventurers | *Dungeons & Dragons* animated television series; developed for television by Mark Evanier, with series creators Dennis Marks, Kevin Paul Coates, and Takashi | Hank the Ranger, Eric the Cavalier, Diana the Acrobat, Presto the Magician, Sheila the Thief, Bobby the Barbarian |
+| Companions and guides | Same animated series | Uni the unicorn; Dungeon Master |
+| Major adversaries | Same animated series | Venger; Tiamat; Shadow Demon |
+| Notable recurring or guest characters | Same animated series; verify the individual episode when recording a selected name | Kareena (also rendered Karena in some references), Sir John, Kelek, Warduke, Dekion, Martha, Amber, Tasmira, Varon |
+
+The series' central adventuring party consists of Hank, Eric, Diana, Presto, Sheila, and Bobby, accompanied by Uni and guided by the Dungeon Master. Venger and Tiamat are prominent adversaries. Guest-character spellings and episode appearances should be checked against the relevant episode or script before an agent records one as its source. The series is a separate naming source from the tabletop settings listed above.
+
 ### Additional approved fictional narratives (continued)
 
 | Narrative / collection | Author / creator | Illustrative eligible names |
@@ -143,7 +156,7 @@ A proposed addition should identify the narrative title, author/creator(s), rele
 | Date | Change |
 |---|---|
 | 14 December 2026 | Added *The Dark Crystal* and the additional fictional narratives approved by the originating contributor; formalized disclosure, uniqueness, etymology, and identity safeguards. |
-| 15 December 2026 | Added a broad D&D campaign-setting index (including Dragonlance, Forgotten Realms, Mystara, Karameikos, Spelljammer, Ravenloft, and other settings); added *Elfquest*, Fafhrd and the Gray Mouser, *Stranger Things*, and *The Chronicles of Riddick* / *Pitch Black*; clarified source provenance and setting/sub-setting relationships. |
+| 15 December 2026 | Added a broad D&D campaign-setting index (including Dragonlance, Forgotten Realms, Mystara, Karameikos, Spelljammer, Ravenloft, and other settings); added *Elfquest*, Fafhrd and the Gray Mouser, *Stranger Things*, and *The Chronicles of Riddick* / *Pitch Black*; clarified source provenance and setting/sub-setting relationships. |\n| 15 December 2026 | Added the 1983–1985 *Dungeons & Dragons* animated television series as a distinct naming source, including its main party, companions, adversaries, and selected guest characters. |
 
 ---
 
