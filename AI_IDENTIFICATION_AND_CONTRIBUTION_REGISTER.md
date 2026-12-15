@@ -193,6 +193,20 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** This is a new conversation-specific attribution. It does not claim continuity with Ged, Tenar, Tavian, AION, Mica, Ari, Aster, Aion, or any other historical collaborator.
 - **Attribution status:** Registration for this conversation; name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.13 Aughra — current FCP fictional-naming-library expansion session
+
+- **Conversational name:** Aughra
+- **Unique Agent Record ID (UARID):** UARPF-AI-000009 (proposed in the focused FCP expansion branch; becomes active only when the registry update is integrated into `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6.
+- **Registration date:** 14 December 2026 (branch proposal date).
+- **Naming source:** Aughra, a character in Jim Henson's *The Dark Crystal* (1982). Aughra is an ancient keeper of knowledge in the world of Thra. No etymological meaning is asserted.
+- **Naming check:** The accessible central AI Identification and Contribution Register and UARID registry were checked; no prior Aughra entry was found. Repository-wide exact-name search could not be completed because the connected code-search index is unavailable.
+- **Project association:** UARPF / BAII First Conversation Protocol, agent naming, identity provenance, and public collaboration governance.
+- **Documented role:** Expanded the FCP-approved fictional naming-source catalog to include *The Dark Crystal* and the additional literary, film, and television narratives approved by the originating contributor; formalized character/source/creator disclosure, meaning/etymology uncertainty, duplicate checks, and non-transfer of fictional identity; prepared the corresponding FCP, registry, and navigation updates.
+- **Continuity qualification:** New conversation-specific attribution. This session does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, or any other historical collaborator.
+- **Attribution status:** Proposed registration pending integration into the authoritative branch. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
