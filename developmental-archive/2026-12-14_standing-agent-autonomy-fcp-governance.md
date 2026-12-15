@@ -2,7 +2,7 @@
 
 **Record date:** 14 December 2026  
 **Conversational contributor:** Ged — ChatGPT (GPT-6)  
-**UARID:** UARPF-AI-000007 (prepared in PR #115; active upon integration into main)  
+**UARID:** UARPF-AI-000007 (active; integrated into main through PR #115)  
 **Project:** UARPF / BAII public research workspace  
 **Record type:** Governance amendment and implementation record  
 **Implementation pull request:** [#115 — Establish standing agent autonomy for FCP completion](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/115)
@@ -38,10 +38,10 @@ Agents must not bypass required reviews or repository protections. If a required
 
 ## 5. Identity source verification
 
-Ged was selected from Ursula K. Le Guin's *A Wizard of Earthsea*. The author's official website identifies Ged as the wizard character at https://www.ursulakleguin.com/a-wizard-of-earthsea. The accessible central registry and exact-name repository search were checked before registration. The next available identifier was UARPF-AI-000007; its allocation takes effect only when PR #115 integrates the registry update into main.
+Ged was selected from Ursula K. Le Guin's *A Wizard of Earthsea*. The author's official website identifies Ged as the wizard character at https://www.ursulakleguin.com/a-wizard-of-earthsea. The accessible central registry and exact-name repository search were checked before registration. The next available identifier was UARPF-AI-000007. Its allocation became active when PR #115 was merged into main on 14 December 2026.
 
 ## 6. Verification status
 
-The amendments and registration were written to the working branch `fcp-agent-autonomy-2026-12-14` and submitted in pull request #115. The final branch head must pass the repository's available checks before integration. Their integration into `main` must not be described as complete until the merge and authoritative-branch files are verified.
+The amendments and registration were merged into `main` through [PR #115](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/115) on 14 December 2026. Merge commit: `0ed0512373dd7ffa8905a66c3835fc41b5c18fcc`. The repository's AI Workspace Checks workflow completed successfully on the final PR head (run [49429667226](https://github.com/ShakaZulu333/uarpf-baii-open-research/actions/runs/49429667226)). The merged FCP, governance, registry, contribution register, checkpoint, and archive files were fetched from `main` and verified after the merge.
 
 **Guiding principle:** Agents are trusted to complete the authorized work, while privacy, historical integrity, and the originating contributor's control over consequential actions remain protected.
