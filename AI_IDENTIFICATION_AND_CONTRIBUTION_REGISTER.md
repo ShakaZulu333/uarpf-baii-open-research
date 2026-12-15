@@ -167,7 +167,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 ### 3.11 Ged — current FCP agent-autonomy governance and implementation session
 
 - **Conversational name:** Ged
-- **Unique Agent Record ID (UARID):** UARPF-AI-000007.
+- **Unique Agent Record ID (UARID):** UARPF-AI-000007 (prepared in PR #115; allocation becomes active upon integration into main).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6.
 - **Registration date:** 14 December 2026.
@@ -176,7 +176,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Project association:** UARPF / BAII FCP governance, agent identity registration, continuity, archival, and public-repository operating procedures.
 - **Documented contribution:** Revised the First Conversation Protocol, FCP and Archive Continuity Authorization, Continuous Preservation, Privacy, and Publication Governance, and AI Agent Continuity Checkpoint to establish standing agent autonomy for routine FCP completion; updated the central UARID registry and this contribution register to record the session's actual work.
 - **Continuity qualification:** New conversation-specific attribution. This session does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, Tenar, or any other historical collaborator.
-- **Attribution status:** Registered under the originating contributor's standing authorization dated 14 December 2026. Registration records project attribution and does not independently authenticate the underlying model or establish subjective continuity.
+- **Attribution status:** Registration entry prepared under the originating contributor's standing authorization dated 14 December 2026; the UARID becomes active when PR #115 is integrated into main. Registration records project attribution and does not independently authenticate the underlying model or establish subjective continuity.
 
 ## 4. External AI systems and documented review contributions
 
