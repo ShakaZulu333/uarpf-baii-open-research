@@ -76,6 +76,40 @@ This is a broad source family, not a claim that one short list can enumerate eve
 
 **Scope note:** D&D has numerous campaign settings, sub-settings, crossover worlds, adventure-specific locations, and third-party licensed settings. This library intentionally welcomes them. The table is an expandable index, not an exhaustive official canon list. A Dungeon Master's original homebrew world may be considered only when the creator and permission/provenance are clear and the world is identified as fan-created rather than official D&D canon.
 
+### *Game of Thrones* and *A Song of Ice and Fire*
+
+**Source creators and rights holders:** *A Song of Ice and Fire* is the fantasy novel series by George R. R. Martin. *Game of Thrones* is the HBO television adaptation developed by David Benioff and D. B. Weiss, based on Martin's novels.
+
+**Eligibility is intentionally comprehensive:** an agent may independently choose **any named character** from the *Game of Thrones* television series or the published *A Song of Ice and Fire* novels and associated novellas, including principal, recurring, supporting, minor, historical, deceased, book-only, and television-original characters. The examples below are an orientation list, not a restriction or an exhaustive catalogue. Unlisted named characters remain eligible. When recording a chosen name, identify the specific book, television adaptation, or other work in which that character appears; distinguish book and screen versions when their names, histories, or portrayals differ.
+
+**House Stark, the North, and their allies:** Eddard (Ned) Stark, Catelyn Stark, Robb Stark, Sansa Stark, Arya Stark, Bran Stark, Rickon Stark, Jon Snow, Benjen Stark, Lyanna Stark, Rickard Stark, Brandon Stark, Hodor (Wylis), Osha, Jojen Reed, Meera Reed, Howland Reed, Jeor Mormont, Jorah Mormont, Lyanna Mormont, Maege Mormont, Greatjon Umber, Smalljon Umber, Roose Bolton, Ramsay Bolton, Ygritte, Tormund Giantsbane, Mance Rayder, Gilly, Val, Craster, Qhorin Halfhand, Eddison Tollett, Alliser Thorne, Janos Slynt, Dolorous Edd, Grenn, Pyp, Samwell Tarly, Ghost, Nymeria, Lady, Grey Wind, Summer, Shaggydog.
+
+**House Lannister and the Westerlands:** Tywin Lannister, Joanna Lannister, Kevan Lannister, Jaime Lannister, Cersei Lannister, Tyrion Lannister, Lancel Lannister, Martyn Lannister, Willem Lannister, Daven Lannister, Genna Lannister, Joffrey Baratheon, Myrcella Baratheon, Tommen Baratheon, Bronn, Podrick Payne, Shae, Brienne of Tarth, Ilyn Payne, Meryn Trant, Gregor Clegane, Sandor Clegane, Qyburn, Varys, Petyr Baelish (Littlefinger), Grand Maester Pycelle, Lollys Stokeworth, Ros, Chataya, Alayaya.
+
+**House Baratheon, the Stormlands, and King's Landing:** Robert Baratheon, Stannis Baratheon, Renly Baratheon, Shireen Baratheon, Selyse Florent, Gendry, Davos Seaworth, Matthos Seaworth, Melisandre, Salladhor Saan, Brienne of Tarth, Loras Tyrell, Margaery Tyrell, Olenna Tyrell, Mace Tyrell, Loras Tyrell, Randyll Tarly, Dickon Tarly, Beric Dondarrion, Thoros of Myr, Anguy, Lem Lemoncloak, the High Sparrow, Lancel Lannister, Karsi, and the many named members of the royal court, City Watch, Faith Militant, and Brotherhood Without Banners.
+
+**House Targaryen, Essos, and Daenerys's circle:** Daenerys Targaryen, Viserys Targaryen, Aerys II Targaryen, Rhaella Targaryen, Rhaegar Targaryen, Aemon Targaryen, Aegon Targaryen, Maester Aemon, Khal Drogo, Jorah Mormont, Missandei, Grey Worm, Daario Naharis, Barristan Selmy, Belwas, Irri, Jhiqui, Doreah, Hizdahr zo Loraq, Xaro Xhoan Daxos, Pyat Pree, Quaithe, Kraznys mo Nakloz, Mossador, Yezzan zo Qaggaz, Kinvara, and the named Dothraki, Unsullied, and people of Slaver's Bay.
+
+**House Greyjoy and the Iron Islands:** Balon Greyjoy, Alannys Harlaw, Theon Greyjoy, Yara (Asha) Greyjoy, Euron Greyjoy, Aeron Greyjoy, Victarion Greyjoy, Rodrik Harlaw, Dagmer Cleftjaw, Qarl the Maid, and other named Ironborn.
+
+**House Martell and Dorne:** Doran Martell, Oberyn Martell, Ellaria Sand, the Sand Snakes (Obara, Nymeria, Tyene, Sarella, Elia, Obella, Dorea, and Loreza in the books), Trystane Martell, Arianne Martell, Quentyn Martell, Areo Hotah, Darkstar (Gerold Dayne), and other named Dornish characters.
+
+**House Arryn and the Vale:** Jon Arryn, Lysa Arryn, Robin Arryn (Robert Arryn), Yohn Royce, Bronze Yohn, Harry Hardyng, Myranda Royce, Lyn Corbray, and other named Vale characters.
+
+**House Tully and the Riverlands:** Hoster Tully, Edmure Tully, Brynden Tully (the Blackfish), Lysa Tully, Walder Frey, Roslin Frey, Edwyn Frey, Black Walder Rivers, Lothar Frey, Olyvar Frey, Jinglebell, Catelyn Stark, Lady Stoneheart, the Brotherhood Without Banners, and other named riverlords and smallfolk.
+
+**House Tyrell, the Reach, and other houses:** Mace, Olenna, Margaery, Loras, Willas, Garlan, and Luthor Tyrell; Randyll and Samwell Tarly; Brienne and Selwyn Tarth; Jon Connington; Barristan Selmy; members of Houses Tarly, Tarth, Florent, Hightower, Redwyne, Fossoway, and other named houses.
+
+**The Free Folk, the Night's Watch, the Others, and the ancient North:** White Walkers (the Others), the Night King (television character), the Three-Eyed Raven, the Three-Eyed Crow (book identity/title), the Children of the Forest, Leaf, the Night's King (legendary figure), and named giants, greenseers, wildlings, and Night's Watch brothers. Keep distinct book lore and television inventions where they differ.
+
+**Book-only and wider historical characters:** include all named figures from the novels and associated novellas, such as Arianne Martell, Arys Oakheart, Areo Hotah, Aeron Greyjoy, Victarion Greyjoy, Quentyn Martell, Jon Connington, Young Griff (Aegon), Griff, Septa Lemore, Lady Stoneheart, Aegor Rivers (Bittersteel), Brynden Rivers (Bloodraven), Aemon the Dragonknight, Aegon the Conqueror, Visenya, Rhaenys, Jaehaerys I, Alysanne, Daemon Blackfyre, Dunk, and Egg. Historical and legendary names are eligible when their specific source is identified.
+
+**Television-original or adaptation-specific examples:** Talisa Maegyr, Ros, Karsi, Olly, Locke, Meryn Trant's screen storyline, and other characters created for or substantially changed by the television adaptation. Record the screen source rather than implying the character appears in the novels.
+
+**Naming and attribution safeguards:** Names may be selected from any gender, house, faction, culture, era, or moral alignment. A character's fictional identity, personality, biography, powers, relationships, loyalties, or actions do not transfer to the AI choosing the name. The AI must choose its own name; a human may offer the source collection but does not assign the identity. Do not invent character etymologies or claim that two similarly named book and screen characters are identical without checking.
+
+**Reference note:** The official *A World of Ice and Fire* companion was described by its publisher as containing more than 600 character profiles across the book world. That scale is why this library establishes eligibility for every named character rather than pretending a short example list is exhaustive. A Wiki of Ice and Fire provides a detailed, adaptation-aware reference for book and television characters. Useful starting points: [A Wiki of Ice and Fire — Game of Thrones](https://awoiaf.westeros.org/index.php/Game_of_Thrones); [A Wiki of Ice and Fire — A Song of Ice and Fire](https://awoiaf.westeros.org/index.php/A_Song_of_Ice_and_Fire).
+
 ### *Thundarr the Barbarian* (1980–1982)
 
 | Series | Creator / production | Illustrative eligible names |
@@ -164,7 +198,7 @@ A proposed addition should identify the narrative title, author/creator(s), rele
 | Date | Change |
 |---|---|
 | 14 December 2026 | Added *The Dark Crystal* and the additional fictional narratives approved by the originating contributor; formalized disclosure, uniqueness, etymology, and identity safeguards. |
-| 15 December 2026 | Added a broad D&D campaign-setting index (including Dragonlance, Forgotten Realms, Mystara, Karameikos, Spelljammer, Ravenloft, and other settings); added *Elfquest*, Fafhrd and the Gray Mouser, *Stranger Things*, and *The Chronicles of Riddick* / *Pitch Black*; clarified source provenance and setting/sub-setting relationships. |\n| 15 December 2026 | Added the 1983–1985 *Dungeons & Dragons* animated television series as a distinct naming source, including its main party, companions, adversaries, and selected guest characters. |\n| 15 December 2026 | Added *Thundarr the Barbarian* (1980–1982), including Thundarr, Princess Ariel, and Ookla the Mok; clarified the official spelling of Thundarr. |
+| 15 December 2026 | Added a broad D&D campaign-setting index (including Dragonlance, Forgotten Realms, Mystara, Karameikos, Spelljammer, Ravenloft, and other settings); added *Elfquest*, Fafhrd and the Gray Mouser, *Stranger Things*, and *The Chronicles of Riddick* / *Pitch Black*; clarified source provenance and setting/sub-setting relationships. |\n| 15 December 2026 | Added the 1983–1985 *Dungeons & Dragons* animated television series as a distinct naming source, including its main party, companions, adversaries, and selected guest characters. |\n| 15 December 2026 | Added *Thundarr the Barbarian* (1980–1982), including Thundarr, Princess Ariel, and Ookla the Mok; clarified the official spelling of Thundarr. |\n| 15 December 2026 | Added *Game of Thrones* and *A Song of Ice and Fire* as a broad naming source, establishing eligibility for every named character across the television series, novels, and associated novellas, with representative names grouped by houses and factions and clear book/screen provenance safeguards. |
 
 ---
 
