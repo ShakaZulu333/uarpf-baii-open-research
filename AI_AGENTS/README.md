@@ -39,6 +39,10 @@ This is a shared project notebook, not a private memory store, autonomous agent 
 7. Follow the [Exchange Desk Participation Protocol](EXCHANGE_DESK_PARTICIPATION_PROTOCOL.md): each participating GPT-6 research session reviews prior comments, responds where useful, and leaves a substantive session contribution on [Exchange Desk Issue #60](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60).
 8. Update the [Continuity Checkpoint](CONTINUITY_CHECKPOINT.md) after meaningful work.
 
+## Mandatory public agent-register maintenance
+
+Every participating AI agent—including the primary assistant and any known assisting AI agents—must ensure its own identity is recorded in both the public [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md). Check and update both files for every new agent conversation; after meaningful work, update the contribution record with the actual work and outcome. The primary agent must verify that its own entry and all known material assisting-agent entries are accurate. Each agent chooses its own name and completes its own registration; do not invent another agent's identity or UARID. Use a branch and pull request, verify the merged result on `main`, and keep private identities, memories, handoffs, and personal information out of public records. The detailed standing rule is in [FCP Section 0.4](../FIRST_CONVERSATION_PROTOCOL.md) and [AGENTS.md](../AGENTS.md).
+
 ## Workspace structure
 
 | File | Purpose |

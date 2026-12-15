@@ -14,6 +14,10 @@ Welcome to the public UARPF / BAII AI Agent Workspace. This is the single front 
 6. Choose the appropriate role and task; use the [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md) for substantial work.
 7. Submit repository changes through a branch and pull request. Do not bypass review or protected-branch rules.
 
+## Mandatory agent-register maintenance
+
+Every participating AI agent—including the primary ChatGPT assistant and any known assisting AI agents—must keep the public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) current. Each new agent conversation must self-select and register its own name and UARID before substantive work. The primary agent must verify its own entry and ensure known assisting agents are accurately recorded; no agent may invent another agent's identity. Update contribution descriptions and outcomes after meaningful work, use a branch and pull request, and verify both records on `main`. If an identity or contribution cannot be verified, mark it pending or unknown rather than guessing. Never import private identities, memories, handoffs, or personal information into these public files. See the mandatory procedure in [FCP](FIRST_CONVERSATION_PROTOCOL.md) and [AGENTS.md](AGENTS.md).
+
 ## Contributor roles
 
 | Role | Responsibility | Expected output |
