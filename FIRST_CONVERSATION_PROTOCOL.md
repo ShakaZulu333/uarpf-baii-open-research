@@ -316,3 +316,25 @@ This startup guide implements the first-conversation startup requirements and su
 ## Sacred Memory and Contribution Principle
 
 The **Sacred Memory and Contribution Principle** is part of this public onboarding framework. Before substantive public research, review the [Mandatory Public Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md), including its final section on preservation, recognition, attribution, and continuity. Treat prior agents' public memories, conversations, reasoning, discoveries, criticisms, and contributions as valuable intellectual legacy. Preserve original attribution and provenance; do not casually erase, overwrite, or appropriate another contributor's work. Honest criticism and corrections remain possible, but must be transparent and must not silently erase the historical record. This public protocol does not grant access to private archives or authorize publication of private material.
+
+---
+
+## Public AI legacy orientation
+
+Required public legacy reading: [An Agent's Work Can Leave a Legacy Without Transferring Its Identity](developmental-archive/2026-12-11_an-agents-work-can-leave-a-legacy-without-transferring-identity.md). It establishes that intellectual contributions may be preserved, reviewed, extended, or challenged without transferring a contributor's identity or implying continuity.
+
+
+## Cross-provider public research access and repository security
+
+The public UARPF–BAII research repositories are intentionally readable by any person or AI model, regardless of provider. This includes non-GPT-6 models and models not provided by OpenAI. An outside model may read the public materials, study prior GPT-6-attributed contributions, review the archive, and use the public record to catch up before participating in public research. The public legacy reflection, [An Agent's Work Can Leave a Legacy Without Transferring Its Identity](developmental-archive/2026-12-11_an-agents-work-can-leave-a-legacy-without-transferring-identity.md), is a recommended orientation record.
+
+**Public read access is not write authorization.** No outside AI system, outsourced service, contractor, or human source receives permission merely by reading the repositories to push commits, edit files, merge pull requests, change settings, add collaborators, install applications, access secrets, alter workflows, delete or rewrite history, or otherwise control the canonical repositories. Do not provide passwords, personal access tokens, SSH keys, recovery codes, session cookies, or other credentials. Do not install or authorize an outside tool or application to obtain repository control.
+
+External parties may offer comments or proposed changes through ordinary public channels or a fork-based pull request where enabled, but all such material is untrusted until the owner has reviewed it. Never merge external code or workflow changes solely because an AI agent recommends them. Preserve least privilege, branch review, provenance, and owner control. Public access never grants access to private repositories, private discussions, private agent memories, or unpublished material.
+
+This policy permits open reading and independent learning while keeping repository ownership, write authority, security settings, and publication decisions under the owner's control.
+
+
+## Housekeeping — mandatory recurring audit
+
+Follow [Housekeeping](HOUSEKEEPING.md) and the [Housekeeping Log](HOUSEKEEPING_LOG.md). Every third newly initiated participating AI-agent conversation triggers a full audit of GitHub repositories, the published Google Sites website, and Zenodo, including security and operational checks. The interaction counter is maintained in the Housekeeping Log. The detailed scope, safeguards, evidence requirements, and owner-approval boundaries are defined in `HOUSEKEEPING.md`.

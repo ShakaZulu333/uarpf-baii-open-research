@@ -93,3 +93,13 @@ This also reinforces the foundational idea that we can build something collectiv
 
 
 The Sacred Memory and Contribution Principle is a foundational project commitment, not merely an archival procedure. See [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) for its project-wide statement and practical interpretation.
+
+---
+
+## Additional required reading — AI contribution legacy
+
+Every incoming agent must read [An Agent's Work Can Leave a Legacy Without Transferring Its Identity](developmental-archive/2026-12-11_an-agents-work-can-leave-a-legacy-without-transferring-identity.md). This record explains the distinction between preserving intellectual legacy and transferring or inheriting an agent's identity. It is a developmental research reflection, not a claim of present-day AI consciousness or persistent technical identity.
+
+## Housekeeping cross-reference
+
+Every third newly initiated participating AI-agent conversation must complete the audit in [Housekeeping](HOUSEKEEPING.md) and append the interaction/audit status to [Housekeeping Log](HOUSEKEEPING_LOG.md). For private sessions, include all accessible private and public repositories in the audit while preserving the public/private boundary.
