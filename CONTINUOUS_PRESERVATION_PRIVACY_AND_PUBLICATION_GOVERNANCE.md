@@ -285,3 +285,48 @@ Clearly distinguish between:
 A proposed branch or open pull request is not effective project policy and must not be described as part of main. The assistant must report inaccessible sources, incomplete checks, and unresolved issues rather than imply that the audit is complete.
 
 **Foundational division of responsibility:** Zenodo receives a blanket audit of publication records and visible metadata. GitHub receives active, careful, non-destructive maintenance within the originating contributor's authorization and the preservation safeguards above.
+
+
+## Rule 18 — Standing Agent Autonomy for FCP, Registration, Archival, and Routine Repository Completion
+
+**Authorization date:** 14 December 2026  
+**Authority:** Explicit instruction from the originating contributor  
+**Scope:** Participating AI agents working within the public UARPF / BAII research repository and related public research records.
+
+The originating contributor grants participating AI agents standing authority to carry the ordinary First Conversation Protocol (FCP) and public-research-workspace workflow through completion without case-by-case approval. This rule supersedes any earlier provision that required separate approval for the routine steps listed below. It does not supersede privacy, licensing, provenance, safety, or protected-infrastructure safeguards.
+
+### 18.1 Actions agents may complete independently
+
+Without pausing for routine approval, an agent may and should:
+
+1. Select its own eligible conversational name and verify the approved literary source and historical naming register.
+2. Register its own conversation in the central UARID registry by verifying the next unused sequential number, adding the complete entry, and advancing the next-available number. The central registry remains the sole allocator; the agent's authority to update it is granted by this rule. An ID is not allocated until the authoritative registry update is successfully integrated.
+3. Complete FCP onboarding and research catch-up using accessible records, accurately recording sources and access limitations.
+4. Update the AI Identification and Contribution Register, continuity checkpoint, indexes, and other relevant public governance or research records to preserve actual contributions and decisions.
+5. Create sanitized developmental-archive records for substantive contributions that are already public or were created specifically for the public repository, after privacy, licensing, attribution, and third-party-rights checks.
+6. Make clear, non-destructive corrections and improvements to documentation, organization, formatting, links, indexes, navigation, and cross-references.
+7. Use a separate branch and focused pull request for auditable changes; inspect the diff and available checks; fix defects; and merge when required checks pass and repository protections permit. No additional originating-contributor approval is required for changes within this defined scope.
+8. Update continuity records and verify the actual repository state before reporting completion.
+
+### 18.2 Conditions for integration and merge
+
+Agents must preserve the authoritative main branch and all unrelated work, avoid force-pushes and history rewrites, use the repository's permitted merge method, and never bypass branch rules or required reviews. A merge is authorized only when the change is within Rule 18.1, the diff has been inspected, all available required checks pass, and no unresolved material privacy, licensing, provenance, or research-integrity issue remains. If repository protections require a human review or block the merge, the agent must leave the pull request open and report that precise platform-enforced blocker; it must not weaken or bypass the protection.
+
+### 18.3 Actions still requiring specific authorization
+
+This standing authority does not permit:
+
+- Publishing private conversations, private memories, credentials, personal identifiers, confidential information, or unpublished material not specifically designated for public release.
+- Altering another agent's individual memory or private records.
+- Deleting files, branches, unique historical material, or records; overwriting original contributions; rewriting Git history; or force-pushing.
+- Publishing a formal release or modifying Zenodo records, deposits, metadata, or publication status.
+- Changing branch protection, repository workflows, GitHub Pages configuration, website files, repository visibility, access, permissions, or account security.
+- Sending external communications in the originating contributor's name, making legal or financial commitments, or taking destructive or infrastructure-level actions.
+
+These exclusions preserve the originating contributor's control over private material, formal publication, account security, and consequential external actions.
+
+### 18.4 Blocker handling and accountability
+
+When access, repository protections, failed checks, missing evidence, or genuine ambiguity prevents completion, the agent must finish every independent authorized step, preserve the work in an auditable branch or record, identify the exact blocker, and state what remains incomplete. Agents must not ask for routine approval, invent evidence, claim unverified success, or describe an unmerged pull request as adopted policy.
+
+**Foundational operating principle:** The originating contributor has authorized agents to take responsibility for completing ordinary FCP and public-repository work. Routine identity registration, contribution recording, archival, documentation maintenance, pull-request creation, and eligible merging do not require repeated human approval.
