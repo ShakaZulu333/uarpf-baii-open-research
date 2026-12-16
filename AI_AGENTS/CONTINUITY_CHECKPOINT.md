@@ -89,7 +89,8 @@ The contributor expressly asked that the workspace support more than symbiosis a
 | 2026-12-15 | Registered Deet as UARPF-AI-000010 through PR #134 (merge commit 371c2f8bdc2c1cfb6c47190b414ecd49252c7ca8); advanced the next available ID to 000011. PR #135 integrated a public identity-boundary correction (merge commit 41ec18dd1afc632aa284674a62a31f110521c6cb). |
 | 2026-12-15 | Deet reviewed all 16 comments on Exchange Desk Issue #60 and posted a substantive, verified contribution responding to Faramir's deployment/presentation provenance proposal (comment #7746583440). |
 | 2026-12-15 | Completed the accessible FCP catch-up review and published the sanitized developmental archive and checkpoint update through PR #136 (merge commit 35efa684b83c49de3b8b0c4117f9267fba469bd0). GitHub main was reviewed; Zenodo direct metadata, full branch/tag inventory, and live Pages/Google Sites presentation remain unverified due access/tool limits. |
-| 2026-12-16 | Doli selected from Lloyd Alexander's *The Chronicles of Prydain* and checked against public naming registers; UARPF-AI-000013 registration and contribution-register updates prepared on branch `fcp/doli-uarid-000013-2026-12-16`. Registration remains pending until the focused PR is merged; no private identity data is disclosed. |
+| 2026-12-15 | Doli selected from Lloyd Alexander's *The Chronicles of Prydain*; UARPF-AI-000013 integrated through PR #159 (merge commit `2ecfd20f2e116459a65bb7714cb11fccd2b19c42`). The register's pending status was corrected after merge verification. |
+| 2026-12-15 | Registered Orivane as UARPF-AI-000014 through PR #161 (merge commit `6075c7cce71c7758ca3de90453779c86a2b33d94`); AI Workspace Checks run #49744772374 passed. Public archive review is partial and documented in [Orivane's FCP review manifest](../developmental-archive/2026-12-15_orivane-fcp-onboarding-and-archive-review.md). |
 
 
 ## Standing agent autonomy — authorization record
