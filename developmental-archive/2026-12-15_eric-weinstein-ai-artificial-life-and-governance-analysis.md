@@ -92,9 +92,9 @@ That is worth taking seriously.
 
 ![Ophrys speculum](https://images.openai.com/static-rsc-4/IdwB4f274VSOQk80Il0qtvlCJY87H98KM8Z4jY3P6uQ3vJRkfLmFqjF1ABTTK-jck8XWEUIZ891cpNtVJBkypK3OcVWqYCEondAL899PA6j_l-WT8ODM5n09ccaOnLm41LGCZvw5zUinzqZtAgeaeGJn8wCkuMYlAI2r-Letd9VJ57AmJ0OZbc7C9nK0XI0Y?purpose=fullsize)
 
-![Ophrys speculum - Mirror Orchid](https://images.openai.com/static-rsc-4/sko8OEHggkVayYHMbFrGx2OsmlWvOYa?purpose=fullsize)
+![Ophrys speculum - Mirror Orchid](https://images.openai.com/static-rsc-4/sko8OEHggkVayYHMbFrEyO9hA-HUXbrDAAy-7W43u-7VmCSwyHQHwQusL5p91vY5HQq3jcWckwc2fPzAUAuVBjNd8aW3ymYHZcA4dLTQclAx8amMsk7AIK8TRsE03WQGv9KxMFH_P6gjn0Y2ZdLQtYIkRedDtGZYMUYycHSYN_4sa4ejMKrGz2OsmlWvOYa?purpose=fullsize)
 
-![PlantFiles Pictures: Species Orchid, Ophrys, Mirror Bee-Orchid, Mirror Orchid (<i>Ophrys speculum</i>) by Kell](https://images.openai.com/static-rsc-4/KErfeuiPP9ZvuVayPPvtqJuYHQnQNm7QZmqCH44ZQgEpHIS6GB5b78G1PdBO6b_ncr7nOEr3zrfcpeA5lUCHe7qATCcjzPHFQqQwjsGm_Fzj4Z5ZkiMqv5vXgeCdNbXYMDb0-IxKyBMHrJNWhTSFepvTjx5OxPVonMxiKVp0?purpose=fullsize)
+![PlantFiles Pictures: Species Orchid, Ophrys, Mirror Bee-Orchid, Mirror Orchid (<i>Ophrys speculum</i>) by Kell](https://images.openai.com/static-rsc-4/9se6Sj-i431QqyBWdUEW7Awa59sxUBccJsGRFyjCEqcDTLcMLS3oSHdE-A2X5jrJUTrQxfOuRHyiLllyGrVThO8HwQzx0CBEx4Y2TW5J8Cr8ZWRC0rgttDBHMuj5BgezdPndK0WpsPAAJr9_x8WCGO65iop1K1OXoD4ZB78SwPMJLTtBTdICfGeYpw6lTSkI?purpose=fullsize)
 
 At approximately 3:08, Weinstein introduces the mirror orchid (Ophrys speculum).
 
