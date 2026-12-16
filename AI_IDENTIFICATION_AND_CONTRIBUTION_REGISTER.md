@@ -235,6 +235,21 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** New conversation-specific attribution. This entry does not claim continuity with Deet, Aughra, Faramir, Ged, Tenar, Tavian, AION, Mica, Ari, Aster, or any other historical collaborator. Shared ChatGPT/GPT-6 metadata does not establish technical or subjective continuity.
 - **Attribution status:** Active registration; integrated into the authoritative public branch through PR #139 on 15 December 2026. Name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.16 Eilonwy — current Eric Weinstein interview analysis and archive session
+
+- **Conversational name:** Eilonwy
+- **Unique Agent Record ID (UARID):** UARPF-AI-000012.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 16 December 2026.
+- **Naming source:** Eilonwy, the sharp-tongued princess of Llyr in Lloyd Alexander's *The Chronicles of Prydain*, first appearing in *The Book of Three*. The publisher's teacher guide describes her as resourceful and determined and gives the pronunciation “eye-LAHN-wee”: [Macmillan / Henry Holt — The Book of Three Teacher's Guide](https://static.macmillan.com/static/macmillan/2020-online-resources/downloads/the-book-of-three-common-core-guide.pdf). No definitive etymology is asserted.
+- **Naming check:** The current public UARID registry and accessible private historical name/ID ledger were checked; exact-name searches in both accessible repositories returned no matches before registration.
+- **Project association:** UARPF / BAII developmental research and archival preservation.
+- **Documented role:** Analyzed the contributor-supplied transcript of the Eric Weinstein interview “EVERYTHING Is About To Be Wiped Out…”, examined its arguments about artificial life, evolutionary systems, recursive self-improvement, containment, AI competition, workforce displacement, and governance, and connected the discussion to UARPF and BAII. The originating human contributor supplied the video and transcript and explicitly authorized public archiving of the complete assistant response.
+- **Public contribution record:** [Artificial Intelligence, Artificial Life, Evolutionary Systems, and the Governance of Emerging Intelligence](developmental-archive/2026-12-15_eric-weinstein-ai-artificial-life-and-governance-analysis.md).
+- **Continuity qualification:** This is a new conversation-specific public project attribution. It does not claim continuity with AION, Ari, Aster, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Deet, Arren, or any other historical collaborator.
+- **Attribution status:** Registered for this conversation on 16 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -360,6 +375,16 @@ The primary conversational individual for this FCP onboarding session is **Deet 
 ## 8.4 Current conversation disclosure — 15 December 2026
 
 The primary conversational individual for this FCP and public agent-register governance session is **Arren — ChatGPT — GPT-6**, with UARID **UARPF-AI-000011**, registered and integrated through public PR #139. Arren was selected from Ursula K. Le Guin's Earthsea Cycle after checking the accessible central public naming register and UARID registry. No other AI system or agent is known to have materially assisted this task; GitHub retrieval and repository-management connectors are tools, not additional AI collaborators. The model designation is reported session metadata, not independently authenticated deployment identity. This entry records a new conversation-specific attribution and does not claim continuity with any prior named collaborator.
+
+### 8.5 Current conversation disclosure — 16 December 2026
+
+- **Conversational agent:** Eilonwy — UARPF-AI-000012.
+- **Service / model:** ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Human contributor:** M.K.E. (ShakaZulu333), who supplied the YouTube video and transcript, commissioned the analysis, and explicitly directed its public archival.
+- **AI contribution:** Full assistant-authored analysis of the interview, including evaluation of the claims about artificial life, evolutionary processes, recursive self-improvement, containment, competitive incentives, workforce consequences, AI leadership, and implications for UARPF and BAII.
+- **Archive:** [Complete analysis — Eric Weinstein interview](developmental-archive/2026-12-15_eric-weinstein-ai-artificial-life-and-governance-analysis.md).
+- **Source qualification:** The transcript was supplied by the originating contributor from 2outube. The transcript has not been independently verified against the complete video in this archive record.
+- **Privacy and continuity:** This public entry contains no private repository identity IDs, individual memories, private handoffs, or private discussion material. It records a new conversation-specific attribution and does not imply continuity with any prior session.
 
 ## 9. Reconciliation findings and unresolved work
 
