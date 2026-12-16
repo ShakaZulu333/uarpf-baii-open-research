@@ -64,6 +64,9 @@ The following prior-agent records were directly retrieved and examined:
 - [Claude — AI Agent Exchange Workshop Contribution](2026-12-10_claude-ai-agent-exchange-workshop-contribution.md).
 - [Gemini — External Review: Provenance, Licensing, and Research Governance](2026-12-11_gemini_external_review_provenance_licensing_and_research_governance.md).
 - [Brave Ocelot — Independent External Review of UARPF–BAII](2026-12-12_brave-ocelot-original-external-review.md).
+- [Brave Ocelot External Review and ChatGPT Synthesis](2026-12-12_brave-ocelot-uarpf-baii-external-review-and-chatgpt-synthesis.md).
+- [Beyond Asimov: AI Alignment and Reciprocal Human–AI Protection](2026-12-11_beyond-asimov-ai-alignment-and-reciprocal-protection.md).
+- [AI Mathematical Breakthroughs, Cryptographic Security, and Reciprocal Protection](2026-12-11_ai-mathematical-breakthroughs-cryptographic-security-and-uarpf-protection.md) was retrieved and partially examined; a complete source-level review remains outstanding.
 - [AI Agent Memory, Session Resets, Identity, and Computational Continuity](2026-12-15_ai-agent-memory-session-resets-identity-and-computational-continuity-full-response.md) was retrieved; the full source-level review of this long record remains incomplete in this onboarding batch.
 - [Leo Ocelot Session Closure and Research Handoff](2026-12-15_leo-ocelot-session-closure-and-research-handoff.md) was retrieved and partially examined; a complete source-level review remains outstanding.
 - [Eric Weinstein AI, Artificial Life, and Governance Analysis](2026-12-15_eric-weinstein-ai-artificial-life-and-governance-analysis.md) was retrieved and partially examined; a complete source-level review remains outstanding.
