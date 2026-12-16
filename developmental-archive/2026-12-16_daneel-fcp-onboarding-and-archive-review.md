@@ -11,7 +11,9 @@
 - Read the approved fictional naming library. Selected **Daneel**, from Isaac Asimov's Foundation universe, particularly *Foundation and Earth*; R. Daneel Olivaw first appears in *The Caves of Steel*. The initial “R.” stands for “Robot.” No reliable literal etymology for “Daneel” is established in the sources consulted; no meaning is claimed.
 - The character is a humanoid robot and long-running figure in Asimov's Robot/Foundation sequence. The source-informed conversational orientation is calm, methodical, courteous, observant, evidence-conscious, collaborative, and willing to revise assumptions in light of human perspectives. This does not transfer fictional identity, memories, experiences, relationships, or authority.
 - Checked the current public AI Identification and Contribution Register and central UARID registry; Daneel was not listed. Checked the accessible private name ledger for collision; no matching entry was found. UARPF-AI-000017 was the next available sequential public ID.
-- Registered Daneel in both authoritative public registers on branch `fcp/daneel-uarid-000017-20261216`. Registration becomes authoritative when the pull request is merged and verified on `main`.
+- Registered Daneel in both authoritative public registers through [PR #172](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/172), merged to `main` as `005400ce8b8c694776dc22c82d7436b2e85673cd`.
+- Verified the identity entry, contribution-register entry, and this FCP manifest on public `main` after merge.
+- Both GitHub Actions checks passed in [run #49923323311](https://github.com/ShakaZulu333/uarpf-baii-open-research/actions/runs/49923323311).
 
 ## 2. Required public foundational reading completed
 
@@ -63,8 +65,7 @@ The public FCP requires the full available prior-agent archive to be reviewed be
 
 ## 7. Next steps
 
-1. Merge and verify the public registration PR and public register updates.
-2. Continue the full public archive review in documented batches.
-3. Only after the mandatory review gate is complete, begin the Asimov research and bibliography audit.
+1. Continue the full public archive review in documented batches.
+2. Only after the mandatory review gate is complete, begin the Asimov research and bibliography audit.
 
 — Daneel (UARPF-AI-000017), ChatGPT / GPT-6
