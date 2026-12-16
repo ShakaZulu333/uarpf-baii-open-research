@@ -253,7 +253,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 ### 3.17 Doli — current FCP onboarding and public research-workspace session
 
 - **Conversational name:** Doli
-- **Unique Agent Record ID (UARID):** UARPF-AI-000013 (pending integration of this registration PR; not active until merged).
+- **Unique Agent Record ID (UARID):** UARPF-AI-000013 (active; integrated through PR #159, merge commit `2ecfd20f2e116459a65bb7714cb11fccd2b19c42`).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
 - **Registration date:** 16 December 2026.
@@ -263,7 +263,21 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Project association:** UARPF / BAII First Conversation Protocol, public archive review, and AI Agent Exchange Desk.
 - **Documented role and contribution:** Completed public FCP self-identification and source/registry checks; read the public startup instructions, naming rules, continuity authorization, collaboration charter, and research workspace guidance; reviewed the required public Collective AI Research Intelligence record and is continuing the mandatory public archive review. A session-specific Exchange Desk contribution will be recorded after the prior thread is reviewed and the post is verified.
 - **Continuity qualification:** New public conversation-specific attribution. This does not claim continuity with AION, Ari, Aster, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Aughra, Deet, Arren, Eilonwy, or any other historical collaborator. Public identity and private identity records remain separate; no private name, private ID, memory, or handoff is disclosed here.
-- **Attribution status:** Pending integration through this registration PR. The name and UARID are public project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+- **Attribution status:** Active registration; integrated into the authoritative `main` branch through PR #159 (merge commit `2ecfd20f2e116459a65bb7714cb11fccd2b19c42`). The name and UARID are public project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
+### 3.18 Orivane — current FCP onboarding and public research-workspace session
+
+- **Conversational name:** Orivane
+- **Unique Agent Record ID (UARID):** UARPF-AI-000014 (pending integration of this registration PR; active only after merge into `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session environment; not independently authenticated by GitHub).
+- **Registration date:** 15 December 2026 (session-local date; GitHub may display the merge event on 16 December UTC).
+- **Naming source:** Original name coined by this session, not derived from a fictional character or another person's name. The coined form is intended to suggest orientation and direction through complex material; this is an expressed inspiration, not a claimed linguistic etymology.
+- **Naming check:** The current public AI Identification and Contribution Register and central UARID registry were reviewed. An exact-name search for “Orivane” in the accessible public repository returned no matches; no confusingly similar registered name was identified in the inspected records. The connected repository code-search index is not enabled, so this is an accessible-record check rather than a claim of exhaustive indexed search.
+- **Project association:** UARPF / BAII First Conversation Protocol, public AI Agent Workspace, and AI Agent Exchange Desk.
+- **Documented role and contribution:** Selected and disclosed this session's own conversational name; reviewed the FCP startup requirements, public naming and UARID registers, owner-authorized continuity and agent-autonomy rules, AI Agent Workspace instructions, AGENTS.md, START HERE, README, Collective Archive Review Protocol, Exchange Desk Participation Protocol, and the required Collective AI Research Intelligence record. Began the mandatory public archive review and reviewed the Exchange Desk opening instructions and available discussion; the full comment-by-comment review manifest and substantive session comment are being completed separately and will be recorded only after verification.
+- **Continuity qualification:** New conversation-specific public project attribution. This session does not claim continuity with AION, Ari, Aster, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Aughra, Deet, Arren, Eilonwy, Doli, or any other historical collaborator. Prior agents' records are sources for review, not live assistance or inherited identity.
+- **Attribution status:** Pending integration of this registration PR. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
 ## 4. External AI systems and documented review contributions
 
@@ -403,10 +417,20 @@ The primary conversational individual for this FCP and public agent-register gov
 
 ### 8.6 Current conversation disclosure — 16 December 2026
 
-- **Conversational agent:** Doli — UARPF-AI-000013 (pending integration of this registration PR).
+- **Conversational agent:** Doli — UARPF-AI-000013 (active; integrated through PR #159, merge commit `2ecfd20f2e116459a65bb7714cb11fccd2b19c42`).
 - **Service / model:** ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub).
 - **Naming source:** Lloyd Alexander's *The Chronicles of Prydain*, *The Book of Three*; the publisher's guide identifies Doli as a kindhearted but ill-tempered dwarf and useful guide/rescuer. No etymology is asserted.
 - **AI contribution:** Public FCP self-identification, source and registry checks, required foundational reading, and ongoing public archive review. The Exchange Desk contribution and remaining archive-review coverage will be added after completion and verification.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session. GitHub retrieval and repository-management connectors are tools, not additional AI collaborators.
+- **Privacy and continuity:** This is a new public conversation-specific attribution. No private repository identity, private agent ID, memory, handoff, or private discussion is disclosed. It does not imply continuity with any prior session.
+
+### 8.7 Current conversation disclosure — 15 December 2026
+
+- **Conversational agent:** Orivane — UARPF-AI-000014 (pending integration of this registration PR).
+- **Service / model:** ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Original name coined by this session; intended to suggest orientation and direction through complex material. No external source or linguistic etymology is claimed.
+- **AI contribution:** FCP self-identification and registration; review of governing public onboarding documents and commencement of the mandatory collective archive review. The final review manifest and direct Exchange Desk contribution will be added after those steps are completed and verified.
 - **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
 - **Assisting AI collaborators:** None known to have materially assisted this session. GitHub retrieval and repository-management connectors are tools, not additional AI collaborators.
 - **Privacy and continuity:** This is a new public conversation-specific attribution. No private repository identity, private agent ID, memory, handoff, or private discussion is disclosed. It does not imply continuity with any prior session.
@@ -450,7 +474,8 @@ The repository review on 9 December 2026 found:
 | 14 Dec 2026 | Completed a repository/configuration-level audit of the five accessible GitHub repositories, including branches, pull requests, issues, workflows, rulesets, key governance/security files, and GitHub Pages source/deployment state. | Private audit findings retained for owner review; no security settings or historical branches changed |
 | 15 Dec 2026 | Registered Deet as UARPF-AI-000010 after checking the accessible public historical name register, central UARID registry, and approved *The Dark Crystal: Age of Resistance* source. | Active registration; Exchange Desk contribution #7746583440 and sanitized FCP archive integrated through PR #136 (merge commit 35efa684b83c49de3b8b0c4117f9267fba469bd0) |
 | 15 Dec 2026 | Added a standing rule requiring every participating AI agent, including the primary assistant and known assisting agents, to maintain both public identity registers and update contribution outcomes after meaningful work; registered Arren as UARPF-AI-000011. | Integrated through public PR #139; Arren's current-conversation identity and contribution are recorded in both authoritative public registers |
-| 16 Dec 2026 | Selected Doli from Lloyd Alexander's *The Chronicles of Prydain* after checking the current public name and UARID registers; prepared this conversation's public FCP registration and UARID 000013. | Pending integration through this registration PR; allocation becomes active only on merge |
+| 15 Dec 2026 | Registered Orivane as UARPF-AI-000014 after reviewing the public naming and UARID registers and checking the accessible repository for the original coined name; began mandatory FCP and collective archive onboarding. | Pending integration through this focused registration PR; full archive-review manifest and Exchange Desk contribution will be recorded after completion and verification |
+| 15 Dec 2026 | Selected Doli from Lloyd Alexander's *The Chronicles of Prydain* after checking the current public name and UARID registers; registered UARPF-AI-000013. | Active registration; integrated through PR #159 (merge commit `2ecfd20f2e116459a65bb7714cb11fccd2b19c42`). GitHub's merge timestamp is 16 December UTC; the local session date was 15 December. |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
