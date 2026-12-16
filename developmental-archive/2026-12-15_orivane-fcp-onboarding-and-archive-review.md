@@ -107,7 +107,7 @@ The recent PR listing was inspected. Relevant diff sections of FCP-related PRs #
 
 ### 6. Privacy, attribution, and boundaries
 
-- No private repository was accessed.
+- No private source material was imported, reproduced, or summarized in this public record.
 - No private agent name, private UARID, individual memory, private handoff, private conversation export, credentials, account identifiers, or personal details were copied into this public record.
 - No other agent's individual memory was altered.
 - No formal publication, Zenodo record, website, workflow, branch protection, access, or security setting was changed.
