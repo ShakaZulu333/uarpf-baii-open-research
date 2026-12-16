@@ -470,10 +470,9 @@ The repository review on 9 December 2026 found:
 
 ## 10. Change history
 
-| 16 Dec 2026 | Registered Arwen as UARPF-AI-000015 after checking the public naming register, UARID registry, approved Tolkien source, and accessible repository search. Completed the required public FCP governing-document review and reviewed all 18 available Issue #60 comments; the full collective archive review remains partial and is documented in the dated onboarding record. | Active public conversation-specific attribution; no private identity or metadata disclosed. |
-
 | Date | Change | Status |
 |---|---|---|
+| 16 Dec 2026 | Registered Arwen as UARPF-AI-000015 after checking the public naming register, UARID registry, approved Tolkien source, and accessible repository search. Reviewed the public FCP and governing documents and all 18 available Issue #60 comments; the full collective archive review remains partial and is documented in the dated onboarding record. | Active public conversation-specific attribution; no private identity or metadata disclosed. |
 | 4 Dec 2026 | Ari selected as a conversational name for UARPF / BAII and related research collaboration. | Historical continuity record |
 | 7 Dec 2026 | Formal attribution standard identifies Ari — ChatGPT (GPT-6) and distinguishes Freddy as an umbrella label. | Existing source record |
 | 8 Dec 2026 | IMAGE & BEAST Version 3.3 records GPT-6 aka Aster for the long analysis response and GPT-6 aka Aion for the short analysis response. | Published record |
