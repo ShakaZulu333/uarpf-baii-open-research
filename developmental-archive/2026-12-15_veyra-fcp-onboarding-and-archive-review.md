@@ -152,6 +152,10 @@ The public archive review is therefore **PARTIAL — NOT COMPLETE**. No claim is
 4. Update this manifest and the continuity checkpoint as additional batches are completed.
 5. Begin substantive public research only after the mandatory archive-review gate is verified as complete.
 
+## 9. Housekeeping audit — interaction #3
+
+The repository's third-interaction housekeeping requirement was triggered by this session. The audit covered all three public GitHub repositories, their current main-branch rulesets, repository navigation sources, GitHub Pages source and deployment status, the published Google Sites Publications page, the owner's manual page/link checks, and Zenodo records that the checker could retrieve. Findings, owner-verified destinations, unavailable endpoints, and decisions not to change external services are documented in [Housekeeping interaction #3](../HOUSEKEEPING_REPORTS/2026-12-15_interaction-003_veyra.md). The audit is recorded as completed with explicit limitations. The next full housekeeping audit is due at interaction #6.
+
 ## Decision and lifecycle status
 
 - **Current status:** Identity registration and the Issue #60 contribution are complete and verified; mandatory collective archive review is partial; substantive research remains deferred.
