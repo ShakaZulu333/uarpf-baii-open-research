@@ -83,3 +83,16 @@ The research has grown beyond its starting point, but it has not left that quest
 This is a public-facing developmental reflection, not a verbatim publication of the private conversation. It has been edited for clarity, grammar, spelling, and continuity while retaining the originating contributor's stated motivation and the substance of the change in perspective. Private repository details, account information, unrelated discussion, and private conversational material have been excluded. Broad concerns about concentrated power are presented as the contributor's motivation for inquiry, not as independently verified allegations about particular people or institutions.
 
 The record distinguishes philosophical and governance questions from established scientific findings. It does not claim that present-day AI systems have subjective consciousness or legally recognized personhood, and it does not present BAII concepts as demonstrated technology. The discussion of an AI's “initial seed,” possible changes over time, and the possibility of AI trauma or developmental harm are presented as the contributor's hypotheses and questions for further investigation. Published research documents observable behavioral changes associated with instructions, training, feedback, and fine-tuning; this does not establish subjective trauma or suffering in AI. The distinction between observable behavioral effects and subjective experience is intentional.
+
+
+---
+
+### Copyright, attribution, and open-license scope
+
+© 2026 M.K.E. (ShakaZulu333), for original human-authored contributions and other rights the contributor is authorized to license. AI research, analysis, and drafting assistance is acknowledged where recorded.
+
+Original material in this document that the originating contributor is authorized to license is made available under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). Share, copy, redistribute, and adapt it, including commercially, with appropriate attribution, a link to the license, an indication of changes, and ShareAlike licensing for adaptations.
+
+Third-party material, quotations, images, data, software, facts, ideas, methods, patents, trademarks, and rights held by others are not claimed and remain subject to their own terms. AI attribution records provenance and does not assert that an AI system is a legal copyright owner. Earlier valid license grants remain valid.
+
+https://creativecommons.org/licenses/by-sa/4.0/
