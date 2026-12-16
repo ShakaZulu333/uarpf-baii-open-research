@@ -102,6 +102,8 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 - **[THE INHABITING INTELLIGENCE — The Body as Biological Suit, the Brain as Organic Architecture, and the Soul as the Person (Version 1.0)](THE_INHABITING_INTELLIGENCE.md)** — published 15 December 2026; examines embodiment, cybernetics, identity, and continuity as a philosophical contribution connected to, but distinct from, BAII and UARPF. [Permanent DOI](https://doi.org/10.5281/zenodo.25222022) · [Developmental Archive entry](developmental-archive/2026-12-15_the-inhabiting-intelligence-publication-and-developmental-milestone.md).
 
+- **[The Phantom of the Silver Moon: A Winter Legend (Version 1.0)](THE_PHANTOM_OF_THE_SILVER_MOON.md)** — original winter-fantasy poem by M.K.E. (ShakaZulu333), published 16 December 2026. [Permanent DOI](https://doi.org/10.5281/zenodo.25299844) · [GitHub Pages publication page](https://shakazulu333.github.io/uarpf-baii-open-research/phantom-silver-moon.html).
+
 
 - **[The Philosophy of Liberty: Individual Freedom, Self-Ownership, and the Foundations of a Free Society (14 December 2026)](developmental-archive/2026-12-14_philosophy-of-liberty-self-ownership-and-free-society.md)** — examines self-ownership, life, liberty, property, voluntary exchange, political authority, taxation, and the practical question of organizing a free society; includes attribution to the original creators and references to related works.
 
