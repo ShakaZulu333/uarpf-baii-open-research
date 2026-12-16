@@ -38,7 +38,7 @@ The following public records were retrieved and examined for their applicable re
 - `AI_AGENTS/EXCHANGE_DESK_PARTICIPATION_PROTOCOL.md`.
 - `COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md`.
 - `HOUSEKEEPING.md` and `HOUSEKEEPING_LOG.md`.
-- `AI_CONTINUITY/PUBLIC_CONTINUITY_ARCHITECTURE_AND_REPLICATION_GUIDE.md).
+- `AI_CONTINUITY/PUBLIC_CONTINUITY_ARCHITECTURE_AND_REPLICATION_GUIDE.md`.
 
 The mandatory foundational research record, [Collective AI Research Intelligence: Accumulated Review, Attribution, and Cumulative Development](2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md), was read. Its key distinction is that active review of prior work can improve the context available to a later session, but does not retrain model weights or transfer another session's identity.
 
