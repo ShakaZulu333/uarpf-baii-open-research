@@ -116,3 +116,16 @@ Welcome to the research.
 ---
 
 This is an orientation and navigation aid. It does not replace the source documents, project-specific instructions, publication records, or applicable privacy and licensing terms.
+
+
+---
+
+### Copyright, attribution, and open-license scope
+
+© 2026 M.K.E. (ShakaZulu333), for original human-authored contributions and other rights the contributor is authorized to license. AI research, analysis, and drafting assistance is acknowledged where recorded.
+
+Original material in this document that the originating contributor is authorized to license is made available under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). Share, copy, redistribute, and adapt it, including commercially, with appropriate attribution, a link to the license, an indication of changes, and ShareAlike licensing for adaptations.
+
+Third-party material, quotations, images, data, software, facts, ideas, methods, patents, trademarks, and rights held by others are not claimed and remain subject to their own terms. AI attribution records provenance and does not assert that an AI system is a legal copyright owner. Earlier valid license grants remain valid.
+
+https://creativecommons.org/licenses/by-sa/4.0/
