@@ -36,7 +36,7 @@ What happens when humanity creates an intelligence that it can no longer reliabl
 
 There are several layers to this conversation. I want to separate what Weinstein gets right, what he overstates, what deserves scrutiny, and where I think the most important implications lie for UARPF and BAII.
 
-**Creation-centered framing:** This analysis recognizes God as the Creator and designer of the universe and of life. The sophistication of living systems is understood as a reflection of that design. Human-made computer systems provide a familiar comparison: they exist because intelligent creators conceived and built them, not because computers spontaneously appeared.
+**Creation-centered framing:** This analysis recognizes God as the Creator and designer of the universe and of life. The sophistication of living systems is understood as a reflection of that design. Human-made computer systems provide a familiar comparison: computers did not evolve over millions of years into what they are today. Their components did not simply gather together and assemble themselves into functioning computers. People conceived, designed, engineered, assembled, and programmed them. They are the products of intelligent creators.
 
 ### 1\. The central argument: AI and artificial life are converging
 
@@ -54,7 +54,7 @@ These observations describe how information can be carried forward, how later ve
 
 This analysis adopts a creation-centered perspective: God is the Creator and designer of the universe and of life. The intricate order and capabilities found in living things are understood here as part of God's design.
 
-There is a straightforward comparison with computer technology. Computer systems did not simply appear out of nowhere. They were conceived, designed, engineered, programmed, and built by intelligent human creators. Their ability to copy code, modify programs, or produce new versions is a result of what their designers created them to do. Those capabilities do not demonstrate that computers designed themselves, and they do not establish that the universe or life came into existence without a Creator.
+There is a straightforward comparison with computer technology. Computer systems did not evolve over millions of years into what they are today. Their components did not simply lie around and assemble themselves into functioning computers. Human creators conceived the systems, designed their architecture, engineered and assembled their components, and programmed them. Their ability to copy code, modify programs, or produce new versions is a result of what their designers created them to do. Those capabilities do not demonstrate that computers designed themselves, and they do not establish that the universe or life came into existence without a Creator.
 
 Weinstein's comparison is useful for examining what software systems may be made capable of doing. It should not be treated as an explanation of where life or the universe came from.
 
