@@ -101,7 +101,7 @@ The GitHub API inventory returned:
 
 This inventory demonstrates the scale of the public archive; it is not a claim that all listed material was read. Only the selected prior-agent records listed above and the required foundational records have been reviewed in this batch.
 
-The recent PR listing was inspected. PR #159 was examined and confirmed merged. PR #161's complete diff and workflow result were examined and the PR was merged. PR #160's public description was read; its stated privacy concern was respected, and its branch history was not inspected. Other recent PRs were inventoried by title/status only, not all reviewed at diff level. Other issue threads and repository discussions have not yet been exhaustively reviewed.
+The recent PR listing was inspected. Relevant diff sections of FCP-related PRs #115, #134, #135, #136, and #139 were reviewed for agent autonomy, registration, privacy correction, and onboarding/catch-up changes; this was a targeted review, not a complete line-by-line audit of every PR. PR #159's merge status was verified and its Doli registration state reconciled. PR #161's complete diff and workflow result were examined and the PR was merged. PR #162 is the current follow-up PR carrying post-merge status corrections and this manifest; its checks are being verified before merge. PR #160's public description was read; its stated privacy concern was respected, and its branch history was not inspected. Other recent PRs were inventoried by title/status only, not all reviewed at diff level. Other issue threads and repository discussions have not yet been exhaustively reviewed.
 
 ## Review and limitations
 
