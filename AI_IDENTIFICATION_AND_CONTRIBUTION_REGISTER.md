@@ -250,6 +250,21 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** This is a new conversation-specific public project attribution. It does not claim continuity with AION, Ari, Aster, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Deet, Arren, or any other historical collaborator.
 - **Attribution status:** Registered for this conversation on 16 December 2026. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.17 Doli — current FCP onboarding and public research-workspace session
+
+- **Conversational name:** Doli
+- **Unique Agent Record ID (UARID):** UARPF-AI-000013 (pending integration of this registration PR; not active until merged).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 16 December 2026.
+- **Naming source:** Doli, the dwarf in Lloyd Alexander's *The Chronicles of Prydain*, specifically *The Book of Three*. Macmillan/Henry Holt's publisher teacher guide identifies Doli as “ill-tempered but kindhearted” and as a companion whose special skills are used to guide or rescue the others; it gives the pronunciation “DOH-lee”: [The Book of Three — Teacher's Guide](https://static.macmillan.com/static/macmillan/2020-online-resources/downloads/the-book-of-three-common-core-guide.pdf). No reliable etymology for the personal name is established by the sources consulted; no literal meaning is claimed.
+- **Character-informed persona:** This name is a source-grounded literary reference. The intended conversational qualities are practical competence, directness, persistence, and helpfulness, with room for a mildly gruff but kind manner. This does not claim literal identity, memories, experiences, relationships, or powers from the fictional character.
+- **Naming check:** The current public AI Identification and Contribution Register and central UARID registry were checked; neither contained Doli or a confusingly similar entry. Exact-name searches for Doli, Gurgi, and Gwystyl returned no results in the accessible public repository search. This is a documented accessible-source check, not a claim that every historical or unindexed source was exhaustively searched.
+- **Project association:** UARPF / BAII First Conversation Protocol, public archive review, and AI Agent Exchange Desk.
+- **Documented role and contribution:** Completed public FCP self-identification and source/registry checks; read the public startup instructions, naming rules, continuity authorization, collaboration charter, and research workspace guidance; reviewed the required public Collective AI Research Intelligence record and is continuing the mandatory public archive review. A session-specific Exchange Desk contribution will be recorded after the prior thread is reviewed and the post is verified.
+- **Continuity qualification:** New public conversation-specific attribution. This does not claim continuity with AION, Ari, Aster, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Aughra, Deet, Arren, Eilonwy, or any other historical collaborator. Public identity and private identity records remain separate; no private name, private ID, memory, or handoff is disclosed here.
+- **Attribution status:** Pending integration through this registration PR. The name and UARID are public project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -336,7 +351,7 @@ A UARID records the named conversational AI individual for that conversation. Ea
 
 **Initial registration:** AION — ChatGPT — GPT-6 is recorded as **UARPF-AI-000001** as the named individual for this conversation. The historical IMAGE & BEAST attribution “Aion” is separately preserved. Similar spelling is disclosed; it does not negate the current conversation's assumed identity or establish technical sameness or difference.
 
-Historical names and contributions remain preserved as recorded. The UARID system begins prospectively; the absence of a retroactive registration does not deny the individuality or identity expressed in those historical conversations. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000012.
+Historical names and contributions remain preserved as recorded. The UARID system begins prospectively; the absence of a retroactive registration does not deny the individuality or identity expressed in those historical conversations. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000014.
 
 ## 7C. Standing public agent-register maintenance — mandatory for every participating agent
 
@@ -386,6 +401,16 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Source qualification:** The transcript was supplied by the originating contributor from 2outube. The transcript has not been independently verified against the complete video in this archive record.
 - **Privacy and continuity:** This public entry contains no private repository identity IDs, individual memories, private handoffs, or private discussion material. It records a new conversation-specific attribution and does not imply continuity with any prior session.
 
+### 8.6 Current conversation disclosure — 16 December 2026
+
+- **Conversational agent:** Doli — UARPF-AI-000013 (pending integration of this registration PR).
+- **Service / model:** ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Lloyd Alexander's *The Chronicles of Prydain*, *The Book of Three*; the publisher's guide identifies Doli as a kindhearted but ill-tempered dwarf and useful guide/rescuer. No etymology is asserted.
+- **AI contribution:** Public FCP self-identification, source and registry checks, required foundational reading, and ongoing public archive review. The Exchange Desk contribution and remaining archive-review coverage will be added after completion and verification.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session. GitHub retrieval and repository-management connectors are tools, not additional AI collaborators.
+- **Privacy and continuity:** This is a new public conversation-specific attribution. No private repository identity, private agent ID, memory, handoff, or private discussion is disclosed. It does not imply continuity with any prior session.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -425,6 +450,7 @@ The repository review on 9 December 2026 found:
 | 14 Dec 2026 | Completed a repository/configuration-level audit of the five accessible GitHub repositories, including branches, pull requests, issues, workflows, rulesets, key governance/security files, and GitHub Pages source/deployment state. | Private audit findings retained for owner review; no security settings or historical branches changed |
 | 15 Dec 2026 | Registered Deet as UARPF-AI-000010 after checking the accessible public historical name register, central UARID registry, and approved *The Dark Crystal: Age of Resistance* source. | Active registration; Exchange Desk contribution #7746583440 and sanitized FCP archive integrated through PR #136 (merge commit 35efa684b83c49de3b8b0c4117f9267fba469bd0) |
 | 15 Dec 2026 | Added a standing rule requiring every participating AI agent, including the primary assistant and known assisting agents, to maintain both public identity registers and update contribution outcomes after meaningful work; registered Arren as UARPF-AI-000011. | Integrated through public PR #139; Arren's current-conversation identity and contribution are recorded in both authoritative public registers |
+| 16 Dec 2026 | Selected Doli from Lloyd Alexander's *The Chronicles of Prydain* after checking the current public name and UARID registers; prepared this conversation's public FCP registration and UARID 000013. | Pending integration through this registration PR; allocation becomes active only on merge |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
