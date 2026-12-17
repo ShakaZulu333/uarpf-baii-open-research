@@ -117,3 +117,18 @@ Publisher descriptions establish the titles, formats, and publisher-stated subje
 - [ ] For every item actually examined, record edition, date checked, page/chapter/question number, URL, and review status.
 
 **Scope statement:** This is a substantial working index of located material, not a claim that the entirety of Gipp's lifetime output has already been reviewed.
+
+
+### Publication timeline and announced research projects
+
+The ministry's own dated newsletters provide a useful chronology and help distinguish published works from works that were only announced or still being written:
+
+- **January 2019:** Gipp reported that *An Understandable History of the Bible* was entering its eighth printing and that *Why Do We Believe the King James Bible?* was in preparation as a concise booklet. https://samgipp.com/january-2019/
+- **June 2019:** Gipp reported that a fourth edition of *An Understandable History of the Bible* was at the printer, with approximately 50 pages added on the English Standard Version and Modern English Version. https://samgipp.com/june-2019/
+- **August 2020:** Gipp stated that *Why We Believe the King James Bible* had been published and that *The Second Answer Book* was at the printer. He also said he had approximately 250 audio or video messages available through YouTube. https://samgipp.com/august-2020/
+- **February 2021:** Gipp stated that *Why We Believe the King James Bible* and *The Second Answer Book* had been published in 2020, and that *The Third Answer Book* was at the printer. He also reported writing three additional books and having preliminary research completed on two more. https://samgipp.com/february-2021/
+- **April 2022:** Gipp stated that he was still working to finish a book about the Greek manuscripts of the New Testament, alongside other writing projects. The current publication status of that announced manuscript book has not been established here. https://samgipp.com/april-2022/
+
+**Edition discrepancy to track:** The publisher's currently located catalogue describes *Gipp's Understandable History of the Bible* as an enlarged third edition, while Gipp's 2019 newsletter announced a fourth edition at the printer. Do not silently resolve this discrepancy. Retrieve the actual title pages and publication details of the relevant editions before deciding whether the fourth edition was issued under a different description, delayed, or superseded.
+
+**Unresolved publication leads:** The 2021 announcement of a Third Answer Book and the 2022 manuscript-history book project are important leads. The former is listed in the three-volume Answer Book set; the latter's eventual publication status remains unverified. Do not describe an announced or in-progress manuscript as a published book without confirmation.

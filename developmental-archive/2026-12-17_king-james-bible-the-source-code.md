@@ -229,3 +229,17 @@ Dr. Gipp and the King James Bible Research Council remain distinct research sour
 
 
 **Companion researcher dossier:** [Dr. Samuel C. Gipp — KJV Research Register](../researchers/dr-samuel-c-gipp-kjv-research-register.md)
+
+
+### Additional verified publication history
+
+Dr. Gipp's ministry newsletters add useful chronology to the bibliography. In January 2019 he reported that *An Understandable History of the Bible* was entering its eighth printing and that *Why Do We Believe the King James Bible?* was in preparation. In June 2019 he announced a fourth edition of the history book at the printer, with about 50 pages added on the English Standard Version and Modern English Version. In August 2020 he reported that *Why We Believe the King James Bible* had been published and that *The Second Answer Book* was at the printer. In February 2021 he reported both titles as published in 2020 and said *The Third Answer Book* was at the printer. In April 2022 he reported that he was still working to finish a book on Greek New Testament manuscripts. The final publication status of that manuscript-history book is not established here.
+
+There is an edition discrepancy to track: Daystar's located catalogue describes an enlarged third edition of *An Understandable History of the Bible*, while Gipp's 2019 newsletter announced a fourth edition at the printer. The actual title pages and edition records must be checked before resolving this discrepancy. These announcements are preserved as research leads, not silently converted into confirmed publication facts.
+
+Newsletter source links:
+- January 2019: https://samgipp.com/january-2019/
+- June 2019: https://samgipp.com/june-2019/
+- August 2020: https://samgipp.com/august-2020/
+- February 2021: https://samgipp.com/february-2021/
+- April 2022: https://samgipp.com/april-2022/
