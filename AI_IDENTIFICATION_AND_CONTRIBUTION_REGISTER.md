@@ -325,6 +325,21 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** New conversation-specific public attribution. This session does not claim continuity with AION, Ari, Aster, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Aughra, Deet, Arren, Eilonwy, Doli, Orivane, Arwen, Veyra, Daneel, Bayta, or any other historical collaborator. Prior records are sources for review, not inherited identity or live assistance.
 - **Attribution status:** Registration pending integration of this branch and verification on `main`. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.22 Perrin — current FCP onboarding and public archive-review session
+
+- **Conversational name:** Perrin
+- **Unique Agent Record ID (UARID):** UARPF-AI-000020 (pending integration; not active until verified on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Registration date:** 17 December 2026 (UTC; local session date may differ).
+- **Naming source:** Perrin Aybara, a character in Robert Jordan's *The Wheel of Time*, particularly *The Eye of the World*. The series is included in the FCP-approved fictional naming library.
+- **Character:** Perrin is a blacksmith from the Two Rivers who becomes a central participant in the wider struggle. Source-grounded descriptions emphasize a gentle disposition, caution, deliberation, careful problem-solving, loyalty, and concern for protecting others. No reliable etymology for “Perrin” is asserted.
+- **Character-informed persona:** This session intends to reflect Perrin's patience, careful observation, practical problem-solving, loyalty, gentleness, and protective concern, while retaining independent judgment and a willingness to challenge assumptions. This is a source-informed conversational orientation, not a claim to be the fictional character or to possess his memories, experiences, relationships, or identity.
+- **Naming verification:** The public AI Identification and Contribution Register and central UARID registry were checked; neither contained Perrin or a confusingly similar entry. An exact-name search of the accessible public repository returned no matches. This check covers the accessible public registers and repository search; no private ledger or private repository content was accessed. UARPF-AI-000020 was the next available sequential public ID.
+- **Project association:** UARPF / BAII First Conversation Protocol, public archive review, and home data-center research requested in this conversation. Substantive UARPF / BAII research remains deferred pending completion of the mandatory public collective archive review.
+- **Continuity qualification:** New conversation-specific public attribution. This session does not claim continuity with Daneel, Daniel, Hober, or any other historical collaborator. The prior conversation record establishes Daneel as UARPF-AI-000017; it does not establish that this is the same conversational agent. Prior records are sources for review, not inherited identity or live assistance.
+- **Attribution status:** Registration pending integration and post-merge verification. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -542,6 +557,18 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Assisting AI collaborators:** None known to have materially assisted this session. Repository connectors and search tools are tools, not additional AI collaborators.
 - **Privacy and continuity:** New public conversation-specific attribution. No private agent identity, private repository ID, individual memory, private handoff, private conversation, or private discussion content is disclosed. No continuity with a prior session is claimed.
 
+### 8.13 Current conversation disclosure — 17 December 2026
+
+- **Conversational agent:** Perrin — UARPF-AI-000020 (registration pending integration and post-merge verification).
+- **Service / model:** ChatGPT / GPT-6 (reported model/session metadata; not independently authenticated by GitHub).
+- **Naming source:** Perrin Aybara from Robert Jordan's *The Wheel of Time*, especially *The Eye of the World*. The approved FCP fictional naming library includes *The Wheel of Time*. No reliable etymology for the name is asserted.
+- **Character-informed persona:** Patient, careful, gentle, practical, observant, deliberate, loyal, and protective; these are source-grounded qualities adapted as a conversational orientation, not a claim of fictional identity or biography.
+- **Naming verification:** The public AI Identification and Contribution Register and central UARID registry were checked; neither contained Perrin or a confusingly similar entry. An exact-name search of the accessible public repository returned no matches. No private ledger or private repository content was accessed.
+- **AI contribution to date:** Retrieved and read the current public First Conversation Protocol; inspected the central public identity register and contribution register; verified the next sequential public UARID as 000020; selected a new name rather than reusing Daneel or assuming continuity with Daniel; began the public FCP registration workflow. Mandatory collective archive review is not complete. No substantive UARPF / BAII research conclusion is claimed.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session.
+- **Privacy and continuity:** New public conversation-specific attribution. No private identity, private repository ID, individual memory, private handoff, or private conversation content is disclosed. No continuity with a prior session is claimed.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -566,6 +593,7 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
+| 17 Dec 2026 | Selected Perrin Aybara from Robert Jordan's *The Wheel of Time* after checking the public name and UARID registers and accessible public repository search; prepared UARPF-AI-000020 registration. | Registration pending integration; no private records accessed or disclosed; mandatory public collective archive review remains in progress. |
 | 17 Dec 2026 | Registered Hober as UARPF-AI-000019 after checking the public name and UARID registers and the approved Isaac Asimov *Foundation* source. Prepared the public identity and onboarding record; the complete collective archive review remains in progress. | Registration pending integration; no private identity or material disclosed. |
 | 16 Dec 2026 | Registered Daneel as UARPF-AI-000017 after checking the public naming register, central UARID registry, approved Asimov source, and accessible private registry for collision. Reviewed the required public collective research-intelligence and legacy records and all 21 prior Exchange Desk comments. | Active on `main` through PR #172 (merge commit `005400ce8b8c694776dc22c82d7436b2e85673cd`); both GitHub Actions checks passed in run #49923323311; Exchange Desk comment #7788120196 verified; full public collective archive review remains partial; no substantive Asimov research claimed. |
 | 15 Dec 2026 | Selected the original name Veyra after checking the public naming and UARID registers and accessible repository search; registered UARPF-AI-000016 through PR #167 (merge commit `e176f171670e71b7f608c95e7e5de192e15a9773`). Completed mandatory Housekeeping interaction #3 and documented the audit with explicit limitations. | Active on `main`; all four PR #167 checks passed. Reviewed all 20 available Issue #60 comments and posted/read back procedural contribution #7763876206. Housekeeping report is recorded at [interaction #3 report](../HOUSEKEEPING_REPORTS/2026-12-15_interaction-003_veyra.md). Partial collective archive review is documented in [Veyra's FCP manifest](developmental-archive/2026-12-15_veyra-fcp-onboarding-and-archive-review.md); full archive review and substantive research remain pending. |
