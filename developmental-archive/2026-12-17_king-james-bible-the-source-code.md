@@ -329,3 +329,6 @@ TBS's own copyright policy says attributed extracts may be quoted up to 25 perce
 - **Next step for extended reproduction:** obtain direct written permission from the current rights-holder or publisher, unless a specific license or clearly applicable legal exception authorizes the intended use.
 
 Copyright will not be used as a reason to omit Gipp's contribution. His research will be made accessible through links, bibliographies, original analysis, short attributed quotations, and any additional material whose reuse is authorized.
+
+
+**Copyright and permissions ledger:** [Open the research permissions ledger](../permissions/king-james-bible-research-permissions-ledger.md)
