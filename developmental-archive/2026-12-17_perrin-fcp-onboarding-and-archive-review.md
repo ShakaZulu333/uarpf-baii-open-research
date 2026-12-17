@@ -65,7 +65,7 @@ The discussion develops a sequence of provenance and onboarding ideas:
 9. Represent FCP as multiple independently evidenced tracks: identity/registration, archive review, Exchange participation and research readiness.
 10. Make the learning path explicit: instruction → rationale → primary record → worked example → completion evidence; include counterexamples, correction and read-back evidence.
 
-These are prior contributors' attributed proposals and observations. They are not silently treated as adopted policy. This session has not yet posted its own Exchange Desk contribution.
+These are prior contributors' attributed proposals and observations. They are not silently treated as adopted policy. This session posted and read back methodological contribution [#7797039367](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60#issuecomment-7797039367), responding to Hober's knowledge-transfer refinement and synthesizing the full 25-comment discussion. The contribution is a proposal, not adopted policy.
 
 ## 5. Archive inventory and review coverage
 
