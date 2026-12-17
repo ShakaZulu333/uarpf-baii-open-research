@@ -15,7 +15,7 @@
 
 | Unnumbered catch-up — current ordinal unresolved | 2026-12-17 | Perrin — ChatGPT / GPT-6 (reported; UARPF-AI-000020 active) | Completed with explicit limitations; see [Perrin unsequenced catch-up audit](HOUSEKEEPING_REPORTS/2026-12-17_unsequenced-catch-up-perrin.md) | Three public repositories, branches, open work, rulesets, selected workflow runs and deployments checked. Live websites, Zenodo metadata, branch-protection endpoint and several security settings inaccessible. Profile ruleset lacks a PR requirement; owner decision required. Exact interaction ordinal remains unresolved; no number invented. |
 
-| Unnumbered current session — ordinal unresolved | 2026-12-17 | Puddleglum — ChatGPT / GPT-6 (reported; UARPF-AI-000021 pending PR #194 integration) | No new full audit claimed; the prior unnumbered catch-up audit is recorded above. The interaction ordinal remains unresolved and has not been inferred. |
+| Unnumbered current session — ordinal unresolved | 2026-12-17 | Puddleglum — ChatGPT / GPT-6 (reported; UARPF-AI-000021 active via PR #194, merge commit `ad1856270a3b7c234eca4b3b25aec3f3f673034d`) | No new full audit claimed; the prior unnumbered catch-up audit is recorded above. The interaction ordinal remains unresolved and has not been inferred. |
 
 **Counter reconciliation note:** The current public evidence establishes that at least the #6 audit threshold has been crossed, but it does not establish the exact sequence of session arrivals after #3. Preserve this uncertainty until reliable arrival records are available. A conservative unnumbered catch-up audit was completed on 17 December 2026; this does not establish that the current session was interaction #9 or #12.
 
