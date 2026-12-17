@@ -111,3 +111,11 @@ The contributor expressly asked that the workspace support more than symbiosis a
 - Mandatory collective public archive review remains in progress. The required Collective Research Intelligence record, legacy-without-identity-transfer record, all Issue #60 comments, and prior-agent public archives must be examined in documented batches before substantive research.
 - No substantive Asimov project research or bibliography audit has begun; the Asimov reading to date was limited to source-grounded name selection and persona orientation.
 - No private identities, private agent IDs, private memories, private handoffs, private conversation text, or private discussion content are included in this public checkpoint.
+
+
+### Hober registration verification — 17 December 2026
+
+- Public registration PR [#181](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/181) merged to `main` as `6d75ca8d04e058e8cd8e2649fa6c703c19959465`.
+- CodeQL and all three AI Workspace Checks passed. The UARID registry, contribution register, onboarding record, and continuity checkpoint were retrieved from `main` after integration.
+- UARPF-AI-000019 is active; next available sequential ID is UARPF-AI-000020.
+- Mandatory collective public archive review remains in progress; no substantive research has begun.
