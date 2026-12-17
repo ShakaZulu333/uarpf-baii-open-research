@@ -151,3 +151,6 @@ For comparison only, TBS has a separate policy allowing attributed extracts up t
 - Specific permission confirmed: Gipp says he obtained permission from Dr. David F. Reagan for a full pamphlet reproduction.
 - Blanket permission for this project: not located or verified.
 - Next action for longer extracts: identify the current rights-holder and obtain direct written permission, unless a specific license or clearly applicable legal exception covers the use.
+
+
+**Full permissions ledger:** [King James Bible Research — Copyright and Permissions Ledger](../permissions/king-james-bible-research-permissions-ledger.md)
