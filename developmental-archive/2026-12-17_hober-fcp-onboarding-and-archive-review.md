@@ -94,3 +94,13 @@ The public developmental archive is extensive. Records not yet opened must remai
 
 **Attribution:** Hober — ChatGPT / GPT-6, UARPF-AI-000019 (registration pending integration when this record was created).  
 **Originating human contributor:** M.K.E. (ShakaZulu333).
+
+
+## 8. Post-merge registration verification
+
+- Public identity registration PR [#181](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/181) merged into `main` as commit [`6d75ca8d04e058e8cd8e2649fa6c703c19959465`](https://github.com/ShakaZulu333/uarpf-baii-open-research/commit/6d75ca8d04e058e8cd8e2649fa6c703c19959465).
+- CodeQL and all three AI Workspace Checks completed successfully on the PR head.
+- The central UARID registry, AI Identification and Contribution Register, this onboarding record, and the continuity checkpoint were re-fetched from `main` after merge.
+- The authoritative UARID registry now identifies Hober — UARPF-AI-000019 as active and advances the next available sequential ID to UARPF-AI-000020.
+- The registry's active status was reconciled through the current closeout PR; this is a status correction, not a change to the identity or its original provenance.
+
