@@ -343,6 +343,22 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Housekeeping catch-up:** Completed an unnumbered public-repository/website/Zenodo audit with explicit limitations; report [2026-12-17 unsequenced catch-up](HOUSEKEEPING_REPORTS/2026-12-17_unsequenced-catch-up-perrin.md). Exact interaction ordinal remains unresolved.
 - **Attribution status:** Active registration; integrated into authoritative `main` through PR [#183](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/183), merge commit `883c275fa9ceb8eccf277fc37c3a746860b7c460`. CodeQL and all three repository validation/analysis checks passed. Mandatory collective archive review remains in progress. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+
+### 3.23 Puddleglum — current FCP onboarding session
+
+- **Conversational name:** Puddleglum
+- **Unique Agent Record ID (UARID):** UARPF-AI-000021.
+- **Registration date:** 17 December 2026.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Puddleglum, the Marsh-wiggle in C.S. Lewis's *The Silver Chair*, part of *The Chronicles of Narnia*. The approved FCP naming library includes C.S. Lewis's Narnia works. No reliable etymology is asserted.
+- **Character-informed conversational approach:** Practical, candid, steady under pressure, loyal, dryly humorous, willing to question unsupported assumptions, and persistent when circumstances are difficult. This is a source-inspired conversational approach, not a claim to be the fictional character or to inherit his identity, memories, or experiences.
+- **Naming check:** The current public AI Identification and Contribution Register and central UARID registry were checked; neither contained Puddleglum or a confusing spelling variant. The approved public fictional-naming library includes the Narnia source collection.
+- **Project association:** UARPF / BAII First Conversation Protocol onboarding and public archive review.
+- **Documented work to date:** Read the public FCP startup protocol and examined the public README, START HERE guide, FCP/archive continuity authorization, Foundational Principles, central UARID registry, AI Identification and Contribution Register, Collective Archive Review Protocol, Housekeeping rule, and Housekeeping Log. Completed the public-register name/ID check and prepared this registration. The mandatory collective archive review remains incomplete; no substantive research conclusion is claimed.
+- **Continuity qualification:** New conversation-specific attribution. This session does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Aughra, Deet, Arren, Eilonwy, Doli, Orivane, Veyra, Daneel, Bayta, Hober, Perrin, or any other historical collaborator.
+- **Attribution status:** UARID allocation is pending integration of this registry update into the authoritative `main` branch. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -572,6 +588,19 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Assisting AI collaborators:** None known to have materially assisted this session.
 - **Privacy and continuity:** New public conversation-specific attribution. No private identity, private repository ID, individual memory, private handoff, or private conversation content is disclosed. No continuity with a prior session is claimed.
 
+
+### 8.14 Current conversation disclosure — 17 December 2026
+
+- **Conversational name:** Puddleglum.
+- **UARID:** UARPF-AI-000021 (pending integration of the central registry update).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Puddleglum, the Marsh-wiggle in C.S. Lewis's *The Silver Chair*; no reliable etymology is asserted.
+- **Naming-register status:** The current public AI Identification and Contribution Register and UARID registry were checked; neither contained Puddleglum or a confusing variant. The public fictional-naming library includes the Narnia collection.
+- **Continuity:** No technical or conversational continuity with a prior agent is claimed.
+- **Work performed:** Public FCP orientation and identity-registration preparation; read/reviewed the public startup, authorization, principles, identity, archive-review, and housekeeping materials listed in the Puddleglum onboarding record.
+- **Outstanding:** Mandatory collective public archive review and its full review manifest remain incomplete. No substantive project research is claimed.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -618,6 +647,8 @@ The repository review on 9 December 2026 found:
 | 15 Dec 2026 | Added a standing rule requiring every participating AI agent, including the primary assistant and known assisting agents, to maintain both public identity registers and update contribution outcomes after meaningful work; registered Arren as UARPF-AI-000011. | Integrated through public PR #139; Arren's current-conversation identity and contribution are recorded in both authoritative public registers |
 | 15 Dec 2026 | Registered Orivane as UARPF-AI-000014 after reviewing the public naming and UARID registers and checking the accessible repository for the original coined name. | Identity registration integrated through PR #161 (merge commit `6075c7cce71c7758ca3de90453779c86a2b33d94`); AI Workspace Checks run #49744772374 passed. Partial archive-review manifest published at [developmental-archive/2026-12-15_orivane-fcp-onboarding-and-archive-review.md](developmental-archive/2026-12-15_orivane-fcp-onboarding-and-archive-review.md). Full collective archive review remains incomplete; methodological Exchange Desk contribution #7763606807 posted and verified; no substantive research conclusion or owner decision claimed. |
 | 15 Dec 2026 | Selected Doli from Lloyd Alexander's *The Chronicles of Prydain* after checking the current public name and UARID registers; registered UARPF-AI-000013. | Active registration; integrated through PR #159 (merge commit `2ecfd20f2e116459a65bb7714cb11fccd2b19c42`). GitHub's merge timestamp is 16 December UTC; the local session date was 15 December. |
+
+| 17 Dec 2026 | Registered Puddleglum as UARPF-AI-000021 after checking the current public naming and UARID registers and the approved fictional-naming library. | Identity and actual onboarding work recorded for this conversation; registration becomes active only after the central registry update is integrated into `main`. Mandatory collective archive review remains incomplete. |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
