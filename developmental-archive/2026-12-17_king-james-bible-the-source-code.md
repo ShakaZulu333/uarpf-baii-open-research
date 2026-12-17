@@ -110,3 +110,25 @@ KJBRC is included among the recognized research sources for examination of relev
 ---
 
 **Research. Examination. Preservation of the full record.**
+
+
+## Visual references included with the supplied research presentation
+
+The following five image references appeared in the supplied KJBRC research presentation and are retained here as visual source links. They are not presented as official KJBRC publications unless their origin is independently confirmed.
+
+1. **Image caption supplied:** “Warning on the King James Bible Research Council — Pro-KJB While Embracing a False Gospel and Distorted Doctrine of Preservation.”  
+   ![Third-party image reference; caption reproduced as supplied and not independently verified](https://images.openai.com/static-rsc-4/YkJoLKoOYn8x1-xfnNaskrnLpiyFiFnCwjOWUC3Un6qu2YPMefXiv8vhFNDnk5vXSfPlv6-oe8pMVNozHmZuU3Ng_zgaWcTZXJxVG-p8kSlvkfgX2ZWDnMTAvPqYaBEuxHGtF6to1LduqRFMBONnln3xpvI246RYJ5YUNVOos8DzlgoKa4Bzo2mCM3qPfoSC?purpose=fullsize)
+
+2. **Image caption supplied:** “Our Mission and Vision — Jericho Road Ministries.”  
+   ![Image reference supplied with the research presentation](https://images.openai.com/static-rsc-4/tkZd82aDqEllJG2EbM-F5S9yUD3zU-Pt29LNtaF4_9paEb_sdEQPaZQGK-7JzOXlcHcMa96OEFZBkDLI1nRcSzb1l_W4UZO92tJIcUHTvOJ9-g8SslpHdYfDV9oTRr_xOMz05XxiUeyhSFFxuKPFX2xuk-e_svcWxqCsnC52K0OiRhYSSvFOxC7OkJu1M9XF?purpose=fullsize)
+
+3. **Image caption supplied:** “Warning on the King James Bible Research Council — Pro-KJB While Embracing a False Gospel and Distorted Doctrine of Preservation.”  
+   ![Third-party image reference; caption reproduced as supplied and not independently verified](https://images.openai.com/static-rsc-4/DxFU0OF0IC7kLZ_yy2sR7m1Vkixsd1suLlRkPbhvYY1neNBM_cyhvaFkQuOcECShpFeM2zprgFk1N9-Jf34aQGRKzOUIWch_stW1KwL0z3mfaImGJ7OD2XNLQmr6img819_pYPShKtPwI1ZITRpmAlNeM0UyrZurd5OkJAdTcJeF8kgFdL-0DxSp3dDCJazm?purpose=fullsize)
+
+4. **Image caption supplied:** “The Use of Italics in the King James Bible – King James Bible Research Council.”  
+   ![KJBRC-related image reference supplied with the research presentation](https://images.openai.com/static-rsc-4/im-bOvlpA2GFMoJeNUq2GUfuR7J2Y9r04YaGLUBpAHK70XGS6eCteUZHgJvhVSzQoyyqiG8_L3huEPp5zxFG-lujlBK9ry4hXnFT3IOfpzZmHYnvwexCLI41UNYJkEl-Pc5v7gTX4BCB-ghoFQNvlm29sp1BHtfsaOTREh--TSd1X4n6JO5je66tZcm_umlP?purpose=fullsize)
+
+5. **Image caption supplied:** “Jacht op de Bijbel: hoe wordt getwist om heilige teksten.”  
+   ![Image reference supplied with the research presentation](https://images.openai.com/static-rsc-4/Cv6TVQq8DVe0IX7msPmjm8hHPkOXw66MXBACAJyTXkpvM7tzWI8N0s7J6oEvgREY5dQLKwac8A1XrPVdXtcuIajPD3AmJWG_wbVVFw7itLNRBqVKwoJSvkb9TkRu83vjurzUAAcVW0tl64Fu_Czx9ouE1-1w4DAHwAqj35vGkd8ZkhuKJJA7RBqhD398EYSf?purpose=fullsize)
+
+The critical captions in items 1 and 3 are third-party assertions embedded in the supplied image references. They are preserved as source captions, not adopted as findings. Their provenance and arguments have not been independently authenticated in this document.
