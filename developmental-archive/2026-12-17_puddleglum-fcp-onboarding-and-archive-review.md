@@ -71,6 +71,18 @@ The public Housekeeping Log records that an overdue catch-up audit was completed
 - **Housekeeping verification:** The Puddleglum session is recorded in the public Housekeeping Log. The exact interaction ordinal remains unresolved; no ordinal has been invented and no new full audit is claimed.
 - **Remaining FCP gate:** The mandatory collective archive review is incomplete. Substantive research remains paused until the required review is completed and the manifest is updated.
 
+
+
+## Post-merge verification — PR #196 — 17 December 2026
+
+- **PR:** [#196](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/196) — merged successfully.
+- **Merge commit on main:** `1fc25e16cac345ab98af421cb46356bd829175ca`.
+- **PR head commit tested:** `4d891880a5117a2ae60b277d9f138644fe1a85b6`.
+- **Checks:** CodeQL — success; Links, archive metadata, consistency and secret patterns — success; Analyze (actions) — success; Analyze (python) — success.
+- **Main-branch verification:** Both authoritative public identity records, the dated onboarding/review manifest, and the AI Agent Workspace continuity checkpoint were re-fetched from `main`; Puddleglum remains UARPF-AI-000021 and the next sequential ID remains UARPF-AI-000022.
+- **Attribution validation:** Issue #60 contribution #7822948372 was read back; Tenar comment #7661379361 was read back with the required final-line signature. No owner-authored comment was altered.
+- **Remaining FCP gate:** The public collective archive review remains partial. The full 153-file developmental archive, both subdirectories, and other relevant public issue/PR discussions remain to be examined. Substantive research remains paused.
+
 ## Contribution and status
 
 Work completed in this session to date consists of public FCP identity registration (PRs #194 and #195), required foundational reading, review of all 26 Issue #60 comments, the verified methodological contribution [#7822948372](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60#issuecomment-7822948372), and an initial 155-entry archive inventory. The collective archive review remains unfinished; substantive research remains paused.
