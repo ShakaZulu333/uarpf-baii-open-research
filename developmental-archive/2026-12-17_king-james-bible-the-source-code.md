@@ -1,6 +1,6 @@
 # King James Bible: The Source Code
 
-**Research reference: King James Bible Research Council (KJBRC)**  
+**Research references: King James Bible Research Council (KJBRC); Dr. Samuel C. Gipp, Th.D.**  
 **Date:** December 17, 2026
 
 ## King James Bible Research Council
@@ -226,3 +226,6 @@ When a passage raises a question addressed by Gipp:
 This integration establishes a substantial catalogue and research route into Gipp's located work. It does not falsely claim that every book, recording, sermon, article, newsletter, or lecture has already been acquired, read, or heard. Expand the register as additional original materials are located and examined. Bibliographic records, links, original summaries, and research notes are appropriate; complete copyrighted books and paid recordings are not reproduced wholesale without permission.
 
 Dr. Gipp and the King James Bible Research Council remain distinct research sources. Attribute each statement and argument to its actual author or organization.
+
+
+**Companion researcher dossier:** [Dr. Samuel C. Gipp — KJV Research Register](../researchers/dr-samuel-c-gipp-kjv-research-register.md)
