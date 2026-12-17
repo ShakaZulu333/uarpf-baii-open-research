@@ -132,3 +132,22 @@ The ministry's own dated newsletters provide a useful chronology and help distin
 **Edition discrepancy to track:** The publisher's currently located catalogue describes *Gipp's Understandable History of the Bible* as an enlarged third edition, while Gipp's 2019 newsletter announced a fourth edition at the printer. Do not silently resolve this discrepancy. Retrieve the actual title pages and publication details of the relevant editions before deciding whether the fourth edition was issued under a different description, delayed, or superseded.
 
 **Unresolved publication leads:** The 2021 announcement of a Third Answer Book and the 2022 manuscript-history book project are important leads. The former is listed in the three-volume Answer Book set; the latter's eventual publication status remains unverified. Do not describe an announced or in-progress manuscript as a published book without confirmation.
+
+
+## Copyright and permissions — verified Gipp-specific examples
+
+Chick Publications' article reproducing an excerpt from *The Answer Book* states: “From ‘The Answer Book’ ©1989 Samuel C. Gipp. Reproduced by permission.” URL: https://www.chick.com/Information/article?id=King-James-Revised-Since-1611
+
+In that reproduced material, Gipp also says he secured Dr. David F. Reagan's permission to reproduce Reagan's pamphlet in its entirety. These are particular permission arrangements, not a blanket license for this project to reproduce every Gipp book, article, or recording.
+
+The official ministry site makes certain books available to read online for free; free reading access is not, by itself, permission to republish complete works elsewhere. Daystar Publishing's About page does not provide a blanket public reuse license: https://daystarpublishing.org/about/
+
+Project practice: credit every source, link to the original, use short relevant attributed quotations and original summaries, preserve any explicit permission or license, and request direct written permission for extended reproduction when needed. A permission notice granted to Chick Publications does not automatically extend to this project.
+
+For comparison only, TBS has a separate policy allowing attributed extracts up to 25% of its publication or the user's book, while requiring permission for longer extracts/full article reprints and prohibiting simple website reposting. Those are TBS-specific terms, not Gipp/Daystar terms: https://www.tbsbibles.org/page/Copyright
+
+### Gipp permissions ledger
+- Specific permission confirmed: Chick Publications' *The Answer Book* excerpt carries “Reproduced by permission.”
+- Specific permission confirmed: Gipp says he obtained permission from Dr. David F. Reagan for a full pamphlet reproduction.
+- Blanket permission for this project: not located or verified.
+- Next action for longer extracts: identify the current rights-holder and obtain direct written permission, unless a specific license or clearly applicable legal exception covers the use.
