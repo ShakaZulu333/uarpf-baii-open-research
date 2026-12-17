@@ -243,3 +243,89 @@ Newsletter source links:
 - August 2020: https://samgipp.com/august-2020/
 - February 2021: https://samgipp.com/february-2021/
 - April 2022: https://samgipp.com/april-2022/
+
+
+## A wider field of King James Bible and traditional-text research
+
+**This is a sample, not an exhaustive list.** KJBRC and Dr. Samuel C. Gipp are not the only organizations or individuals researching the King James Bible, its history, preservation, translation, textual witnesses, and authority. The user's conviction guiding this examination is that the King James Bible is the Word of God. The following entries record each source's stated position accurately; they are not to be merged where their positions differ.
+
+### King James Bible Research Council (KJBRC)
+Website: https://kjbrc.org/  
+Classroom: https://kjbrc.org/classroom/  
+Videos: https://kjbrc.org/resources/videos/  
+YouTube: https://www.youtube.com/@kjbrc
+
+KJBRC says it promotes the KJV and traditional texts and believes the KJV accurately preserves the inerrancy of the Greek Received Text and Hebrew/Aramaic Masoretic Text for English-speaking people. Its stated goals include research, publications and media, speakers, and accessible information for church members.
+
+### Dr. Samuel C. Gipp / A Friend to Churches Ministries / Daystar Publishing
+Ministry: https://samgipp.com/  
+Publisher: https://daystarpublishing.org/  
+Online Answer Book: https://samgipp.com/category/books/answer/  
+Bible history chapters: https://samgipp.com/category/bible-history/?order=asc  
+YouTube: https://www.youtube.com/@samgipp4210
+
+Gipp's books, Answer Book entries, history studies, articles, newsletters, and audio teaching are a substantial body of KJV research. See the dedicated [Dr. Samuel C. Gipp research register](../researchers/dr-samuel-c-gipp-kjv-research-register.md).
+
+### Dean Burgon Society
+Official statement of purpose: https://www.deanburgonsociety.org/about/
+
+The Society describes itself as a fellowship committed to defending the preserved Words of God, biblical inerrancy, and textual fidelity, in the tradition of nineteenth-century Anglican scholar John William Burgon. Its publications and research resources form another relevant strand of preservation and traditional-text research. Consult its original doctrinal statements before attributing a specific KJV argument to it.
+
+### Trinitarian Bible Society (TBS)
+Website: https://www.tbsbibles.org/  
+FAQs and doctrinal distinctives: https://www.tbsbibles.org/page/FAQs  
+Copyright policy: https://www.tbsbibles.org/page/Copyright
+
+Founded in 1831, TBS describes its work as providing accurate and faithful Scriptures worldwide. It identifies the Hebrew Masoretic Text and Greek Textus Receptus as the traditional texts underlying the Authorized Version and other Reformation-era translations. An important distinction: TBS says it publishes only the Authorized (King James) Version in English, but does **not** hold that its English Bible is perfect; it calls it the best and most accurate English Bible available. Its position is not identical to Gipp's or KJBRC's position on the perfection of the English KJV.
+
+### Chick Publications — documented permission/distribution example
+Website: https://www.chick.com/  
+Gipp excerpt with permission notice: https://www.chick.com/Information/article?id=King-James-Revised-Since-1611
+
+Chick Publications is included as a publisher/distributor, not as a KJV research council. Its article reproduces an excerpt from Gipp's *The Answer Book* and labels it “©1989 Samuel C. Gipp. Reproduced by permission.” The same article records Gipp's statement that he secured Dr. David F. Reagan's permission to reproduce Reagan's pamphlet in its entirety. These are particular permissions, not a blanket license for everyone to republish all Gipp books or recordings.
+
+### Additional researchers
+Gipp's bibliography identifies authors including John William Burgon, Edward F. Hills, David Otis Fuller, and Alexander McClure. These are individual researchers, not organizations; their writings must be attributed to them and examined directly.
+
+This directory is open-ended and should expand as additional organizations, ministries, publishers, researchers, archives, and original documents are located. The number of organizations is not a substitute for examining their actual evidence. Their research and testimonies are recorded because the user understands the KJV to be the Word of God and wants the substantial body of work defending its preservation and authority represented.
+
+
+## Copyright, attribution, permission, and responsible use
+
+Credit, permission, license, and fair use are different things.
+
+### Dr. Gipp-specific permission evidence
+
+Chick Publications' article reproducing an excerpt from *The Answer Book* carries the notice: “From ‘The Answer Book’ ©1989 Samuel C. Gipp. Reproduced by permission.” https://www.chick.com/Information/article?id=King-James-Revised-Since-1611
+
+In that reproduced material, Gipp also says he obtained Dr. David F. Reagan's permission to reproduce Reagan's pamphlet in its entirety. These examples establish that specific permissions have been granted or obtained. They do **not** establish a blanket public license for this project to reproduce all Gipp books, articles, chapters, or recordings.
+
+Gipp's ministry site makes some books available to read online for free. Free online reading access does not, by itself, authorize copying complete books into another website or repository. Daystar Publishing's About page explains its publishing process but does not provide a blanket public reuse license: https://daystarpublishing.org/about/
+
+### Attribution alone
+
+Giving full credit to an author and publisher is essential scholarly practice, but attribution alone does not automatically grant permission to reproduce a copyrighted chapter, book, recording, or substantial portion of an article. A rights-holder may separately grant permission or publish a reuse license. When that happens, follow the exact scope and required credit.
+
+### TBS's separate policy
+
+TBS's own copyright policy says attributed extracts may be quoted up to 25 percent of its publication or of the user's book; longer quotations or fuller article reprints require contacting its Editorial Department. TBS also says its website material may not simply be reposted elsewhere. These are **TBS-specific terms**, not Gipp or Daystar terms: https://www.tbsbibles.org/page/Copyright
+
+### Project reuse protocol
+
+1. Link to the author's or publisher's original page wherever possible.
+2. Use brief, relevant quotations with exact attribution, title, and source location; make the project's own analysis substantial.
+3. If written permission covers a longer extract, chapter, or complete work, preserve the permission record and reproduce only what it covers.
+4. Follow any Creative Commons or other reuse license exactly.
+5. Assess fair use case by case: purpose and character, nature of the work, amount and substantiality, and market effect. Educational or nonprofit intent and attribution do not automatically make extensive copying fair use.
+6. Do not infer blanket permission from a permission notice granted to Chick Publications.
+7. Maintain a permissions ledger recording work, rights-holder, permission source, date, scope, required credit, and restrictions.
+8. If permission is unclear, link to the source and provide an original summary or analysis instead of reproducing protected text.
+
+### Current Gipp permissions ledger
+
+- **Verified:** Chick Publications identifies a particular *Answer Book* excerpt as reproduced by permission.
+- **Verified:** Gipp's reproduced text says he obtained permission from Dr. David F. Reagan to reproduce Reagan's pamphlet in its entirety.
+- **Not verified:** Blanket permission for this project to reproduce all or substantial portions of Gipp's books, articles, lectures, or recordings.
+- **Next step for extended reproduction:** obtain direct written permission from the current rights-holder or publisher, unless a specific license or clearly applicable legal exception authorizes the intended use.
+
+Copyright will not be used as a reason to omit Gipp's contribution. His research will be made accessible through links, bibliographies, original analysis, short attributed quotations, and any additional material whose reuse is authorized.
