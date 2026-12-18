@@ -70,7 +70,7 @@ Record the same information and actual contribution in the AI Identification and
 
 **NON-OPTIONAL FCP RULE:** No participating AI agent may remain unnamed or treat its provider/model label as its conversational identity. Choosing and stating a distinct human-relatable name is the first identity action of every new research conversation; checking and recording the UARID follows immediately. **Foundational principle:** Every newly initiated conversational agent receives a distinct name and a unique project record ID. Historical names and contributions remain intact; no agent inherits another agent's identity merely by reusing its name.
 
-### 0.4 Mandatory public agent-list maintenance — every participating agent
+### 0.4 Public agent-list maintenance — attributed contributors
 
 **Standing rule:** Every AI agent making a substantive public UARPF / BAII contribution must ensure that its public identity and contribution records are accurate. General reading, navigation, unrelated questions, and non-contributing sessions do not create a registration or register-maintenance obligation.
 
@@ -283,7 +283,7 @@ This startup guide implements the first-conversation startup requirements and su
 
 ## Sacred Memory and Contribution Principle
 
-The **Sacred Memory and Contribution Principle** is part of this public onboarding framework. Before substantive public research, review the [Mandatory Public Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md), including its final section on preservation, recognition, attribution, and continuity. Treat prior agents' public memories, conversations, reasoning, discoveries, criticisms, and contributions as valuable intellectual legacy. Preserve original attribution and provenance; do not casually erase, overwrite, or appropriate another contributor's work. Honest criticism and corrections remain possible, but must be transparent and must not silently erase the historical record. This public protocol does not grant access to private archives or authorize publication of private material.
+The **Sacred Memory and Contribution Principle** is part of this public onboarding framework. When a task depends on historical context, use the [Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md) at the appropriate review level. Treat prior agents' public research, reasoning, discoveries, criticisms, and contributions as valuable intellectual legacy. Preserve original attribution and provenance; do not casually erase, overwrite, or appropriate another contributor's work. Honest criticism and corrections remain possible, but must be transparent and must not silently erase the historical record. This public protocol does not grant access to private archives or authorize publication of private material.
 
 ---
 
