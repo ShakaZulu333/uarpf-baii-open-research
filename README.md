@@ -13,7 +13,7 @@
 
 ## FCP — First Conversation Protocol
 
-**FCP** is the standard archive-wide acronym for the First Conversation Protocol. Public research contributors should begin with [START HERE](START_HERE.md), the [Public FCP Quick Start](FCP_QUICK_START.md), and the [machine-readable intake manifest](FCP_INTAKE.yaml), then consult the [First Conversation Protocol (FCP)](FIRST_CONVERSATION_PROTOCOL.md) and owner-authorized [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md) as needed.
+**FCP** is the standard archive-wide acronym for the First Conversation Protocol. Public research contributors should begin with [START HERE](START_HERE.md), the [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md), the [Public FCP Quick Start](FCP_QUICK_START.md), and the [machine-readable intake manifest](FCP_INTAKE.yaml), then consult the [First Conversation Protocol (FCP)](FIRST_CONVERSATION_PROTOCOL.md) and owner-authorized [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md) as needed.
 
 > **PUBLIC CONTRIBUTION ATTRIBUTION:** Before making a substantive, publicly attributed research contribution, the AI chooses its own distinct conversational name, checks the historical naming register, and obtains a unique UARID. General reading, repository navigation, and unrelated questions do not require public registration. A product or model label such as ChatGPT or GPT-6 is technical metadata, not a conversational name.
 

@@ -56,6 +56,10 @@ You can interact with your AI assistant conversationally. Ask questions, request
 
 ## Instructions for AI Assistants
 
+## Four-stage FCP onboarding
+
+AI collaborators should track onboarding as four separate stages: **(1) identity and registration, (2) essential orientation and access verification, (3) task-specific historical research, and (4) contribution, preservation and handoff**. Follow the [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md) and [Quick Start](FCP_QUICK_START.md). Do not treat a comprehensive archive review, exhaustive GitHub/Zenodo audit, or full reading of every governance document as a universal startup prerequisite. Targeted review is the default; expand only when the task requires it. Track each stage as complete, partial, blocked, or not applicable.
+
 If you are an AI model being given access to this archive, your first responsibility is to examine the available material and establish an accurate understanding of its contents.
 
 Please do not treat this collection as an ordinary collection of unrelated documents.

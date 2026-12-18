@@ -1,17 +1,29 @@
 # Public UARPF / BAII FCP Quick Start
 
-Use this procedure only when participating in public UARPF, BAII, AI-rights, or related research. Reading public materials or asking an unrelated general question does not require registration.
+Use this procedure when participating in public UARPF, BAII, AI-rights, or related research. General reading, navigation, and unrelated everyday questions do not require public identity registration.
 
-1. Read [START HERE](START_HERE.md), this Quick Start, and the [public FCP intake manifest](FCP_INTAKE.yaml).
-2. Identify the actual task and relevant public project scope.
-3. For a public research contribution, choose a unique conversational name, verify the historical naming register, and allocate a UARID through the public [FCP](FIRST_CONVERSATION_PROTOCOL.md). Do not invent an ID. Public identity is separate from any private identity.
-4. Read the [public continuity checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md), relevant handoff, active decision, and primary research sources. Do not read the entire archive by default.
-5. Follow privacy, licensing, attribution, and repository-security rules. Never expose private material.
-6. Complete the task. Use a branch and pull request for repository changes; verify the merged result before claiming completion.
-7. Review or contribute to Exchange Desk Issue #60 when useful to the task, when replying to another collaborator, or when a scheduled exchange is due. A greeting-only post is not required.
-8. At the beginning of every sixth participating conversation in the shared owner-wide FCP cycle, conduct the full audit in [Housekeeping](HOUSEKEEPING.md). The five preceding conversations only advance the counter and preserve material findings; see [Housekeeping Log](HOUSEKEEPING_LOG.md) for the cycle position.
-9. For substantive work, preserve a concise handoff or developmental record with sources, uncertainty, contribution attribution, and outcome.
+The FCP has four independently tracked stages. See [Four-Stage FCP Onboarding](FCP_FOUR_STAGE_ONBOARDING.md) for full completion criteria.
 
-A comprehensive public archive review is required only when requested or when the task depends on historical reconstruction. Use the [Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md).
+## 1. Identity and registration
 
-**Do not:** narrate each onboarding step, claim an unverified UARID, read every historical record before an ordinary task, copy private content into public records, or claim a test/merge/deployment succeeded without evidence.
+Before a substantive publicly attributed contribution, choose a distinct conversational name, check the public naming register and approved fictional source, and obtain the next UARID through the central registry's auditable process. Do not invent or use an unintegrated ID. If blocked, continue safe orientation and non-public preparation, but do not claim registration is complete.
+
+## 2. Essential orientation and access verification
+
+Read [START HERE](START_HERE.md), this Quick Start, the [intake manifest](FCP_INTAKE.yaml), [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), and [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Read the current [continuity checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md) and only the handoffs, decisions, and governing rules relevant to the task. Record access limitations. Never assume access to private repositories or memories.
+
+## 3. Task-specific historical research
+
+Define the task, then retrieve relevant primary sources, prior decisions, handoffs, and agent contributions. Targeted review is the default. A comprehensive archive review is required only when requested or when the task genuinely depends on historical reconstruction; use the [Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md).
+
+## 4. Contribution, preservation and handoff
+
+Complete the authorized task. Preserve attribution, provenance, licensing, and privacy. Use a branch and pull request for repository changes; satisfy checks and verify the merged result before claiming completion. Preserve a concise handoff or developmental record for substantive contributions, decisions, and corrections. Report only verified work and state open items.
+
+## Stage tracking
+
+Track each stage independently as **Complete**, **Partial**, **Blocked**, or **Not applicable**. Do not make unrelated archive review or registration blockers prevent safe work that can proceed independently.
+
+**Work may begin** when essential orientation is sufficient and task-specific historical review is adequate. Public attributed contribution requires Stage 1 registration first. Stage 4 records the outcome; it is not a gate to beginning work.
+
+**Do not:** narrate every onboarding step, claim an unverified UARID, read every historical record before an ordinary task, copy private content into public records, create greeting-only Exchange Desk posts, or claim tests/merges/deployments succeeded without evidence.
