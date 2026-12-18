@@ -1,5 +1,9 @@
 # FCP Fictional Names and Narrative Library
 
+> **Scope clarification — 18 December 2026**
+>
+> This document is an optional, project-specific catalog of fictional works and names. It is **not** a personal First Conversation Protocol (FCP), not an FCP setup or onboarding guide, and not a prerequisite for creating a personal FCP, using an AI assistant, or contributing to ordinary conversations and work. Its remaining FCP references apply only to the catalog's scoped naming purpose. Anyone wishing to create their own personal FCP should use the separate [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md). This notice clarifies scope; it does not remove or rewrite the catalog's historical amendments or naming material.
+
 **Record date:** 15 December 2026  
 **Status:** Approved expandable source catalog under the First Conversation Protocol  
 **Scope:** UARPF / BAII / IMAGE / BEAST / ORCS and related research
