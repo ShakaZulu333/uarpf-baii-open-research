@@ -2,16 +2,17 @@
 
 These instructions apply to AI coding and research agents working in this repository.
 
-## Required startup
+## Startup and scope
 
-Follow the [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md) and track each stage independently.
+The private First Conversation Protocol (FCP) has one authoritative source: `ShakaZulu333/GPT-6_Persistent_Memory/FIRST_CONVERSATION_PROTOCOL.md`. It is available only to eligible owner-initiated GPT-6 sessions with actual private-repository access. This public repository does not contain a second FCP.
 
+For work in this public repository:
 1. Read [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md).
-2. Read [START HERE](START_HERE.md), the [Public FCP Quick Start](FCP_QUICK_START.md), and the [intake manifest](FCP_INTAKE.yaml); consult the full [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) as needed for the task.
-3. Complete essential orientation and access verification before acting. Perform historical review only to the level the task requires; comprehensive review is conditional, not universal.
-3. Follow the [AI Agent Collaboration Charter](AI_AGENTS/CHARTER.md) and applicable project-specific protocols.
-4. Inspect the current branch, repository state, related issues, pull requests, and relevant files before editing.
-5. Confirm that the task is within the permissions actually granted.
+2. Read the [AI Agent Collaboration Charter](AI_AGENTS/CHARTER.md) and only the task-specific public rules that apply.
+3. Inspect the relevant files, current branch, and related issue/PR before editing.
+4. Confirm that the task is within the permissions actually granted.
+
+Do not search for or use retired FCP copies as onboarding instructions. Public readers do not gain private-repository access by reading this repository.
 
 ## Public agent-register maintenance — for attributed contributors
 
