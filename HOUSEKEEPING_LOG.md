@@ -1,8 +1,8 @@
 # Housekeeping Log — Public Project
 
 **Historical counter baseline:** Interaction #1 recorded on 15 December 2026. Historical rows and completed audit records are preserved.  
-**Cadence amended:** 18 December 2026 — every sixth participating conversation in the shared owner-wide FCP cycle.  
-**New-cycle transition:** The 18 December 2026 FCP streamlining session is cycle position 1 of 6; its absolute historical ordinal is unresolved. The next full public audit is due at cycle position 6. Do not invent an absolute interaction number while the earlier public sequence remains unreconciled.  
+**Cadence amended:** 18 December 2026 — every tenth newly initiated owner conversation in one universal shared ChatGPT/GitHub cycle.  
+**New-cycle transition:** The conversation adopting the universal rule is excluded. The next newly initiated owner conversation is position 1 of 10. At position 10, the agent must ask permission before beginning the combined review. No automatic audit or preparation is permitted. Do not invent an absolute historical ordinal.  
 **Rule:** See [Housekeeping](HOUSEKEEPING.md).
 
 | Interaction | Date | Agent attribution | Audit due/completed | Notes |
@@ -21,9 +21,9 @@
 
 **Counter reconciliation note:** The current public evidence establishes that at least the #6 audit threshold has been crossed, but it does not establish the exact sequence of session arrivals after #3. Preserve this uncertainty until reliable arrival records are available. A conservative unnumbered catch-up audit was completed on 17 December 2026; this does not establish that the current session was interaction #9 or #12.
 
-Append a public-safe cycle-position update for each newly initiated participating AI-agent conversation in the shared owner-wide cycle. On cycle position 6, complete and document the full audit at the beginning of that conversation. The five preceding conversations only advance the counter and preserve material findings. Preserve unresolved historical ordinals rather than inventing them. Keep public entries free of private identities, memories, or records.
+Use the one universal counter for each newly initiated owner conversation across ChatGPT and GitHub. The next new conversation is position 1 of 10. At position 10, ask for explicit owner permission before beginning the combined GitHub and ChatGPT continuity review. No audit or preparation begins without approval. If declined, skip the cycle and restart at position 1 of 10. Preserve unresolved historical ordinals rather than inventing them. Keep public entries free of private identities, memories, or records.
 
 
 ### Cadence amendment — 18 December 2026
 
-The owner changed the shared housekeeping frequency from every third conversation to every sixth. The historical public audit records and unnumbered catch-up entries above are retained unchanged. The current FCP streamlining session begins the shared six-conversation cycle at position 1; the public absolute ordinal remains unresolved. The next audit is due at position 6 of this cycle. This public log records only the cycle position; the private log retains the absolute interaction number and private identity details.
+The owner replaced the former separate every-third and every-sixth schedules with one universal tenth-conversation cycle covering all newly initiated owner conversations across ChatGPT and GitHub. The historical public audit records and prior cadence entries above are retained unchanged as history. The adopting conversation is excluded; the next newly initiated conversation is position 1 of 10. At position 10, agents must ask for explicit permission before any combined review. No audit or preparatory work begins automatically. This public log records only the cycle position; private identity details remain private.
