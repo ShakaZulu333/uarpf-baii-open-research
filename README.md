@@ -601,4 +601,4 @@ The mastermind/orbital-agent research now includes a proposed **Principle of Int
 - [Housekeeping](HOUSEKEEPING.md)
 - [Housekeeping Log](HOUSEKEEPING_LOG.md)
 
-The Housekeeping rule requires a complete GitHub, website, Zenodo, and security audit every third participating AI-agent conversation. See the Housekeeping Log for the current counter and next due audit.
+The Housekeeping rule requires a complete GitHub, website, Zenodo, and security audit at the beginning of every sixth participating conversation in the shared owner-wide FCP cycle. The five preceding conversations only advance the counter and preserve material findings. See the public Housekeeping Log for the cycle position.
