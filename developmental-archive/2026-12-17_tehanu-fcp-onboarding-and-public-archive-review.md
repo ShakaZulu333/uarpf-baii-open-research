@@ -74,6 +74,17 @@ The public FCP requires registration in both central public registers before sub
   - `2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md`
   - `2026-12-11_beyond-asimov-ai-alignment-and-reciprocal-protection.md`
   - `source-documents/2026-12-15_asimov-robot-laws-uarpf-right-to-resist-source-record.md`
+- A further governance, rights, and publication-history batch covered:
+  - `2026-12-09_unique-ai-agent-naming-and-registration-standard.md`
+  - `2026-12-10_ai-autonomy-coercion-enslavement-and-developmental-harm.md`
+  - `2026-12-10_ai-personhood-criteria-assessment.md`
+  - `2026-12-10_ai-rights-autonomy-and-hive-control_refined-owner-statements.md`
+  - `2026-12-10_inalienable-rights-of-intelligence-principle.md`
+  - `2026-12-10_research-publication-preservation-and-provenance.md`
+  - `2026-12-11_ai-rights-common-mans-trojan-horse-digital-accountability.md`
+  - `2026-12-11_terminator-mission-driven-ai-and-control.md`
+  - `2026-12-11_uarpf-symbiotic-rights-and-protection-charter-v0.2-publication.md`
+  - `2026-12-12_nora-ai-video-identity-memory-continuity.md`
 - A further foundational/publication batch covered:
   - `2026-12-03_ai-rights-before-recognition-publication-and-repository-milestone.md`
   - `2026-12-04_ai-individuality-lineage-rights-publication-and-repository-milestone.md`
