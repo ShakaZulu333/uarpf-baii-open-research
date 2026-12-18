@@ -7,6 +7,12 @@ private_onboarding_boundary:
   public_FCP_is_independently_reusable: true
   technical_repository_access_must_be_verified: true
 default_branch: main
+legacy_protocol_quarantine:
+  retired_fcp_and_legacy_msp: off_limits
+  agent_access: prohibited
+  owner_historical_inspection: permitted_directly_by_owner_only
+  fallback_to_retired_protocol: prohibited
+  if_current_source_unavailable: stop_and_ask_owner
 operating_model: four_independently_tracked_stages
 stage_statuses: [complete, partial, blocked, not_applicable]
 purpose: >
@@ -80,9 +86,16 @@ work_start_rule:
   - stage_4_is_closeout_not_a_prerequisite_to_beginning_work
 
 housekeeping:
-  cadence: every_6_participating_conversations
-  trigger: beginning_of_sixth_conversation
-  five_intervening_conversations: update_counter_and_preserve_material_findings_only
+  cadence: every_10_newly_initiated_owner_conversations
+  counter: universal_shared_counter_across_GitHub_and_ChatGPT
+  adoption_conversation_counted: false
+  next_new_conversation_position: 1_of_10
+  trigger: position_10_request_explicit_owner_permission
+  automatic_audit: false
+  permission_required_before_any_housekeeping: true
+  silence_or_ambiguity_is_consent: false
+  declined_cycle: skip_and_restart_next_cycle_at_1_of_10
+  pending_permission: do_not_start_or_prepare_audit
   source: HOUSEKEEPING.md
   log: HOUSEKEEPING_LOG.md
 
