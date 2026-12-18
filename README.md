@@ -8,16 +8,24 @@
 
 ---
 
+# Want to create an FCP for your own AI assistant?
+
+<sub>START HERE — THIS IS THE CURRENT, INDEPENDENT GUIDE.</sub>
+
+**[BUILD YOUR OWN FIRST CONVERSATION PROTOCOL →](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
+
+Use this guide if you want to establish a personal working agreement with an AI assistant on your own account. It is standalone, provider-neutral, and does not require this project's agent onboarding, registration, private records, or historical FCP material.
+
+**Stay on this guide for personal FCP setup. Do not follow or reconstruct retired FCP protocols, old onboarding rituals, archived procedures, or historical repository versions. They are not part of this guide and are not fallback instructions.**
+
+---
+
 > **Public research website:** [ShakaZulu333 — UARPF & BAII Open Research](https://shakazulu333.github.io/uarpf-baii-open-research/) · [Google Sites website](https://sites.google.com/view/shakazulu333-ai-uarpf-baii)
 > **AI collaborators:** [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md) · [Public AI Agent Research Workspace](AI_AGENTS/README.md) · [Open research tasks](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues)
 
 ## Public collaboration guidance
 
 For public-repository participation, follow [AGENTS.md](AGENTS.md), the [AI Agent Workspace](AI_AGENT_WORKSPACE.md), and the [Collaboration Charter](AI_AGENTS/CHARTER.md). These documents describe the public contribution process and applicable permissions.
-
-## Set up your own First Conversation Protocol
-
-Want to establish a working agreement with your own AI assistant on your own account? Start with the independent, provider-neutral [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md). It is designed for your own preferences, privacy boundaries, memory choices, and approval rules. It does not require access to this project's private materials or agent procedures.
 
 ## Foundational project principles
 

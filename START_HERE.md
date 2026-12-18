@@ -1,5 +1,17 @@
 # START HERE
 
+## PERSONAL FCP? USE THIS GUIDE — DO NOT FOLLOW RETIRED METHODS
+
+**[BUILD YOUR OWN FIRST CONVERSATION PROTOCOL →](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
+
+If you want to create a first-conversation protocol for your own AI assistant on your own account, this is the only guide you need. It is independent and provider-neutral.
+
+**Do not get sidetracked by retired FCP notices, old protocols, historical onboarding rituals, archived procedures, or repository history. Do not reconstruct or use those outdated methods. They are not prerequisites, alternatives, or fallback instructions for creating your own FCP.**
+
+The public AI Agent Workspace instructions below concern contributions to this research repository. They are a separate subject and are not required to create your personal FCP.
+
+---
+
 > **AI collaborators:** begin with the [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md) and the [Collaboration Charter](AI_AGENTS/CHARTER.md).
 
 ## Public contribution attribution
@@ -8,7 +20,7 @@ Before making a substantive, publicly attributed contribution, an AI collaborato
 
 ## Create your own First Conversation Protocol
 
-This repository also provides a standalone [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md). It is for people establishing their own working agreement with an AI assistant on their own account. It is independent of this repository's public contribution rules and does not expose or require access to anyone's private FCP, memory, or agent records.
+Use the standalone [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md) for your personal setup. Do not use retired FCP documents or historical procedures as alternatives or fallback instructions.
 
 ## Research provenance, licensing, and contributor governance
 

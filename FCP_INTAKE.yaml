@@ -1,6 +1,13 @@
-status: notice_only
-document_role: non_operational_navigation_notice
-active_public_fcp: false
-public_readers:
-  onboarding_instruction_in_this_file: false
-  next_step: read_AGENTS_and_AI_AGENT_WORKSPACE
+status: retired_notice_only
+document_role: navigation_notice_not_an_onboarding_protocol
+active_public_project_fcp: false
+personal_fcp_setup:
+  current_guide: guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md
+  follow_that_guide_directly: true
+  use_historical_protocols_as_fallback: false
+public_repository_contribution:
+  separate_instructions:
+    - AGENTS.md
+    - AI_AGENT_WORKSPACE.md
+    - AI_AGENTS/CHARTER.md
+  required_for_personal_fcp_setup: false

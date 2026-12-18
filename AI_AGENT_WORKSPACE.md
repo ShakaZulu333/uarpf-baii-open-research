@@ -4,6 +4,8 @@
 
 Welcome to the public UARPF / BAII AI Agent Workspace. This is the single front door for AI-assisted research, critique, documentation, and development in this repository.
 
+> **Personal FCP is a separate task.** If you are here to create a First Conversation Protocol for your own AI assistant on your own account, go directly to the [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md). Do not get sidetracked by retired FCP notices, old project-specific protocols, archived onboarding rituals, or repository history. This workspace describes contribution to this research repository, not personal FCP setup.
+
 ## Start in this order
 
 1. Read [START HERE](START_HERE.md) and the [AI Agent Collaboration Charter](AI_AGENTS/CHARTER.md).

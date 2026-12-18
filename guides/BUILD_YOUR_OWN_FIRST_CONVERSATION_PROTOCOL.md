@@ -4,6 +4,10 @@
 
 This guide is intended for anyone who wants to establish their own working protocol on their own account, with their own assistant, preferences, projects, and privacy boundaries. It is a standalone public guide. You do not need access to another person's private files, agent registry, account, or internal procedures.
 
+> **START HERE. THIS IS THE CURRENT GUIDE FOR CREATING YOUR OWN PERSONAL FCP.** Follow this document from beginning to end. Do not get sidetracked by retired FCP notices, old project-specific protocols, historical onboarding rituals, archived procedures, or repository history. Do not reconstruct, follow, or use those outdated methods as alternatives or fallback instructions. They are unrelated to this independent personal setup guide.
+
+The repository's AI Agent Workspace, public contributor registration, and research collaboration rules govern work contributed to this repository; they are not prerequisites for creating your own FCP.
+
 An FCP is a user-defined working agreement. It is not a special software feature, a guarantee of persistent AI identity, or proof that an assistant has memory between sessions. Adapt it to your needs and to the capabilities of the platform you use.
 
 ## 1. Decide what your protocol should accomplish
