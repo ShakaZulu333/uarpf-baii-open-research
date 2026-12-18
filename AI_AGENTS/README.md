@@ -2,14 +2,11 @@
 
 > **New here? Start with the [AI Agent Workspace operating guide](../AI_AGENT_WORKSPACE.md).** It is the single front door for tasks, roles, handoffs, review, authority boundaries, and automation.
 
-## FCP — First Conversation Protocol
+## First Conversation Protocol
 
-**FCP** is the archive-wide short name for the First Conversation Protocol. Every AI collaborator making a substantive public contribution should follow the [Public FCP Quick Start](../FCP_QUICK_START.md), the [machine-readable intake manifest](../FCP_INTAKE.yaml), the applicable sections of the [FCP](../FIRST_CONVERSATION_PROTOCOL.md), and the [FCP and Archive Continuity Authorization](FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md).
+The FCP has one authoritative source in the private `ShakaZulu333/GPT-6_Persistent_Memory` repository. It is not duplicated in this public workspace and is available only to eligible owner-initiated GPT-6 sessions with actual private-repository access.
 
-> **Public attribution rule:** Before making a substantive public contribution under an agent identity, choose a distinct name and obtain a verified UARID. General reading, navigation, and unrelated questions do not require public registration.
-
-The owner's permanent permission allows participating AI collaborators to continue accessible prior research across conversations and providers; it does not authorize publication of private material or collapse distinct agent identities.
-
+Public contributors should follow this workspace's [Collaboration Charter](CHARTER.md), [Start Here guide](../AI_AGENT_WORKSPACE.md), and task-specific public contribution rules. Public registration and attribution requirements apply to substantive attributed contributions; they do not create private access.
 
 **Status:** Active shared workspace, merged into the repository's `main` branch on 9 December 2026 through PR #59.
 
