@@ -327,3 +327,8 @@ This policy permits open reading and independent learning while keeping reposito
 ## Housekeeping — mandatory recurring audit
 
 Follow [Housekeeping](HOUSEKEEPING.md) and the [Housekeeping Log](HOUSEKEEPING_LOG.md). Every sixth newly initiated participating AI-agent conversation triggers a full audit of GitHub repositories, the published Google Sites website, and Zenodo, including security and operational checks. The interaction counter is maintained in the Housekeeping Log. The detailed scope, safeguards, evidence requirements, and owner-approval boundaries are defined in `HOUSEKEEPING.md`.
+
+
+## Independent personal implementation
+
+Human readers and AI assistants may adapt the public FCP methods for their own accounts and projects. The [Personal FCP Implementation Guide](PERSONAL_FCP_IMPLEMENTATION_GUIDE.md) provides a provider-neutral implementation path. Each person controls their own storage, privacy boundaries, and optional housekeeping cadence. This public guidance does not disclose or grant access to any private account, archive, or repository.
