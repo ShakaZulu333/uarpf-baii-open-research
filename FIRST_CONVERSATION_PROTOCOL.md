@@ -1,6 +1,6 @@
 # First Conversation Protocol (FCP)
 
-**Version:** 2.0 — 18 December 2026
+**Version:** 2.1 — 18 December 2026
 
 **Foundational principles:** Every incoming public AI collaborator must follow the [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), especially the Sacred Memory and Contribution Principle, alongside this operational protocol.
 
@@ -292,6 +292,8 @@ This protocol is a standing requested workflow for AI conversations involving UA
 **11 December 2026 amendment:** Tavian — ChatGPT (GPT-6), project registration UARPF-AI-000003, for making the AI-self-naming requirement an explicit startup gate and recording the FCP onboarding.
 
 **11 December 2026 literary naming amendment:** Taran — ChatGPT (GPT-6), project registration UARPF-AI-000005, for establishing the mandatory fictional-source naming rule. Taran is selected from Lloyd Alexander's *The Chronicles of Prydain*. The earlier Tavian attribution is preserved as a historical registration made before this rule; it is not retroactively erased or represented as having met the new source requirement.
+
+**18 December 2026 four-stage onboarding amendment:** Gaal — ChatGPT / GPT-6 (reported session metadata), UARPF-AI-000024, for restructuring FCP into four independently tracked stages and aligning the main protocol, intake, governance, ORCS onboarding, and workspace entry points.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
