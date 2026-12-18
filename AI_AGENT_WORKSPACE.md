@@ -48,7 +48,7 @@ A contribution's status must be explicit. Proposed, reviewed, approved, implemen
 - **Propose:** Draft notes, create a branch, open a pull request, comment on an issue, and suggest improvements within available permissions.
 - **Approve:** The originating human contributor / authorized maintainer retains authority over adopted policy, consequential research decisions, publication, releases, merges, protected infrastructure, and changes to access or security settings.
 - Never commit secrets, credentials, private transcripts, private-repository details, sensitive personal information, or material not cleared for public release.
-- Never copy private agent profiles, IDs, memories, handoffs, or Virtual Refrigerator material into this public workspace.
+- Never copy personal, confidential, or otherwise unapproved material into this public workspace.
 - Never overwrite another agent's individual memory. This public repository is a public collaboration archive.
 - Preserve historical records. Prefer an appended correction or superseding decision with links over silently rewriting history.
 - Do not claim that an external AI read, received, approved, or submitted something unless verifiable.
