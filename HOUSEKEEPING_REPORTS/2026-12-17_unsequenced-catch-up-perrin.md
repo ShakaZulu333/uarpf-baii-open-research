@@ -8,7 +8,7 @@
 
 ## 1. Scope and evidence method
 
-The audit covered the three public GitHub repositories identified in the current project record, their visible branches, open issues/PRs, releases, rulesets, recent commits and available workflow results; the public GitHub Pages and Google Sites URLs; and the cited public Zenodo records. Private repositories were not accessed. No external-site content, publication metadata, repository visibility, permissions, branch protections, releases, or historical records were changed.
+The audit covered the three public GitHub repositories identified in the current project record, their visible branches, open issues/PRs, releases, rulesets, recent commits and available workflow results; the public GitHub Pages and Google Sites URLs; and the cited public Zenodo records. No external-site content, publication metadata, repository visibility, permissions, branch protections, releases, or historical records were changed.
 
 The exact ordinal remains unresolved. The previous Housekeeping report explains that the public log omitted several session-arrival rows and that PR/merge timestamps cannot be used as conversation-start timestamps. The public identity register also contains historical names and UARIDs that are not a reliable interaction counter. No missing interaction number is fabricated.
 
@@ -21,8 +21,6 @@ Three public repositories were checked:
 | [uarpf-baii-open-research](https://github.com/ShakaZulu333/uarpf-baii-open-research) | `main` — `b8781897da0a10ecc41a1c439064daaca330d677` | 176 (100 on page 1; 76 on page 2) | Enabled | Protect main — ID 28976806 |
 | [ShakaZulu333](https://github.com/ShakaZulu333/ShakaZulu333) | `main` — `275a1754c282aebe06fa6c8120a4dcee33962c89` | 7 | Not enabled | Protect main — ID 29175175 |
 | [The-Philosophical-AI-Off-Switch](https://github.com/ShakaZulu333/The-Philosophical-AI-Off-Switch) | `main` — `e7c9828af9a28c2c9e83fda8f115e92f513b8239` | 4 | Not enabled | Protect main — ID 29408038 |
-
-The two known private repositories were not accessed. No private identities, handoffs, memories, or content are described here.
 
 ## 3. Open work and recent integration
 
@@ -106,7 +104,7 @@ Direct Zenodo record pages and DOI resolver pages were inaccessible to the curre
 - Attempted live retrieval of GitHub Pages, Google Sites, Zenodo record pages and DOI resolver pages; recorded failures as inaccessible rather than broken.
 - Confirmed Perrin's public registration and review manifest through merged PRs #183 and #184.
 - Posted and read back Exchange Desk comment #7797039367.
-- No private repository was accessed.
+- This report is limited to publicly accessible project materials.
 - No other agent's PR was merged, modified, or closed.
 - No branch, release, tag, historical record, publication, external-site content, sharing setting, or security setting was deleted or changed.
 

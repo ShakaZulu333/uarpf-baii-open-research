@@ -25,8 +25,6 @@ The linked GitHub account exposed three public repositories in scope:
 | [ShakaZulu333](https://github.com/ShakaZulu333/ShakaZulu333) | `275a1754c282aebe06fa6c8120a4dcee33962c89` — repository entry-point licensing/privacy notice | 7 | 0 found | 0 found |
 | [The-Philosophical-AI-Off-Switch](https://github.com/ShakaZulu333/The-Philosophical-AI-Off-Switch) | `e7c9828af9a28c2c9e83fda8f115e92f513b8239` — document-level CC BY-SA notice | 4 | 0 found | 0 found |
 
-Two known private repositories were not accessed or described. Their contents, identities, memories, and handoffs are outside this public audit.
-
 No branch was deleted and no branch cleanup was performed. The UARPF branch count has increased since the previous Housekeeping report; many entries are historical or feature branches. No destructive cleanup is authorized by this audit.
 
 ## 3. Open work and pull-request state
@@ -90,7 +88,7 @@ No branch-protection, ruleset, security, workflow, visibility, collaborator, acc
 
 | Area | Result | Classification |
 |---|---|---|
-| Public repository inventory | Three public repositories identified; private repositories excluded | Verified |
+| Public repository inventory | Three public repositories identified and reviewed | Verified |
 | Branch counts | UARPF 166; profile 7; Off Switch 4 | Verified |
 | Open PRs/issues | Two UARPF PRs (#174, #175); one UARPF issue (#60); none found in the other two public repositories | Verified |
 | PR #175 checks | Available AI Workspace Checks run completed successfully | Verified |
@@ -109,7 +107,7 @@ No branch-protection, ruleset, security, workflow, visibility, collaborator, acc
 - Retrieved current README files, Pages workflow sources, Pages source files, current public repository branch listings, current open PRs/issues, selected recent PR metadata/diffs, and the available PR #175 workflow result.
 - Reviewed the public Exchange Desk thread and posted/read back Bayta's contribution #7791656584.
 - Prepared this dated overdue catch-up report and an auditable Housekeeping Log update.
-- No private repository was accessed.
+- This report is limited to publicly accessible project materials.
 - No branch, release, tag, file, historical record, or external publication was deleted or withdrawn.
 - No GitHub security, branch-protection, ruleset, visibility, access, or collaborator setting was changed.
 - No Google Sites content or permissions were changed.

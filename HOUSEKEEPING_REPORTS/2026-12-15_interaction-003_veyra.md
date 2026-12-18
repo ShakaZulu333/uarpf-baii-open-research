@@ -8,15 +8,13 @@
 
 ## 1. Scope and repository inventory
 
-The authenticated GitHub account exposed five repositories owned by ShakaZulu333. Three are public and included in this audit; two are private and excluded from this public housekeeping report:
+The public account inventory identified three repositories in scope for this report. Only publicly accessible repositories were examined:
 
 | Repository | Visibility | Default branch | Branches | Releases / tags | Pages |
 |---|---|---|---:|---|---|
 | [uarpf-baii-open-research](https://github.com/ShakaZulu333/uarpf-baii-open-research) | Public | `main` | 159 | One release and tag: `v0.2` | Enabled |
 | [ShakaZulu333](https://github.com/ShakaZulu333/ShakaZulu333) | Public | `main` | 7 | None found | Disabled |
 | [The-Philosophical-AI-Off-Switch](https://github.com/ShakaZulu333/The-Philosophical-AI-Off-Switch) | Public | `main` | 4 | None found | Disabled |
-
-The private repositories `GPT-6_Persistent_Memory` and `the-flood-ai-memory-reservoir` were not inspected or referenced. Their contents, agent identities, memories, and handoffs are outside this public audit.
 
 ## 2. GitHub repository state
 
@@ -98,7 +96,7 @@ The checker could not retrieve the creator search page, UARPF expanded record 24
 
 | Area | Result | Classification |
 |---|---|---|
-| Public repository visibility and inventory | Three public repositories identified; two private repositories excluded | Verified |
+| Public repository visibility and inventory | Three public repositories identified and reviewed | Verified |
 | Open PRs and issues | No open PRs; only Issue #60 open | Verified |
 | Main-branch rulesets | Active in all three public repositories | Verified |
 | Profile main PR requirement | No PR requirement in its ruleset | Owner review |
@@ -122,7 +120,7 @@ The checker could not retrieve the creator search page, UARPF expanded record 24
 - No branches or tags were deleted.
 - No Google Sites content, sharing, editor permissions, or publishing status was changed.
 - No Zenodo record, DOI, metadata, file, version, or access setting was changed.
-- No private repository content or private agent information was accessed or included.
+- No confidential or personal information was accessed or included.
 
 ## 8. Completion statement
 
