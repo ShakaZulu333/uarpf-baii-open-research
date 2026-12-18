@@ -1,54 +1,78 @@
 protocol: public-first-conversation
-version: 2.0
+version: 2.1
 scope: public_UARPF_BAII_research
 default_branch: main
+operating_model: four_independently_tracked_stages
+stage_statuses: [complete, partial, blocked, not_applicable]
 purpose: >
   Provide fast, task-oriented intake for public research contributors while
-  preserving attribution, provenance, licensing, privacy, and repository security.
+  preserving identity attribution, essential orientation, task-specific history,
+  contribution provenance, privacy, licensing, and repository security.
 
-universal_for_public_research_contributors:
-  - id: define_task
-    required: true
-    action: identify_research_question_or_contribution_scope
-  - id: orient
-    required: true
-    action: read_start_here_quick_start_and_this_manifest
-  - id: retrieve_context
-    required: true
-    action: read_current_checkpoint_relevant_handoff_decisions_and_primary_sources
-  - id: protect
-    required: true
-    action: apply_public_private_boundary_licensing_and_provenance_rules
-  - id: execute
-    required: true
-    action: complete_authorized_task_and_validate_claims
-  - id: report
-    required: true
-    action: report_only_verified_work_and_limits
+stages:
+  - id: 1_identity_and_registration
+    required_when: substantive_publicly_attributed_project_contribution
+    actions:
+      - choose_distinct_conversational_name
+      - verify_public_name_register_and_approved_fictional_source
+      - allocate_next_UARID_through_auditable_central_registry_update
+      - update_both_authoritative_public_identity_registers
+      - verify_identity_records_on_main_after_integration
+    blocker_policy: >
+      Do not invent or use an unintegrated ID. Continue safe orientation,
+      read-only research, and non-public preparation; do not claim registration
+      is complete or make a substantive publicly attributed contribution.
+    not_applicable_when:
+      - general_reading
+      - repository_navigation
+      - unrelated_everyday_question
+      - no_substantive_public_attribution
 
-conditional:
-  public_identity:
-    when: making_a_publicly_attributed_project_contribution
-    action: choose_unique_name_and_allocate_UARID_via_public_registry
-    blocker_policy: do_not_invent_id; continue_safe_read_only_or_unattributed_work
-  archive_review:
-    when:
-      - owner_requests_comprehensive_review
-      - task_requires_historical_reconstruction_or_prior_agent_comparison
-      - research_claim_depends_on_prior_project_development
-    action: use_collective_archive_review_protocol
+  - id: 2_essential_orientation_and_access_verification
+    required: true_for_public_research_participation
+    actions:
+      - read_START_HERE_quick_start_and_this_manifest
+      - read_foundational_principles_and_continuity_authorization
+      - read_current_public_continuity_checkpoint
+      - retrieve_relevant_handoff_active_decisions_and_governing_rules
+      - verify_actual_source_access_and_public_private_boundaries
+      - record_sources_consulted_and_access_limitations
+    default_exclusions:
+      - exhaustive_repository_read
+      - exhaustive_issue_and_pull_request_review
+      - exhaustive_Zenodo_record_review
+      - full_developmental_archive_review
+
+  - id: 3_task_specific_historical_research
+    required_when:
+      - task_depends_on_prior_project_development
+      - task_requires_historical_reconstruction_or_agent_comparison
+      - originating_contributor_requests_comprehensive_review
+    actions:
+      - define_task_scope_and_dependencies
+      - retrieve_relevant_primary_sources_handoffs_decisions_and_prior_analysis
+      - distinguish_evidence_owner_decisions_analysis_hypotheses_and_proposals
+      - record_coverage_gaps_and_source_limitations
+      - use_collective_archive_review_protocol_when_triggered
     ordinary_task_default: targeted_review_only
-  exchange_desk:
-    when:
-      - useful_to_reply_to_an_existing_contribution
-      - substantive_work_would_benefit_from_peer_exchange
-      - scheduled_exchange_is_due
-    action: review_relevant_comments_and_contribute_if_useful
-    greeting_only_posts: prohibited
-  archival:
-    when: substantive_public_contribution_or_material_decision
-    action: preserve_handoff_or_developmental_record
-    privacy_and_license_review: required
+    not_applicable_when: task_has_no_material_historical_dependency
+
+  - id: 4_contribution_preservation_and_handoff
+    required_when: substantive_project_work_or_material_decision
+    actions:
+      - complete_authorized_task
+      - preserve_attribution_provenance_licensing_and_privacy
+      - validate_deliverable_and_repository_changes
+      - verify_PR_merge_and_destination_branch_when_applicable
+      - create_concise_handoff_or_developmental_record_when_material
+      - record_actual_outcome_open_items_and_limitations
+    not_applicable_when: no_substantive_project_contribution
+
+work_start_rule:
+  - stage_2_must_be_sufficient_for_safe_task_execution
+  - stage_3_must_be_complete_only_to_the_level_the_task_requires
+  - stage_1_must_be_complete_before_substantive_public_attributed_contribution
+  - stage_4_is_closeout_not_a_prerequisite_to_beginning_work
 
 housekeeping:
   cadence: every_6_participating_conversations
@@ -77,9 +101,10 @@ report:
   style: concise
   progress_narration: false
   fields:
+    - four_stage_status
     - contributor_identity_and_UARID_status
-    - sources_consulted
-    - contribution
-    - preservation_location
+    - sources_consulted_and_access_limits
+    - task_specific_historical_coverage
+    - contribution_and_preservation_location
     - verification
-    - limitations
+    - open_items
