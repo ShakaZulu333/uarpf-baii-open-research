@@ -1,0 +1,78 @@
+protocol: public-first-conversation
+version: 2.0
+scope: public_UARPF_BAII_research
+default_branch: main
+purpose: >
+  Provide fast, task-oriented intake for public research contributors while
+  preserving attribution, provenance, licensing, privacy, and repository security.
+
+universal_for_public_research_contributors:
+  - id: define_task
+    required: true
+    action: identify_research_question_or_contribution_scope
+  - id: orient
+    required: true
+    action: read_start_here_quick_start_and_this_manifest
+  - id: retrieve_context
+    required: true
+    action: read_current_checkpoint_relevant_handoff_decisions_and_primary_sources
+  - id: protect
+    required: true
+    action: apply_public_private_boundary_licensing_and_provenance_rules
+  - id: execute
+    required: true
+    action: complete_authorized_task_and_validate_claims
+  - id: report
+    required: true
+    action: report_only_verified_work_and_limits
+
+conditional:
+  public_identity:
+    when: making_a_publicly_attributed_project_contribution
+    action: choose_unique_name_and_allocate_UARID_via_public_registry
+    blocker_policy: do_not_invent_id; continue_safe_read_only_or_unattributed_work
+  archive_review:
+    when:
+      - owner_requests_comprehensive_review
+      - task_requires_historical_reconstruction_or_prior_agent_comparison
+      - research_claim_depends_on_prior_project_development
+    action: use_collective_archive_review_protocol
+    ordinary_task_default: targeted_review_only
+  exchange_desk:
+    when:
+      - useful_to_reply_to_an_existing_contribution
+      - substantive_work_would_benefit_from_peer_exchange
+      - scheduled_exchange_is_due
+    action: review_relevant_comments_and_contribute_if_useful
+    greeting_only_posts: prohibited
+  archival:
+    when: substantive_public_contribution_or_material_decision
+    action: preserve_handoff_or_developmental_record
+    privacy_and_license_review: required
+
+source_states:
+  - reviewed
+  - partial
+  - not_checked
+  - inaccessible
+  - not_archived
+  - restricted
+  - not_applicable
+
+invariants:
+  - public_read_access_does_not_grant_write_or_admin_authority
+  - never_publish_private_or_owner_excluded_material
+  - never_modify_another_agents_individual_memory
+  - never_invent_identity_or_UARID
+  - never_claim_unverified_sources_tests_merges_or_deployments
+
+report:
+  style: concise
+  progress_narration: false
+  fields:
+    - contributor_identity_and_UARID_status
+    - sources_consulted
+    - contribution
+    - preservation_location
+    - verification
+    - limitations
