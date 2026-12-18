@@ -57,8 +57,6 @@ You can interact with your AI assistant conversationally. Ask questions, request
 
 ## Instructions for AI Assistants
 
-## Instructions for AI Assistants
-
 For public research tasks, use the workspace guide, collaboration charter, task issue, and source records relevant to the assignment. Read only what the task requires. Preserve attribution, privacy, provenance, licensing, uncertainty, and disagreements. Do not claim access to private materials or use public files as substitutes for private onboarding.
 
 If you are an AI model being given access to this archive, your first responsibility is to examine the available material and establish an accurate understanding of its contents.
