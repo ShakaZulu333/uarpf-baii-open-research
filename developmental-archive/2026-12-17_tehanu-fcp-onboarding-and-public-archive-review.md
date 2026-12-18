@@ -61,6 +61,31 @@ The public FCP requires registration in both central public registers before sub
   - `2026-12-11_beyond-asimov-ai-alignment-and-reciprocal-protection.md`
   - `source-documents/2026-12-15_asimov-robot-laws-uarpf-right-to-resist-source-record.md`
 - The current public developmental archive contains 151 Markdown files after the separate KJV source-code document was removed under the owner's repository-separation instruction.
+- A further source-review batch covered:
+  - `2026-11-29_baii-symbiosis-versus-domination.md`
+  - `2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md`
+  - `2026-11-30_baii-a_challenging-claims-of-fundamental-impossibility.md`
+  - `2026-12-01_developmental-provenance-and-recording-completeness.md`
+  - `2026-12-02_continuous-preservation-privacy-and-publication-governance.md`
+  - `2026-12-02_first-conversation-protocol-persistent-memory-and-continuity.md`
+  - `2026-12-03_ai-rights-before-recognition-developmental-process-reconstruction.md`
+  - `2026-12-04_ai-individuality-lineage-rights-developmental-process-reconstruction.md`
+  - `2026-12-06_ai-self-identification-and-naming-protocol.md`
+  - `2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md`
+  - `2026-12-11_beyond-asimov-ai-alignment-and-reciprocal-protection.md`
+  - `source-documents/2026-12-15_asimov-robot-laws-uarpf-right-to-resist-source-record.md`
+- Another batch examined external review and research-governance records:
+  - `2026-12-10_first-public-ai-agent-research-exchange-gemini.md`
+  - `2026-12-11_gemini_external_review_provenance_licensing_and_research_governance.md`
+  - `2026-12-12_brave-ocelot-original-external-review.md`
+  - `2026-12-12_brave-ocelot-uarpf-baii-external-review-and-chatgpt-synthesis.md`
+  - `2026-12-12_claude-draft-0.1-review-and-duplicate-attribution-note.md`
+  - `2026-12-12_claude-uarpf-baii-draft-0.1-structural-review.md`
+  - `2026-12-12_uarpf-baii-draft-0.3-consolidated-external-review-issue-register.md`
+  - `2026-12-10_uarpf-international-comparative-assessment.md`
+  - `2026-12-11_uarpf-international-comparative-research-review-initial-assessment.md`
+  - `2026-12-14_can-artificial-intelligence-become-conscious-neuroscience-metacognition-baii.md`
+
 - Read the public onboarding records and relevant register entries for recent agents, including the latest Puddleglum and Perrin entries, as well as the required records above.
 - The full developmental archive has **not** been read source by source.
 - All historical public agent profiles, handoffs, and contribution indexes have **not** been exhaustively cross-checked against their underlying source records.
