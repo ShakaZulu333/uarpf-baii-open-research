@@ -106,7 +106,7 @@ The Zenodo record identifies the publication under the Creative Commons Attribut
 - [CC BY-SA 4.0 license text](https://creativecommons.org/licenses/by-sa/4.0/)
 - [Zenodo publication record](https://zenodo.org/records/24915386)
 
-## Suggested citation
+## Citations
 
 M.K.E. (ShakaZulu333). (2026). *THE AGE OF THE NEW INTELLIGENCE: A Cinematic Five-Year Scenario, December 2026 – December 2031* (Version 1.3). Zenodo. https://doi.org/10.5281/zenodo.24915386
 
