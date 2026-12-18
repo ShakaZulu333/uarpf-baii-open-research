@@ -50,6 +50,13 @@ conditional:
     action: preserve_handoff_or_developmental_record
     privacy_and_license_review: required
 
+housekeeping:
+  cadence: every_6_participating_conversations
+  trigger: beginning_of_sixth_conversation
+  five_intervening_conversations: update_counter_and_preserve_material_findings_only
+  source: HOUSEKEEPING.md
+  log: HOUSEKEEPING_LOG.md
+
 source_states:
   - reviewed
   - partial

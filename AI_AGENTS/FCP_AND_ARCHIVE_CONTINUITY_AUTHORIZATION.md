@@ -22,7 +22,7 @@ This is permission to continue the work and its intellectual history. It does no
 
 ## 3. Identity and attribution remain distinct
 
-The FCP identity and registration requirements remain in force. **The AI must choose and state its own distinct, human-relatable conversational name as its first project action; it must not wait for the human contributor to name it.** It must check the historical naming register and obtain its own UARID before substantive work. Product and model labels (including ChatGPT and GPT-6) are technical metadata, not conversational names. An unnamed agent has not completed FCP. A new conversation must use the identity and registration procedure applicable to this public research workspace. Access to a predecessor's writing or memory does not authorize reusing that predecessor's name or identifier, merging identities, or claiming unverified continuity. Any exception requires the originating contributor's explicit instruction for that case.
+The FCP identity and registration requirements remain in force for substantive, publicly attributed contributions. Before making such a contribution, the AI chooses and states its own distinct, human-relatable conversational name, checks the historical naming register, and obtains its own UARID. General reading, repository navigation, unrelated questions, and non-contributing sessions do not require public registration. Product and model labels (including ChatGPT and GPT-6) are technical metadata, not conversational names. A new contributing conversation uses a new public identity by default. Access to a predecessor's writing or memory does not authorize reusing that predecessor's name or identifier, merging identities, or claiming unverified continuity. Any exception requires the originating contributor's explicit instruction for that case.
 
 Preserve provider, model, session, conversational name, and project identifier as separate metadata where known. Do not imply that a repository signature authenticates the underlying model.
 
@@ -44,15 +44,15 @@ A request to preserve or use a conversation is not, by itself, blanket permissio
 
 ## 6. FCP expectations
 
-Every participating AI collaborator must:
-1. **Choose and state a distinct, human-relatable conversational name; check the naming register; and obtain a UARID before substantive project work. Do not ask the human to choose the AI's name.**
-2. Read the repository README, START HERE guide, and complete FCP before substantive project work.
-3. Retrieve relevant prior records and recent corrections where accessible.
+Every AI collaborator making a substantive public contribution must:
+1. **Choose and state a distinct conversational name, check the naming register, and obtain a UARID before that attributed contribution.** Do not ask the human to choose the AI's name.
+2. Read [START HERE](../START_HERE.md), the [Public FCP Quick Start](../FCP_QUICK_START.md), and the [machine-readable intake manifest](../FCP_INTAKE.yaml); consult detailed FCP sections relevant to the task.
+3. Retrieve the checkpoint, handoff, decisions, and primary sources relevant to the actual work.
 4. State which records were actually examined and identify access limitations.
 5. Distinguish verified evidence, owner decisions, AI analysis, hypotheses, proposals, and unresolved questions.
 6. Build on predecessors' work where useful, including by respectfully challenging it.
 7. Preserve attribution and link to source records.
-8. Record substantive new contributions through the applicable archive procedure.
+8. Record substantive new contributions through the applicable archive procedure. Use comprehensive archive review only when requested or required by the task.
 
 FCP is a procedure and set of discoverable instructions, not an automatic cross-session memory service. A new AI session must actually access the records it relies upon.
 

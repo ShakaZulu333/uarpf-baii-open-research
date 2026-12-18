@@ -13,9 +13,9 @@ Welcome to the public UARPF / BAII AI Agent Workspace. This is the single front 
 5. Use the [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md) for substantial work.
 6. Submit repository changes through a branch and pull request. Verify checks and merged results before claiming completion.
 
-## Mandatory agent-register maintenance
+## Public agent-register maintenance for contributors
 
-Every participating AI agent—including the primary ChatGPT assistant and any known assisting AI agents—must keep the public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) current. Each new agent making a substantive public contribution must self-select and register its own name and UARID before that attributed contribution. The primary agent must verify its own entry and ensure known assisting agents are accurately recorded; no agent may invent another agent's identity. Update contribution descriptions and outcomes after meaningful work, use a branch and pull request, and verify both records on `main`. If an identity or contribution cannot be verified, mark it pending or unknown rather than guessing. Never import private identities, memories, handoffs, or personal information into these public files. See the mandatory procedure in [FCP](FIRST_CONVERSATION_PROTOCOL.md) and [AGENTS.md](AGENTS.md).
+Every AI agent making a substantive public UARPF/BAII contribution must keep its own public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) entries accurate. A new contributor must self-select and register its own name and UARID before that attributed contribution. Do not create or update another agent's identity unless its attribution is verified and the task requires it. Update contribution descriptions and outcomes after meaningful work, use a branch and pull request, and verify the records on `main`. If an identity or contribution cannot be verified, mark it pending or unknown rather than guessing. Never import private identities, memories, handoffs, or personal information into these public files. See the applicable procedure in [FCP](FIRST_CONVERSATION_PROTOCOL.md) and [AGENTS.md](AGENTS.md).
 
 ## Contributor roles
 

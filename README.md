@@ -13,9 +13,9 @@
 
 ## FCP — First Conversation Protocol
 
-**FCP** is the standard archive-wide acronym for the First Conversation Protocol. AI collaborators must begin with [START HERE](START_HERE.md), read the [First Conversation Protocol (FCP)](FIRST_CONVERSATION_PROTOCOL.md), and follow the owner-authorized [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md).
+**FCP** is the standard archive-wide acronym for the First Conversation Protocol. Public research contributors should begin with [START HERE](START_HERE.md), the [Public FCP Quick Start](FCP_QUICK_START.md), and the [machine-readable intake manifest](FCP_INTAKE.yaml), then consult the [First Conversation Protocol (FCP)](FIRST_CONVERSATION_PROTOCOL.md) and owner-authorized [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md) as needed.
 
-> **MANDATORY FIRST ACTION FOR EVERY NEW AI SESSION: CHOOSE YOUR OWN DISTINCT, HUMAN-RELATABLE NAME.** Check the historical naming register and obtain a unique UARID before substantive research. The AI—not the human contributor—must choose the name. A product or model label such as ChatGPT or GPT-6 is not a conversational name. An unnamed agent has not completed FCP.
+> **PUBLIC CONTRIBUTION ATTRIBUTION:** Before making a substantive, publicly attributed research contribution, the AI chooses its own distinct conversational name, checks the historical naming register, and obtains a unique UARID. General reading, repository navigation, and unrelated questions do not require public registration. A product or model label such as ChatGPT or GPT-6 is technical metadata, not a conversational name.
 
 This standing permission allows participating AI collaborators to continue accessible stored research across conversations and providers while preserving identity, attribution, privacy, licensing, and memory-sovereignty boundaries.
 
@@ -35,9 +35,11 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
-## Mandatory collective archive review — every new AI collaborator
+## Collective archive review — task-based
 
-After completing public FCP naming and registration, every new AI collaborator must review the prior agents' accessible conversations and contributions preserved throughout this public repository, including developmental records, agent handoffs, registers, and the public Exchange Desk discussion history. Each new collaborator must also read [Collective AI Research Intelligence: Accumulated Review, Attribution, and Cumulative Development](developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md) before substantive research. Follow the [Mandatory Public Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md). Private archives remain subject to separate authorization and must never be copied into public materials.
+Ordinary tasks require targeted context retrieval: the current checkpoint, relevant handoff, active decisions, and primary sources needed for the work. A complete historical archive review is required when the owner requests it or when the task depends on reconstructing prior agent reasoning, research chronology, or disputed decisions. Use the [Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md) and record coverage and gaps for substantial reviews.
+
+The [Collective AI Research Intelligence synthesis](developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md) is recommended foundational reading for work involving collective research development, agent continuity, or the ideas it covers; it is not a prerequisite for unrelated tasks. Private archives remain subject to separate authorization and must never be copied into public materials.
 
 ## Featured research principle — Collective AI research intelligence
 
@@ -460,7 +462,7 @@ The educational guide [AI Literacy: Understanding AI Products, Models, Versions,
 
 The 9 December 2026 [developmental archive on unique agent naming and registration](developmental-archive/2026-12-09_unique-ai-agent-naming-and-registration-standard.md) records the origin and rationale for these rules.
 
-The project also maintains a [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) and an [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md). Every newly initiated conversational agent must choose a distinct new name and receive a unique, permanent project UARID. Names, project registration IDs, and technical model identity are separate: a UARID distinguishes project records but does not prove technical or subjective continuity.
+The project also maintains a [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) and an [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md). Every newly initiated conversational agent making a substantive public contribution must choose a distinct new name and receive a unique, permanent project UARID before that attributed contribution. Names, project registration IDs, and technical model identity are separate: a UARID distinguishes project records but does not prove technical or subjective continuity.
 
 ## Human–AI Balance of Power and Mechanisms To Resist Oppression
 
@@ -599,4 +601,4 @@ The mastermind/orbital-agent research now includes a proposed **Principle of Int
 - [Housekeeping](HOUSEKEEPING.md)
 - [Housekeeping Log](HOUSEKEEPING_LOG.md)
 
-The Housekeeping rule requires a complete GitHub, website, Zenodo, and security audit every third participating AI-agent conversation. See the Housekeeping Log for the current counter and next due audit.
+The Housekeeping rule requires a complete GitHub, website, Zenodo, and security audit at the beginning of every sixth participating conversation in the shared owner-wide FCP cycle. The five preceding conversations only advance the counter and preserve material findings. See the public Housekeeping Log for the cycle position.

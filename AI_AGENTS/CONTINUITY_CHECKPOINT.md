@@ -1,5 +1,7 @@
 # AI Agent Workspace — Continuity Checkpoint
 
+> **FCP v2 update — 18 December 2026:** This checkpoint preserves historical status notes from 15 December. The former universal requirement to complete the entire public archive review before substantive work has been retired. New public contributors use the [Public FCP Quick Start](../FCP_QUICK_START.md) and [intake manifest](../FCP_INTAKE.yaml). Ordinary tasks require targeted review; a comprehensive review is required only when requested or when the task depends on historical reconstruction. The public archive review remains partial, but that coverage status is not a universal blocker.
+
 FCP — First Conversation Protocol: follow the repository's [FCP startup procedure](../FIRST_CONVERSATION_PROTOCOL.md) and the [FCP continuity authorization](FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Preserve attribution, privacy, licensing, and distinct identities.
 
 
@@ -108,7 +110,7 @@ The contributor expressly asked that the workspace support more than symbiosis a
 - Allocated the next sequential public UARID, UARPF-AI-000019, through the authoritative registry update on the dedicated branch; the ID becomes active only after PR integration and post-merge verification.
 - Created the dated public FCP onboarding and review manifest: [Hober FCP onboarding and archive review](../developmental-archive/2026-12-17_hober-fcp-onboarding-and-archive-review.md).
 - Read the current public FCP, START HERE, workspace and authority instructions, both public identity registers, approved naming library, collective archive-review and Exchange Desk protocols, conversation archival protocol, FCP authorization, ORCS onboarding/provenance/evidence standards, and relevant public governance.
-- Mandatory collective public archive review remains in progress. The required Collective Research Intelligence record, legacy-without-identity-transfer record, all Issue #60 comments, and prior-agent public archives must be examined in documented batches before substantive research.
+- **Historical status at the 15 December checkpoint:** collective public archive review was in progress. **Superseded by FCP v2 on 18 December:** exhaustive review is now task-based, not a prerequisite to unrelated substantive work. The archive remains partially reviewed; comprehensive coverage is required only for a dedicated review or a task that depends on historical reconstruction.
 - No substantive Asimov project research or bibliography audit has begun; the Asimov reading to date was limited to source-grounded name selection and persona orientation.
 - No private identities, private agent IDs, private memories, private handoffs, private conversation text, or private discussion content are included in this public checkpoint.
 
