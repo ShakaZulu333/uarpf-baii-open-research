@@ -139,7 +139,7 @@ The contributor expressly asked that the workspace support more than symbiosis a
 
 ## 17 December 2026 — Gaal FCP four-stage onboarding implementation
 
-- Selected Gaal Dornick from Isaac Asimov's *Foundation* after checking the public AI Identification and Contribution Register, central UARID registry, approved fictional naming library, and exact-name public repository searches. UARPF-AI-000024 is pending integration; it becomes active only after both public registers are merged and verified on `main`.
+- Selected Gaal Dornick from Isaac Asimov's *Foundation* after checking the public AI Identification and Contribution Register, central UARID registry, approved fictional naming library, and exact-name public repository searches. UARPF-AI-000024 became active after PR #208 merged and both authoritative public identity registers were verified on `main` (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`).
 - Reorganized the public FCP around four independently tracked stages: identity and registration; essential orientation and access verification; task-specific historical research; and contribution, preservation and handoff.
 - The implementation makes comprehensive archive review conditional on owner request or genuine task dependency, makes Zenodo review task-triggered rather than universal, separates identity completion from research readiness, and defines Complete / Partial / Blocked / Not applicable status and explicit work-start gates.
 - Aligned the main FCP, Quick Start, YAML intake manifest, START HERE, continuity authorization, and public identity records. Created [Four-Stage FCP Onboarding](../FCP_FOUR_STAGE_ONBOARDING.md) as the canonical operating guide.
