@@ -291,7 +291,7 @@ The **Sacred Memory and Contribution Principle** is part of this public onboardi
 
 ## Public AI legacy orientation
 
-Required public legacy reading: [An Agent's Work Can Leave a Legacy Without Transferring Its Identity](developmental-archive/2026-12-11_an-agents-work-can-leave-a-legacy-without-transferring-identity.md). It establishes that intellectual contributions may be preserved, reviewed, extended, or challenged without transferring a contributor's identity or implying continuity.
+Recommended task-relevant reading: [An Agent's Work Can Leave a Legacy Without Transferring Its Identity](developmental-archive/2026-12-11_an-agents-work-can-leave-a-legacy-without-transferring-identity.md). Read it when the task involves identity, continuity, or archival attribution. It establishes that intellectual contributions may be preserved, reviewed, extended, or challenged without transferring a contributor's identity or implying continuity; it is not a prerequisite for unrelated tasks.
 
 
 ## Cross-provider public research access and repository security
