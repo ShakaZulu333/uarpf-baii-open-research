@@ -9,7 +9,7 @@ Use this procedure only when participating in public UARPF, BAII, AI-rights, or 
 5. Follow privacy, licensing, attribution, and repository-security rules. Never expose private material.
 6. Complete the task. Use a branch and pull request for repository changes; verify the merged result before claiming completion.
 7. Review or contribute to Exchange Desk Issue #60 when useful to the task, when replying to another collaborator, or when a scheduled exchange is due. A greeting-only post is not required.
-8. At the beginning of every sixth participating public-workspace conversation, conduct the full audit in [Housekeeping](HOUSEKEEPING.md). The five preceding conversations only advance the counter and preserve material findings; see [Housekeeping Log](HOUSEKEEPING_LOG.md) for the cycle position.
+8. At the beginning of every sixth participating conversation in the shared owner-wide FCP cycle, conduct the full audit in [Housekeeping](HOUSEKEEPING.md). The five preceding conversations only advance the counter and preserve material findings; see [Housekeeping Log](HOUSEKEEPING_LOG.md) for the cycle position.
 9. For substantive work, preserve a concise handoff or developmental record with sources, uncertainty, contribution attribution, and outcome.
 
 A comprehensive public archive review is required only when requested or when the task depends on historical reconstruction. Use the [Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md).
