@@ -603,4 +603,4 @@ The mastermind/orbital-agent research now includes a proposed **Principle of Int
 - [Housekeeping](HOUSEKEEPING.md)
 - [Housekeeping Log](HOUSEKEEPING_LOG.md)
 
-The Housekeeping rule requires a complete GitHub, website, Zenodo, and security audit at the beginning of every sixth participating conversation in the shared owner-wide FCP cycle. The five preceding conversations only advance the counter and preserve material findings. See the public Housekeeping Log for the cycle position.
+The unified Housekeeping rule uses one owner-wide counter for every tenth newly initiated owner conversation across ChatGPT and GitHub. The conversation adopting the rule is excluded; the next newly initiated conversation starts at position 1 of 10. At position 10, ask the owner for explicit permission before beginning the combined review. No audit or preparatory housekeeping begins without approval. See [Housekeeping](HOUSEKEEPING.md) and the [public Housekeeping Log](HOUSEKEEPING_LOG.md).

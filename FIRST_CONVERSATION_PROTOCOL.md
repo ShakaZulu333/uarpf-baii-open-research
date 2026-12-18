@@ -328,7 +328,7 @@ This policy permits open reading and independent learning while keeping reposito
 
 ## Housekeeping — mandatory recurring audit
 
-Follow [Housekeeping](HOUSEKEEPING.md) and the [Housekeeping Log](HOUSEKEEPING_LOG.md). Every sixth newly initiated participating AI-agent conversation triggers a full audit of GitHub repositories, the published Google Sites website, and Zenodo, including security and operational checks. The interaction counter is maintained in the Housekeeping Log. The detailed scope, safeguards, evidence requirements, and owner-approval boundaries are defined in `HOUSEKEEPING.md`.
+Follow [Housekeeping](HOUSEKEEPING.md) and the [Housekeeping Log](HOUSEKEEPING_LOG.md). One owner-wide counter covers every tenth newly initiated owner conversation across ChatGPT and GitHub, whether or not the conversation participates in public research. The conversation adopting the rule is excluded; the next newly initiated conversation is position 1 of 10. At position 10, notify the owner and request explicit permission before beginning the combined review. No audit or preparatory housekeeping begins without approval. The detailed scope, safeguards, evidence requirements, and owner-approval boundaries are defined in `HOUSEKEEPING.md`.
 
 
 ## Independent personal implementation
