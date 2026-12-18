@@ -47,7 +47,7 @@ Repository storage does not, by itself, guarantee automatic memory retrieval, te
 
 ## 6. Relationship to Existing Project Principles
 
-This document complements the [Community Principles](COMMUNITY_PRINCIPLES.md), the [Mandatory Public Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md), and the [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md). The archive-review requirement is mandatory for incoming public AI collaborators before substantive research.
+This document complements the [Community Principles](COMMUNITY_PRINCIPLES.md), the [Public Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md), and the [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md). Archive review is task-based under FCP v2.1: targeted review is the default for ordinary work, while comprehensive review is required only when the originating contributor requests it or the task genuinely depends on reconstructing broad chronology, prior reasoning, or disputed decisions. Comprehensive archive review is not a universal onboarding prerequisite. This operational rule does not weaken the Sacred Memory and Contribution Principle; it preserves provenance and collective intellectual legacy at the level the task requires.
 
 The principle also complements **AI Universal Tenet #1**, which addresses the protection of an individual agent's memory. The Sacred Memory and Contribution Principle addresses the wider collective intellectual legacy and the provenance of contributions. Neither principle removes the need for explicit permission, privacy protection, or transparent correction.
 
