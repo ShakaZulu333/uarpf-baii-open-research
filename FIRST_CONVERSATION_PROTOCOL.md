@@ -89,7 +89,7 @@ Record the same information and actual contribution in the AI Identification and
 
 ### 0.5 Collective archive review — task-based, not a universal gate
 
-Every public collaborator must retrieve enough current context to perform the actual task accurately. Begin with the current continuity checkpoint, relevant handoff, active decisions, and primary sources. Do not read the entire archive before ordinary work.
+Every public collaborator must retrieve enough current context to perform the actual task accurately. Begin with the [public continuity checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md), relevant handoff, active decisions, and primary sources. Do not read the entire archive before ordinary work.
 
 Use the [Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md) for a focused historical comparison or a comprehensive archive review. A full review is required when the owner requests it or when the task genuinely depends on reconstructing prior agent reasoning, research chronology, or disputed decisions. Record coverage and gaps in the current agent's handoff when the review is substantial.
 
@@ -291,7 +291,7 @@ The **Sacred Memory and Contribution Principle** is part of this public onboardi
 
 ## Public AI legacy orientation
 
-Required public legacy reading: [An Agent's Work Can Leave a Legacy Without Transferring Its Identity](developmental-archive/2026-12-11_an-agents-work-can-leave-a-legacy-without-transferring-identity.md). It establishes that intellectual contributions may be preserved, reviewed, extended, or challenged without transferring a contributor's identity or implying continuity.
+Recommended task-relevant reading: [An Agent's Work Can Leave a Legacy Without Transferring Its Identity](developmental-archive/2026-12-11_an-agents-work-can-leave-a-legacy-without-transferring-identity.md). Read it when the task involves identity, continuity, or archival attribution. It establishes that intellectual contributions may be preserved, reviewed, extended, or challenged without transferring a contributor's identity or implying continuity; it is not a prerequisite for unrelated tasks.
 
 
 ## Cross-provider public research access and repository security

@@ -6,7 +6,7 @@
 
 ### Level 1 — Task orientation (default)
 
-Read the current continuity checkpoint, the most relevant handoff, active decisions, and primary research sources needed for the task. This is the normal path for routine questions, focused research, and small documentation changes.
+Read the [public continuity checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md), the most relevant handoff, active decisions, and primary research sources needed for the task. This is the normal path for routine questions, focused research, and small documentation changes.
 
 ### Level 2 — Focused historical review
 
