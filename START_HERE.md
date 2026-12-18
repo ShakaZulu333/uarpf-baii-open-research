@@ -58,6 +58,10 @@ Your AI assistant can help you:
 
 You can interact with your AI assistant conversationally. Ask questions, request explanations, or ask it to summarize particular sections.
 
+## Adapting the FCP for your own ChatGPT account
+
+Readers who want to build a first-conversation routine for their own accounts can use the independent [Personal FCP Implementation Guide](PERSONAL_FCP_IMPLEMENTATION_GUIDE.md). It explains how to organize private continuity records, define onboarding stages, establish privacy boundaries, and choose an optional housekeeping cadence. It does not grant access to this project's private environment or impose the owner's private procedures.
+
 ## Instructions for AI Assistants
 
 ## Four-stage FCP onboarding
