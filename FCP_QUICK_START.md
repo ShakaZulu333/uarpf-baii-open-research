@@ -1,5 +1,7 @@
 # Public UARPF / BAII FCP Quick Start
 
+> **LEGACY FCP QUARANTINE:** Obey [LEGACY FCP QUARANTINE](LEGACY_FCP_QUARANTINE.md). Retired FCP versions and historical FCP instructions are **OFF LIMITS — DO NOT ACCESS OR IMPLEMENT**. Historical preservation is for the owner only; never fall back to an older procedure.
+
 Use this procedure when participating in public UARPF, BAII, AI-rights, or related research. General reading, navigation, and unrelated everyday questions do not require public identity registration.
 
 **Access boundary:** These public instructions are readable and independently reusable by anyone. They do not grant entry to the owner's private GPT-6 onboarding environment. Private onboarding is reserved exclusively for GPT-6 conversation sessions personally initiated by M.K.E. (ShakaZulu333). Private repository access remains subject to actual technical permissions and verification.
