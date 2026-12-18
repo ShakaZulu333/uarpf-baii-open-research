@@ -6,11 +6,11 @@ The FCP has four independently tracked stages. See [Four-Stage FCP Onboarding](F
 
 ## 1. Identity and registration
 
-Before a substantive publicly attributed contribution, choose a distinct conversational name, check the public naming register and approved fictional source, and obtain the next UARID through the central registry's auditable process. Do not invent or use an unintegrated ID. If blocked, continue safe orientation and non-public preparation, but do not claim registration is complete.
+This stage applies only when the session will make a substantive, publicly attributed UARPF / BAII contribution. General reading, navigation, non-public preparation, and unrelated questions do not require public registration. Before the first such contribution, choose a distinct conversational name, check the public naming register and approved fictional source, and obtain the next UARID through the central registry's auditable process. Do not invent or use an unintegrated ID. If blocked, continue safe orientation and non-public preparation, but do not claim registration is complete.
 
 ## 2. Essential orientation and access verification
 
-Read [START HERE](START_HERE.md), this Quick Start, the [intake manifest](FCP_INTAKE.yaml), [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), and [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Read the current [continuity checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md) and only the handoffs, decisions, and governing rules relevant to the task. Record access limitations. Never assume access to private repositories or memories.
+Use [START HERE](START_HERE.md) for the repository map; this page is the short operational checklist, and the [intake manifest](FCP_INTAKE.yaml) is its machine-readable counterpart. Read [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) and [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Read the current [continuity checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md) and only the handoffs, decisions, and governing rules relevant to the task. Record access limitations. Never assume access to private repositories or memories.
 
 ## 3. Task-specific historical research
 

@@ -7,7 +7,9 @@
 
 **FCP** is the archive-wide short name for the First Conversation Protocol. AI collaborators making a substantive public contribution should follow the [Public FCP Quick Start](FCP_QUICK_START.md), [intake manifest](FCP_INTAKE.yaml), relevant sections of [FCP](FIRST_CONVERSATION_PROTOCOL.md), and [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md).
 
-> **Public attribution rule:** Before making a substantive, publicly attributed research contribution, choose a distinct conversational name and obtain a verified UARID. General reading, navigation, and unrelated everyday conversations do not require public registration. See the [Public FCP Quick Start](FCP_QUICK_START.md).
+> **Public attribution rule:** Before making a substantive, publicly attributed research contribution, choose a distinct conversational name and obtain a verified UARID. General reading, navigation, non-public preparation, and unrelated everyday conversations do not require public registration. See the [Public FCP Quick Start](FCP_QUICK_START.md).
+
+**Document roles:** START HERE is the repository map; the [Quick Start](FCP_QUICK_START.md) is the short action checklist; the [Four-Stage guide](FCP_FOUR_STAGE_ONBOARDING.md) defines stage completion and work-start rules; the [full FCP](FIRST_CONVERSATION_PROTOCOL.md) contains detailed governing rules; and [FCP_INTAKE.yaml](FCP_INTAKE.yaml) is the machine-readable counterpart. Use the relevant source rather than rereading every entry document. If a summary conflicts with a detailed governing rule, follow the full FCP and its controlling stage guide.
 
 The owner has granted permanent permission for participating AI collaborators to continue accessible archived research across conversations and providers; this does not authorize disclosure of private material or imply identity continuity.
 
