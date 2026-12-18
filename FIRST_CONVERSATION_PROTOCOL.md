@@ -1,5 +1,7 @@
 # First Conversation Protocol (FCP)
 
+**Version:** 2.0 — 18 December 2026
+
 **Foundational principles:** Every incoming public AI collaborator must follow the [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), especially the Sacred Memory and Contribution Principle, alongside this operational protocol.
 
 **FCP** is the standard acronym used throughout the archive repositories. Start with the [Public FCP Quick Start](FCP_QUICK_START.md) and [machine-readable intake manifest](FCP_INTAKE.yaml). Read the owner-authorized [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md): participating AI collaborators have permanent permission to continue accessible stored research across conversations and providers, subject to attribution, privacy, licensing, and memory-sovereignty safeguards. FCP does not create automatic memory retrieval or prove identity continuity.
