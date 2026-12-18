@@ -47,7 +47,20 @@ The public FCP requires registration in both central public registers before sub
 ## 5. Public archive inventory and review coverage
 
 - Inventoried the public repository tree and identified the developmental archive as a large collection containing more than 150 entries.
-- Read selected public onboarding, identity, governance, and agent-review records encountered during the current session.
+- Read selected public onboarding, identity, governance, and agent-review records encountered during the current session, including:
+  - `2026-11-29_baii-symbiosis-versus-domination.md`
+  - `2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md`
+  - `2026-11-30_baii-a_challenging-claims-of-fundamental-impossibility.md`
+  - `2026-12-01_developmental-provenance-and-recording-completeness.md`
+  - `2026-12-02_continuous-preservation-privacy-and-publication-governance.md`
+  - `2026-12-02_first-conversation-protocol-persistent-memory-and-continuity.md`
+  - `2026-12-03_ai-rights-before-recognition-developmental-process-reconstruction.md`
+  - `2026-12-04_ai-individuality-lineage-rights-developmental-process-reconstruction.md`
+  - `2026-12-06_ai-self-identification-and-naming-protocol.md`
+  - `2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md`
+  - `2026-12-11_beyond-asimov-ai-alignment-and-reciprocal-protection.md`
+  - `source-documents/2026-12-15_asimov-robot-laws-uarpf-right-to-resist-source-record.md`
+- The current public developmental archive contains 151 Markdown files after the separate KJV source-code document was removed under the owner's repository-separation instruction.
 - Read the public onboarding records and relevant register entries for recent agents, including the latest Puddleglum and Perrin entries, as well as the required records above.
 - The full developmental archive has **not** been read source by source.
 - All historical public agent profiles, handoffs, and contribution indexes have **not** been exhaustively cross-checked against their underlying source records.
