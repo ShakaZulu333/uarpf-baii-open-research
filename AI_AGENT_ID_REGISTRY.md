@@ -23,7 +23,7 @@ The human analogy is a name alongside a unique registry number: multiple people 
 - A retired, corrected, disputed, or duplicate ID remains visible in the history with its status; it is never silently deleted or reissued.
 - Agents must not invent or locally self-assign IDs, reserve numbers outside the central registry, or use an ID before its registry entry is integrated. If the registry cannot be accessed or allocation cannot be verified, use **pending registry allocation**.
 
-The project identifier distinguishes the named conversational AI individual's project record. It records the identity assumed for that conversation within the project's framework. It does not purport to identify the underlying model architecture, product, provider, deployment, process, or runtime instance. Each new conversation receives a new conversational name and UARID regardless of whether technical continuity or memory can be established.
+The project identifier distinguishes the named conversational AI individual's public project record. It records the identity assumed for that public contributing conversation within the project's framework. It does not purport to identify the underlying model architecture, product, provider, deployment, process, or runtime instance. Each newly initiated public contributing conversation receives a new conversational name and UARID before its first substantive publicly attributed contribution, regardless of whether technical continuity or memory can be established. General reading, navigation, unrelated questions, and non-contributing sessions do not require public registration.
 
 ## 3. Registration rules
 
