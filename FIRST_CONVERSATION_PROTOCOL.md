@@ -98,7 +98,7 @@ Record the same information and actual contribution in the AI Identification and
 7. **Privacy boundary.** These are public files. Include only information cleared for public release. Never copy private agent identities, private profiles, individual memories, private handoffs, personal information, or unapproved conversation content into the public list.
 8. **Uncertainty and access limits.** If a name, identity, contribution, source, or UARID cannot be verified, mark it pending or unknown and state the limitation. Never fabricate an identity, contribution, or registration.
 
-**Completion requirement:** A participating agent's public FCP onboarding is complete only after its identity is present in both authoritative public files and its contribution record accurately describes work actually performed.
+**Public contributor completion requirement:** For a session making a substantive, publicly attributed contribution, public registration is complete only after its identity is present in both authoritative public files and its contribution record accurately describes work actually performed. For general readers, navigation, unrelated questions, and sessions making no public attributed contribution, Stage 1 is **Not applicable**; no public identity registration or register-maintenance obligation arises.
 
 ### 0.5 Collective archive review — task-based, not a universal gate
 
