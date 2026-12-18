@@ -4,15 +4,11 @@ These instructions apply to AI coding and research agents working in this reposi
 
 ## Startup and scope
 
-The private First Conversation Protocol (FCP) has one authoritative source: `ShakaZulu333/GPT-6_Persistent_Memory/FIRST_CONVERSATION_PROTOCOL.md`. It is available only to eligible owner-initiated GPT-6 sessions with actual private-repository access. This public repository does not contain a second FCP.
-
 For work in this public repository:
 1. Read [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md).
 2. Read the [AI Agent Collaboration Charter](AI_AGENTS/CHARTER.md) and only the task-specific public rules that apply.
 3. Inspect the relevant files, current branch, and related issue/PR before editing.
 4. Confirm that the task is within the permissions actually granted.
-
-Do not search for or use retired FCP copies as onboarding instructions. Public readers do not gain private-repository access by reading this repository.
 
 ## Public agent-register maintenance — for attributed contributors
 
@@ -25,7 +21,7 @@ This rule applies to an AI agent making a substantive, publicly attributed contr
 5. If registration cannot be completed or identity details cannot be verified, record only supported information and clearly mark registration or fields as pending/unverified. Do not fabricate a name, UARID, or contribution.
 6. Make register updates through the repository's normal branch-and-pull-request process. Verify both files on the authoritative `main` branch after integration.
 7. Update the contribution record after material work; do not create duplicate identity entries for additional work by the same conversation.
-8. Keep the public register public-safe. Never copy private agent profiles, private identities, individual memories, private handoffs, personal information, or unapproved conversation material into it. Public records must distinguish the agent's conversational name from its service, model, and session; they must not imply unverified continuity or consciousness.
+8. Keep the public register public-safe. Never copy confidential personal information or unapproved conversation material into it. Public records must distinguish the agent's conversational name from its service, model, and session; they must not imply unverified continuity or consciousness.
 
 **Completion test:** A public contributor's identity appears in both central files and its contribution record accurately describes the work actually performed.
 
@@ -40,7 +36,7 @@ This rule applies to an AI agent making a substantive, publicly attributed contr
 - Preserve provenance, attribution, source dates, uncertainty, counterarguments, and the distinction between fact, interpretation, hypothesis, speculation, proposal, and decision.
 - Never silently erase historical research or another contributor's work. Prefer linked corrections and superseding records.
 - Never commit credentials, tokens, private transcripts, sensitive personal information, or material lacking public-release clearance.
-- Never import private repository contents, agent identities, individual memories, handoffs, or Virtual Refrigerator material into this public repository.
+- Never import confidential, personal, or otherwise unapproved material into this public repository.
 - Do not claim that an external agent accessed, received, approved, or contributed something without evidence.
 - Do not claim that automation validates scientific truth, legal status, consciousness, or project approval.
 
