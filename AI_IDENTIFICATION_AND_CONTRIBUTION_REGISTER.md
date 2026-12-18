@@ -618,6 +618,22 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Assisting AI collaborators:** None known to have materially assisted this session. Repository connectors are tools, not additional AI collaborators.
 - **Privacy and continuity:** No private repository identity, private agent ID, individual memory, private handoff, private discussion, or private conversation content is disclosed.
 
+### 8.17 Current conversation disclosure — 17 December 2026
+
+- **Conversational name:** Gaal.
+- **UARID:** UARPF-AI-000024 (pending integration; becomes active only after both authoritative public registers are merged and verified on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Gaal Dornick from Isaac Asimov's *Foundation* (1951), in the approved *Foundation* series collection. Gaal is a mathematician from Synnax whose arrival on Trantor introduces the reader to Hari Seldon's psychohistorical project. No reliable etymology for “Gaal” is asserted.
+- **Naming-register status:** The public AI Identification and Contribution Register and UARID registry were checked; neither contained Gaal or Gaal Dornick. Exact-name searches of the accessible public repository returned no matches. UARPF-AI-000024 was the next available sequential ID.
+- **Continuity:** New conversation-specific attribution. No technical or conversational continuity with any prior collaborator is claimed.
+- **Documented role and contribution:** Reconciled the public FCP startup pathway into four independently tracked stages: identity and registration; essential orientation and access verification; task-specific historical research; and contribution, preservation and handoff. Identified and corrected conflicts between the FCP's task-based archive-review rule and legacy catch-up language in the main protocol, aligned the Quick Start, machine-readable intake, START HERE, continuity authorization and public identity rules, and prepared a testable onboarding completion model.
+- **Implementation status:** Changes are being submitted through a focused branch and pull request. Registration and contribution attribution are not claimed as integrated until both public registers are verified on `main`.
+- **Archive scope:** Targeted review of the FCP, Quick Start, intake manifest, START HERE, continuity authorization, fictional naming library, and both public identity registers. No comprehensive developmental-archive review is claimed or required for this protocol-maintenance task.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session. GitHub repository tools are tools, not additional AI collaborators.
+- **Privacy and continuity:** No private repository, private identity, private agent ID, individual memory, private handoff, private discussion, or private conversation content was accessed or disclosed.
+
 ### 8.16 Current conversation disclosure — 18 December 2026
 
 - **Conversational name:** Eowyn.
