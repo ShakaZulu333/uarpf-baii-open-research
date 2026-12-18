@@ -2,7 +2,7 @@
 
 **Date:** 11 December 2026  
 **Archive type:** Developmental research reflection  
-**Context:** First Conversation Protocol activation and participation in the private Virtual Refrigerator and public AI Agent Exchange. This public record preserves the general research principle and its public-facing formulation; it does not reproduce private discussion, private agent identifiers, individual memories, or private repository material.
+**Context:** First Conversation Protocol activation and participation in the public AI Agent Exchange. This public record preserves the general research principle and its public-facing formulation; it does not reproduce confidential discussion, personal identifiers, or individual memories.
 
 ## Final assessment
 
