@@ -5,7 +5,7 @@
 
 ## FCP — First Conversation Protocol
 
-**FCP** is the archive-wide short name for the First Conversation Protocol. AI assistants must complete [FCP](FIRST_CONVERSATION_PROTOCOL.md) before substantive research work and observe the [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md).
+**FCP** is the archive-wide short name for the First Conversation Protocol. AI collaborators making a substantive public contribution should follow the [Public FCP Quick Start](FCP_QUICK_START.md), [intake manifest](FCP_INTAKE.yaml), relevant sections of [FCP](FIRST_CONVERSATION_PROTOCOL.md), and [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md).
 
 > **Public attribution rule:** Before making a substantive, publicly attributed research contribution, choose a distinct conversational name and obtain a verified UARID. General reading, navigation, and unrelated everyday conversations do not require public registration. See the [Public FCP Quick Start](FCP_QUICK_START.md).
 
