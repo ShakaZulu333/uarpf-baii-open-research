@@ -2,16 +2,18 @@
 
 **Status:** Standing operational rule  
 **Adopted:** 15 December 2026  
-**Cadence amended:** 18 December 2026 — every sixth participating AI-agent conversation  
+**Cadence amended:** 18 December 2026 — every tenth newly initiated owner conversation, using one universal shared counter  
 **Scope:** All public GitHub repositories owned by ShakaZulu333, the public GitHub Pages website, the public Google Sites website, and the owner's public Zenodo records.
 
-## 1. Trigger — every sixth participating AI-agent conversation
+## 1. Trigger — every tenth newly initiated owner conversation
 
-Every newly initiated AI-agent conversation/session that participates in the UARPF–BAII research environment counts as one interaction. Count conversations, not individual messages within a conversation. Each session must check and update `HOUSEKEEPING_LOG.md` as part of FCP onboarding.
+Count every newly initiated conversation personally initiated by the owner, whether or not it participates in a GitHub project. Count conversations, not messages. Use one shared universal counter across ChatGPT and GitHub work; do not maintain separate counters.
 
-A full Housekeeping audit is mandatory at the **sixth conversation in each six-conversation cycle**. The audit is due at the beginning of that sixth conversation, before ordinary substantive project work where practical. The five preceding conversations update the counter and preserve material findings only; they do not repeat the full audit. If the counter or log is unavailable, disclose the gap and reconstruct it from accessible session-arrival records; do not invent a count. If the ordinal cannot be reconciled, use an explicitly unnumbered cycle position rather than guessing.
+At position **10 of 10**, notify the owner and ask: “Housekeeping is due. Do I have your permission to begin the combined GitHub and ChatGPT continuity review?” **Do not begin, prepare, or perform any audit until the owner explicitly approves.** Silence, ambiguity, or an ordinary task request is not consent. If the owner declines, skip that cycle and restart the next new conversation at position 1 of 10. If permission is pending or unclear, remain stopped. If the counter is unavailable, say so; never guess or perform automatic catch-up.
 
-**Cadence transition (18 December 2026):** The prior every-third rule is retired; historical audit records remain unchanged. The public interaction ordinal is currently unresolved in the public Housekeeping Log. The current streamlining session is recorded as cycle position **1 of 6** without assigning an absolute historical interaction number. The next full public housekeeping audit is due at the sixth subsequent counted public-workspace session in this new cycle. Do not infer or fabricate missing ordinals.
+The conversation that adopted this universal rule is excluded. The next newly initiated conversation is position **1 of 10**. Ordinary assigned work continues between housekeeping intervals; FCP onboarding does not itself authorize housekeeping.
+
+**Universal-cycle baseline (18 December 2026):** Earlier every-third and every-sixth schedules are retired; historical audit records remain unchanged. The adopting conversation is excluded. The next newly initiated owner conversation is position **1 of 10**. Position 10 triggers a request for explicit permission; no audit begins automatically. Do not infer or fabricate missing ordinals.
 
 ## 2. Required audit scope
 
@@ -58,4 +60,4 @@ For each audit:
 
 A Housekeeping cycle is complete only when the required audit scope has been checked or each uncompleted area is explicitly recorded with its reason, safe fixes are verified, and owner decisions are clearly separated from agent-executable work.
 
-**Standing rule:** Every sixth participating AI-agent conversation triggers a complete audit of all public GitHub repositories, the public Google Sites website, and the owner's public Zenodo records, including security and operational checks.
+**Standing rule:** One universal counter covers every tenth newly initiated owner conversation across ChatGPT and GitHub. At position 10, ask permission before the combined continuity review; do not start without explicit approval.
