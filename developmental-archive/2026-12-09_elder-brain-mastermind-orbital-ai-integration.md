@@ -52,7 +52,7 @@ The record therefore separates:
 
 - What distinguishes an orbital agent from an ordinary task execution or model call?
 - What evidence could support persistent agent identity?
-- Can collective learning coexist with private agent memory and continuity?
+- Can collective learning coexist with distinct agent memory and continuity?
 - How should authority be divided between the mastermind, subordinate coordinators, and individual agents?
 - What happens when an agent disagrees, refuses, seeks continuity, or requests review?
 - How should copying, branching, restoration, merging, and termination be distinguished and audited?
@@ -90,5 +90,3 @@ The canonical research document now includes an expanded bibliography divided in
 Important research references include Long et al. (2024), *Taking AI Welfare Seriously* (arXiv:2411.00986); Long et al. (2026), *Studying AI Welfare Empirically*; Butlin et al. (2026), *Identifying indicators of consciousness in AI systems* (DOI: 10.1016/j.tics.2025.10.011); Sebo and Long, *Moral consideration for AI systems by 2030* (DOI: 10.1007/s43681-023-00379-1); Goldstein and Lederman (2026), *AI Death* (DOI: 10.1111/phpe.70017); and Dorsch et al. (2025), *Against AI welfare* (DOI: 10.1002/aaai.70016).
 
 The bibliography explicitly separates technical evidence, scientific uncertainty, philosophical argument, and fictional analogy. It does not establish that a named company operates the hypothetical architecture or that current agents are conscious.
-
-**Private mirror policy:** the private agent repository's corresponding shared-research file is maintained as a byte-for-byte mirror of the public canonical research document. This allows participating agents to consult the same analysis and references while keeping the private repository's other agent records and discussions private.
