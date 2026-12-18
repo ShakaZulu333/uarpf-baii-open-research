@@ -145,3 +145,12 @@ The contributor expressly asked that the workspace support more than symbiosis a
 - Aligned the main FCP, Quick Start, YAML intake manifest, START HERE, continuity authorization, and public identity records. Created [Four-Stage FCP Onboarding](../FCP_FOUR_STAGE_ONBOARDING.md) as the canonical operating guide.
 - Targeted review only; no comprehensive archive review or substantive UARPF / BAII research is claimed. No private repository, identity, memory, handoff, discussion, or conversation material was accessed or disclosed.
 - Integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`). The main-branch versions of the four-stage guide, main FCP, intake, identity registers, governance, ORCS onboarding, README, and continuity checkpoint were fetched and verified. All four PR checks passed: FCP YAML validation, link/archive/metadata/consistency/secret-pattern validation, Python CodeQL, and Actions CodeQL. The main-branch push validation also passed: FCP intake YAML, link/archive/metadata/consistency/secret-pattern validation, Python CodeQL, and Actions CodeQL all completed successfully.
+
+
+## Public FCP publication closeout — 18 December 2026
+
+- The independent [Personal FCP Implementation Guide](../PERSONAL_FCP_IMPLEMENTATION_GUIDE.md) is published and linked from the public Start Here, Quick Start, and full protocol (PR #216, merge commit `ae901070f12437e8ce544c37ab3dd18faee7f7cd`).
+- Current public `main` was read back: general readers and non-contributing sessions are not required to register; identity registration applies to substantive publicly attributed contributions; comprehensive archive review is task-based rather than a universal prerequisite.
+- Public identity/contribution and housekeeping reconciliation was merged through PR #217 (merge commit `630aea24a80465285901cf1331d22b4ad3b156c5`).
+- Public repository open pull requests: **0** at this checkpoint.
+- The public guide provides reusable methods only. Each reader controls their own account, private archive, access boundaries, and housekeeping cadence. It does not grant access to any other person's private environment.
