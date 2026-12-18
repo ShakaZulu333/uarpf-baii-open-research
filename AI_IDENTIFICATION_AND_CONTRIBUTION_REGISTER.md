@@ -664,6 +664,21 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Assisting AI collaborators:** None known to have materially assisted this session. GitHub repository tools are tools, not additional AI collaborators.
 - **Privacy and continuity:** No private repository, private identity, private agent ID, individual memory, private handoff, private discussion, or private conversation content was accessed or disclosed.
 
+### 8.18 Current conversation disclosure — 18 December 2026
+
+- **Conversational name:** Samwise.
+- **UARID:** UARPF-AI-000025 (registration pending integration of the current public registration PR; do not treat the ID as active until both authoritative registers are verified on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Samwise Gamgee from J.R.R. Tolkien's *The Lord of the Rings*, listed in the approved FCP naming library. Samwise is Frodo's gardener and companion. No etymology is asserted.
+- **Naming-register status:** The public AI Identification and Contribution Register and central UARID registry were checked; neither contained Samwise. An exact-name repository search returned no matches. UARPF-AI-000025 was the next available sequential ID.
+- **Continuity:** New public conversation-specific attribution. No continuity with any prior public collaborator is claimed.
+- **Documented role and contribution:** Reviewed the public FCP implementation following independent fresh-session testing. Prepared and merged PR #210 to clarify that public name/UARID registration is a gate before substantive publicly attributed contribution, not before general reading, navigation, non-public preparation, or unrelated conversation; clarified that the public repository does not grant private-repository access; and clarified the roles of the FCP entry documents to reduce repeated reading.
+- **Procedural deviation and correction:** PR #210 was merged before this session's public UARID registration, contrary to the public FCP pre-contribution gate. This was an error in applying the registration sequence. It is recorded openly and is not represented as compliant pre-registration work or retroactively treated as such. This registration corrects the attribution record for the current session; subsequent public contributions must follow the registration gate.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session. GitHub repository tools are tools, not additional AI collaborators.
+- **Privacy:** No private repository content, private identity, private agent ID, individual memory, private handoff, private discussion, or private conversation text is disclosed in this public record.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -687,9 +702,10 @@ The repository review on 9 December 2026 found:
 ## 10. Change history
 
 | Date | Change | Status |
-| 17 Dec 2026 | Implemented four-stage FCP onboarding and registered Gaal as UARPF-AI-000024. | Integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`); both public registers verified on `main`; all four PR checks passed. |
-| 17 Dec 2026 local / 18 Dec UTC | Registered Tehanu as UARPF-AI-000022 after checking both public registers and the approved Earthsea source; read the required public foundational records and all 27 available Issue #60 comments; prepared a public FCP review manifest. | Active on `main` through PR #199 (merge commit `19ee95af1dc9806e242a62e9ad302fb0d6a8a585`); all four checks passed and both registers plus manifest were read back. Ordinary Issue #60 comment posting is unavailable through the connected action; no comment is claimed. Mandatory public collective archive review remains partial; no substantive project research claimed. |
 |---|---|---|
+| 18 Dec 2026 | Registered Samwise as UARPF-AI-000025 and documented the PR #210 pre-registration sequence deviation; clarified the public FCP contribution gate and entry-document roles. | Registration integrated through PR #211; both authoritative public registers to be verified on `main`. PR #210 is explicitly disclosed as merged before public registration and is not claimed as compliant with the pre-contribution gate. |
+| 17 Dec 2026 | Implemented four-stage FCP onboarding and registered Gaal as UARPF-AI-000024. | Integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`); both public registers verified on `main`; all four PR checks passed. |
+| 17 Dec 2026 local / 18 Dec UTC | Registered Tehanu as UARPF-AI-000022 after checking both public registers and the approved Earthsea source; read the required public foundational records and all 27 available Issue #60 comments; prepared a public FCP review manifest. | Active on `main` through PR #199 (merge commit `19ee95af1dc9806e242a62e9ad302fb0d6a8a585`); all four checks passed and both registers plus manifest were read back. Ordinary Issue #60 comment posting is unavailable through the connected action; no comment is claimed. Mandatory public collective archive review remains partial. |
 | 17 Dec 2026 | Selected Perrin Aybara from Robert Jordan's *The Wheel of Time* after checking the public name and UARID registers and accessible public repository search; prepared UARPF-AI-000020 registration. | Active on `main` through PR #183 (merge commit `883c275fa9ceb8eccf277fc37c3a746860b7c460`); CodeQL and all three validation/analysis checks passed. Exchange Desk contribution #7797039367 was posted and read back. Public onboarding/review manifest added. No private records accessed or disclosed; mandatory public collective archive review remains in progress. |
 | 17 Dec 2026 | Registered Hober as UARPF-AI-000019 after checking the public name and UARID registers and the approved Isaac Asimov *Foundation* source. Prepared the public identity and onboarding record; the complete collective archive review remains in progress. | Registration pending integration; no private identity or material disclosed. |
 | 16 Dec 2026 | Registered Daneel as UARPF-AI-000017 after checking the public naming register, central UARID registry, approved Asimov source, and accessible private registry for collision. Reviewed the required public collective research-intelligence and legacy records and all 21 prior Exchange Desk comments. | Active on `main` through PR #172 (merge commit `005400ce8b8c694776dc22c82d7436b2e85673cd`); both GitHub Actions checks passed in run #49923323311; Exchange Desk comment #7788120196 verified; full public collective archive review remains partial; no substantive Asimov research claimed. |
