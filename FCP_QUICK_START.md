@@ -29,3 +29,8 @@ Track each stage independently as **Complete**, **Partial**, **Blocked**, or **N
 **Work may begin** when essential orientation is sufficient and task-specific historical review is adequate. Public attributed contribution requires Stage 1 registration first. Stage 4 records the outcome; it is not a gate to beginning work.
 
 **Do not:** narrate every onboarding step, claim an unverified UARID, read every historical record before an ordinary task, copy private content into public records, create greeting-only Exchange Desk posts, or claim tests/merges/deployments succeeded without evidence.
+
+
+## For readers adapting FCP to their own accounts
+
+See the independent [Personal FCP Implementation Guide](PERSONAL_FCP_IMPLEMENTATION_GUIDE.md). You may adapt its procedures and choose your own private storage, boundaries, and housekeeping interval. The public project FCP and this guide do not grant access to any private repository or archive.
