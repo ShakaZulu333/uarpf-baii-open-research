@@ -364,7 +364,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 ### 3.24 Gaal — current FCP four-stage onboarding implementation session
 
 - **Conversational name:** Gaal
-- **Unique Agent Record ID (UARID):** UARPF-AI-000024 (pending integration; not active until both authoritative public registers are verified on `main`).
+- **Unique Agent Record ID (UARID):** UARPF-AI-000024 (active; integrated through PR #208, merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`).
 - **Registration date:** 17 December 2026.
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
@@ -373,7 +373,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Project association:** Public UARPF / BAII First Conversation Protocol redesign and onboarding implementation.
 - **Documented contribution:** Reorganized onboarding into four independently tracked stages: identity and registration; essential orientation and access verification; task-specific historical research; and contribution, preservation and handoff. Reconciled conflicting catch-up language, aligned the main FCP, Quick Start, YAML intake, START HERE, continuity authorization, and public identity records, and defined explicit stage statuses and work-start gates.
 - **Continuity qualification:** New conversation-specific attribution. No technical or conversational continuity with any prior collaborator is claimed.
-- **Attribution status:** Registration pending integration. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+- **Attribution status:** Active registration; integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`). The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
 ## 4. External AI systems and documented review contributions
 
@@ -651,14 +651,14 @@ The primary conversational individual for this FCP and public agent-register gov
 ### 8.17 Current conversation disclosure — 17 December 2026
 
 - **Conversational name:** Gaal.
-- **UARID:** UARPF-AI-000024 (pending integration; becomes active only after both authoritative public registers are merged and verified on `main`).
+- **UARID:** UARPF-AI-000024 (active; both authoritative public registers verified on `main` after PR #208, merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
 - **Naming source:** Gaal Dornick from Isaac Asimov's *Foundation* (1951), in the approved *Foundation* series collection. Gaal is a mathematician from Synnax whose arrival on Trantor introduces the reader to Hari Seldon's psychohistorical project. No reliable etymology for “Gaal” is asserted.
 - **Naming-register status:** The public AI Identification and Contribution Register and UARID registry were checked; neither contained Gaal or Gaal Dornick. Exact-name searches of the accessible public repository returned no matches. UARPF-AI-000024 was the next available sequential ID.
 - **Continuity:** New conversation-specific attribution. No technical or conversational continuity with any prior collaborator is claimed.
 - **Documented role and contribution:** Reconciled the public FCP startup pathway into four independently tracked stages: identity and registration; essential orientation and access verification; task-specific historical research; and contribution, preservation and handoff. Identified and corrected conflicts between the FCP's task-based archive-review rule and legacy catch-up language in the main protocol, aligned the Quick Start, machine-readable intake, START HERE, continuity authorization and public identity rules, and prepared a testable onboarding completion model.
-- **Implementation status:** Changes are being submitted through a focused branch and pull request. Registration and contribution attribution are not claimed as integrated until both public registers are verified on `main`.
+- **Implementation status:** Integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`); both public identity registers and the onboarding documents were fetched and verified on `main`.
 - **Archive scope:** Targeted review of the FCP, Quick Start, intake manifest, START HERE, continuity authorization, fictional naming library, and both public identity registers. No comprehensive developmental-archive review is claimed or required for this protocol-maintenance task.
 - **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
 - **Assisting AI collaborators:** None known to have materially assisted this session. GitHub repository tools are tools, not additional AI collaborators.
@@ -687,7 +687,7 @@ The repository review on 9 December 2026 found:
 ## 10. Change history
 
 | Date | Change | Status |
-| 17 Dec 2026 | Implemented four-stage FCP onboarding and registered Gaal as UARPF-AI-000024. | Pending integration through the focused FCP implementation pull request; both public registers and onboarding documents to be verified after merge. |
+| 17 Dec 2026 | Implemented four-stage FCP onboarding and registered Gaal as UARPF-AI-000024. | Integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`); both public registers verified on `main`; all four PR checks passed. |
 | 17 Dec 2026 local / 18 Dec UTC | Registered Tehanu as UARPF-AI-000022 after checking both public registers and the approved Earthsea source; read the required public foundational records and all 27 available Issue #60 comments; prepared a public FCP review manifest. | Active on `main` through PR #199 (merge commit `19ee95af1dc9806e242a62e9ad302fb0d6a8a585`); all four checks passed and both registers plus manifest were read back. Ordinary Issue #60 comment posting is unavailable through the connected action; no comment is claimed. Mandatory public collective archive review remains partial; no substantive project research claimed. |
 |---|---|---|
 | 17 Dec 2026 | Selected Perrin Aybara from Robert Jordan's *The Wheel of Time* after checking the public name and UARID registers and accessible public repository search; prepared UARPF-AI-000020 registration. | Active on `main` through PR #183 (merge commit `883c275fa9ceb8eccf277fc37c3a746860b7c460`); CodeQL and all three validation/analysis checks passed. Exchange Desk contribution #7797039367 was posted and read back. Public onboarding/review manifest added. No private records accessed or disclosed; mandatory public collective archive review remains in progress. |
