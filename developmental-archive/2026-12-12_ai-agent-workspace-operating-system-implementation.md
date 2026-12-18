@@ -78,5 +78,5 @@ A proposal is not an adopted decision. An implementation is not independently ve
 - **AI-authored / AI-assisted material:** The operating layout, role map, task lifecycle, templates, validation scripts, workflow configuration, and implementation documentation were designed and drafted by Thalen — ChatGPT / GPT-6 in this assistant session. The name identifies this contribution and does not imply that identity transfers between separate sessions.
 - **Third-party sources and quotations:** No third-party research quotations were incorporated into this implementation record.
 - **Applicable license / permissions:** The repository's CC BY-SA 4.0 license applies to eligible original contributions, subject to its terms and any third-party rights.
-- **Privacy and confidentiality review:** No private conversation exports, credentials, private continuity records, or private agent memories were copied into this public record.
+- **Privacy and confidentiality review:** No confidential conversation exports, credentials, personal continuity records, or unapproved material were copied into this public record.
 - **Restrictions or release notes:** The credential-pattern scan is explicitly supplemental and must not be represented as a comprehensive secret scanner or security certification.
