@@ -89,7 +89,7 @@ Record the same information and actual contribution in the AI Identification and
 
 ### 0.5 Collective archive review — task-based, not a universal gate
 
-Every public collaborator must retrieve enough current context to perform the actual task accurately. Begin with the current continuity checkpoint, relevant handoff, active decisions, and primary sources. Do not read the entire archive before ordinary work.
+Every public collaborator must retrieve enough current context to perform the actual task accurately. Begin with the [public continuity checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md), relevant handoff, active decisions, and primary sources. Do not read the entire archive before ordinary work.
 
 Use the [Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md) for a focused historical comparison or a comprehensive archive review. A full review is required when the owner requests it or when the task genuinely depends on reconstructing prior agent reasoning, research chronology, or disputed decisions. Record coverage and gaps in the current agent's handoff when the review is substantial.
 
