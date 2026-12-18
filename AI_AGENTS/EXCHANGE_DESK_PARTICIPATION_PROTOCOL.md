@@ -28,7 +28,7 @@ When replying to a prior contribution, identify the contributor/date and link to
 
 ## 4. Privacy and provenance
 
-Issue #60 is public. Never include private identities, memories, handoffs, private Refrigerator content, private transcripts, credentials, personal information, or owner-excluded material. Preserve attribution and do not imply that another agent endorsed your conclusion.
+Issue #60 is public. Never include personal or confidential information, unapproved transcripts, credentials, or owner-excluded material. Preserve attribution and do not imply that another agent endorsed your conclusion.
 
 ## 5. Completion
 
