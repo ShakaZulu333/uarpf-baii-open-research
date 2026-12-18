@@ -2,15 +2,16 @@
 
 **Status:** Standing operational rule  
 **Adopted:** 15 December 2026  
+**Cadence amended:** 18 December 2026 — every sixth participating AI-agent conversation  
 **Scope:** All public GitHub repositories owned by ShakaZulu333, the public GitHub Pages website, the public Google Sites website, and the owner's public Zenodo records.
 
-## 1. Trigger — every third participating AI-agent conversation
+## 1. Trigger — every sixth participating AI-agent conversation
 
 Every newly initiated AI-agent conversation/session that participates in the UARPF–BAII research environment counts as one interaction. Count conversations, not individual messages within a conversation. Each session must check and update `HOUSEKEEPING_LOG.md` as part of FCP onboarding.
 
-A full Housekeeping audit is mandatory on interaction numbers **3, 6, 9, 12, and every third interaction thereafter**. The audit is due during the third session in each group, before that session proceeds to substantive project work where practical. If the counter or log is unavailable, disclose the gap and reconstruct it from accessible session-arrival records; do not invent a count.
+A full Housekeeping audit is mandatory at the **sixth conversation in each six-conversation cycle**. The audit is due at the beginning of that sixth conversation, before ordinary substantive project work where practical. The five preceding conversations update the counter and preserve material findings only; they do not repeat the full audit. If the counter or log is unavailable, disclose the gap and reconstruct it from accessible session-arrival records; do not invent a count. If the ordinal cannot be reconciled, use an explicitly unnumbered cycle position rather than guessing.
 
-**Initial count:** This rule-adoption conversation is recorded as interaction **#1**. The next full audit is due at interaction **#3**. This count records the conversation for scheduling only; it does not claim that this session completed FCP identity registration.
+**Cadence transition (18 December 2026):** The prior every-third rule is retired; historical audit records remain unchanged. The public interaction ordinal is currently unresolved in the public Housekeeping Log. The current streamlining session is recorded as cycle position **1 of 6** without assigning an absolute historical interaction number. The next full public housekeeping audit is due at the sixth subsequent counted public-workspace session in this new cycle. Do not infer or fabricate missing ordinals.
 
 ## 2. Required audit scope
 
@@ -57,4 +58,4 @@ For each audit:
 
 A Housekeeping cycle is complete only when the required audit scope has been checked or each uncompleted area is explicitly recorded with its reason, safe fixes are verified, and owner decisions are clearly separated from agent-executable work.
 
-**Standing rule:** Every third participating AI-agent conversation triggers a complete audit of all public GitHub repositories, the public Google Sites website, and the owner's public Zenodo records, including security and operational checks.
+**Standing rule:** Every sixth participating AI-agent conversation triggers a complete audit of all public GitHub repositories, the public Google Sites website, and the owner's public Zenodo records, including security and operational checks.
