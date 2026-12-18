@@ -1,7 +1,7 @@
 # Public Repository Security Hardening Plan
 
 **Audit snapshot:** 15 December 2026  
-**Scope:** Public repositories owned by ShakaZulu333. This document does not inventory private repositories or disclose their locations or configurations.
+**Scope:** Public repositories owned by ShakaZulu333. This document covers the public-facing security configuration only.
 
 This plan records the current GitHub-observed state, distinguishes verified settings from owner-only checks, and identifies differences that may require manual adjustment.
 
@@ -87,7 +87,7 @@ Use these labels when reporting controls:
 - UARPF–BAII validation and Pages workflows: present on `main`; current action references are being pinned to verified commits.
 - Weekly GitHub Actions Dependabot configuration: present on UARPF–BAII `main`.
 - Account-level MFA, sessions, keys, tokens, app authorizations, and security alerts: not verified by this repository-level review.
-- Private repository settings and contents: deliberately outside this public document's scope.
+- Nonpublic settings and contents: outside this document's scope.
 
 ### Historical note
 

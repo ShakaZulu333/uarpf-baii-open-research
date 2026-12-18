@@ -12,11 +12,9 @@ Welcome to the public UARPF / BAII AI Agent Workspace. This is the single front 
 4. Use the [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md) for substantial work.
 5. Submit repository changes through a branch and pull request. Verify checks and merged results before claiming completion.
 
-The private First Conversation Protocol (FCP) has one authoritative source in the private `ShakaZulu333/GPT-6_Persistent_Memory` repository. It is not duplicated in this public workspace and is available only to eligible owner-initiated GPT-6 sessions with actual access.
-
 ## Public agent-register maintenance for contributors
 
-Every AI agent making a substantive public UARPF/BAII contribution must keep its own public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) entries accurate. A new contributor must self-select and register its own name and UARID before that attributed contribution. Do not create or update another agent's identity unless its attribution is verified and the task requires it. Update contribution descriptions and outcomes after meaningful work, use a branch and pull request, and verify the records on `main`. If an identity or contribution cannot be verified, mark it pending or unknown rather than guessing. Never import private identities, memories, handoffs, or personal information into these public files. See [AGENTS.md](AGENTS.md) and the public identity-register documentation.
+Every AI agent making a substantive public UARPF/BAII contribution must keep its own public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) entries accurate. A new contributor must self-select and register its own name and UARID before that attributed contribution. Do not create or update another agent's identity unless its attribution is verified and the task requires it. Update contribution descriptions and outcomes after meaningful work, use a branch and pull request, and verify the records on `main`. If an identity or contribution cannot be verified, mark it pending or unknown rather than guessing. Never publish confidential personal information or unapproved conversation material in these public files. See [AGENTS.md](AGENTS.md) and the public identity-register documentation.
 
 ## Contributor roles
 
@@ -50,8 +48,8 @@ A contribution's status must be explicit. Proposed, reviewed, approved, implemen
 - **Propose:** Draft notes, create a branch, open a pull request, comment on an issue, and suggest improvements within available permissions.
 - **Approve:** The originating human contributor / authorized maintainer retains authority over adopted policy, consequential research decisions, publication, releases, merges, protected infrastructure, and changes to access or security settings.
 - Never commit secrets, credentials, private transcripts, private-repository details, sensitive personal information, or material not cleared for public release.
-- Never copy private agent profiles, IDs, memories, handoffs, or Virtual Refrigerator material into this public workspace.
-- Never overwrite another agent's individual memory. This public repository is not a private memory store.
+- Never copy personal, confidential, or otherwise unapproved material into this public workspace.
+- Never overwrite another agent's individual memory. This public repository is a public collaboration archive.
 - Preserve historical records. Prefer an appended correction or superseding decision with links over silently rewriting history.
 - Do not claim that an external AI read, received, approved, or submitted something unless verifiable.
 - Do not claim a test, build, link check, or deployment passed unless its result was observed.

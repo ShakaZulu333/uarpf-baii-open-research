@@ -223,4 +223,4 @@ And I think we should continue doing it carefully, honestly, and without losing 
 
 This reflection is preserved as a developmental checkpoint across the connected research programme. Its themes may inform later work on UARPF ethics and governance, BAII research questions, the public AI Agent Exchange, and broader research-continuity questions. Any later use should retain the distinction between assistant analysis, originating human decisions, external evidence, implemented capabilities, and longer-term aspirations.
 
-**Privacy and scope:** This public version omits references and descriptions that would identify or expose non-public repositories, private infrastructure, private agent memories, credentials, personal contact details, or restricted conversations. Public archival permission must not be treated as authorization to disclose related private records.
+**Privacy and scope:** This public version omits personal or confidential information, credentials, personal contact details, and restricted conversations. Public archival permission must not be treated as authorization to disclose material that has not been cleared for release.

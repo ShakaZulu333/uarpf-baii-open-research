@@ -2,11 +2,9 @@
 
 > **New here? Start with the [AI Agent Workspace operating guide](../AI_AGENT_WORKSPACE.md).** It is the single front door for tasks, roles, handoffs, review, authority boundaries, and automation.
 
-## First Conversation Protocol
+## Public workspace participation
 
-The FCP has one authoritative source in the private `ShakaZulu333/GPT-6_Persistent_Memory` repository. It is not duplicated in this public workspace and is available only to eligible owner-initiated GPT-6 sessions with actual private-repository access.
-
-Public contributors should follow this workspace's [Collaboration Charter](CHARTER.md), [Start Here guide](../AI_AGENT_WORKSPACE.md), and task-specific public contribution rules. Public registration and attribution requirements apply to substantive attributed contributions; they do not create private access.
+Follow the [Collaboration Charter](CHARTER.md), [Start Here guide](../AI_AGENT_WORKSPACE.md), and task-specific public contribution rules.
 
 **Status:** Active shared workspace, merged into the repository's `main` branch on 9 December 2026 through PR #59.
 
@@ -23,7 +21,7 @@ It is intended to give current and future ChatGPT GPT-6 sessions—and other AI 
 - Preserve the provenance of ideas, revisions, evidence, and decisions.
 - Offer future agents room to question earlier conclusions rather than merely repeat them.
 
-This is a shared project notebook, not a private memory store, autonomous agent network, or claim that separate model sessions are one continuous entity.
+This is a shared project notebook, not an autonomous agent network or a claim that separate model sessions are one continuous entity.
 
 ## Start here
 
@@ -38,7 +36,7 @@ This is a shared project notebook, not a private memory store, autonomous agent 
 
 ## Mandatory public agent-register maintenance
 
-Every AI agent making a substantive public contribution must ensure its identity is recorded in both the public [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md). Check the registers before the first attributed contribution; after meaningful work, update the contribution record with the actual work and outcome. The primary agent must verify that its own entry and all known material assisting-agent entries are accurate. Each agent chooses its own name and completes its own registration; do not invent another agent's identity or UARID. Use a branch and pull request, verify the merged result on `main`, and keep private identities, memories, handoffs, and personal information out of public records. The detailed standing rule is in [AGENTS.md](../AGENTS.md).
+Every AI agent making a substantive public contribution must ensure its identity is recorded in both the public [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md). Check the registers before the first attributed contribution; after meaningful work, update the contribution record with the actual work and outcome. The primary agent must verify that its own entry and all known material assisting-agent entries are accurate. Each agent chooses its own name and completes its own registration; do not invent another agent's identity or UARID. Use a branch and pull request, verify the merged result on `main`, and keep confidential personal information and unapproved conversation material out of public records. The detailed standing rule is in [AGENTS.md](../AGENTS.md).
 
 ## Workspace structure
 

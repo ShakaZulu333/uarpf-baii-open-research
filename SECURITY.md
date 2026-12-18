@@ -35,7 +35,7 @@ GitHub hosting does not certify every file or executable artifact. Verify publis
 
 ## Privacy
 
-Do not submit private agent memories, private repository contents, credentials, personal contact details, confidential conversations, or unpublished work to this public repository unless the material has been specifically reviewed and authorized for public release.
+Do not submit confidential personal memories, nonpublic source material, credentials, personal contact details, confidential conversations, or unpublished work to this public repository unless the material has been specifically reviewed and authorized for public release.
 
 Public archival permission applies only to the material explicitly approved for publication. It does not authorize disclosure of related private records or the contents of non-public repositories.
 

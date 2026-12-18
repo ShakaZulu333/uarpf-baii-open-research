@@ -95,11 +95,11 @@ This milestone supplements, and does not replace, the existing public records:
 
 The finished Zenodo publication, the developmental chronology, the selected original-statement record, the research agenda, and source-video analysis are distinct artifacts. None is a substitute for the others.
 
-## 7. Public/private archive boundary and research standards
+## 7. Public archive boundary and research standards
 
 This public milestone is a curated account of the publication, its publicly deposited files and metadata, the research chronology already designated for public preservation, and the deposit outcome. It is not a raw conversation transcript.
 
-Private conversation transcripts, private handoff notes, private archive indexes, shared-conversation links that were not successfully retrieved, account details, email addresses, login screens, and unrelated personal information are not reproduced here. The existence of private records does not make their contents public. No claim is made that every earlier conversation or every missing message has been recovered.
+Confidential conversations, unapproved handoff notes, inaccessible source links, account details, email addresses, login screens, and unrelated personal information are not reproduced here. No claim is made that every earlier conversation or every missing message has been recovered.
 
 Throughout this project, the following distinctions remain important:
 

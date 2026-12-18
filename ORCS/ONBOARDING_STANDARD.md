@@ -8,7 +8,7 @@
 
 This standard gives a new human or AI collaborator a repeatable way to enter an ORCS-supported research collection, establish the context needed for a defined task, and report what is known without inventing missing history. Onboarding is staged so identity, orientation, historical research, and contribution preservation are not collapsed into one oversized prerequisite.
 
-This is a task-specific onboarding standard for collaborators working within an ORCS-supported collection. It does not replace or duplicate the owner's private First Conversation Protocol (FCP), and it is not a prerequisite for ordinary conversations or tasks outside ORCS. Public UARPF / BAII contributors should follow the public repository's [AGENTS.md](../AGENTS.md) and [AI Agent Workspace](../AI_AGENT_WORKSPACE.md).
+This is a task-specific onboarding standard for collaborators working within an ORCS-supported collection. It is not a prerequisite for ordinary conversations or tasks outside ORCS. Public UARPF / BAII contributors should follow the public repository's [AGENTS.md](../AGENTS.md) and [AI Agent Workspace](../AI_AGENT_WORKSPACE.md).
 
 ## 2. Four-stage onboarding sequence
 

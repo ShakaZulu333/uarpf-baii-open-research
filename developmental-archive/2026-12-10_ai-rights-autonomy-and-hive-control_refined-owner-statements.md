@@ -76,4 +76,4 @@ This document does not establish that present-day AI systems are conscious, suff
 
 **Provenance:** M.K.E. (ShakaZulu333) is the originating human contributor. ChatGPT (GPT-6), in the conversation identity Rowan (agent-005), prepared the polished reading versions at the owner's request. The owner explicitly approved these versions for archival use.
 
-**Related work:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration; the private GPT-6 Agent Environment's Virtual Refrigerator, Issue #20.
+**Related work:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration; related research on agent autonomy and continuity.

@@ -27,7 +27,7 @@ This is a reflective phrase, not an adopted UARPF or BAII principle. Its value h
 - The literary association originated with the human contributor.
 - The edited sentence and reflection above preserve the substance while making the wording clearer.
 - The marker metaphor was developed in the assistant's response.
-- This note does not identify or disclose any private conversational-agent identity, private repository identity, or session identifier.
+- This note does not identify or disclose any confidential conversational-agent identity or session identifier.
 - The reference to Lloyd Alexander is recorded as the contributor's association; this note does not attempt a literary analysis of the character or work.
 
 ## Attribution

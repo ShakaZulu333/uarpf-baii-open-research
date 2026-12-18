@@ -139,7 +139,7 @@ Before committing or publishing, inspect the files and documentation for uninten
 - IP addresses, precise locations, or network details.
 - Private local paths, device identifiers, or environment fingerprints.
 - Credentials, access tokens, keys, recovery codes, or secrets.
-- Private repository names, links, or internal connection details.
+- Unapproved operational or account-specific details.
 - Metadata or comments that reveal information not intended for public release.
 
 Use generic filenames and example URLs in reusable documentation. Review the actual video and its metadata separately; compression does not automatically remove identifying visual or audio content.

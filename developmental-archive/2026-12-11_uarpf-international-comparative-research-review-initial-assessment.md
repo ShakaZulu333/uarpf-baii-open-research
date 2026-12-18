@@ -649,4 +649,4 @@ This archive preserves the complete comparative assessment and detailed progress
 
 **Attribution:** M.K.E. (ShakaZulu333), originating human contributor and project initiator; ChatGPT (GPT-6), assistant research, analysis and drafting contribution for this archived response.
 
-**Scope:** This public record contains the selected research response and its methodological/provenance context only. It does not include private conversation transcripts, account information, credentials, private repository contents or unrelated personal material.
+**Scope:** This public record contains the selected research response and its methodological/provenance context only. It does not include confidential conversation transcripts, account information, credentials, or unrelated personal material.

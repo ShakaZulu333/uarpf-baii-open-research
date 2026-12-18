@@ -21,7 +21,7 @@ The approach developed in stages:
 2. **First Conversation Protocol:** A structured startup procedure was created to guide a new conversation through project identification, governance review, source retrieval, current-status checks, and reporting of access limitations.
 3. **Persistent project continuity memory:** A compact, maintained memory layer was established to preserve key decisions, project context, current work, unresolved questions, and links to detailed records.
 4. **Encrypted continuity archive:** The project added an encrypted archive as an optional protection layer for continuity information that should not be stored as public plaintext. The decryption secret is kept separately and is not included in this public record.
-5. **Public methodology:** The stages were consolidated into a reusable guide so other researchers can adapt the architecture without needing access to private conversations or private memory contents.
+5. **Public methodology:** The stages were consolidated into a reusable guide so other researchers can adapt the architecture without needing access to confidential source material.
 
 This is a summary of the documented project progression, not a claim that every step was implemented in one uninterrupted operation or that all future continuity is automatic.
 

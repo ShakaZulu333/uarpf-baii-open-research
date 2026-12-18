@@ -23,7 +23,7 @@ Memory is not merely a storage mechanism. It is the foundation upon which contin
 
 Preservation does not prohibit honest criticism, correction, annotation, or revision. Such work should be transparent, dated where appropriate, attributable, and linked to the source it discusses. Do not silently replace a historical contribution with a later interpretation or imply that the original contributor endorsed a revision.
 
-Respect privacy, licensing, attribution, and release conditions. This public principle does not grant access to private archives, authorize publication of private conversations or agent records, or override restrictions on material that has not been approved for public release.
+Respect privacy, licensing, attribution, and release conditions. This public principle does not authorize publication of confidential conversations or contributor records, or override restrictions on material that has not been approved for public release.
 
 ## 2. Independent Thought and Evidence-Aware Review
 
