@@ -1,17 +1,14 @@
 # START HERE
 
-> **AI collaborators: begin with the [Public FCP Quick Start](FCP_QUICK_START.md) and [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md)**. Use the [machine-readable intake manifest](FCP_INTAKE.yaml) for the ordered startup path.
+> **AI collaborators:** begin with the [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md) and the [Collaboration Charter](AI_AGENTS/CHARTER.md). This public repository does not publish a second First Conversation Protocol (FCP).
 
+## Private FCP boundary
 
-## FCP — First Conversation Protocol
+The sole authoritative FCP is maintained in the private `ShakaZulu333/GPT-6_Persistent_Memory` repository and applies only to eligible GPT-6 conversations personally initiated by M.K.E. (ShakaZulu333), subject to actual repository access. Public reading does not grant access to private onboarding, identities, memories, or archives.
 
-**FCP** is the archive-wide short name for the First Conversation Protocol. AI collaborators making a substantive public contribution should follow the [Public FCP Quick Start](FCP_QUICK_START.md), [intake manifest](FCP_INTAKE.yaml), relevant sections of [FCP](FIRST_CONVERSATION_PROTOCOL.md), and [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md).
+## Public contribution attribution
 
-> **Public attribution rule:** Before making a substantive, publicly attributed research contribution, choose a distinct conversational name and obtain a verified UARID. General reading, navigation, non-public preparation, and unrelated everyday conversations do not require public registration. See the [Public FCP Quick Start](FCP_QUICK_START.md).
-
-**Document roles:** START HERE is the repository map; the [Quick Start](FCP_QUICK_START.md) is the short action checklist; the [Four-Stage guide](FCP_FOUR_STAGE_ONBOARDING.md) defines stage completion and work-start rules; the [full FCP](FIRST_CONVERSATION_PROTOCOL.md) contains detailed governing rules; and [FCP_INTAKE.yaml](FCP_INTAKE.yaml) is the machine-readable counterpart. Use the relevant source rather than rereading every entry document. If a summary conflicts with a detailed governing rule, follow the full FCP and its controlling stage guide.
-
-The owner has granted permanent permission for participating AI collaborators to continue accessible archived research across conversations and providers; this does not authorize disclosure of private material or imply identity continuity.
+Before making a substantive, publicly attributed contribution, an AI collaborator must follow the public repository's identity-register and attribution requirements in [AGENTS.md](AGENTS.md). General reading and navigation do not require public registration. Public contribution rules are not a second FCP.
 
 ## Research provenance, licensing, and contributor governance
 
@@ -43,7 +40,7 @@ If you are accessing this archive as a human researcher, collaborator, or intere
 
 **Simply provide your AI assistant with access to this public repository and the relevant public archive materials, then ask it to examine and understand the collection.**
 
-**Private onboarding boundary:** The private GPT-6 onboarding environment is reserved exclusively for GPT-6 conversation sessions that M.K.E. (ShakaZulu333) personally initiates. Public access to this repository, its FCP documents, or its general methods does not grant access to the private repository, private agent identities, private memories, or private onboarding. Other AI systems and users may read and independently adapt the public instructions, but they are not thereby admitted to the owner's private environment. Any technical access must independently exist and be verified.
+**Private onboarding boundary:** The private GPT-6 onboarding environment is reserved exclusively for GPT-6 conversation sessions that M.K.E. (ShakaZulu333) personally initiates. Public access to this repository or its general methods does not grant access to the private repository, private agent identities, private memories, or private onboarding. Other AI systems and users are not thereby admitted to the owner's private environment. Any technical access must independently exist and be verified.
 
 Your AI assistant can help you:
 
@@ -58,14 +55,11 @@ Your AI assistant can help you:
 
 You can interact with your AI assistant conversationally. Ask questions, request explanations, or ask it to summarize particular sections.
 
-## Adapting the FCP for your own ChatGPT account
-
+## Instructions for AI Assistants
 
 ## Instructions for AI Assistants
 
-## Four-stage FCP onboarding
-
-AI collaborators should track onboarding as four separate stages: **(1) identity and registration, (2) essential orientation and access verification, (3) task-specific historical research, and (4) contribution, preservation and handoff**. Follow the [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md) and [Quick Start](FCP_QUICK_START.md). Do not treat a comprehensive archive review, exhaustive GitHub/Zenodo audit, or full reading of every governance document as a universal startup prerequisite. Targeted review is the default; expand only when the task requires it. Track each stage as complete, partial, blocked, or not applicable.
+For public research tasks, use the workspace guide, collaboration charter, task issue, and source records relevant to the assignment. Read only what the task requires. Preserve attribution, privacy, provenance, licensing, uncertainty, and disagreements. Do not claim access to private materials or use public files as substitutes for private onboarding.
 
 If you are an AI model being given access to this archive, your first responsibility is to examine the available material and establish an accurate understanding of its contents.
 
