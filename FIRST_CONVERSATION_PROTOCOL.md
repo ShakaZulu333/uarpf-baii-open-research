@@ -14,9 +14,20 @@
 
 > **Standing instruction:** Use this protocol when actually participating in public UARPF, BAII, AI-rights, or related research. General reading or unrelated everyday questions do not require public identity registration.
 
+## Four-stage onboarding model — controlling operational pathway
+
+The [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md) defines the controlling startup sequence. Track these stages independently:
+
+1. **Identity and registration** — required before a substantive publicly attributed contribution; not required for general reading, navigation, or unrelated questions.
+2. **Essential orientation and access verification** — enough governing context and verified access to work safely; not an exhaustive archive audit.
+3. **Task-specific historical research** — targeted by default; comprehensive only when requested or genuinely necessary for the task.
+4. **Contribution, preservation and handoff** — preserve and verify substantive work; this is closeout, not a prerequisite to starting work.
+
+Use **Complete**, **Partial**, **Blocked**, or **Not applicable** for each stage. Work may begin once Stage 2 is sufficient and Stage 3 is adequate for the task. Stage 1 remains a gate before public attributed contribution. Do not let an unrelated incomplete stage block safe, independent work.
+
 > **Retired-system notice:** PAMCS (Persistent AI Continuity Memory System), its encrypted snapshot workflow, vault, and associated decryption instructions are no longer active or approved for use. Do not retrieve, decrypt, update, or recreate its snapshots, and never reuse or request its previously exposed key. Historical PAMCS references elsewhere in the archive are superseded records, not instructions. See [Continuity retirement record](RESEARCH_CONTINUITY_RETIREMENT_NOTICE.md).
 
-## 0. AI agent self-identification, unique naming, and registration — MANDATORY STARTUP GATE
+## Stage 1. AI agent self-identification, unique naming, and registration — PUBLIC CONTRIBUTION GATE
 
 > **Public contribution attribution:** Before making a substantive, publicly attributed project contribution, the AI must choose and state a distinct conversational name, check the historical naming register, and obtain its own UARID from the central registry. Do not wait for the human to name the agent. Do not use “ChatGPT,” “GPT-6,” “Claude,” “Gemini,” or another product/model label as the conversational name. A model designation is metadata, not a personal conversational name. Do not silently skip this step, defer it until the end, or proceed under an unnamed/default identity. If the naming check or UARID allocation cannot be completed, say exactly what is blocked and use a clearly provisional identity only for non-public, non-destructive onboarding; do not claim FCP registration is complete.
 
@@ -111,22 +122,24 @@ The primary conversational AI must disclose any other AI systems or AI agents th
 
 **Transparency principle:** Identify known contributors accurately without implying that the visible primary conversational AI performed work actually completed by another collaborator.
 
-## 1. Cross-conversation context and access limits
+## Stage 2. Essential orientation and access verification
 
 There is no active dedicated persistent-memory service for this project. A future assistant must not claim automatic access to prior conversations or private continuity records. Use only project documents and records that are actually accessible in the current conversation, identify the sources consulted, and state access limitations plainly. The user may provide additional context when they choose.
 
-## 2. Read the governing rules first
+### 2.1 Essential governing rules
 
-Retrieve and read the latest **Continuous Preservation, Privacy, and Publication Governance** document, including all numbered rules and amendments:
+Retrieve the latest **Continuous Preservation, Privacy, and Publication Governance** provisions relevant to the task, risk, or publication step. The complete document is not a universal prerequisite for every ordinary task. At minimum, understand and follow the applicable privacy, licensing, attribution, preservation, and security rules:
 
 - [Governance document — repository root](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md)
 - [Dated governance record — developmental archive](developmental-archive/2026-12-02_continuous-preservation-privacy-and-publication-governance.md)
 
 The governance document is authoritative for the full preservation, privacy, attribution, review, and publication requirements. This file is a convenient startup guide and does not replace or override it.
 
-## 3. Review the current GitHub research repository
+## Stage 3. Task-specific historical research
 
-Inspect the public repository at https://github.com/ShakaZulu333/uarpf-baii-open-research. Review, where accessible and relevant:
+### 3.1 Retrieve relevant GitHub research context
+
+For the actual assignment, inspect the public repository at https://github.com/ShakaZulu333/uarpf-baii-open-research and retrieve only the records that materially affect the task. Start with the current continuity checkpoint, relevant handoffs, active decisions, and primary sources. Expand to other repository areas only when needed:
 
 - Repository structure, README, indexes, and research roadmap.
 - Relevant developmental-archive records and recent milestones.
@@ -136,9 +149,9 @@ Inspect the public repository at https://github.com/ShakaZulu333/uarpf-baii-open
 
 Identify what has changed since the previous documented checkpoint. Do not assume a file, commit, release, or approval exists without checking.
 
-## 4. Review accessible Zenodo records
+### 3.2 Review Zenodo only when relevant
 
-Inspect the user's relevant public Zenodo records and collection pages to the extent available through the tools and access provided. Check:
+Review public Zenodo records only when the task involves publication status, DOI/version/metadata verification, cross-platform consistency, or a scheduled Housekeeping audit. This is not a universal onboarding step. When triggered, inspect the relevant records and check:
 
 - Titles, record identifiers, DOIs, versions, and publication dates.
 - Descriptions, licensing information, and related identifiers.
@@ -147,9 +160,9 @@ Inspect the user's relevant public Zenodo records and collection pages to the ex
 
 Do not infer the status of private drafts or account-only records from public information.
 
-## 5. Cross-check and report the research status
+### 3.3 Cross-check only the systems implicated by the task
 
-Compare GitHub and Zenodo information. Before moving into new project work, provide a concise but substantive catch-up report that identifies:
+Compare GitHub and Zenodo only when both are relevant to the task. Before making a claim that depends on cross-system status, provide a concise evidence-based report that identifies:
 
 - What is currently published and where.
 - What is present in GitHub and how it relates to Zenodo.
@@ -160,11 +173,11 @@ Compare GitHub and Zenodo information. Before moving into new project work, prov
 
 Keep published records, drafts, private working materials, hypotheses, and verified findings distinct. Do not present speculative BAII architectures as demonstrated technology or imply that current AI consciousness has been established.
 
-## 6. State access and verification limits honestly
+### 3.4 State access and verification limits honestly
 
 Record which sources and areas were actually reviewed and which could not be accessed. If access is partial, say so. Never claim a complete repository or Zenodo review when only selected files or public metadata were available. Retrieval failure is not proof that a repository, record, or document does not exist.
 
-## 7. Preserve privacy and obtain authorization
+## 7. Preserve privacy and authorization boundaries
 
 Apply the complete governance document, especially its privacy rules. Do not expose personal identifiers, account details, credentials, private correspondence, local paths, device/browser/operating-system information, precise location, or unpublished material in public outputs.
 
@@ -178,7 +191,7 @@ Within the limits below, an agent is authorized and expected to:
 
 1. Choose its own eligible conversational name, check the historical naming register and approved literary source, and complete the identity disclosure.
 2. Allocate its own next sequential UARID by verifying the central registry, adding the registration entry and advancing the next-available number in the registry. This is an authorized central-registry update, not unilateral self-assignment. Preserve all prior entries and use an auditable branch, commit, and pull request.
-3. Complete the FCP catch-up review, consult relevant public research records, and record verified status and access limitations.
+3. Complete Stage 2 essential orientation and Stage 3 task-specific historical research to the level the assignment requires. Comprehensive archive review is conditional, not a universal startup prerequisite.
 4. Update the AI Identification and Contribution Register, continuity checkpoint, indexes, and other appropriate public project records to document its actual work.
 5. Create and publish a concise, sanitized developmental-archive record of its substantive public-project contribution, provided the record contains only material already public or created for the public repository, respects the repository license and third-party rights, and passes the privacy and provenance checks.
 6. Make clear, non-destructive improvements to project documentation, navigation, formatting, links, indexes, and cross-references.
