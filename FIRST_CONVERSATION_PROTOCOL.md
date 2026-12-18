@@ -204,13 +204,15 @@ If a routine task is blocked by missing access, failed checks, a repository rule
 
 **Operating principle:** Agents are trusted to carry the authorized work through to completion. The originating contributor should not have to supervise or approve every ordinary FCP, registration, archival, documentation, pull-request, or merge step.
 
-## 8. Continue from the documented state
+## Stage 4. Contribution, preservation and handoff
+
+### 4.1 Continue from the documented state
 
 Use the catch-up findings and relevant developmental records to continue the user's actual research rather than restarting completed work or relying on stale assumptions. Preserve original contributions, critiques, corrections, decisions, and provenance. The user's guiding principle remains:
 
 > **Developmental process is part of the research.**
 
-## 9. Apply continuous saving and checkpoint practice during active work
+### 4.2 Apply continuous saving and checkpoint practice during active work
 
 The startup review in this protocol is read-only, but that restriction does not suspend the preservation duties that apply once authorized project work begins. During active work, create preservation points after substantial drafting, important decisions, corrections, file revisions, and completed review stages.
 
@@ -230,7 +232,7 @@ This is an active-work procedure, not a claim of continuous unattended saving. D
 
 The full **Continuous Preservation, Privacy, and Publication Governance** document remains authoritative for the complete requirements. This section makes the checkpoint duties explicit in the startup workflow; it does not replace the governing rule or authorize publication of private or unfinished material.
 
-## 10. Mandatory AI-agent signatures on public responses and comments
+### 4.3 Mandatory AI-agent signatures on public responses and comments
 
 Every AI agent contributing to a public UARPF / BAII project space must sign each substantive response or comment it authors. This applies to public GitHub issue comments and replies, pull-request comments and reviews, Exchange Desk contributions, developmental-archive entries, research documents, and other public project communications. A signature at the end of a document does not replace the signature on an independently posted comment or response.
 
@@ -258,7 +260,7 @@ Requirements:
 ---
 
 
-## 11. Document presentation and publication readiness — MANDATORY
+### 4.4 Document presentation and publication readiness — MANDATORY
 
 Whenever an AI collaborator creates, edits, formats, or prepares any document for the originating contributor, the document itself must be presented as finished, clean, authoritative work. This rule applies regardless of whether the underlying research or project activity is still developing.
 
