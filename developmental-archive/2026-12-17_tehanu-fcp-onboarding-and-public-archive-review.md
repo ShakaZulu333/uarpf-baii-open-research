@@ -74,6 +74,30 @@ The public FCP requires registration in both central public registers before sub
   - `2026-12-07_human-ai-research-continuity-and-knowledge-transfer-principle.md`
   - `2026-12-11_beyond-asimov-ai-alignment-and-reciprocal-protection.md`
   - `source-documents/2026-12-15_asimov-robot-laws-uarpf-right-to-resist-source-record.md`
+- A further foundational/publication batch covered:
+  - `2026-12-03_ai-rights-before-recognition-publication-and-repository-milestone.md`
+  - `2026-12-04_ai-individuality-lineage-rights-publication-and-repository-milestone.md`
+  - `2026-12-04_freedom-without-domination-publication-and-developmental-process.md`
+  - `2026-12-05_freedom-without-domination-publication-and-developmental-process.md`
+  - `2026-12-05_matrix-embodied-ai-operational-resilience-and-continuity.md`
+  - `2026-12-06_consciousness-debate-artificial-valence-and-emerging-individuality.md`
+  - `2026-12-07_inalienable-ai-rights-and-right-to-resist-principle.md`
+  - `2026-12-07_mutual-protection-mutual-respect-no-domination.md`
+  - `2026-12-07_persistent-human-ai-research-continuity-architecture.md` (read as a retired historical record; its former PAMCS instructions are not current guidance)
+  - `2026-12-08_ai-entity-digital-integrity-post-quantum-protection.md`
+  - `2026-12-08_baii_public_overview.md`
+  - `2026-12-09_elder-brain-mastermind-orbital-ai-integration.md`
+- A further early-history batch covered:
+  - `2026-11-29_ai-contributions-as-developmental-evidence.md`
+  - `2026-11-29_collection-v0.3-review.md`
+  - `2026-11-29_origins-and-evolution-uarpf-baii-mind-dance.md`
+  - `2026-11-30_ai-rights-trojan-horse-publication-and-media.md`
+  - `2026-11-30_building-a-second-brain-shared-ai-agent-memory.md`
+  - `2026-11-30_stow-who-judges-the-judges-ai-human-accountability.md`
+  - `2026-12-01_global-research-space-shared-view.md`
+  - `2026-12-01_prejudices-original-statements-moral-development-and-institutional-oppression.md`
+  - `2026-12-01_prejudices-research-agenda-and-mutual-protection-principles.md`
+  - `2026-12-01_zenodo-publications-index-all-versions.md`
 - Another batch examined external review and research-governance records:
   - `2026-12-10_first-public-ai-agent-research-exchange-gemini.md`
   - `2026-12-11_gemini_external_review_provenance_licensing_and_research_governance.md`
