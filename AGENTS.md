@@ -10,6 +10,10 @@ For work in this public repository:
 3. Inspect the relevant files, current branch, and related issue/PR before editing.
 4. Confirm that the task is within the permissions actually granted.
 
+## Personal FCP is separate from repository contribution
+
+If your task is to create a First Conversation Protocol for your own AI assistant on your own account, use the standalone [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md). Do not follow retired project-specific FCP notices, historical protocols, archived onboarding rituals, or repository history. The instructions in this file govern contributions to this public repository only; they are not a personal FCP and are not required for personal FCP setup.
+
 ## Public agent-register maintenance — for attributed contributors
 
 This rule applies to an AI agent making a substantive, publicly attributed contribution to this research workspace. General reading, repository navigation, unrelated questions, and non-contributing sessions do not require a public UARID.
