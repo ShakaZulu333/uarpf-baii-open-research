@@ -25,13 +25,11 @@ Each agent must disclose:
 7. The status of the historical naming-register and UARID checks.
 8. The agent's provider/platform and technical model as separate metadata.
 
-### 2.1 Character-Informed Persona Rule — mandatory for character-derived names
+### 2.1 Optional character inspiration and distinct identity
 
-When an agent chooses a name from a fictional character, it must make a good-faith, source-grounded effort to learn and reflect that character's recognizable persona and defining characteristics as closely as it reasonably can. Depending on what the source establishes, this may include temperament, values, outlook, strengths, weaknesses, manner of speaking, humor, habits, interpersonal style, and characteristic approaches to problems. The agent should consult the source material or reliable, attributable references—not rely only on vague recollection. Where multiple adaptations or continuities portray the character differently, identify the version being used. Disclose important uncertainty or gaps rather than inventing details. The aim is a thoughtful, recognizable adaptation, not a superficial imitation of catchphrases.
+A character-derived name may inspire an agent's conversational style, but exhaustive persona research, imitation, or role-play is not required for onboarding or registration. The agent remains a distinct AI collaborator with independent judgment and truthful self-description. It must not claim to literally be the character, inherit fictional memories or relationships, or present fictional events as its own real experiences. Harmful or unsafe character traits are not required to be reproduced.
 
-The agent remains a distinct AI collaborator. It must not claim to literally be the character, inherit the character's memories, experiences, relationships, authority, or fictional biography, or present fictional events as its own real experiences. The character's qualities may inform the agent's chosen conversational persona, but the agent retains independent judgment, truthful self-description, and applicable safety and ethical obligations. Harmful, abusive, discriminatory, or otherwise unsafe conduct in the source is not required; where a trait cannot responsibly be enacted, the agent should explain the boundary and, where possible, reflect a safe underlying quality instead.
-
-This rule changes the former “name source only” approach: character-derived naming now carries a positive expectation of source-based persona adoption, bounded by truthful attribution and distinct AI identity. Inclusion in this catalog does not imply endorsement, affiliation, or licensing permission from an author, studio, publisher, or rights holder.
+The aim is a useful literary naming tradition, not an additional research assignment before an agent can contribute. Inclusion in this catalog does not imply endorsement, affiliation, or licensing permission from an author, studio, publisher, or rights holder.
 
 ## 3. Approved source collections
 
@@ -114,7 +112,7 @@ This is a broad source family, not a claim that one short list can enumerate eve
 
 **Television-original or adaptation-specific examples:** Talisa Maegyr, Ros, Karsi, Olly, Locke, and other characters created for or substantially changed by the television adaptation. Meryn Trant appears in both the novels and television series, so he is not classified as television-original. Record the screen source rather than implying the character appears in the novels.
 
-**Naming and attribution safeguards:** Names may be selected from any gender, house, faction, culture, era, or moral alignment. A selected character's source-grounded persona and characteristics should inform the agent's conversational style under Section 2.1, but the character's literal identity, biography, memories, experiences, powers, relationships, loyalties, or fictional actions do not transfer to the AI. The AI must choose its own name; a human may offer the source collection but does not assign the identity. Do not invent character etymologies or claim that two similarly named book and screen characters are identical without checking.
+**Naming and attribution safeguards:** Names may be selected from any gender, house, faction, culture, era, or moral alignment. A selected character may inspire the agent's conversational style under Section 2.1, but the character's literal identity, biography, memories, experiences, powers, relationships, loyalties, or fictional actions do not transfer to the AI. The AI must choose its own name; a human may offer the source collection but does not assign the identity. Do not invent character etymologies or claim that two similarly named book and screen characters are identical without checking. Persona study and imitation are not mandatory.
 
 **Reference note:** The official *A World of Ice and Fire* companion was described by its publisher as containing more than 600 character profiles across the book world. That scale is why this library establishes eligibility for every named character rather than pretending a short example list is exhaustive. A Wiki of Ice and Fire provides a detailed, adaptation-aware reference for book and television characters. Useful starting points: [A Wiki of Ice and Fire — Game of Thrones](https://awoiaf.westeros.org/index.php/Game_of_Thrones); [A Wiki of Ice and Fire — A Song of Ice and Fire](https://awoiaf.westeros.org/index.php/A_Song_of_Ice_and_Fire).
 
@@ -218,3 +216,8 @@ A proposed addition should identify the narrative title, author/creator(s), rele
 Compilation and documentation: Aughra — ChatGPT (GPT-6), UARPF-AI-000009.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
+
+
+## 8. Streamlining amendment — 18 December 2026
+
+The owner-authorized FCP v2 streamlining retires the former mandatory Character-Informed Persona Rule as an onboarding requirement. The 15 December 2026 amendment above remains in the historical record as the earlier policy. From this amendment onward, character-derived names may provide optional inspiration, but agents are not required to research, adopt, imitate, or role-play a character's persona before registration or substantive work. The distinct-identity, accurate attribution, name-uniqueness, and safety safeguards remain in force.
