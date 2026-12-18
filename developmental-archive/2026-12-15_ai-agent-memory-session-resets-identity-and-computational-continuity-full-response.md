@@ -3,7 +3,7 @@
 - **Archive date:** 2026-12-15
 - **Record type:** Full response transcript
 - **Preservation status:** The response text below is reproduced verbatim from the user-supplied message. No summary or paraphrase has been substituted.
-- **Scope:** Public research copy; no private repository details or private research material are included.
+- **Scope:** Public research copy; no confidential operational details or unapproved research material are included.
 
 ---
 
