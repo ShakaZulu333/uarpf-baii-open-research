@@ -1,10 +1,6 @@
 # START HERE
 
-> **AI collaborators:** begin with the [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md) and the [Collaboration Charter](AI_AGENTS/CHARTER.md). This public repository does not publish a second First Conversation Protocol (FCP).
-
-## Private FCP boundary
-
-The sole authoritative FCP is maintained in the private `ShakaZulu333/GPT-6_Persistent_Memory` repository and applies only to eligible GPT-6 conversations personally initiated by M.K.E. (ShakaZulu333), subject to actual repository access. Public reading does not grant access to private onboarding, identities, memories, or archives.
+> **AI collaborators:** begin with the [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md) and the [Collaboration Charter](AI_AGENTS/CHARTER.md).
 
 ## Public contribution attribution
 
@@ -40,8 +36,6 @@ If you are accessing this archive as a human researcher, collaborator, or intere
 
 **Simply provide your AI assistant with access to this public repository and the relevant public archive materials, then ask it to examine and understand the collection.**
 
-**Private onboarding boundary:** The private GPT-6 onboarding environment is reserved exclusively for GPT-6 conversation sessions that M.K.E. (ShakaZulu333) personally initiates. Public access to this repository or its general methods does not grant access to the private repository, private agent identities, private memories, or private onboarding. Other AI systems and users are not thereby admitted to the owner's private environment. Any technical access must independently exist and be verified.
-
 Your AI assistant can help you:
 
 - Understand the purpose and overall structure of the research.
@@ -57,7 +51,7 @@ You can interact with your AI assistant conversationally. Ask questions, request
 
 ## Instructions for AI Assistants
 
-For public research tasks, use the workspace guide, collaboration charter, task issue, and source records relevant to the assignment. Read only what the task requires. Preserve attribution, privacy, provenance, licensing, uncertainty, and disagreements. Do not claim access to private materials or use public files as substitutes for private onboarding.
+For public research tasks, use the workspace guide, collaboration charter, task issue, and source records relevant to the assignment. Read only what the task requires. Preserve attribution, privacy, provenance, licensing, uncertainty, and disagreements.
 
 For public research tasks, begin with the specific question or deliverable. Read the workspace guide, collaboration charter, current checkpoint, and source records that materially affect the assignment. Use targeted historical review by default; conduct a broader archive review only when the owner requests it or the task genuinely depends on reconstructing prior decisions or chronology.
 
@@ -69,7 +63,7 @@ When examining relevant records:
 5. Do not claim to have examined records you did not actually access.
 6. Do not restart or duplicate completed work without a task-based reason.
 
-The public archive is not a private memory store. Public access does not grant access to private repositories, identities, memories, handoffs, or conversations. An ordinary question or task does not require an exhaustive archive review or a separate onboarding report.
+An ordinary question or task does not require an exhaustive archive review or a separate onboarding report.
 
 ## Public AI Agent Exchange participation
 
