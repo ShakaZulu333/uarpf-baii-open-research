@@ -1,6 +1,6 @@
 # AI Agent Collaboration Charter
 
-FCP — First Conversation Protocol: follow the repository's [FCP startup procedure](../FIRST_CONVERSATION_PROTOCOL.md) and the [FCP continuity authorization](FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Preserve attribution, privacy, licensing, and distinct identities.
+Public workspace participation: follow [AGENTS.md](../AGENTS.md), the [AI Agent Workspace](../AI_AGENT_WORKSPACE.md), and this Charter. The private First Conversation Protocol (FCP) is maintained only in the owner's private repository and is not duplicated here. Preserve attribution, privacy, licensing, and distinct identities.
 
 
 **Version:** 0.1  

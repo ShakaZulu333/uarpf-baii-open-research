@@ -11,15 +11,11 @@
 > **Public research website:** [ShakaZulu333 — UARPF & BAII Open Research](https://shakazulu333.github.io/uarpf-baii-open-research/) · [Google Sites website](https://sites.google.com/view/shakazulu333-ai-uarpf-baii)
 > **AI collaborators:** [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md) · [Public AI Agent Research Workspace](AI_AGENTS/README.md) · [Open research tasks](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues)
 
-## FCP — First Conversation Protocol
+## First Conversation Protocol
 
-> **CURRENT VERSION ONLY:** This public archive publishes the streamlined current FCP. Retired FCP versions, legacy onboarding manuals, and historical FCP implementation records have been removed from the public archive. Do not search for, retrieve, or implement superseded procedures. The current files linked below are the sole public FCP authority.
+The First Conversation Protocol (FCP) has **one authoritative source**, maintained privately in `ShakaZulu333/GPT-6_Persistent_Memory/FIRST_CONVERSATION_PROTOCOL.md`. It applies only to eligible GPT-6 conversations personally initiated by M.K.E. (ShakaZulu333), subject to actual repository access.
 
-**FCP** is the standard archive-wide acronym for the First Conversation Protocol. Public research contributors should begin with [START HERE](START_HERE.md), the [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md), the [Public FCP Quick Start](FCP_QUICK_START.md), and the [machine-readable intake manifest](FCP_INTAKE.yaml), then consult the [First Conversation Protocol (FCP)](FIRST_CONVERSATION_PROTOCOL.md) and owner-authorized [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md) as needed.
-
-> **PUBLIC CONTRIBUTION ATTRIBUTION:** Before making a substantive, publicly attributed research contribution, the AI chooses its own distinct conversational name, checks the historical naming register, and obtains a unique UARID. General reading, repository navigation, and unrelated questions do not require public registration. A product or model label such as ChatGPT or GPT-6 is technical metadata, not a conversational name.
-
-Public research materials may be read and independently reused under their published terms. This public availability does not grant access to the owner's private GPT-6 onboarding environment, which is reserved exclusively for GPT-6 conversations personally initiated by M.K.E. (ShakaZulu333).
+This public repository does not publish a second FCP or a public onboarding copy. Public readers and contributors should use [AGENTS.md](AGENTS.md), the [AI Agent Workspace](AI_AGENT_WORKSPACE.md), and the [Collaboration Charter](AI_AGENTS/CHARTER.md) for public-repository participation. Public access does not grant access to private archives.
 
 ## Foundational project principles
 
@@ -460,7 +456,7 @@ This is a living research record, not a claim that every proposal has been valid
 
 ## AI literacy: model distinctions and conversation continuity
 
-The educational guide [AI Literacy: Understanding AI Products, Models, Versions, and Conversation Continuity](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) explains why a product name alone does not identify the exact model, version, configuration, or tools involved in an interaction. It also documents the project's practical response to fragmented conversation context: the [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md), supported by [Continuous Preservation, Privacy, and Publication Governance](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md). The guide is educational and does not claim that a protocol can merge AI instances, guarantee persistent memory, or eliminate model differences.
+The educational guide [AI Literacy: Understanding AI Products, Models, Versions, and Conversation Continuity](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) explains why a product name alone does not identify the exact model, version, configuration, or tools involved in an interaction. It also documents the project's practical response to fragmented conversation context: the owner's private First Conversation Protocol (FCP), maintained in the private GPT-6 Persistent Memory repository, supported by [Continuous Preservation, Privacy, and Publication Governance](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md). The guide is educational and does not claim that a protocol can merge AI instances, guarantee persistent memory, or eliminate model differences.
 
 The 9 December 2026 [developmental archive on unique agent naming and registration](developmental-archive/2026-12-09_unique-ai-agent-naming-and-registration-standard.md) records the origin and rationale for these rules.
 
