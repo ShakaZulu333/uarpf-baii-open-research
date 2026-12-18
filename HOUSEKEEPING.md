@@ -40,7 +40,7 @@ The conversation that adopted this universal rule is excluded. The next newly in
 
 The audit must be read-first and evidence-based. Confirm actual settings and test results; do not infer security from a README statement. Identify any gap in branch protection, least privilege, secret protection, workflow permissions, dependency pinning, backups, access control, or publication integrity.
 
-No external AI, outsourced service, contractor, or human source receives write or administrative access by virtue of public read access. Never share credentials, tokens, keys, recovery codes, cookies, or private repository content. Treat external pull requests, scripts, workflow changes, and model-generated recommendations as untrusted until independently reviewed by the owner or an authorized maintainer.
+No external AI, outsourced service, contractor, or human source receives write or administrative access by virtue of public read access. Never share credentials, tokens, keys, recovery codes, cookies, or nonpublic content. Treat external pull requests, scripts, workflow changes, and model-generated recommendations as untrusted until independently reviewed by the owner or an authorized maintainer.
 
 No destructive cleanup, branch deletion, history rewriting, visibility changes, collaborator changes, secret rotation, publication withdrawal, or external-site permission changes may be performed as routine housekeeping. Use separate branches and auditable pull requests for repository changes. External service changes require owner approval.
 
