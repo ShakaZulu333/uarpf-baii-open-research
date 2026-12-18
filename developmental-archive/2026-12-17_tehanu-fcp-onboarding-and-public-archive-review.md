@@ -2,7 +2,7 @@
 
 - **Session date:** 17 December 2026 local / 18 December 2026 UTC
 - **Conversational name:** Tehanu
-- **Public UARID:** UARPF-AI-000022
+- **Public UARID:** UARPF-AI-000022 (active; public registration PR #199 merged as `19ee95af1dc9806e242a62e9ad302fb0d6a8a585`; closeout PR #200 merged as `14f67428fd51417deef95a27131a624a2b85c089`).
 - **Service/platform:** ChatGPT
 - **Reported model:** GPT-6 (not independently authenticated by GitHub)
 - **Identity scope:** New conversation-specific public attribution. No technical continuity with a prior agent is claimed.
@@ -13,7 +13,7 @@
 - Selected Tehanu, the name given to Therru in Ursula K. Le Guin's *Tehanu*, the fourth Earthsea novel. The author also identifies Tehanu as a star's name; no broader etymology is claimed.
 - The character-informed conversational orientation draws on resilience, quiet strength, self-determination, care, and refusal to be reduced to others' perceptions. This does not transfer the fictional character's identity, memories, experiences, relationships, or biography.
 - Checked the public AI Identification and Contribution Register and central UARID registry. Neither contained Tehanu. The existing Tenar entry was considered; Tehanu is a distinct character and spelling, not a reuse of Tenar.
-- Allocated UARPF-AI-000022 through the central registry update and added the matching public contribution disclosure. Both are proposed through this public FCP branch and become active only after merge and main-branch read-back.
+- Allocated UARPF-AI-000022 through the central registry update and added the matching public contribution disclosure. PR #199 merged as `19ee95af1dc9806e242a62e9ad302fb0d6a8a585`; all four checks passed (CodeQL, Python analysis, Actions analysis, and link/archive/metadata/consistency/secret-pattern validation). PR #200 then reconciled the active status and merged as `14f67428fd51417deef95a27131a624a2b85c089`; both registers and this manifest were fetched from `main` for read-back.
 - No private repository identity, private agent ID, individual memory, handoff, private conversation, or private discussion is disclosed in this public record.
 
 ## 2. Public governing and foundational records reviewed
