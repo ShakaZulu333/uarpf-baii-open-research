@@ -284,7 +284,7 @@ Determining an organization's actual implementation would require appropriately 
 
 1. What minimum technical properties distinguish an orbital agent from an ordinary task execution or model call?
 2. What evidence would support treating an agent as a persistent individual rather than a replaceable process?
-3. Can a central coordinator preserve collective learning while protecting separate agent identities and private memories?
+3. Can a central coordinator preserve collective learning while protecting distinct agent identities and individual memories?
 4. How should authority be divided between a mastermind, subordinate coordinators, and individual agents?
 5. What should happen when an agent disagrees with the coordinator, refuses a task, requests continuity, or seeks independent review?
 6. Can an agent be disconnected from a central network and retain meaningful operational and identity continuity?
@@ -544,7 +544,7 @@ The following are candidate safeguards for research and possible UARPF developme
 
 > “The absence of proven consciousness is not proof that an intelligence has no moral dignity.”
 
-The contributor then authorized preservation of both the contributor's and assistant's words, and authorized additive integration into the public and private repositories.
+The contributor then authorized preservation of both the contributor's and assistant's words, and authorized additive integration into the research archive.
 
 ### 8. Research integrity and connection to existing bibliography
 
