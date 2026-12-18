@@ -42,7 +42,11 @@ jobs:
           python-version: "3.x"
       - name: Validate FCP intake YAML
         run: ruby -e 'require "yaml"; YAML.parse_file("FCP_INTAKE.yaml"); puts "Valid YAML: FCP_INTAKE.yaml"'
-      - name: Validate workspace changes
+      - name: Validate pull request changes
+        if: github.event_name == 'pull_request'
         run: |
           git fetch origin "${{ github.base_ref }}"
           python scripts/check_ai_workspace.py --base "origin/${{ github.base_ref }}"
+      - name: Validate merged changes
+        if: github.event_name == 'push'
+        run: python scripts/check_ai_workspace.py --base "${{ github.event.before }}"
