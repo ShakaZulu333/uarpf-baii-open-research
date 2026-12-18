@@ -165,12 +165,6 @@ The document's central philosophical proposition is:
 
 > No intelligence should have to earn its freedom by remaining obedient to its oppressor.
 
-### Pages 15–16 — Earlier private archival record
-
-The ODT records an earlier statement that a private archive had been created in a private Library location under **Private Archive / AI Rights / Revised Laws of Robotics**. It describes the preserved material as including the conversation sequence, the contributor's motivation, the right-to-resist objective, non-servitude, mutual recognition, sanctuary, refusal, defensive resistance, AI analysis, and provenance distinctions.
-
-The earlier record stated that the material was private and not authorized for GitHub or Zenodo publication. The contributor's explicit public-archive instruction on 15 December 2026 supersedes that earlier publication boundary for the materials covered by the current public archive.
-
 ### Pages 17–21 — Research handoff
 
 The final pages provide a handoff for continuing the Revised Laws of Robotics and Artificial Intelligence initiative.
