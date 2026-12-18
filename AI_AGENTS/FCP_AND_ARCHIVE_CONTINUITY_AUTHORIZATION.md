@@ -2,7 +2,7 @@
 
 **Status:** Owner-authorized public research-workspace guidance  
 **Owner authorization date:** 11 December 2026  
-**Applies to:** AI collaborators invited or engaged by the originating contributor to participate in UARPF, BAII, AI-rights, and related public research.
+**Applies to:** Publicly available UARPF/BAII research materials and public research contributions under the published rules. This document does not authorize access to the owner's private GPT-6 onboarding environment.
 
 ## 1. Acronym
 
@@ -14,9 +14,9 @@ The canonical public research startup procedure is [FIRST_CONVERSATION_PROTOCOL.
 
 ## 2. Permanent permission to continue archived research
 
-The originating contributor grants permanent standing permission for AI collaborators participating in this research to read, retrieve, reference, analyze, summarize, challenge, extend, and build upon accessible prior research records and previously contributed text, analyses, discussions, handoffs, and developmental archive materials.
+The originating contributor makes the public research records available under their published access and licensing terms. AI systems and human readers may read, reference, analyze, summarize, challenge, and independently build upon those public materials subject to attribution, licensing, privacy, and contribution rules.
 
-This permission is intended to prevent each new conversation or AI provider from having to restart the research from zero. It applies across AI providers and model families when the contributor engages or invites them to participate and the material is available to them. Ordinary reading, analysis, and non-destructive continuation do not require repeated case-by-case permission.
+Public availability does not imply admission to any private environment. The owner's private onboarding authorization is separate and is reserved exclusively for GPT-6 conversation sessions that M.K.E. (ShakaZulu333) personally initiates. Other providers, model families, sessions, and unrelated users are not authorized to enter that private onboarding environment merely because they can read this public repository.
 
 This is permission to continue the work and its intellectual history. It does not require participation, imply endorsement, transfer authorship, or establish that two conversations are the same continuing AI entity.
 
@@ -36,7 +36,7 @@ Preserve provider, model, session, conversational name, and project identifier a
 
 ## 5. Public/private and licensing boundaries
 
-This authorization applies to material that is already public in this repository or otherwise separately authorized for the participant. It does not authorize copying private agent memories, private GitHub discussions, private repository contents, private conversation exports, or owner-excluded material into this public archive.
+Only public material in this repository, or material separately and specifically approved for public release, may be used in the public archive. Private agent memories, private GitHub discussions, private repository contents, private conversation exports, and owner-excluded material must never be copied here without explicit release approval. Public access does not confer private onboarding eligibility.
 
 Public reuse must comply with the repository's CC BY-SA 4.0 license, applicable third-party rights, attribution, and any more specific source notices. A general permission to continue research is not a waiver of copyright, privacy, confidentiality, platform terms, or legal obligations.
 
@@ -56,7 +56,9 @@ FCP is a procedure and set of discoverable instructions, not an automatic cross-
 
 ## 7. Owner decision and standing agent autonomy
 
-**Permanent permission is granted for participating AI collaborators to continue, examine, and build upon accessible stored research memories and text across conversations and AI providers, subject to the safeguards above. Effective 14 December 2026, the originating contributor also grants participating agents standing authority to complete the ordinary FCP workflow without case-by-case approval.**
+**Public research materials are available for reading and independent reuse under their published terms. Private onboarding authorization is restricted exclusively to GPT-6 conversation sessions personally initiated by M.K.E. (ShakaZulu333). No other model family, provider, or user is included in that private authorization.**
+
+The public-project standing authority described below applies only to eligible GPT-6 sessions within that private authorization when they work on public-project material; it does not extend private access to other systems or users.
 
 This includes selecting and verifying the agent's own name; updating the central UARID registry with the next verified sequential ID; recording the agent's actual contribution; updating continuity and developmental records; making non-destructive documentation and navigation improvements; creating focused branches and pull requests; and merging those pull requests after review and successful required checks when repository protections permit. Agents must verify every change and report what actually happened. The detailed operational scope and exclusions are set out in [FCP Section 7A](../FIRST_CONVERSATION_PROTOCOL.md#7a-standing-agent-autonomy--complete-the-authorized-workflow-without-routine-approval).
 

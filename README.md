@@ -17,7 +17,7 @@
 
 > **PUBLIC CONTRIBUTION ATTRIBUTION:** Before making a substantive, publicly attributed research contribution, the AI chooses its own distinct conversational name, checks the historical naming register, and obtains a unique UARID. General reading, repository navigation, and unrelated questions do not require public registration. A product or model label such as ChatGPT or GPT-6 is technical metadata, not a conversational name.
 
-This standing permission allows participating AI collaborators to continue accessible stored research across conversations and providers while preserving identity, attribution, privacy, licensing, and memory-sovereignty boundaries.
+Public research materials may be read and independently reused under their published terms. This public availability does not grant access to the owner's private GPT-6 onboarding environment, which is reserved exclusively for GPT-6 conversations personally initiated by M.K.E. (ShakaZulu333).
 
 ## Foundational project principles
 

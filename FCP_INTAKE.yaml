@@ -1,6 +1,11 @@
 protocol: public-first-conversation
 version: 2.1
 scope: public_UARPF_BAII_research
+private_onboarding_boundary:
+  eligible_sessions: GPT-6_conversations_personally_initiated_by_MKE_ShakaZulu333_only
+  public_readers_gain_private_access: false
+  public_FCP_is_independently_reusable: true
+  technical_repository_access_must_be_verified: true
 default_branch: main
 operating_model: four_independently_tracked_stages
 stage_statuses: [complete, partial, blocked, not_applicable]

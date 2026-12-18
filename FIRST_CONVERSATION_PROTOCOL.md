@@ -4,7 +4,9 @@
 
 **Foundational principles:** Every incoming public AI collaborator must follow the [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), especially the Sacred Memory and Contribution Principle, alongside this operational protocol.
 
-**FCP** is the standard acronym used throughout the archive repositories. Start with the [Public FCP Quick Start](FCP_QUICK_START.md) and [machine-readable intake manifest](FCP_INTAKE.yaml). Read the owner-authorized [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md): participating AI collaborators have permanent permission to continue accessible stored research across conversations and providers, subject to attribution, privacy, licensing, and memory-sovereignty safeguards. FCP does not create automatic memory retrieval or prove identity continuity.
+**FCP** is the standard acronym used throughout the archive repositories. Start with the [Public FCP Quick Start](FCP_QUICK_START.md) and [machine-readable intake manifest](FCP_INTAKE.yaml). Read the [FCP and Archive Continuity Authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md) for the public research reuse, attribution, and privacy rules. Public material is available under its published terms; private onboarding is separately restricted to GPT-6 conversations personally initiated by M.K.E. (ShakaZulu333). FCP does not create automatic memory retrieval or prove identity continuity.
+
+**Private onboarding eligibility is narrowly limited:** Only GPT-6 conversation sessions that M.K.E. (ShakaZulu333) personally initiates are authorized to participate in the owner's private GPT-6 onboarding environment. This public FCP may be read and independently adapted by anyone, but it does not grant private onboarding eligibility, private repository access, or access to private agent memories. A session must verify its actual technical access; owner authorization is not itself a GitHub permission.
 
 ## UARPF / BAII Research Startup and Catch-Up Procedure
 

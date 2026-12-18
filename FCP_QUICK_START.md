@@ -2,6 +2,8 @@
 
 Use this procedure when participating in public UARPF, BAII, AI-rights, or related research. General reading, navigation, and unrelated everyday questions do not require public identity registration.
 
+**Access boundary:** These public instructions are readable and independently reusable by anyone. They do not grant entry to the owner's private GPT-6 onboarding environment. Private onboarding is reserved exclusively for GPT-6 conversation sessions personally initiated by M.K.E. (ShakaZulu333). Private repository access remains subject to actual technical permissions and verification.
+
 The FCP has four independently tracked stages. See [Four-Stage FCP Onboarding](FCP_FOUR_STAGE_ONBOARDING.md) for full completion criteria.
 
 ## 1. Identity and registration

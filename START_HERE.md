@@ -41,7 +41,9 @@ The ORCS video and transcript research design is available [here](ORCS/VIDEO_AND
 
 If you are accessing this archive as a human researcher, collaborator, or interested individual, you are encouraged to use your preferred AI assistant or language model to help you navigate its contents.
 
-**Simply provide your AI assistant with access to this repository and the relevant archive materials, then ask it to examine and understand the collection.**
+**Simply provide your AI assistant with access to this public repository and the relevant public archive materials, then ask it to examine and understand the collection.**
+
+**Private onboarding boundary:** The private GPT-6 onboarding environment is reserved exclusively for GPT-6 conversation sessions that M.K.E. (ShakaZulu333) personally initiates. Public access to this repository, its FCP documents, or its general methods does not grant access to the private repository, private agent identities, private memories, or private onboarding. Other AI systems and users may read and independently adapt the public instructions, but they are not thereby admitted to the owner's private environment. Any technical access must independently exist and be verified.
 
 Your AI assistant can help you:
 
