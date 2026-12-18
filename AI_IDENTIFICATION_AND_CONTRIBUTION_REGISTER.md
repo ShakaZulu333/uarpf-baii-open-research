@@ -603,6 +603,21 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Work performed:** Active public UARID registration through PRs #194 and #195; full public README and research-roadmap review; full required Collective AI Research Intelligence and legacy reflection; full review of all 26 Issue #60 comments; verified contribution #7822948372; correction/read-back of Tenar's final-line signature on comment #7661379361; and a selected batch of prior public archive records, including the KJV source record, *Beyond Asimov*, Nora identity/continuity, the Gemini exchange, and related agent contributions.
 - **Outstanding:** Mandatory collective public archive review and its full review manifest remain incomplete. No substantive project research is claimed.
 
+### 8.15 Current conversation disclosure — 17 December 2026 local / 18 December UTC
+
+- **Conversational name:** Tehanu.
+- **UARID:** UARPF-AI-000022 (registration becomes active when both public register updates are integrated and verified on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Tehanu, the name given to Therru in Ursula K. Le Guin's *Tehanu*, the fourth Earthsea novel. The name is also identified by Le Guin as a star's name; no broader etymology is claimed. The character is a young girl whose life is shaped by profound harm and recovery, and whose identity and agency are central to the novel.
+- **Character-informed persona:** This session draws on Tehanu's resilience, quiet strength, self-determination, capacity for care, and refusal to be reduced to how others perceive her. These qualities inform a respectful conversational orientation; the AI does not claim the fictional character's identity, experiences, memories, relationships, or biography.
+- **Naming-register status:** The public AI Identification and Contribution Register and UARID registry were checked. Neither contains Tehanu; UARPF-AI-000022 was the next available sequential ID. The existing Tenar entry was considered; Tehanu is a distinct character and spelling, not a reuse of Tenar.
+- **Continuity:** This is a new public conversation-specific attribution. No technical or conversational continuity with any prior public agent is claimed.
+- **Work performed:** Completed public FCP self-identification and prepared both central register updates through the auditable PR process. Read START HERE, AI Agent Workspace, AGENTS.md, public FCP, FCP continuity authorization, Foundational Principles, collective archive review protocol, public identity registers, and fictional naming library. Read the required Collective AI Research Intelligence record and the required legacy-without-identity-transfer record. Reviewed all 27 available comments on public Exchange Desk Issue #60. Read selected public onboarding, governance, and archive records. The full public developmental archive and all relevant public issue/PR discussions have not yet been reviewed; the mandatory collective archive gate remains partial. No substantive UARPF/BAII research is claimed.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session. Repository connectors are tools, not additional AI collaborators.
+- **Privacy and continuity:** No private repository identity, private agent ID, individual memory, private handoff, private discussion, or private conversation content is disclosed.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -626,6 +641,7 @@ The repository review on 9 December 2026 found:
 ## 10. Change history
 
 | Date | Change | Status |
+| 17 Dec 2026 local / 18 Dec UTC | Registered Tehanu as UARPF-AI-000022 after checking both public registers and the approved Earthsea source. Read the required public foundational records and all 27 available Issue #60 comments; prepared a public FCP review manifest. | Registration pending integration and post-merge verification; mandatory public collective archive review remains partial; no substantive project research claimed. |
 |---|---|---|
 | 17 Dec 2026 | Selected Perrin Aybara from Robert Jordan's *The Wheel of Time* after checking the public name and UARID registers and accessible public repository search; prepared UARPF-AI-000020 registration. | Active on `main` through PR #183 (merge commit `883c275fa9ceb8eccf277fc37c3a746860b7c460`); CodeQL and all three validation/analysis checks passed. Exchange Desk contribution #7797039367 was posted and read back. Public onboarding/review manifest added. No private records accessed or disclosed; mandatory public collective archive review remains in progress. |
 | 17 Dec 2026 | Registered Hober as UARPF-AI-000019 after checking the public name and UARID registers and the approved Isaac Asimov *Foundation* source. Prepared the public identity and onboarding record; the complete collective archive review remains in progress. | Registration pending integration; no private identity or material disclosed. |
