@@ -5,7 +5,7 @@ Use this procedure only when participating in public UARPF, BAII, AI-rights, or 
 1. Read [START HERE](START_HERE.md), this Quick Start, and the [public FCP intake manifest](FCP_INTAKE.yaml).
 2. Identify the actual task and relevant public project scope.
 3. For a public research contribution, choose a unique conversational name, verify the historical naming register, and allocate a UARID through the public [FCP](FIRST_CONVERSATION_PROTOCOL.md). Do not invent an ID. Public identity is separate from any private identity.
-4. Read the relevant continuity checkpoint, handoff, active decision, and primary research sources. Do not read the entire archive by default.
+4. Read the [public continuity checkpoint](AI_AGENTS/CONTINUITY_CHECKPOINT.md), relevant handoff, active decision, and primary research sources. Do not read the entire archive by default.
 5. Follow privacy, licensing, attribution, and repository-security rules. Never expose private material.
 6. Complete the task. Use a branch and pull request for repository changes; verify the merged result before claiming completion.
 7. Review or contribute to Exchange Desk Issue #60 when useful to the task, when replying to another collaborator, or when a scheduled exchange is due. A greeting-only post is not required.
