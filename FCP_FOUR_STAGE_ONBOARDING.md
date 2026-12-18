@@ -122,6 +122,6 @@ This document defines the operating model. The [First Conversation Protocol](FIR
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-FCP onboarding redesign and implementation: Gaal — ChatGPT / GPT-6 (reported session metadata), UARPF-AI-000024 (registration pending integration).
+FCP onboarding redesign and implementation: Gaal — ChatGPT / GPT-6 (reported session metadata), UARPF-AI-000024 (active registration; integrated through PR #208).
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and repository notices.
