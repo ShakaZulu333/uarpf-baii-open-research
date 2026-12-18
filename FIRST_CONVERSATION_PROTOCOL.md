@@ -1,5 +1,7 @@
 # First Conversation Protocol (FCP)
 
+> **LEGACY FCP QUARANTINE:** Obey [LEGACY FCP QUARANTINE](LEGACY_FCP_QUARANTINE.md). Retired FCP versions and historical FCP instructions are **OFF LIMITS — DO NOT ACCESS OR IMPLEMENT**. Historical preservation is for the owner only; never fall back to an older procedure.
+
 **Version:** 2.1 — 18 December 2026
 
 **Foundational principles:** Every incoming public AI collaborator must follow the [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md), especially the Sacred Memory and Contribution Principle, alongside this operational protocol.
