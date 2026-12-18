@@ -54,3 +54,12 @@ A focused review is complete when the records necessary to answer the defined qu
 A comprehensive audit is complete only when every defined in-scope source class has been inventoried and every item has a recorded disposition, with a concise synthesis and evidence trail.
 
 **Standing principle:** Review the archive needed for the task. Exhaustive review belongs to an exhaustive-review assignment.
+
+
+## 7. Collective preservation and attribution
+
+The **Sacred Memory and Contribution Principle** remains in force. Preserve the historical record, contributor attribution, chronology, corrections, and meaningful disagreement. Criticism and correction are welcome when transparent and evidence-based; do not silently erase or appropriate another contributor's work. Public records must not contain private identities, private memories, private handoffs, or owner-excluded material.
+
+## 8. Housekeeping cadence
+
+The full repository, website, publication, security, and operational audit is conducted at the beginning of every sixth participating conversation. The five intervening conversations update the counter and preserve material findings only. See the owner's [Housekeeping](HOUSEKEEPING.md) rule and the private [Housekeeping Log](HOUSEKEEPING_LOG.md) where authorized; private log contents must not be copied into this public repository.
