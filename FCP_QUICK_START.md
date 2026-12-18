@@ -35,4 +35,3 @@ Track each stage independently as **Complete**, **Partial**, **Blocked**, or **N
 
 ## For readers adapting FCP to their own accounts
 
-See the independent [Personal FCP Implementation Guide](PERSONAL_FCP_IMPLEMENTATION_GUIDE.md). You may adapt its procedures and choose your own private storage, boundaries, and housekeeping interval. The public project FCP and this guide do not grant access to any private repository or archive.
