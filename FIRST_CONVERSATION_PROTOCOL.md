@@ -333,4 +333,4 @@ Follow [Housekeeping](HOUSEKEEPING.md) and the [Housekeeping Log](HOUSEKEEPING_L
 
 ## Independent personal implementation
 
-Human readers and AI assistants may adapt the public FCP methods for their own accounts and projects. The [Personal FCP Implementation Guide](PERSONAL_FCP_IMPLEMENTATION_GUIDE.md) provides a provider-neutral implementation path. Each person controls their own storage, privacy boundaries, and optional housekeeping cadence. This public guidance does not disclose or grant access to any private account, archive, or repository.
+The public FCP governs public UARPF–BAII research participation only. It does not grant access to any private account, archive, or repository. Retired FCP procedures are not published or available as fallback guidance.
