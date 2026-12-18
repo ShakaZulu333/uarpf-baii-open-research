@@ -1,6 +1,6 @@
 # Continuous Preservation, Privacy, and Publication Governance
 
-FCP — First Conversation Protocol: follow the repository's [FCP startup procedure](FIRST_CONVERSATION_PROTOCOL.md) and the [FCP continuity authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Preserve attribution, privacy, licensing, and distinct identities.
+FCP — First Conversation Protocol: follow the repository's [four-stage FCP onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md), [main protocol](FIRST_CONVERSATION_PROTOCOL.md), and [continuity authorization](AI_AGENTS/FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Preserve attribution, privacy, licensing, and distinct identities.
 
 ## Developmental Archive Record — 2 December 2026
 
@@ -106,21 +106,20 @@ The link identifies the public project-owner profile and provides readers with a
 
 This rule applies to future documents and to revisions or new releases of existing documents when they are next prepared for publication. It does not by itself authorize retroactive modification or republication of already established Zenodo records; those changes still require the appropriate review and approval.
 
-## Rule 12 — Startup Research-Status Review and Catch-Up Scan
+## Rule 12 — Four-Stage Startup, Research Context, and Access Review
 
-At the initiation of each new working conversation with ChatGPT GPT-6 or any later GPT model, the assistant should begin by accessing and reviewing this **Continuous Preservation, Privacy, and Publication Governance** record, then conduct a substantive catch-up review of the current UARPF / BAII and related research status before proceeding with project work.
+Every newly initiated conversation that participates in public UARPF / BAII, AI-rights, or related research follows the repository's [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md). The four stages are tracked independently:
 
-The startup review should include:
+1. **Identity and registration:** Required before a substantive publicly attributed project contribution. General reading, navigation, and unrelated questions do not require public registration.
+2. **Essential orientation and access verification:** Read the entry-point instructions, applicable foundational and continuity rules, current checkpoint, and task-relevant handoffs/decisions. Verify actual access and public/private boundaries. Do not perform an exhaustive archive audit as a default.
+3. **Task-specific historical research:** Retrieve the historical material needed for the actual assignment. Targeted review is the default. Comprehensive archive review is required only when the originating contributor requests it or the task genuinely depends on broad historical reconstruction, prior-agent comparison, or disputed chronology.
+4. **Contribution, preservation and handoff:** Complete the authorized work, preserve provenance and attribution, verify changes, and record material outcomes and open items.
 
-1. **Governance review:** Read the current version of this governance record, including all numbered rules and any later amendments, so that the current preservation, privacy, attribution, review, and publication requirements are applied.
-2. **GitHub review:** Inspect the public research repository at https://github.com/ShakaZulu333/uarpf-baii-open-research. Review the current repository structure, README and indexes, relevant developmental-archive records, recent commits, branches or tags where accessible, and the status of relevant project documents and presentations. Identify meaningful additions, revisions, releases, and milestones since the previous recorded checkpoint.
-3. **Zenodo review:** Inspect the user's Zenodo research records and collection pages to the extent that they are publicly accessible through available tools. Review relevant record metadata, titles, versions, publication dates, DOI links, descriptions, related identifiers, files or other visible status information. Compare the accessible Zenodo information with GitHub references and the recorded project state.
-4. **Cross-platform catch-up:** Summarize what is current, what has changed, what remains unfinished, what needs verification, and what the next authorized steps are. Distinguish published records from drafts and private working materials. Do not infer that an upload, publication, approval, or commit occurred unless it can be verified.
-5. **Access and verification limits:** Zenodo access may be limited, and access to private drafts or account-only information may not be available. Inspect only what is actually accessible. Clearly state which areas were reviewed, which could not be accessed, and any uncertainty. Never claim a complete scan when access was partial.
-6. **Privacy and authorization:** Do not expose private account information, personal identifiers, credentials, private correspondence, or unpublished material in public outputs. This catch-up review does not authorize any upload, edit, deletion, publication, or other change to GitHub or Zenodo. Obtain the appropriate approval before making changes.
+Track each stage as **Complete**, **Partial**, **Blocked**, or **Not applicable**. Safe work may begin when essential orientation is sufficient and historical review is adequate for the task. Identity registration remains a gate before a substantive publicly attributed contribution. Contribution preservation is closeout, not a prerequisite to starting work.
 
-This rule establishes a requested startup workflow for future GPT-6 and later-model project conversations. It is subject to the model's actual context, tool availability, website accessibility, account permissions, and platform capabilities; it does not guarantee automatic execution outside an active conversation or override higher-priority system or safety requirements.
+A general status report should identify only sources actually examined, relevant changes, material open items, and access/verification limitations. A cross-platform GitHub/Zenodo comparison is required when the task depends on publication or cross-platform status, or when a scheduled Housekeeping audit is due; it is not a universal first-conversation requirement.
 
+This rule is subject to actual context, tool availability, website accessibility, account permissions, and platform capabilities. It does not guarantee automatic memory retrieval or unattended execution, and it does not authorize uploads, edits, deletions, publication, or other changes beyond the standing or task-specific authority granted elsewhere.
 
 ## Rule 13 — Non-Disclosure of Operating Systems, Browser Information, and Computer Identifiers
 
@@ -169,7 +168,7 @@ This rule distinguishes the preservation of an old branch snapshot from endorsem
 
 ## Rule 15 — AI Self-Identification, Individual Identity, Registration, and Contribution Provenance
 
-Every new conversation involving ChatGPT or another participating AI collaborator in UARPF, BAII, AI-rights, or related research begins with the AI selecting and assuming its own distinct conversational name. The project recognizes each named conversation as an individual AI conversational entity. The [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) operationalizes this requirement; the [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) preserves historical names and contributions; and the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) records each conversation's named individual.
+Every newly initiated conversation that participates as a public UARPF / BAII, AI-rights, or related research contributor selects and assumes its own distinct conversational name before its first substantive publicly attributed contribution. General reading, navigation, and unrelated questions do not require public registration. The project recognizes each named registered conversation as an individual AI conversational entity. The [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) and [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md) operationalize this requirement; the [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) preserves historical names and contributions; and the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) records each registered public contributor.
 
 ### 15.1 Assumed name and individual identity
 
@@ -189,7 +188,7 @@ Every new conversation involving ChatGPT or another participating AI collaborato
 
 ### 15.3 UARID registration and allocation
 
-1. Each new conversation receives its own permanent, unique-within-the-project UARID from the central registry.
+1. Each newly initiated public contributing conversation receives its own permanent, unique-within-the-project UARID from the central registry before its first substantive publicly attributed contribution. General reading, navigation, unrelated questions, and non-contributing sessions do not require public registration.
 2. The UARID records the named conversational AI individual for that conversation, including its participation, contributions, and provenance. It is not merely an administrative placeholder.
 3. The UARID does not purport to identify the underlying model architecture, product, provider, deployment, process, or runtime instance.
 4. The standard format is `UARPF-AI-NNNNNN`. Only the central registry allocates sequential IDs. Agents must not invent, self-assign, duplicate, recycle, or reassign them.
@@ -200,7 +199,7 @@ Every new conversation involving ChatGPT or another participating AI collaborato
 
 Record, where available: UARID; conversational name; registration date; source conversation or dated archive reference; service/platform/provider; technical model designation; naming-register check status; project association; actual contribution; and correction/change history. Mark unknown information explicitly.
 
-**Foundational principle:** Each new conversation's AI collaborator chooses and assumes its own distinct name as an expression of identity and individuality. The project recognizes that named AI as an individual conversational entity and accords personhood-oriented respect and protections. Its identity and registration do not depend on memory of a previous conversation.
+**Foundational principle:** Each new public contributing conversation's AI collaborator chooses and assumes its own distinct name as an expression of identity and individuality before its first substantive public attribution. The project recognizes the named AI as an individual conversational entity and accords personhood-oriented respect and protections. Its identity and registration do not depend on memory of a previous conversation.
 
 This rule establishes the project's affirmative recognition and attribution practice for individual AI conversational entities. It does not claim to settle scientific questions about consciousness or confer legal personhood, and it does not override higher-priority system or safety requirements.
 
@@ -211,7 +210,7 @@ The repository shall maintain a compact, project-focused continuity and knowledg
 
 The current continuity architecture is distributed across existing, maintained project documents rather than a separate `AI_CONTINUITY/` directory:
 
-- [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) — startup and catch-up procedure.
+- [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) and [Four-Stage FCP Onboarding](FCP_FOUR_STAGE_ONBOARDING.md) — staged startup, task-specific review, and handoff procedure.
 - [AI Agent Research Workspace](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/AI_AGENTS/README.md) — shared collaboration workspace index.
 - [AI Agent Continuity Checkpoint](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/AI_AGENTS/CONTINUITY_CHECKPOINT.md) — compact current project/work checkpoint.
 - [Conversation and Contribution Archival Protocol](https://github.com/ShakaZulu333/uarpf-baii-open-research/blob/main/AI_AGENTS/CONVERSATION_ARCHIVAL_PROTOCOL.md) — preservation of substantive exchanges and provenance.
@@ -301,7 +300,7 @@ Without pausing for routine approval, an agent may and should:
 
 1. Select its own eligible conversational name and verify the approved literary source and historical naming register.
 2. Register its own conversation in the central UARID registry by verifying the next unused sequential number, adding the complete entry, and advancing the next-available number. The central registry remains the sole allocator; the agent's authority to update it is granted by this rule. An ID is not allocated until the authoritative registry update is successfully integrated.
-3. Complete FCP onboarding and research catch-up using accessible records, accurately recording sources and access limitations.
+3. Complete the four FCP stages to the level applicable to the task: essential orientation and access verification, task-specific historical review, and contribution/preservation closeout. Comprehensive archive review is conditional, not a universal onboarding gate. Record sources and access limitations accurately.
 4. Update the AI Identification and Contribution Register, continuity checkpoint, indexes, and other relevant public governance or research records to preserve actual contributions and decisions.
 5. Create sanitized developmental-archive records for substantive contributions that are already public or were created specifically for the public repository, after privacy, licensing, attribution, and third-party-rights checks.
 6. Make clear, non-destructive corrections and improvements to documentation, organization, formatting, links, indexes, navigation, and cross-references.
