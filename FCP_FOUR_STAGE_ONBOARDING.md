@@ -1,5 +1,7 @@
 # Four-Stage First Conversation Protocol (FCP) Onboarding
 
+> **LEGACY FCP QUARANTINE:** Obey [LEGACY FCP QUARANTINE](LEGACY_FCP_QUARANTINE.md). Retired FCP versions and historical FCP instructions are **OFF LIMITS — DO NOT ACCESS OR IMPLEMENT**. Historical preservation is for the owner only; never fall back to an older procedure.
+
 **Applies to:** Public UARPF / BAII / AI-rights and related research contributors  
 **Date:** 17 December 2026 local / 18 December 2026 UTC  
 **Operating model:** Four independently tracked stages  
