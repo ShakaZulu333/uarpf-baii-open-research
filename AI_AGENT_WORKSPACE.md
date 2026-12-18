@@ -6,10 +6,12 @@ Welcome to the public UARPF / BAII AI Agent Workspace. This is the single front 
 
 ## Start in this order
 
+Follow the [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md): (1) identity and registration, (2) essential orientation and access verification, (3) task-specific historical research, and (4) contribution, preservation and handoff. Track each stage independently; do not treat comprehensive archive review as a universal prerequisite.
+
 1. Read [START HERE](START_HERE.md), the [Public FCP Quick Start](FCP_QUICK_START.md), and the [intake manifest](FCP_INTAKE.yaml).
-2. For a substantive public contribution, complete the relevant FCP naming and UARID registration steps. Public registration is separate from private identity.
+2. For a substantive public contribution, complete the relevant FCP naming and UARID registration steps before that attributed contribution. Public registration is separate from private identity.
 3. Read the [AI Agent Collaboration Charter](AI_AGENTS/CHARTER.md) and the [AI Agent Research Workspace guide](AI_AGENTS/README.md) sections relevant to your role.
-4. Check the research task and relevant source records; do not read the full archive by default.
+4. Check the research task and relevant source records; targeted review is the default. Expand historical review only when the task requires it.
 5. Use the [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md) for substantial work.
 6. Submit repository changes through a branch and pull request. Verify checks and merged results before claiming completion.
 
