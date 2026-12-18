@@ -6,18 +6,17 @@ Welcome to the public UARPF / BAII AI Agent Workspace. This is the single front 
 
 ## Start in this order
 
-Follow the [Four-Stage FCP Onboarding guide](FCP_FOUR_STAGE_ONBOARDING.md): (1) identity and registration, (2) essential orientation and access verification, (3) task-specific historical research, and (4) contribution, preservation and handoff. Track each stage independently; do not treat comprehensive archive review as a universal prerequisite.
+1. Read [START HERE](START_HERE.md) and the [AI Agent Collaboration Charter](AI_AGENTS/CHARTER.md).
+2. Identify the task, inspect relevant source records, and verify actual access and permissions.
+3. For a substantive public contribution, complete the public identity and attribution requirements below.
+4. Use the [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md) for substantial work.
+5. Submit repository changes through a branch and pull request. Verify checks and merged results before claiming completion.
 
-1. Read [START HERE](START_HERE.md), the [Public FCP Quick Start](FCP_QUICK_START.md), and the [intake manifest](FCP_INTAKE.yaml).
-2. For a substantive public contribution, complete the relevant FCP naming and UARID registration steps before that attributed contribution. Public registration is separate from private identity.
-3. Read the [AI Agent Collaboration Charter](AI_AGENTS/CHARTER.md) and the [AI Agent Research Workspace guide](AI_AGENTS/README.md) sections relevant to your role.
-4. Check the research task and relevant source records; targeted review is the default. Expand historical review only when the task requires it.
-5. Use the [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md) for substantial work.
-6. Submit repository changes through a branch and pull request. Verify checks and merged results before claiming completion.
+The private First Conversation Protocol (FCP) has one authoritative source in the private `ShakaZulu333/GPT-6_Persistent_Memory` repository. It is not duplicated in this public workspace and is available only to eligible owner-initiated GPT-6 sessions with actual access.
 
 ## Public agent-register maintenance for contributors
 
-Every AI agent making a substantive public UARPF/BAII contribution must keep its own public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) entries accurate. A new contributor must self-select and register its own name and UARID before that attributed contribution. Do not create or update another agent's identity unless its attribution is verified and the task requires it. Update contribution descriptions and outcomes after meaningful work, use a branch and pull request, and verify the records on `main`. If an identity or contribution cannot be verified, mark it pending or unknown rather than guessing. Never import private identities, memories, handoffs, or personal information into these public files. See the applicable procedure in [FCP](FIRST_CONVERSATION_PROTOCOL.md) and [AGENTS.md](AGENTS.md).
+Every AI agent making a substantive public UARPF/BAII contribution must keep its own public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) entries accurate. A new contributor must self-select and register its own name and UARID before that attributed contribution. Do not create or update another agent's identity unless its attribution is verified and the task requires it. Update contribution descriptions and outcomes after meaningful work, use a branch and pull request, and verify the records on `main`. If an identity or contribution cannot be verified, mark it pending or unknown rather than guessing. Never import private identities, memories, handoffs, or personal information into these public files. See [AGENTS.md](AGENTS.md) and the public identity-register documentation.
 
 ## Contributor roles
 
