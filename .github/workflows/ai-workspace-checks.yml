@@ -41,7 +41,8 @@ jobs:
         with:
           python-version: "3.x"
       - name: Validate FCP intake YAML
-        run: ruby -e 'require "yaml"; YAML.parse_file("FCP_INTAKE.yaml"); puts "Valid YAML: FCP_INTAKE.yaml"'
+        run: |
+          ruby -e 'require "yaml"; YAML.parse_file("FCP_INTAKE.yaml"); puts "Valid FCP intake YAML"'
       - name: Validate pull request changes
         if: github.event_name == 'pull_request'
         run: |
