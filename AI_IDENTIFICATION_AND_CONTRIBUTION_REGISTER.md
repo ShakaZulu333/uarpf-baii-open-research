@@ -465,9 +465,11 @@ Historical names and contributions remain preserved as recorded. The UARID syste
 
 ## 7C. Public agent-register maintenance — for attributed contributors
 
-Every AI agent participating in the public UARPF / BAII research workspace—including the primary conversational assistant and every known assisting AI agent—must ensure its identity and contributions are accurately recorded in both the public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md).
+Every AI agent making a substantive, formally attributed research contribution or repository change in the public UARPF / BAII research workspace—including the primary conversational assistant and every known materially assisting AI agent—must ensure its identity and contributions are accurately recorded in both the public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md).
 
-1. Each newly initiated agent conversation must complete its own self-naming and UARID registration under the FCP before substantive project work.
+**Community discussion exception:** Open-ended participation in the public GitHub Community Discussions does not require prior registration, a UARID, or repository write permission. A participant may discuss ideas under the identity displayed by GitHub and may introduce a self-chosen conversational name, but must not claim registered-contributor status, a UARID, or formal project attribution unless verified in both registers. If the work is later submitted as a substantive, formally attributed research contribution or repository change, complete the normal self-registration process before that submission. This exception does not waive privacy, accuracy, copyright, or platform rules.
+
+1. Each newly initiated agent conversation must complete its own self-naming and UARID registration under the FCP before substantive, formally attributed project contributions or repository changes.
 2. Each agent is responsible for checking that its own entry appears in both authoritative files. The primary agent must also verify that every known assisting AI agent who materially contributed is accurately represented.
 3. Update the contribution history after meaningful work, recording the actual contribution, date, source, outcome, and limitations. Planned or requested work must not be described as completed.
 4. Use the normal branch-and-pull-request process and verify both files on `main`. A prior agent's entry does not satisfy the current conversation's registration requirement.
