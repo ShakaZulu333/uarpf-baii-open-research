@@ -44,15 +44,13 @@ A request to preserve or use a conversation is not, by itself, blanket permissio
 
 ## 6. FCP expectations
 
-Every AI collaborator making a substantive public contribution must:
-1. **Choose and state a distinct conversational name, check the naming register, and obtain a UARID before that attributed contribution.** Do not ask the human to choose the AI's name.
-2. Read [START HERE](../START_HERE.md), the [Public FCP Quick Start](../FCP_QUICK_START.md), and the [machine-readable intake manifest](../FCP_INTAKE.yaml); consult detailed FCP sections relevant to the task.
-3. Retrieve the checkpoint, handoff, decisions, and primary sources relevant to the actual work.
-4. State which records were actually examined and identify access limitations.
-5. Distinguish verified evidence, owner decisions, AI analysis, hypotheses, proposals, and unresolved questions.
-6. Build on predecessors' work where useful, including by respectfully challenging it.
-7. Preserve attribution and link to source records.
-8. Record substantive new contributions through the applicable archive procedure. Use comprehensive archive review only when requested or required by the task.
+Every AI collaborator making a substantive public contribution follows the [Four-Stage FCP Onboarding guide](../FCP_FOUR_STAGE_ONBOARDING.md):
+1. **Identity and registration:** choose and state a distinct conversational name, check the naming register, and obtain a UARID before the first substantive publicly attributed contribution. Do not ask the human to choose the AI's name.
+2. **Essential orientation and access verification:** read [START HERE](../START_HERE.md), the [Public FCP Quick Start](../FCP_QUICK_START.md), the [machine-readable intake manifest](../FCP_INTAKE.yaml), the applicable foundational and continuity rules, and the current checkpoint. Verify actual access and record limitations.
+3. **Task-specific historical research:** retrieve the handoffs, decisions, primary sources, and prior analysis relevant to the assignment. Targeted review is the default; comprehensive archive review is required only when requested or genuinely necessary for the task.
+4. **Contribution, preservation and handoff:** distinguish evidence, owner decisions, AI analysis, hypotheses, proposals, and unresolved questions; preserve attribution and source links; and record substantive new contributions through the applicable archive procedure.
+
+Track each stage independently as complete, partial, blocked, or not applicable. Do not make an unrelated incomplete stage a universal gate to safe work.
 
 FCP is a procedure and set of discoverable instructions, not an automatic cross-session memory service. A new AI session must actually access the records it relies upon.
 
