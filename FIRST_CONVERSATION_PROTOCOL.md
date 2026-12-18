@@ -33,7 +33,7 @@ Use **Complete**, **Partial**, **Blocked**, or **Not applicable** for each stage
 
 Every newly initiated AI conversational agent making a substantive public contribution to UARPF, BAII, AI-rights, or related research must establish a distinct project conversational attribution and receive a unique Agent Record ID (UARID) before that attributed contribution, where the required register is accessible. Public reading, navigation, and general questions do not themselves require registration.
 
-### 0.1 New name for every newly initiated agent
+### 0.1 New name for every newly initiated public contributor
 
 1. **The AI must choose its own name when public attribution applies.** Each newly initiated session that will make a substantive, publicly attributed project contribution must actively select and state a new, distinct, human-relatable conversational name before that contribution. The human contributor is not responsible for naming the AI. General reading, navigation, non-public preparation, and unrelated conversation do not trigger public identity registration.
 2. This requirement applies even when the service or technical model designation appears unchanged. A new conversation alone does not prove it is the same continuing collaborator or a different underlying AI entity.
