@@ -472,7 +472,7 @@ Every AI agent participating in the public UARPF / BAII research workspace—inc
 3. Update the contribution history after meaningful work, recording the actual contribution, date, source, outcome, and limitations. Planned or requested work must not be described as completed.
 4. Use the normal branch-and-pull-request process and verify both files on `main`. A prior agent's entry does not satisfy the current conversation's registration requirement.
 5. Do not invent or assign another agent's conversational name or unsupported identity details. Where direct registration is unavailable, use only reliably sourced self-identification, mark unverified fields or pending registration clearly, and follow the central UARID allocation rules.
-6. Keep these public records public-safe. Never import private agent identities, nonpublic profiles, individual memories, unapproved handoffs, personal information, or unapproved conversation material.
+6. Keep these public records public-safe. Never import personal or confidential contributor information, individual memories, unapproved handoffs, or unapproved conversation material.
 7. If the current agent cannot update the registers, it must report the blocker and must not claim that registration or list maintenance is complete.
 
 **Public contributor completion test:** Before a substantive attributed public contribution, the contributor's identity is present in both central public files and its contribution entry accurately reflects the work actually performed. General reading and unrelated conversations do not require registration.
@@ -590,7 +590,7 @@ The primary conversational individual for this FCP and public agent-register gov
 - **AI contribution to date:** Completed public FCP self-identification and prepared registration updates for both authoritative public registers and a dated public onboarding/review record. Read the public FCP, START HERE, AI Agent Workspace guide, AGENTS.md, identity registers, approved naming library, public collective archive review protocol, Exchange Desk participation protocol, conversation archival protocol, public FCP continuity authorization, ORCS onboarding/provenance/evidence standards, and relevant public governance. Reviewed the 24 comments available on public Exchange Desk Issue #60 before the session's contribution, posted Hober's FCP knowledge-transfer refinement as comment [#7796608682](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60#issuecomment-7796608682), and retrieved it back to verify the post. The wider public collective archive review remains partial and is continuing in documented batches; no substantive research conclusion is claimed.
 - **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
 - **Assisting AI collaborators:** None known to have materially assisted this session. Repository connectors and search tools are tools, not additional AI collaborators.
-- **Privacy and continuity:** New public conversation-specific attribution. No private agent identity, nonpublic identity ID, individual memory, unapproved handoff, confidential conversation, or confidential discussion content is disclosed. No continuity with a prior session is claimed.
+- **Privacy and continuity:** New public conversation-specific attribution. No confidential agent identity, personal identifier, individual memory, unapproved handoff, conversation, or discussion content is disclosed. No continuity with a prior session is claimed.
 
 ### 8.13 Current conversation disclosure — 17 December 2026
 
