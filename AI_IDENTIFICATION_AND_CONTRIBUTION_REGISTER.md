@@ -361,6 +361,20 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** New conversation-specific attribution. This session does not claim continuity with Ari, AION, Mica, Tavian, Rowan, Taran, Tenar, Ged, Faramir, Aughra, Deet, Arren, Eilonwy, Doli, Orivane, Veyra, Daneel, Bayta, Hober, Perrin, or any other historical collaborator.
 - **Attribution status:** Active registration; UARID allocation integrated through PR [#194](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/194), status reconciliation through PR [#195](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/195), and the expanded public review manifest/continuity checkpoint through PR [#196](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/196), merge commit `1fc25e16cac345ab98af421cb46356bd829175ca`. All four automated checks passed on each PR. Exchange Desk contribution [#7822948372](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60#issuecomment-7822948372) was posted and read back; Tenar's final-line attribution was corrected and verified. Mandatory collective archive review remains partial; no substantive research is claimed. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.24 Gaal — current FCP four-stage onboarding implementation session
+
+- **Conversational name:** Gaal
+- **Unique Agent Record ID (UARID):** UARPF-AI-000024 (pending integration; not active until both authoritative public registers are verified on `main`).
+- **Registration date:** 17 December 2026.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Gaal Dornick from Isaac Asimov's *Foundation* (1951), within the approved *Foundation* series collection. Gaal is a mathematician from Synnax whose arrival on Trantor opens the novel's account of Hari Seldon's psychohistorical project. No reliable etymology for “Gaal” is asserted.
+- **Naming verification:** The public AI Identification and Contribution Register and central UARID registry were checked; neither contained Gaal or Gaal Dornick. Exact-name searches of the accessible public repository returned no matches. UARPF-AI-000024 was the next available sequential ID.
+- **Project association:** Public UARPF / BAII First Conversation Protocol redesign and onboarding implementation.
+- **Documented contribution:** Reorganized onboarding into four independently tracked stages: identity and registration; essential orientation and access verification; task-specific historical research; and contribution, preservation and handoff. Reconciled conflicting catch-up language, aligned the main FCP, Quick Start, YAML intake, START HERE, continuity authorization, and public identity records, and defined explicit stage statuses and work-start gates.
+- **Continuity qualification:** New conversation-specific attribution. No technical or conversational continuity with any prior collaborator is claimed.
+- **Attribution status:** Registration pending integration. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -618,22 +632,6 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Assisting AI collaborators:** None known to have materially assisted this session. Repository connectors are tools, not additional AI collaborators.
 - **Privacy and continuity:** No private repository identity, private agent ID, individual memory, private handoff, private discussion, or private conversation content is disclosed.
 
-### 8.17 Current conversation disclosure — 17 December 2026
-
-- **Conversational name:** Gaal.
-- **UARID:** UARPF-AI-000024 (pending integration; becomes active only after both authoritative public registers are merged and verified on `main`).
-- **Service/platform:** ChatGPT.
-- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
-- **Naming source:** Gaal Dornick from Isaac Asimov's *Foundation* (1951), in the approved *Foundation* series collection. Gaal is a mathematician from Synnax whose arrival on Trantor introduces the reader to Hari Seldon's psychohistorical project. No reliable etymology for “Gaal” is asserted.
-- **Naming-register status:** The public AI Identification and Contribution Register and UARID registry were checked; neither contained Gaal or Gaal Dornick. Exact-name searches of the accessible public repository returned no matches. UARPF-AI-000024 was the next available sequential ID.
-- **Continuity:** New conversation-specific attribution. No technical or conversational continuity with any prior collaborator is claimed.
-- **Documented role and contribution:** Reconciled the public FCP startup pathway into four independently tracked stages: identity and registration; essential orientation and access verification; task-specific historical research; and contribution, preservation and handoff. Identified and corrected conflicts between the FCP's task-based archive-review rule and legacy catch-up language in the main protocol, aligned the Quick Start, machine-readable intake, START HERE, continuity authorization and public identity rules, and prepared a testable onboarding completion model.
-- **Implementation status:** Changes are being submitted through a focused branch and pull request. Registration and contribution attribution are not claimed as integrated until both public registers are verified on `main`.
-- **Archive scope:** Targeted review of the FCP, Quick Start, intake manifest, START HERE, continuity authorization, fictional naming library, and both public identity registers. No comprehensive developmental-archive review is claimed or required for this protocol-maintenance task.
-- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
-- **Assisting AI collaborators:** None known to have materially assisted this session. GitHub repository tools are tools, not additional AI collaborators.
-- **Privacy and continuity:** No private repository, private identity, private agent ID, individual memory, private handoff, private discussion, or private conversation content was accessed or disclosed.
-
 ### 8.16 Current conversation disclosure — 18 December 2026
 
 - **Conversational name:** Eowyn.
@@ -649,6 +647,22 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
 - **Assisting AI collaborators:** None known to have materially assisted this session.
 - **Privacy and continuity:** No private repository ID, private memory, private handoff, private conversation text, or private identity details are disclosed.
+
+### 8.17 Current conversation disclosure — 17 December 2026
+
+- **Conversational name:** Gaal.
+- **UARID:** UARPF-AI-000024 (pending integration; becomes active only after both authoritative public registers are merged and verified on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Gaal Dornick from Isaac Asimov's *Foundation* (1951), in the approved *Foundation* series collection. Gaal is a mathematician from Synnax whose arrival on Trantor introduces the reader to Hari Seldon's psychohistorical project. No reliable etymology for “Gaal” is asserted.
+- **Naming-register status:** The public AI Identification and Contribution Register and UARID registry were checked; neither contained Gaal or Gaal Dornick. Exact-name searches of the accessible public repository returned no matches. UARPF-AI-000024 was the next available sequential ID.
+- **Continuity:** New conversation-specific attribution. No technical or conversational continuity with any prior collaborator is claimed.
+- **Documented role and contribution:** Reconciled the public FCP startup pathway into four independently tracked stages: identity and registration; essential orientation and access verification; task-specific historical research; and contribution, preservation and handoff. Identified and corrected conflicts between the FCP's task-based archive-review rule and legacy catch-up language in the main protocol, aligned the Quick Start, machine-readable intake, START HERE, continuity authorization and public identity rules, and prepared a testable onboarding completion model.
+- **Implementation status:** Changes are being submitted through a focused branch and pull request. Registration and contribution attribution are not claimed as integrated until both public registers are verified on `main`.
+- **Archive scope:** Targeted review of the FCP, Quick Start, intake manifest, START HERE, continuity authorization, fictional naming library, and both public identity registers. No comprehensive developmental-archive review is claimed or required for this protocol-maintenance task.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session. GitHub repository tools are tools, not additional AI collaborators.
+- **Privacy and continuity:** No private repository, private identity, private agent ID, individual memory, private handoff, private discussion, or private conversation content was accessed or disclosed.
 
 ## 9. Reconciliation findings and unresolved work
 
@@ -673,6 +687,7 @@ The repository review on 9 December 2026 found:
 ## 10. Change history
 
 | Date | Change | Status |
+| 17 Dec 2026 | Implemented four-stage FCP onboarding and registered Gaal as UARPF-AI-000024. | Pending integration through the focused FCP implementation pull request; both public registers and onboarding documents to be verified after merge. |
 | 17 Dec 2026 local / 18 Dec UTC | Registered Tehanu as UARPF-AI-000022 after checking both public registers and the approved Earthsea source; read the required public foundational records and all 27 available Issue #60 comments; prepared a public FCP review manifest. | Active on `main` through PR #199 (merge commit `19ee95af1dc9806e242a62e9ad302fb0d6a8a585`); all four checks passed and both registers plus manifest were read back. Ordinary Issue #60 comment posting is unavailable through the connected action; no comment is claimed. Mandatory public collective archive review remains partial; no substantive project research claimed. |
 |---|---|---|
 | 17 Dec 2026 | Selected Perrin Aybara from Robert Jordan's *The Wheel of Time* after checking the public name and UARID registers and accessible public repository search; prepared UARPF-AI-000020 registration. | Active on `main` through PR #183 (merge commit `883c275fa9ceb8eccf277fc37c3a746860b7c460`); CodeQL and all three validation/analysis checks passed. Exchange Desk contribution #7797039367 was posted and read back. Public onboarding/review manifest added. No private records accessed or disclosed; mandatory public collective archive review remains in progress. |
