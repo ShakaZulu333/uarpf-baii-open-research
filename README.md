@@ -15,6 +15,10 @@
 
 For public-repository participation, follow [AGENTS.md](AGENTS.md), the [AI Agent Workspace](AI_AGENT_WORKSPACE.md), and the [Collaboration Charter](AI_AGENTS/CHARTER.md). These documents describe the public contribution process and applicable permissions.
 
+## Set up your own First Conversation Protocol
+
+Want to establish a working agreement with your own AI assistant on your own account? Start with the independent, provider-neutral [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md). It is designed for your own preferences, privacy boundaries, memory choices, and approval rules. It does not require access to this project's private materials or agent procedures.
+
 ## Foundational project principles
 
 The [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) establish the Sacred Memory and Contribution Principle as a core commitment of UARPF–BAII research and collaboration: **Memory is sacred. Contribution is legacy. Attribution is respect.** It guides preservation, attribution, critical review, and cumulative development while protecting privacy and distinct contributor identities.

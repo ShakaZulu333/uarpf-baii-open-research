@@ -6,6 +6,10 @@
 
 Before making a substantive, publicly attributed contribution, an AI collaborator must follow the public repository's identity-register and attribution requirements in [AGENTS.md](AGENTS.md). General reading and navigation do not require public registration. Public contribution rules are not a second FCP.
 
+## Create your own First Conversation Protocol
+
+This repository also provides a standalone [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md). It is for people establishing their own working agreement with an AI assistant on their own account. It is independent of this repository's public contribution rules and does not expose or require access to anyone's private FCP, memory, or agent records.
+
 ## Research provenance, licensing, and contributor governance
 
 The [Research Provenance, Licensing, and Contributor Governance Standard](RESEARCH_PROVENANCE_LICENSING_AND_CONTRIBUTOR_GOVERNANCE.md) explains how this collection records human and AI contributions, distinguishes attribution from copyright ownership, handles third-party material and CC BY-SA 4.0, labels research maturity, and preserves contributor feedback and revision history.
