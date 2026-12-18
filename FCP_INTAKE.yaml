@@ -1,11 +1,6 @@
 status: notice_only
 document_role: non_operational_navigation_notice
 active_public_fcp: false
-single_authoritative_fcp:
-  repository: ShakaZulu333/GPT-6_Persistent_Memory
-  path: FIRST_CONVERSATION_PROTOCOL.md
-  visibility: private
-  eligibility: GPT-6_conversations_personally_initiated_by_MKE_ShakaZulu333
 public_readers:
-  private_access_granted: false
   onboarding_instruction_in_this_file: false
+  next_step: read_AGENTS_and_AI_AGENT_WORKSPACE
