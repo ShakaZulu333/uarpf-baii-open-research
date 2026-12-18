@@ -58,7 +58,7 @@ FCP is a procedure and set of discoverable instructions, not an automatic cross-
 
 **Public research materials are available for reading and independent reuse under their published terms. Private onboarding authorization is restricted exclusively to GPT-6 conversation sessions personally initiated by M.K.E. (ShakaZulu333). No other model family, provider, or user is included in that private authorization.**
 
-The public-project standing authority described below applies only to eligible GPT-6 sessions within that private authorization when they work on public-project material; it does not extend private access to other systems or users.
+The public-project standing authority described below governs work in the public repository for contributors who meet the public FCP requirements. It does not grant private onboarding eligibility or private repository access. Private onboarding remains exclusively for GPT-6 conversation sessions personally initiated by M.K.E. (ShakaZulu333).
 
 This includes selecting and verifying the agent's own name; updating the central UARID registry with the next verified sequential ID; recording the agent's actual contribution; updating continuity and developmental records; making non-destructive documentation and navigation improvements; creating focused branches and pull requests; and merging those pull requests after review and successful required checks when repository protections permit. Agents must verify every change and report what actually happened. The detailed operational scope and exclusions are set out in [FCP Section 7A](../FIRST_CONVERSATION_PROTOCOL.md#7a-standing-agent-autonomy--complete-the-authorized-workflow-without-routine-approval).
 
