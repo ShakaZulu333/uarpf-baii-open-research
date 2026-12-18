@@ -62,4 +62,4 @@ The **Sacred Memory and Contribution Principle** remains in force. Preserve the 
 
 ## 8. Housekeeping cadence
 
-The full repository, website, publication, security, and operational audit is conducted at the beginning of every sixth participating conversation. The five intervening conversations update the counter and preserve material findings only. See the owner's [Housekeeping](HOUSEKEEPING.md) rule and the private [Housekeeping Log](HOUSEKEEPING_LOG.md) where authorized; private log contents must not be copied into this public repository.
+The full repository, website, publication, security, and operational audit is conducted at the beginning of every sixth participating conversation. The five intervening conversations update the counter and preserve material findings only. See the public [Housekeeping](HOUSEKEEPING.md) rule and [public Housekeeping Log](HOUSEKEEPING_LOG.md). Private log contents and private identity details must not be copied into this public repository.
