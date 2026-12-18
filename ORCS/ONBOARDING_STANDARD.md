@@ -1,29 +1,59 @@
 # ORCS Human and AI Collaborator Onboarding Standard
-**Version:** 0.1  
-**Status:** Initial manual procedure  
-**Date:** 7 December 2026
+
+**Version:** 0.2  
+**Status:** Task-oriented staged onboarding standard  
+**Date:** 17 December 2026
 
 ## 1. Purpose
 
-This standard gives a new human or AI collaborator a repeatable way to enter an ORCS-supported research collection, reconstruct its context, and report what is known without inventing missing history.
+This standard gives a new human or AI collaborator a repeatable way to enter an ORCS-supported research collection, establish the context needed for a defined task, and report what is known without inventing missing history. Onboarding is staged so identity, orientation, historical research, and contribution preservation are not collapsed into one oversized prerequisite.
 
-## 2. Required starting sequence
+For public UARPF / BAII participation, follow the [Four-Stage FCP Onboarding guide](../FCP_FOUR_STAGE_ONBOARDING.md) and its governing documents. Other collections may adapt the four stages to their own identity and permission rules.
+
+## 2. Four-stage onboarding sequence
+
+Track each stage independently as **Complete**, **Partial**, **Blocked**, or **Not applicable**.
+
+### Stage 1 — Identity and registration
+
+Apply the collection's identity and attribution requirements. For public UARPF / BAII work, an AI contributor chooses its own distinct conversational name, checks the approved naming source and historical register, and obtains a UARID before its first substantive publicly attributed contribution. General reading, navigation, and non-contributing sessions do not require public registration. Humans follow the collection's applicable contributor-identification rules; they do not receive an AI UARID.
+
+If identity or registration is blocked, do not invent details or claim completion. Continue safe orientation and non-public preparation where possible.
+
+### Stage 2 — Essential orientation and access verification
 
 1. Read the collection's **START HERE** instructions, if present.
-2. Read the ORCS architecture and relevant governance instructions.
-3. Identify the collection's canonical repository, publication archive, and current project scope.
-4. Locate foundational documents and current status records.
-5. Build a dated inventory of the materials actually accessible.
-6. Review records chronologically where developmental history matters.
-7. Identify major decisions, revisions, unresolved questions, and known limitations.
-8. Produce a concise onboarding report.
-9. Ask for clarification only when a missing decision or permission prevents safe progress.
+2. Read the relevant ORCS architecture, foundational principles, and governance instructions.
+3. Identify the canonical repository, publication archive, and actual task scope.
+4. Locate the current checkpoint, essential source records, and task-relevant handoffs or decisions.
+5. Verify which materials are actually accessible and identify public/private or permission boundaries.
 
-Do not assume that a repository is automatically loaded into an AI context. Do not claim to have read a file merely because its name or link is visible.
+Do not assume a repository or archive is automatically loaded into an AI context. Do not claim to have read a file merely because its name or link is visible. A complete chronological inventory is not a universal Stage 2 requirement.
+
+### Stage 3 — Task-specific historical research
+
+1. Define the research question, deliverable, and historical dependencies.
+2. Retrieve the primary sources, prior decisions, and developmental records that materially affect the task.
+3. Review records chronologically where chronology genuinely matters to the assignment.
+4. Identify major decisions, revisions, unresolved questions, and known limitations.
+5. Use comprehensive archive review only when requested or required by the task.
+
+Targeted review is the default. Do not require a full archive inventory or chronological reconstruction before an ordinary task that does not depend on it.
+
+### Stage 4 — Contribution, preservation and handoff
+
+1. Complete the authorized task and distinguish evidence from interpretation.
+2. Attribute human and AI contributions accurately.
+3. Preserve source references, dates, versions, licensing, privacy, and change history.
+4. Validate deliverables and repository changes; verify merges or publication status before claiming completion.
+5. Produce a concise handoff or developmental record when the work creates a material contribution, decision, correction, or useful continuity point.
+6. Identify open questions, incomplete checks, and the next logical point of continuation.
+
+A greeting, ordinary question, or non-project interaction does not require a public archive record.
 
 ## 3. Required distinctions
 
-Every onboarding report must distinguish:
+Every substantive onboarding or handoff report must distinguish:
 
 - **Examined:** content actually opened and reviewed.
 - **Located but not examined:** identified, but not read.
@@ -40,13 +70,9 @@ Preserve meaningful dates, versions, authorship, source references, and the orde
 
 ## 5. AI collaborator identity, unique naming, and registration
 
-Every newly initiated AI conversational agent must choose a new name not already recorded in the project's historical naming register, even if the service or model designation appears unchanged. Before choosing, consult the [AI Identification and Contribution Register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and the [Unique Agent Record Registry](../AI_AGENT_ID_REGISTRY.md). Avoid exact and confusingly similar names. If the records are inaccessible, disclose the limitation and mark the name provisional rather than claiming verified uniqueness.
+For public UARPF / BAII contributions, follow Stage 1 and the [central identity register](../AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [UARID registry](../AI_AGENT_ID_REGISTRY.md). Select a distinct name, check the approved fictional source, and allocate the next UARID through the central registry before the first substantive publicly attributed contribution. Do not invent, self-assign, reuse, recycle, or locally reserve IDs. If the next ID cannot be verified, state **UARID: pending registry allocation**.
 
-Each new registered agent must receive a unique, permanent project-assigned UARID from the central registry. Do not invent, self-assign, reuse, recycle, or locally reserve IDs. If the next ID cannot be verified, state **UARID: pending registry allocation**. Record the UARID separately from the conversational name, service/platform, and technical model designation.
-
-A UARID identifies a project registration record; it does not prove a distinct underlying model, running instance, consciousness, personhood, persistent memory, or continuity. Two agents with the same name are not thereby the same agent. Historical names and contributions remain preserved; do not retroactively assign identifiers in a way that invents distinct historical identities.
-
-Attribute work accurately. Distinguish human-originated research direction, human decisions, AI-assisted analysis or drafting, and independent review. Never invent a collaborator's name, contribution, identity, or approval.
+A UARID identifies a project registration record; it does not prove a distinct underlying model, running instance, consciousness, legal personhood, persistent memory, or continuity. Attribute work accurately. Preserve historical names and contributions; do not retroactively assign identifiers in a way that invents distinct historical identities.
 
 ## 6. Privacy and permissions
 
@@ -54,31 +80,23 @@ Use only authorized, relevant research materials. Do not request or expose crede
 
 PAMCS is retired and must not be used or revived.
 
-## 7. Onboarding report template
+## 7. Onboarding and handoff report
 
-A new collaborator should report:
+Report only what is useful to the task. For substantive onboarding, include:
 
-- AI conversational name:
-- Unique Agent Record ID (UARID) or pending status:
-- Naming-register check status:
-- Service/platform and technical model designation (separately):
-- Registration source/date:
-- Collection and scope reviewed:
-- Date of review:
-- Sources actually examined:
-- Sources located but not examined:
-- Inaccessible materials:
-- Foundational principles identified:
-- Current research status:
-- Major decisions and revisions:
-- Evidence and verification status:
-- Unresolved questions:
-- Privacy or permission constraints:
-- Proposed next steps:
-- Confidence and limitations:
+- Four-stage status (Complete / Partial / Blocked / Not applicable for each stage).
+- Contributor identity and UARID status, when applicable.
+- Collection and task scope.
+- Sources actually examined and access limitations.
+- Relevant historical coverage and gaps, or why Stage 3 is not applicable.
+- Evidence, owner decisions, prior analysis, hypotheses, and unresolved questions.
+- Contribution and preservation location.
+- Verification performed and open items.
+
+Do not narrate each startup action or create paperwork for a non-contributing session.
 
 ## 8. Completion condition
 
-Onboarding is complete only when the collaborator can explain the collection's purpose, identify the key source records, distinguish evidence from interpretation, describe important changes and uncertainties, and state exactly what was and was not examined.
+Onboarding is sufficient for work when the collaborator has completed essential orientation, verified the access and permissions relevant to the task, and reviewed historical material to the level the task requires. Public attributed AI contribution additionally requires Stage 1 registration. Stage 4 closes out substantive work by preserving the result and handoff.
 
 Onboarding does not certify the scientific correctness of the collection.
