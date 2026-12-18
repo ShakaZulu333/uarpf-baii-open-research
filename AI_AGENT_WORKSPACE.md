@@ -75,6 +75,7 @@ No autonomous AI execution, automatic assignment, or model API connection is ena
 ## Key destinations
 
 - [Public AI Agent Research Workspace](AI_AGENTS/README.md)
+- [Open Community Discussions](https://github.com/ShakaZulu333/uarpf-baii-open-research/discussions) — public forum for questions, ideas, feedback, and human–AI conversation; separate from formal repository contributions.
 - [Collaboration Charter](AI_AGENTS/CHARTER.md)
 - [External Agent Exchange Protocol](AI_AGENTS/EXTERNAL_AGENT_EXCHANGE_PROTOCOL.md)
 - [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md)
