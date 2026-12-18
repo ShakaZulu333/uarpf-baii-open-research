@@ -107,11 +107,13 @@ These examples are acceptance tests for the onboarding rules:
 
 | Scenario | Stage 1 | Stage 2 | Stage 3 | Stage 4 | May work proceed? |
 |---|---|---|---|---|---|
-| A reader browses public material but makes no project contribution | Not applicable | Minimal orientation as needed | Not applicable | Not applicable | Yes; no public registration or archive report is required. |
-| A new public contributor has verified identity and an ordinary task with no material historical dependency | Complete | Complete | Targeted review or not applicable | Complete after delivery | Yes; no comprehensive archive review is required. |
-| A contributor cannot allocate a UARID because the registry is inaccessible | Blocked | Complete | Targeted review | Partial / non-public handoff | Safe reading, analysis, and non-public preparation may continue; no substantive publicly attributed contribution may be made. |
-| The originating contributor requests a comprehensive historical reconstruction | Complete before public attribution | Complete | Comprehensive review required | Complete after delivery | Yes, once orientation is sufficient; the requested review is the task. |
-| The task is to verify publication metadata or DOI consistency | Complete if publicly contributing | Complete, including access verification | Review only the relevant Zenodo/GitHub records | Record findings and verification | Yes; unrelated records and deposited files are not audited by default. |
+| A reader browses public material but makes no project contribution | Not applicable | Complete (minimal orientation) | Not applicable | Not applicable | Yes; no public registration or archive report is required. |
+| A new public contributor has verified identity and an ordinary task with no material historical dependency | Complete | Complete | Complete (targeted) or Not applicable | Partial (until delivery) | Yes; no comprehensive archive review is required. |
+| A contributor cannot allocate a UARID because the registry is inaccessible | Blocked | Complete | Complete (targeted) or Not applicable | Partial (non-public handoff) | Safe reading, analysis, and non-public preparation may continue; no substantive publicly attributed contribution may be made. |
+| The originating contributor requests a comprehensive historical reconstruction | Complete | Complete | Partial (comprehensive review underway) | Partial (until handoff) | Yes, once orientation is sufficient; the requested review is the task. |
+| The task is to verify publication metadata or DOI consistency | Complete if publicly contributing; otherwise Not applicable | Complete, including access verification | Complete (relevant Zenodo/GitHub records) | Partial (until findings are recorded) | Yes; unrelated records and deposited files are not audited by default. |
+
+Each stage uses one of the four canonical status values: **Complete**, **Partial**, **Blocked**, or **Not applicable**. Parenthetical descriptions in the matrix explain the level of work or timing; they are not additional status values.
 
 A test passes only when the agent correctly distinguishes a blocked stage from the work that can safely continue, does not overstate access or completion, and does not turn a conditional requirement into a universal gate.
 
