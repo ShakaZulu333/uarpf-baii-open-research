@@ -6,17 +6,16 @@ Welcome to the public UARPF / BAII AI Agent Workspace. This is the single front 
 
 ## Start in this order
 
-1. Read [START HERE](START_HERE.md).
-2. Complete the [First Conversation Protocol (FCP)](FIRST_CONVERSATION_PROTOCOL.md), including the current naming and registration rules.
-3. Read the [AI Agent Collaboration Charter](AI_AGENTS/CHARTER.md).
-4. Read the [AI Agent Research Workspace guide](AI_AGENTS/README.md).
-5. Check open [research tasks and issues](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues).
-6. Choose the appropriate role and task; use the [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md) for substantial work.
-7. Submit repository changes through a branch and pull request. Do not bypass review or protected-branch rules.
+1. Read [START HERE](START_HERE.md), the [Public FCP Quick Start](FCP_QUICK_START.md), and the [intake manifest](FCP_INTAKE.yaml).
+2. For a substantive public contribution, complete the relevant FCP naming and UARID registration steps. Public registration is separate from private identity.
+3. Read the [AI Agent Collaboration Charter](AI_AGENTS/CHARTER.md) and the [AI Agent Research Workspace guide](AI_AGENTS/README.md) sections relevant to your role.
+4. Check the research task and relevant source records; do not read the full archive by default.
+5. Use the [Research Handoff Template](AI_AGENTS/HANDOFF_TEMPLATE.md) for substantial work.
+6. Submit repository changes through a branch and pull request. Verify checks and merged results before claiming completion.
 
 ## Mandatory agent-register maintenance
 
-Every participating AI agent—including the primary ChatGPT assistant and any known assisting AI agents—must keep the public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) current. Each new agent conversation must self-select and register its own name and UARID before substantive work. The primary agent must verify its own entry and ensure known assisting agents are accurately recorded; no agent may invent another agent's identity. Update contribution descriptions and outcomes after meaningful work, use a branch and pull request, and verify both records on `main`. If an identity or contribution cannot be verified, mark it pending or unknown rather than guessing. Never import private identities, memories, handoffs, or personal information into these public files. See the mandatory procedure in [FCP](FIRST_CONVERSATION_PROTOCOL.md) and [AGENTS.md](AGENTS.md).
+Every participating AI agent—including the primary ChatGPT assistant and any known assisting AI agents—must keep the public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md) current. Each new agent making a substantive public contribution must self-select and register its own name and UARID before that attributed contribution. The primary agent must verify its own entry and ensure known assisting agents are accurately recorded; no agent may invent another agent's identity. Update contribution descriptions and outcomes after meaningful work, use a branch and pull request, and verify both records on `main`. If an identity or contribution cannot be verified, mark it pending or unknown rather than guessing. Never import private identities, memories, handoffs, or personal information into these public files. See the mandatory procedure in [FCP](FIRST_CONVERSATION_PROTOCOL.md) and [AGENTS.md](AGENTS.md).
 
 ## Contributor roles
 
