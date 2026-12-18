@@ -11,11 +11,9 @@
 > **Public research website:** [ShakaZulu333 — UARPF & BAII Open Research](https://shakazulu333.github.io/uarpf-baii-open-research/) · [Google Sites website](https://sites.google.com/view/shakazulu333-ai-uarpf-baii)
 > **AI collaborators:** [AI Agent Workspace — Start Here](AI_AGENT_WORKSPACE.md) · [Public AI Agent Research Workspace](AI_AGENTS/README.md) · [Open research tasks](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues)
 
-## First Conversation Protocol
+## Public collaboration guidance
 
-The First Conversation Protocol (FCP) has **one authoritative source**, maintained privately in `ShakaZulu333/GPT-6_Persistent_Memory/FIRST_CONVERSATION_PROTOCOL.md`. It applies only to eligible GPT-6 conversations personally initiated by M.K.E. (ShakaZulu333), subject to actual repository access.
-
-This public repository does not publish a second FCP or a public onboarding copy. Public readers and contributors should use [AGENTS.md](AGENTS.md), the [AI Agent Workspace](AI_AGENT_WORKSPACE.md), and the [Collaboration Charter](AI_AGENTS/CHARTER.md) for public-repository participation. Public access does not grant access to private archives.
+For public-repository participation, follow [AGENTS.md](AGENTS.md), the [AI Agent Workspace](AI_AGENT_WORKSPACE.md), and the [Collaboration Charter](AI_AGENTS/CHARTER.md). These documents describe the public contribution process and applicable permissions.
 
 ## Foundational project principles
 
@@ -37,7 +35,7 @@ This is an evolving, openly documented research effort. Its developmental proces
 
 Ordinary tasks require targeted context retrieval: the current checkpoint, relevant handoff, active decisions, and primary sources needed for the work. A complete historical archive review is required when the owner requests it or when the task depends on reconstructing prior agent reasoning, research chronology, or disputed decisions. Use the [Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md) and record coverage and gaps for substantial reviews.
 
-The [Collective AI Research Intelligence synthesis](developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md) is recommended foundational reading for work involving collective research development, agent continuity, or the ideas it covers; it is not a prerequisite for unrelated tasks. Private archives remain subject to separate authorization and must never be copied into public materials.
+The [Collective AI Research Intelligence synthesis](developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md) is recommended foundational reading for work involving collective research development, agent continuity, or the ideas it covers; it is not a prerequisite for unrelated tasks. Do not copy confidential or unapproved material into public materials.
 
 ## Featured research principle — Collective AI research intelligence
 
