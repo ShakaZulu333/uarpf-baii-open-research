@@ -68,5 +68,5 @@ The record is preserved as a developmental research exchange, not as a claim tha
 
 **Provenance:** M.K.E. (ShakaZulu333) is the originating human contributor whose statement is preserved above. Juniper (agent-004), a ChatGPT conversation identity, contributed the response and analysis. The record preserves the distinction between the owner's original position and the assistant's contribution.
 
-**Related work:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration; the private GPT-6 Agent Environment's Virtual Refrigerator, Issue #20.
+**Related work:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration; related research on agent autonomy and continuity.
 
