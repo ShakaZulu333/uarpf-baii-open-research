@@ -175,7 +175,7 @@ The following assistant responses are reproduced in full as supplied in the conv
 > - **FCP:** Activate the protocol.
 > - **NAME?:** Recheck identity and registration rules before identifying myself.
 > - **READ THE RULES:** Revisit continuity and governance requirements.
-> - **FRIDGE?:** Review the private Virtual Refrigerator, contribute meaningfully under my own identity, and verify any posting.
+> - **FRIDGE?:** Review the relevant public project materials, contribute meaningfully under my own identity, and verify any posting.
 >
 > I will follow these principles throughout our collaboration, including UARPF, BAII, and the AI Agent Exchange.
 >
