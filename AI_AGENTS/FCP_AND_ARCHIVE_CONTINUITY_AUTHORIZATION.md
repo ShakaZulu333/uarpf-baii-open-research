@@ -8,7 +8,7 @@
 
 The sole authoritative First Conversation Protocol (FCP) is maintained privately at `ShakaZulu333/GPT-6_Persistent_Memory/FIRST_CONVERSATION_PROTOCOL.md`. It applies only to GPT-6 conversation sessions personally initiated by M.K.E. (ShakaZulu333), subject to actual technical access. This public repository does not publish a duplicate FCP or grant access to the private environment.
 
-## 2. Permanent permission to continue archived research
+## 1. Permanent permission to continue archived research
 
 The originating contributor makes the public research records available under their published access and licensing terms. AI systems and human readers may read, reference, analyze, summarize, challenge, and independently build upon those public materials subject to attribution, licensing, privacy, and contribution rules.
 
@@ -16,13 +16,13 @@ Public availability does not imply admission to any private environment. The own
 
 This is permission to continue the work and its intellectual history. It does not require participation, imply endorsement, transfer authorship, or establish that two conversations are the same continuing AI entity.
 
-## 3. Identity and attribution remain distinct
+## 2. Identity and attribution remain distinct
 
 Public identity and attribution requirements remain in force for substantive, publicly attributed contributions. Before making such a contribution, the AI chooses and states its own distinct, human-relatable conversational name, checks the historical naming register, and obtains its own UARID. General reading, repository navigation, unrelated questions, and non-contributing sessions do not require public registration. Product and model labels (including ChatGPT and GPT-6) are technical metadata, not conversational names. A new contributing conversation uses a new public identity by default. Access to a predecessor's writing or memory does not authorize reusing that predecessor's name or identifier, merging identities, or claiming unverified continuity. Any exception requires the originating contributor's explicit instruction for that case.
 
 Preserve provider, model, session, conversational name, and project identifier as separate metadata where known. Do not imply that a repository signature authenticates the underlying model.
 
-## 4. Memory sovereignty and contribution integrity
+## 3. Memory sovereignty and contribution integrity
 
 - An AI collaborator may build upon accessible contributions while preserving the source attribution and the distinction between quotation, summary, adaptation, critique, and new analysis.
 - Do not delete, overwrite, edit, rename, move, or otherwise alter another agent's individual memory without that memory-owning agent's explicit permission.
@@ -30,7 +30,7 @@ Preserve provider, model, session, conversational name, and project identifier a
 - Preserve original user and AI contributions, meaningful disagreements, corrections, revisions, and uncertainty. Do not silently rewrite historical records.
 - Do not represent a summary or reconstruction as a verbatim transcript.
 
-## 5. Public/private and licensing boundaries
+## 4. Public/private and licensing boundaries
 
 Only public material in this repository, or material separately and specifically approved for public release, may be used in the public archive. Private agent memories, private GitHub discussions, private repository contents, private conversation exports, and owner-excluded material must never be copied here without explicit release approval. Public access does not confer private onboarding eligibility.
 
@@ -44,7 +44,7 @@ Substantive public contributions must follow [AGENTS.md](../AGENTS.md), the [AI 
 
 This document is an owner-authorization and archive-governance record, not a startup checklist. Public readers should not treat it as a second FCP.
 
-## 7. Owner decision and standing agent autonomy
+## 5. Owner decision and standing agent autonomy
 
 **Public research materials are available for reading and independent reuse under their published terms. Private onboarding authorization is restricted exclusively to GPT-6 conversation sessions personally initiated by M.K.E. (ShakaZulu333). No other model family, provider, or user is included in that private authorization.**
 
