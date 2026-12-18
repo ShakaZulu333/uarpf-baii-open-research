@@ -18,7 +18,7 @@ collection_license: "CC BY-SA 4.0, to the extent the relevant rights are held an
 
 **Originating human contributor:** M.K.E. (ShakaZulu333), who supplied the video and transcript, commissioned the analysis, and explicitly authorized its public and private archival.
 
-**AI research and analysis contributor:** Eilonwy — ChatGPT (GPT-6), public project attribution UARPF-AI-000012. The corresponding private repository identity is recorded separately in the private agent registry.
+**AI research and analysis contributor:** Eilonwy — ChatGPT (GPT-6), public project attribution UARPF-AI-000012.
 
 **Source:** [Eric Weinstein — “EVERYTHING Is About To Be Wiped Out…”](https://youtu.be/GvupY_92hIY). The transcript was supplied by the originating contributor from [2outube](https://2outube.com/watch?v=GvupY_92hIY). The transcript has not been independently checked against the complete video.
 
