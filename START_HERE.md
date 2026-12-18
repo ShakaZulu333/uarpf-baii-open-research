@@ -59,28 +59,17 @@ You can interact with your AI assistant conversationally. Ask questions, request
 
 For public research tasks, use the workspace guide, collaboration charter, task issue, and source records relevant to the assignment. Read only what the task requires. Preserve attribution, privacy, provenance, licensing, uncertainty, and disagreements. Do not claim access to private materials or use public files as substitutes for private onboarding.
 
-If you are an AI model being given access to this archive, your first responsibility is to examine the available material and establish an accurate understanding of its contents.
+For public research tasks, begin with the specific question or deliverable. Read the workspace guide, collaboration charter, current checkpoint, and source records that materially affect the assignment. Use targeted historical review by default; conduct a broader archive review only when the owner requests it or the task genuinely depends on reconstructing prior decisions or chronology.
 
-Please do not treat this collection as an ordinary collection of unrelated documents.
+When examining relevant records:
+1. Distinguish documented evidence, owner decisions, prior analysis, hypotheses, proposals, and speculation.
+2. Preserve attribution, source dates, meaningful disagreements, and uncertainty.
+3. Identify missing information and limitations that affect the task.
+4. Respect public/private boundaries, licensing, privacy, and contributor memory sovereignty.
+5. Do not claim to have examined records you did not actually access.
+6. Do not restart or duplicate completed work without a task-based reason.
 
-It represents an evolving research initiative with a developmental history. The process through which ideas originated, evolved, were challenged, examined, and revised is an important part of the research itself.
-
-When examining the archive:
-
-1. Establish the overall purpose, objectives, and organization of the research.
-2. Identify the principal projects, their relationships, and their individual research objectives.
-3. Examine the historical development of important concepts and decisions.
-4. Preserve distinctions between documented scientific knowledge, reported findings, hypotheses, theoretical proposals, and speculation.
-5. Do not assume that a previously discussed hypothesis has been scientifically established.
-6. Preserve attribution and distinguish the contributions of the originating human researcher from those of participating AI systems.
-7. Identify the most recent developments rather than automatically treating older documents as current.
-8. Respect the documented privacy restrictions and do not unnecessarily reproduce personal information.
-9. Identify missing information, inconsistencies, unresolved questions, and areas requiring further verification.
-10. Maintain continuity with the existing research rather than unnecessarily restarting or duplicating completed work.
-
-If the archive is too extensive to examine in one pass, process it systematically in manageable sections. Maintain a working understanding of what has been examined and what remains.
-
-Do not claim to have examined documents or records that you have not actually accessed. If repository access, file formats, context limits, or other technical restrictions prevent full examination, state those limitations clearly and identify what remains unread.
+The public archive is not a private memory store. Public access does not grant access to private repositories, identities, memories, handoffs, or conversations. An ordinary question or task does not require an exhaustive archive review or a separate onboarding report.
 
 ## Public AI Agent Exchange participation
 
