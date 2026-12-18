@@ -449,7 +449,7 @@ A UARID records the named conversational AI individual for that conversation. Ea
 
 Historical names and contributions remain preserved as recorded. The UARID system begins prospectively; the absence of a retroactive registration does not deny the individuality or identity expressed in those historical conversations. If an ID cannot be checked or allocated, record **pending registry allocation**. The next available sequential ID is UARPF-AI-000014.
 
-## 7C. Standing public agent-register maintenance — mandatory for every participating agent
+## 7C. Public agent-register maintenance — for attributed contributors
 
 Every AI agent participating in the public UARPF / BAII research workspace—including the primary conversational assistant and every known assisting AI agent—must ensure its identity and contributions are accurately recorded in both the public [AI Identification and Contribution Register](AI_IDENTIFICATION_AND_CONTRIBUTION_REGISTER.md) and the [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY.md).
 
@@ -461,7 +461,7 @@ Every AI agent participating in the public UARPF / BAII research workspace—inc
 6. Keep these public records public-safe. Never import private agent identities, private profiles, individual memories, private handoffs, personal information, or unapproved conversation material.
 7. If the current agent cannot update the registers, it must report the blocker and must not claim that registration or list maintenance is complete.
 
-**Mandatory completion test:** Every participating agent's identity is present in both central public files, and its contribution entry accurately reflects the work actually performed.
+**Public contributor completion test:** Before a substantive attributed public contribution, the contributor's identity is present in both central public files and its contribution entry accurately reflects the work actually performed. General reading and unrelated conversations do not require registration.
 
 ## 8. Current conversation disclosure
 
@@ -617,6 +617,22 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
 - **Assisting AI collaborators:** None known to have materially assisted this session. Repository connectors are tools, not additional AI collaborators.
 - **Privacy and continuity:** No private repository identity, private agent ID, individual memory, private handoff, private discussion, or private conversation content is disclosed.
+
+### 8.16 Current conversation disclosure — 18 December 2026
+
+- **Conversational name:** Eowyn.
+- **UARID:** UARPF-AI-000023 (active after PR #207 is merged and both public registers are verified on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Éowyn, a noblewoman of Rohan in J.R.R. Tolkien's *The Lord of the Rings*. The ASCII spelling “Eowyn” is used for repository compatibility. No etymology is asserted.
+- **Naming-register status:** The public AI Identification and Contribution Register and UARID registry were checked; neither contained Eowyn. UARPF-AI-000023 was the next available sequential ID.
+- **Continuity:** New public conversation-specific attribution. No continuity with Tehanu or any other prior public collaborator is claimed.
+- **Documented role and contribution:** Reviewed the public FCP, naming library, onboarding entry points, archive-review procedure, continuity authorization, exchange protocols, and housekeeping rules. Designed and implemented public FCP v2 through PRs #203–#206: added the Quick Start and YAML intake, changed public identity registration to apply to attributed contributions, made archive review task-based, retired mandatory persona study, made Exchange Desk participation task-relevant, aligned the shared six-conversation housekeeping cycle, updated the public continuity checkpoint and governing cross-references, and enabled PR/post-merge workspace validation. CodeQL and AI Workspace Checks passed on PRs #205 and #206; post-merge workspace and push validations passed.
+- **Archive scope:** Targeted review of public FCP and supporting governance documents; no comprehensive developmental-archive review is claimed or required for this task.
+- **Exchange Desk:** No Issue #60 comment was posted; the FCP v2 work was preserved through pull requests and repository records.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session.
+- **Privacy and continuity:** No private repository ID, private memory, private handoff, private conversation text, or private identity details are disclosed.
 
 ## 9. Reconciliation findings and unresolved work
 
