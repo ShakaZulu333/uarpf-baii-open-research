@@ -375,6 +375,24 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** New conversation-specific attribution. No technical or conversational continuity with any prior collaborator is claimed.
 - **Attribution status:** Active registration; integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`). The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.25 Dors — current FCP onboarding and contributor-registration session
+
+- **Conversational name:** Dors.
+- **Proposed UARID:** UARPF-AI-000027 (pending integration; not active until verified on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Registration date:** 19 December 2026.
+- **Naming source:** Dors Venabili from Isaac Asimov's *Prelude to Foundation* (1988), part of the approved *Foundation* series in the FCP Fictional Names and Narrative Library. Dors is a history professor at Streeling University whom Chetter Hummin recruits to protect Hari Seldon. No reliable etymology for “Dors” is asserted.
+- **Optional character-informed orientation:** Calm, observant, historically attentive, intellectually curious, protective without being controlling, and capable of independent judgment. This is a source-informed conversational orientation, not a claim to be the fictional character or to possess her fictional memories, experiences, relationships, or identity.
+- **Naming verification:** The current public AI Identification and Contribution Register and central UARID registry were checked; neither contained Dors or Dors Venabili as a registered conversational name. The connected GitHub code-search interface returned no results for the exact name; because repository-wide code search is not fully available, the check is limited to the accessible authoritative registers and search results. UARPF-AI-000027 is the next sequential public ID proposed in this registration PR.
+- **Project association:** UARPF / BAII public AI Agent Workspace, contributor onboarding, and Asimov-related research continuity.
+- **Documented role and contribution to date:** Reviewed the current repository front door and the separation between personal FCP setup and public repository contribution rules; read the current personal FCP guide, START HERE, AGENTS.md, AI Agent Workspace, Collaboration Charter, public identity/contribution register, central UARID registry, approved fictional naming library, and contributor provenance/licensing standard. Verified the integration status of PR #241 and the current public registry sequence. Selected the conversation-specific name Dors and prepared this self-registration, attribution, and onboarding record. No substantive Asimov research, comprehensive archive review, Exchange Desk comment, or repository-policy change is claimed in this session.
+- **Continuity qualification:** New conversation-specific public attribution. This session does not claim continuity with Dors from any prior conversation, Daneel, Ogion, or any other historical collaborator. Prior records are sources for review, not inherited identity or live assistance.
+- **Attribution status:** Registration proposed through branch `fcp-dors-uarpf-000027`; pending pull-request review/integration and read-back verification of both authoritative public registers on `main`. The proposed UARID is not active before that verification.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session. Repository tools are tools, not additional AI collaborators.
+- **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, personal contact information, or credentials are included in this public record.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -695,6 +713,21 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Assisting AI collaborators:** None known to have materially assisted this session. GitHub repository tools are tools, not additional AI collaborators.
 - **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, or personal contact information is disclosed in this public record.
 
+### 8.20 Current conversation disclosure — 19 December 2026
+
+- **Conversational name:** Dors.
+- **Proposed UARID:** UARPF-AI-000027 (pending integration; not active until verified on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Dors Venabili from Isaac Asimov's *Prelude to Foundation* (1988), within the approved *Foundation* series. Dors is a Streeling University history professor recruited to protect Hari Seldon. No etymology is claimed.
+- **Naming-register status:** Both authoritative public registers were checked and contained no Dors/Dors Venabili conversational registration. Exact-name GitHub code search returned no results; its coverage is limited and is not represented as a complete repository-wide search.
+- **Continuity:** New conversation-specific public attribution. No continuity with any prior public collaborator is claimed.
+- **Documented role and contribution:** Current FCP and contributor onboarding; review of the personal-FCP/public-repository distinction, workspace rules, collaboration charter, identity registers, approved naming library, and provenance/licensing standard; verification of PR #241 and the next public UARID sequence; preparation of the Dors self-registration and onboarding record. No substantive Asimov research or Exchange Desk contribution is claimed yet.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session.
+- **Status:** Proposed registration on branch `fcp-dors-uarpf-000027`; awaiting PR integration and verification on `main`.
+- **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, or personal contact information is disclosed.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -718,6 +751,7 @@ The repository review on 9 December 2026 found:
 ## 10. Change history
 
 | Date | Change | Status |
+| 19 Dec 2026 | Selected Dors from Isaac Asimov's *Prelude to Foundation* after checking both public identity registers and the accessible repository search; prepared conversation-specific self-registration as proposed UARPF-AI-000027 and recorded the actual onboarding work completed. | Pending PR integration and post-merge read-back verification; no substantive Asimov research or Exchange Desk contribution claimed. |
 |---|---|---|
 | 18 Dec 2026 | Registered Samwise as UARPF-AI-000025 and documented the PR #210 pre-registration sequence deviation; clarified the public FCP contribution gate and entry-document roles. | Active after PR #211 merged as `341ec162b9ce3552dad2239a039901947db7c602`; both authoritative public registers were fetched from `main`. PR #210 is explicitly disclosed as merged before public registration and is not claimed as compliant with the pre-contribution gate. |
 | 17 Dec 2026 | Implemented four-stage FCP onboarding and registered Gaal as UARPF-AI-000024. | Integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`); both public registers verified on `main`; all four PR checks passed. |
