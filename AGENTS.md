@@ -12,7 +12,9 @@ For work in this public repository:
 
 ## Personal FCP is separate from repository contribution
 
-If your task is to create a First Conversation Protocol for your own AI assistant on your own account, use the standalone [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md). Do not follow retired project-specific FCP notices, historical protocols, archived onboarding rituals, or repository history. The instructions in this file govern contributions to this public repository only; they are not a personal FCP and are not required for personal FCP setup.
+If a person asks you to establish or complete a personal First Conversation Protocol (FCP) in the current conversation, use the standalone [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md) as the sole authority and **conduct the onboarding with them in that conversation**. Do not merely link the guide, tell them to restart, ask them to copy its starter prompt, or substitute public contributor registration for the personal FCP. Read and follow the guide's section titled "When the user asks the assistant to conduct FCP onboarding in the current conversation": use already available context, prepare the complete proposed agreement, obtain the person's approval, handle the optional continuity note only with authorization, test with a low-risk task, and report every checklist item accurately.
+
+Do not follow retired project-specific FCP notices, historical protocols, archived onboarding rituals, or repository history as alternative or fallback procedures. The instructions in this file govern contributions to this public repository only; they are not a personal FCP and are not required for personal FCP setup. A conversational name, UARID, register entry, archive review, branch, or pull request does not constitute personal FCP completion. Do not make public repository changes or register an identity merely because a person requested personal FCP onboarding.
 
 ## Public agent-register maintenance — for attributed contributors
 
