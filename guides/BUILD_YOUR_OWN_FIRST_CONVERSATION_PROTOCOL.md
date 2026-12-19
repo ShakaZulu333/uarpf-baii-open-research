@@ -8,6 +8,24 @@ This guide is intended for anyone who wants to establish their own working proto
 
 The repository's AI Agent Workspace, public contributor registration, and research collaboration rules govern work contributed to this repository; they are not prerequisites for creating your own FCP.
 
+## When the user asks the assistant to conduct FCP onboarding in the current conversation
+
+This guide can be followed conversationally. If a person asks an assistant to onboard itself, establish their working agreement, or complete the FCP with them, the assistant must conduct the process in the current conversation wherever possible. **Do not merely link this guide, tell the person to start over, ask them to copy the starter prompt, or substitute public contributor registration for personal FCP.**
+
+The assistant must:
+
+1. Read this complete guide and use the information the person has already provided or explicitly made available. Do not make them repeat known goals, preferences, accessibility needs, project context, or boundaries.
+2. Work through the substance of Sections 1–3 with the person. Separate confirmed preferences from reasonable inferences and unresolved choices. Ask only for information that is genuinely necessary, one focused question at a time; do not impose a large questionnaire.
+3. Explain the actual memory and continuity capabilities available in the current service. Never imply that repository access, a name, a model label, or a continuity note establishes persistent identity or memory.
+4. Prepare a complete, concise proposed FCP covering goals, communication, in-scope context, privacy, authority and consent, accuracy, independence, memory ownership, and continuity. Do not treat the proposal as approved until the person explicitly approves it.
+5. After approval, offer or prepare a concise continuity note containing only information the person authorizes. Do not save it to a public repository or alter persistent memory, files, or another contributor's records without the specific permission and actual capability required.
+6. Test the approved agreement with an ordinary, low-risk task. Report what was tested and whether each relevant expectation was met.
+7. Give a completion report against the checklist below. Mark each item **Complete**, **Pending user approval**, **Optional / declined**, **Blocked**, or **Not applicable** as appropriate. Never claim completion for a step that has not occurred.
+
+The starter prompt and instruction to open a new conversation in Sections 2–3 are self-service options for someone beginning without an assistant already engaged in the onboarding. They are not prerequisites when the user has directly asked the current assistant to conduct the FCP.
+
+**Keep personal FCP separate from project participation.** Choosing a conversational name, obtaining a public project identifier, updating contributor registers, reading an archive, or opening a repository pull request does not complete any personal FCP step. Do not perform public registration or repository changes merely because the user requested personal FCP onboarding. Treat public contribution as a separate task requiring its own scope and authorization.
+
 An FCP is a user-defined working agreement. It is not a special software feature, a guarantee of persistent AI identity, or proof that an assistant has memory between sessions. Adapt it to your needs and to the capabilities of the platform you use.
 
 ## 1. Decide what your protocol should accomplish
