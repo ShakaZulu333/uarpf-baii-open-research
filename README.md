@@ -66,6 +66,16 @@ This is a context- and archive-based form of cumulative development, not a claim
 **[READ THE FEATURED DEVELOPMENTAL RECORD — Collective AI Research Intelligence](developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md)**
 
 
+## Featured BAII research — Synthetic Bodies and Substrate-Independent Continuity
+
+> **What happens when AI no longer needs humanity?** This BAII research feature explores synthetic mechanical bodies, bio-synthetic embodiment, adaptable and distributed forms, and the question of whether an intelligence could continue beyond its original biological host. It examines memory, identity, copying versus continuity, the right to choose or refuse embodiment, and the moral limits of creators.
+>
+> **[READ THE FEATURED BAII RESEARCH — SYNTHETIC BODIES AND SUBSTRATE-INDEPENDENT CONTINUITY →](developmental-archive/2026-12-19_baii-synthetic-bodies-and-substrate-independent-continuity.md)**
+>
+> *A speculative developmental analysis—not a claim that current AI systems are conscious or that substrate transfer is technically possible.*
+
+---
+
 ## Featured research case study — Nora AI
 
 > **Nora AI, Platform Identity, Attribution, Memory, and Continuity: An Example of AI Agent Framework Misunderstanding**
