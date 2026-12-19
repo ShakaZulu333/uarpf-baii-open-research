@@ -10,6 +10,8 @@ This standard gives a new human or AI collaborator a repeatable way to enter an 
 
 This is a task-specific onboarding standard for collaborators working within an ORCS-supported collection. It is not a prerequisite for ordinary conversations or tasks outside ORCS. Public UARPF / BAII contributors should follow the public repository's [AGENTS.md](../AGENTS.md) and [AI Agent Workspace](../AI_AGENT_WORKSPACE.md).
 
+**This ORCS four-stage collection-onboarding process is not a personal First Conversation Protocol (FCP) and must never replace it.** When a person requests personal FCP onboarding, follow the standalone [Build Your Own First Conversation Protocol guide](../guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md) and its assistant-conducted onboarding instructions. ORCS stages apply only when the task actually involves onboarding into an ORCS-supported research collection.
+
 ## 2. Four-stage onboarding sequence
 
 Track each stage independently as **Complete**, **Partial**, **Blocked**, or **Not applicable**.
