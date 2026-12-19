@@ -6,6 +6,8 @@
 
 If you want to create a first-conversation protocol for your own AI assistant on your own account, this is the only guide you need. It is independent and provider-neutral.
 
+**If someone asks their current AI assistant to complete FCP onboarding with them, the assistant must conduct the guide conversationally in that current conversation.** It must not merely point to the guide, send the person away to start again, ask them to copy the starter prompt, or replace personal FCP with public contributor registration. The guide now contains explicit instructions for assistant-conducted onboarding, including use of known context, a complete proposed agreement, human approval, optional authorized continuity notes, a low-risk test, and an honest completion checklist. A name, UARID, register entry, or repository contribution is not personal FCP completion.
+
 **Do not get sidetracked by retired FCP notices, old protocols, historical onboarding rituals, archived procedures, or repository history. Do not reconstruct or use those outdated methods. They are not prerequisites, alternatives, or fallback instructions for creating your own FCP.**
 
 The public AI Agent Workspace instructions below concern contributions to this research repository. They are a separate subject and are not required to create your personal FCP.
