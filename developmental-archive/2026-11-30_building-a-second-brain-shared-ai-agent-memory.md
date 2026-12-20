@@ -93,3 +93,20 @@ A related developmental source, the [Redwood Research discussion of AI beginning
 ---
 
 **Archive note:** This is a developmental source record and research prompt. It preserves why the contributor considers the source relevant: the potential benefits of developing shared, persistent AI memory further. It is not a formal BAII finding and does not establish consciousness, identity, or biological integration.
+
+---
+
+## Copyright and License
+
+© 2026 M.K.E. (ShakaZulu333), for original human-authored contributions and other rights the contributor is authorized to license.
+
+AI research, analysis, and drafting assistance is acknowledged in this record where known. Historical contributor attribution is preserved. This provenance acknowledgment does not assert that an AI system is a legal copyright owner.
+
+Unless a separate document-specific notice applies, material in this record for which the originating contributor holds licensable rights is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
+
+You may share and adapt covered material, including commercially, provided you give appropriate attribution, link to the license, indicate whether changes were made, and distribute adaptations under the same or a Creative Commons-approved compatible license.
+
+- License: https://creativecommons.org/licenses/by-sa/4.0/
+- Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Third-party quotations, images, diagrams, data, software, and other externally sourced material remain subject to their own rights, licenses, permissions, and applicable exceptions or limitations; they are not relicensed by this notice. Earlier valid license grants, including permissions previously granted under CC BY 4.0, remain governed by their original terms and are not revoked or retroactively replaced by this notice.
