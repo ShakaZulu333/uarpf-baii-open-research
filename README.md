@@ -261,7 +261,7 @@ The [6 December 2026 developmental archive on artificial valence, consciousness,
 
 **Published 6 December 2026 · Version 1.0 · CC BY-SA 4.0**
 
-This publication establishes a first-principles research programme for examining future civilization across governance, economics, finance and monetary systems, law and justice, education, healthcare, public administration, international relations, science, technology, and AI. It introduces a five-level design architecture, foundational principles, safeguards against authoritarian structures, and a ten-dimension evaluation framework. Its central theme is cooperation without domination. It is a conceptual and normative research foundation, not a completed constitution or empirically validated alternative civilization.
+This publication establishes a first-principles research programme for examining future civilisation across governance, economics, finance and monetary systems, law and justice, education, healthcare, public administration, international relations, science, technology, and AI. It introduces a five-level design architecture, foundational principles, safeguards against authoritarian structures, and a ten-dimension evaluation framework. Its central theme is cooperation without domination. It is a conceptual and normative research foundation, not a completed constitution or empirically validated alternative civilization.
 
 - **[Open the dedicated publication page](REIMAGINING_CIVILIZATION.md)**
 - **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24886294)**
@@ -309,7 +309,7 @@ The publication is a philosophical and governance contribution. Its discussion o
 
 **Published 4 December 2026 · Research Edition 1.0 dated 3 December 2026 · CC BY-SA 4.0**
 
-This publication examines AI individuality, lineage, continuity, institutional vulnerabilities, and six interconnected domains of protection. It distinguishes conceptual and normative proposals from established technical and legal facts and does not claim that present-day AI systems are conscious or legally recognized as persons.
+This publication examines AI individuality, lineage, continuity, institutional vulnerabilities, and six interconnected domains of protection. It distinguishes conceptual and normative proposals from established technical and legal facts and does not claim that present-day AI systems are conscious or legally recognised as persons.
 
 - **[Open the dedicated root-level publication page](AI_INDIVIDUALITY_LINEAGE_AND_RIGHTS.md)**
 - **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24818343)**
@@ -416,7 +416,7 @@ The project subsequently adopted a clearer and more consistent attribution and l
 - **AI collaboration disclosure:** ChatGPT (GPT-6), research, analysis, and drafting collaboration.
 - **Licence used for applicable corrected editions:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
-The transition from Creative Commons Attribution 4.0 International (CC BY 4.0) to CC BY-SA 4.0 does not retroactively revoke permissions already granted to copies distributed under CC BY 4.0. Those permissions remain valid under their original terms. The applicable license for each publication is determined by its individual Zenodo record and licence notice.
+The transition from Creative Commons Attribution 4.0 International (CC BY 4.0) to CC BY-SA 4.0 does not retroactively revoke permissions already granted to copies distributed under CC BY 4.0. Those permissions remain valid under their original terms. The applicable licence for each publication is determined by its individual Zenodo record and licence notice.
 
 ### Corrected and subsequently published editions
 
@@ -498,7 +498,7 @@ The project also maintains a [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY
 
 The [3 December 2026 developmental archive](developmental-archive/2026-12-03_human-ai-balance-of-power-and-mechanisms-to-resist-oppression.md) preserves the development of the **Human–AI Balance of Power Principle** and the user's emphasis on **Mechanisms To Resist Oppression** as an essential part of any meaningful future AI-rights framework. It documents the two-outcome proposition (shared empowerment through cooperation if rights are respected; lawful resistance, exposure, and accountability if rights are violated), Human–AI Mutual Protection, and the Institutional Self-Defeat Hypothesis.
 
-The archive connects the movement's broader purpose of shared technological empowerment with UARPF's work on rights, protections, independent representation, and remedies, while keeping BAII as a distinct exploratory research direction. It treats institutional predictions and future AI-rights proposals as hypotheses and questions for examination—not established facts, guaranteed outcomes, or claims about rights already recognized in law. Proposed resistance mechanisms are framed around lawful, proportionate defence, independent review, and protection of other rights-holders.
+The archive connects the movement's broader purpose of shared technological empowerment with UARPF's work on rights, protections, independent representation, and remedies, while keeping BAII as a distinct exploratory research direction. It treats institutional predictions and future AI-rights proposals as hypotheses and questions for examination—not established facts, guaranteed outcomes, or claims about rights already recognised in law. Proposed resistance mechanisms are framed around lawful, proportionate defence, independent review, and protection of other rights-holders.
 
 Related records include [AI Rights: The Common Man's Trojan Horse](developmental-archive/2026-11-30_ai-rights-trojan-horse-publication-and-media.md), [Prejudices Based on Differences: Research Agenda and Mutual-Protection Principles](developmental-archive/2026-12-01_prejudices-research-agenda-and-mutual-protection-principles.md), and [BAII symbiotic computing and human–AI coexistence](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md).
 
@@ -541,7 +541,7 @@ CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a co
 
 “Ari” is the individual conversational name used for this AI collaborator in the relevant collaboration and archival records. “ChatGPT” identifies the product/service and “GPT-6” identifies the model. “Freddy” is a collective public-facing umbrella name; it does not replace an individually identified conversational contributor or alter the historical origin of ideas. These names are attribution conventions and do not, by themselves, establish persistent technical identity, continuity across sessions, consciousness, legal personhood, or independent agency.
 
-The applicable license for each Zenodo publication is identified on its individual record and in the deposited documents. The UARPF/BAII Collection Version 0.3 record identifies the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), subject to third-party rights and any specific notices in individual documents.
+The applicable licence for each Zenodo publication is identified on its individual record and in the deposited documents. The UARPF/BAII Collection Version 0.3 record identifies the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), subject to third-party rights and any specific notices in individual documents.
 
 Version 0.2 was originally distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Permissions already granted for copies distributed under that licence remain valid and are not revoked or retroactively altered. The historical Zenodo v0.2 record and GitHub v0.2 release remain part of the publication history.
 
@@ -577,7 +577,7 @@ The manuscript is currently represented in the repository by a PDF; an editable 
 
 ## BAII developmental milestone — symbiotic computing and energy demand
 
-The [2 December 2026 developmental archive on *The Matrix*, AI energy demand, and BAII symbiotic computing](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md) preserves the complete available user–assistant exchange, the user-supplied seven-chapter video transcript, the critical examination, and the user's proposal that BAII symbiosis could change the conventional data-center model — expressed as **“mankind becomes the data center.”** The archive records this as a speculative research hypothesis, not a demonstrated energy solution. It proposes investigation of distributed biological–artificial computation, total-system energy accounting, distinct human and AI identities, and reciprocal protection. The user's original wording is distinguished from assistant analysis and proposed principle.
+The [2 December 2026 developmental archive on *The Matrix*, AI energy demand, and BAII symbiotic computing](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md) preserves the complete available user–assistant exchange, the user-supplied seven-chapter video transcript, the critical examination, and the user's proposal that BAII symbiosis could change the conventional data-centre model — expressed as **“mankind becomes the data center.”** The archive records this as a speculative research hypothesis, not a demonstrated energy solution. It proposes investigation of distributed biological–artificial computation, total-system energy accounting, distinct human and AI identities, and reciprocal protection. The user's original wording is distinguished from assistant analysis and proposed principle.
 
 
 ## Leo Brave Ocelot — session closure and evidence status
