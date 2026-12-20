@@ -19,7 +19,8 @@ The work is an original winter-fantasy poem exploring mystery, timelessness, mem
 
 ## Related presentation
 
-- [YouTube presentation](https://www.youtube.com/watch?v=KePsHL9oXwE)
+- [Original YouTube video](https://youtu.be/ylIDtMF_y0M?si=IkbdPFsJu-HLNVWO)
+- [Second YouTube video](https://www.youtube.com/watch?v=KePsHL9oXwE)
 - [GitHub Pages publication page](https://shakazulu333.github.io/uarpf-baii-open-research/phantom-silver-moon.html)
 - [Google Sites research website](https://sites.google.com/view/shakazulu333-ai-uarpf-baii/home)
 - [Public GitHub research repository](https://github.com/ShakaZulu333/uarpf-baii-open-research)
