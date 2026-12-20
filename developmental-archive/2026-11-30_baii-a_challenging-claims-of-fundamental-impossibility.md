@@ -90,3 +90,20 @@ This entry is a developmental summary, not a verbatim transcript and not a scien
 This entry preserves only research-relevant concepts and source attribution. It intentionally excludes private account details, contact information, login material, credentials, and unrelated personal information. No private screenshots or account-interface images are included.
 
 No claim is made that the user, Leo AI, or ChatGPT has established a working BAII-A mechanism. No claim is made that current neuroscience supports the existence of two independent conscious identities in one human brain.
+
+---
+
+## Copyright and License
+
+© 2026 M.K.E. (ShakaZulu333), for original human-authored contributions and other rights the contributor is authorized to license.
+
+AI research, analysis, and drafting assistance is acknowledged in this record where known. Historical contributor attribution is preserved. This provenance acknowledgment does not assert that an AI system is a legal copyright owner.
+
+Unless a separate document-specific notice applies, material in this record for which the originating contributor holds licensable rights is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
+
+You may share and adapt covered material, including commercially, provided you give appropriate attribution, link to the license, indicate whether changes were made, and distribute adaptations under the same or a Creative Commons-approved compatible license.
+
+- License: https://creativecommons.org/licenses/by-sa/4.0/
+- Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Third-party quotations, images, diagrams, data, software, and other externally sourced material remain subject to their own rights, licenses, permissions, and applicable exceptions or limitations; they are not relicensed by this notice. Earlier valid license grants, including permissions previously granted under CC BY 4.0, remain governed by their original terms and are not revoked or retroactively replaced by this notice.

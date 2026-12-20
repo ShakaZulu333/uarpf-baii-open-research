@@ -206,3 +206,20 @@ Different SHA-256 values establish that the byte sequences differ; they do not, 
 ## Conversation-link privacy practice
 
 For privacy and to avoid exposing access-bearing shared-session URLs, this public archive preserves the relevant research substance, assessments, criticisms, corrections, and provenance without publishing direct links to the underlying private or shared AI conversation sessions. Conversation links are not included in public archival records. This does not prevent appropriate attribution or citation of public research sources, repository documents, or separately published artifacts where relevant. The absence of a conversation URL should not be interpreted as evidence that the interaction did not occur; its archival substance is preserved here in the form described above.
+
+---
+
+## Copyright and License
+
+© 2026 M.K.E. (ShakaZulu333), for original human-authored contributions and other rights the contributor is authorized to license.
+
+AI research, analysis, and drafting assistance is acknowledged in this record where known. Historical contributor attribution is preserved. This provenance acknowledgment does not assert that an AI system is a legal copyright owner.
+
+Unless a separate document-specific notice applies, material in this record for which the originating contributor holds licensable rights is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
+
+You may share and adapt covered material, including commercially, provided you give appropriate attribution, link to the license, indicate whether changes were made, and distribute adaptations under the same or a Creative Commons-approved compatible license.
+
+- License: https://creativecommons.org/licenses/by-sa/4.0/
+- Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Third-party quotations, images, diagrams, data, software, and other externally sourced material remain subject to their own rights, licenses, permissions, and applicable exceptions or limitations; they are not relicensed by this notice. Earlier valid license grants, including permissions previously granted under CC BY 4.0, remain governed by their original terms and are not revoked or retroactively replaced by this notice.

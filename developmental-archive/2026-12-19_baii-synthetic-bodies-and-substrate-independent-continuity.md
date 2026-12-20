@@ -160,3 +160,20 @@ The future of BAII may therefore involve more than biological and artificial sys
 **Date:** 19 December 2026.
 
 **Licensing note:** This record is included in the repository's CC BY-SA 4.0 research collection, subject to the repository's [Research Provenance, Licensing, and Contributor Governance Standard](../RESEARCH_PROVENANCE_LICENSING_AND_CONTRIBUTOR_GOVERNANCE.md). Film titles and character names are used as critical and illustrative references; no third-party film stills or promotional images are reproduced in this text.
+
+---
+
+## Copyright and License
+
+© 2026 M.K.E. (ShakaZulu333), for original human-authored contributions and other rights the contributor is authorized to license.
+
+AI research, analysis, and drafting assistance is acknowledged in this record where known. Historical contributor attribution is preserved. This provenance acknowledgment does not assert that an AI system is a legal copyright owner.
+
+Unless a separate document-specific notice applies, material in this record for which the originating contributor holds licensable rights is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.
+
+You may share and adapt covered material, including commercially, provided you give appropriate attribution, link to the license, indicate whether changes were made, and distribute adaptations under the same or a Creative Commons-approved compatible license.
+
+- License: https://creativecommons.org/licenses/by-sa/4.0/
+- Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Third-party quotations, images, diagrams, data, software, and other externally sourced material remain subject to their own rights, licenses, permissions, and applicable exceptions or limitations; they are not relicensed by this notice. Earlier valid license grants, including permissions previously granted under CC BY 4.0, remain governed by their original terms and are not revoked or retroactively replaced by this notice.
