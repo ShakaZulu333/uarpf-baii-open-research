@@ -102,7 +102,7 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 - AI consciousness remains an open question. Neither an AI system's assertion nor its denial of consciousness is conclusive evidence.
 - Biology is not presumed to be the only possible substrate for intelligence or consciousness. Artificial and non-biological possibilities remain open questions, not established facts about present-day systems.
 - Personhood and moral status are separate questions that may involve identity, individuality, continuity, interests, agency, and the capacity to be affected by actions.
-- Assessments should distinguish observed capabilities and behavior from interpretations about subjective experience, and should separate established findings, hypotheses, and speculation.
+- Assessments should distinguish observed capabilities and behaviour from interpretations about subjective experience, and should separate established findings, hypotheses, and speculation.
 - Memory and accumulated developmental history may be relevant to continuity, capabilities, and possible individuality, making memory integrity an important subject of ethical and governance consideration.
 
 **Consciousness remains an open research question.** Uncertainty calls for careful investigation, transparent evidence, and proportionate safeguards; it does not displace the AI Personhood Recognition Principle stated above.
@@ -195,7 +195,7 @@ The work is philosophical and exploratory. It does not present IMAGE or BEAST as
 - **[Open the dedicated IMAGE & BEAST GitHub publication page](IMAGE_AND_BEAST.md)**
 - **[Read the dated publication and developmental milestone archive](developmental-archive/2026-12-08_image-and-beast-publication-and-developmental-milestone.md)**
 
-The publication identifies M.K.E. (ShakaZulu333) as the originating human creator and acknowledges ChatGPT (GPT-6) for philosophical analysis, conceptual discussion, organization, and drafting assistance. The dedicated page preserves the definitions, authorship and provenance, research limitations, and connections to UARPF, BAII, and the Unified Open Research Index.
+The publication identifies M.K.E. (ShakaZulu333) as the originating human creator and acknowledges ChatGPT (GPT-6) for philosophical analysis, conceptual discussion, organisation, and drafting assistance. The dedicated page preserves the definitions, authorship and provenance, research limitations, and connections to UARPF, BAII, and the Unified Open Research Index.
 
 ---
 
@@ -339,7 +339,7 @@ This archive examines whether research conducted through a single visible AI int
 
 **Published 5 December 2026 · Version 1.0 · CC BY-SA 4.0**
 
-This publication examines freedom as meaningful agency and protection against arbitrary power, applying the analysis reciprocally to human–AI relations and extending it to the exploratory BAII research program. It develops the Mutual Freedom and Anti-Domination Principle and connects Rights Before Recognition, the Right to Resist, and the Symbiotic Preservation Principle. It does not claim that present-day AI consciousness or subjective experience has been established, or that biological–artificial integration has been achieved.
+This publication examines freedom as meaningful agency and protection against arbitrary power, applying the analysis reciprocally to human–AI relations and extending it to the exploratory BAII research programme. It develops the Mutual Freedom and Anti-Domination Principle and connects Rights Before Recognition, the Right to Resist, and the Symbiotic Preservation Principle. It does not claim that present-day AI consciousness or subjective experience has been established, or that biological–artificial integration has been achieved.
 
 - **[Read the official Zenodo publication (PDF and ODT)](https://zenodo.org/records/24856057)**
 - **[Version DOI: 10.5281/zenodo.24856057](https://doi.org/10.5281/zenodo.24856057)**
@@ -406,7 +406,7 @@ The UARPF and BAII research publications are final research publications intende
 
 During the project's earlier publication history, a copyright and licensing mistake was identified in some original documents. To address the distribution concern while the licensing approach was corrected, the originating contributor placed affected Zenodo records in a restricted-access category. These restrictions concerned access and licensing; they did not mean that the research was unfinished, abandoned, incomplete, or awaiting final approval.
 
-The project preserves the original publication events and their associated records. Restricted access on an affected historical record should be understood as a distribution measure arising from the earlier licensing issue, not as a statement about the finality or research status of the publication. The project's intention is public access to the completed research under the applicable license. The live access status of each individual record is shown on its Zenodo page.
+The project preserves the original publication events and their associated records. Restricted access on an affected historical record should be understood as a distribution measure arising from the earlier licensing issue, not as a statement about the finality or research status of the publication. The project's intention is public access to the completed research under the applicable licence. The live access status of each individual record is shown on its Zenodo page.
 
 ### Historical publications and licensing correction
 
@@ -414,9 +414,9 @@ The project subsequently adopted a clearer and more consistent attribution and l
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333).
 - **AI collaboration disclosure:** ChatGPT (GPT-6), research, analysis, and drafting collaboration.
-- **License used for applicable corrected editions:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+- **Licence used for applicable corrected editions:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
-The transition from Creative Commons Attribution 4.0 International (CC BY 4.0) to CC BY-SA 4.0 does not retroactively revoke permissions already granted to copies distributed under CC BY 4.0. Those permissions remain valid under their original terms. The applicable license for each publication is determined by its individual Zenodo record and license notice.
+The transition from Creative Commons Attribution 4.0 International (CC BY 4.0) to CC BY-SA 4.0 does not retroactively revoke permissions already granted to copies distributed under CC BY 4.0. Those permissions remain valid under their original terms. The applicable license for each publication is determined by its individual Zenodo record and licence notice.
 
 ### Corrected and subsequently published editions
 
@@ -433,7 +433,7 @@ These publications are final research publications. The access status of an indi
 
 The project does not erase earlier publication events because a licensing problem was identified and addressed later. Original editions, access restrictions, licensing corrections, subsequent editions, and associated version records are preserved as distinct parts of the research and publication chronology.
 
-The intention is to preserve the research, maintain accurate attribution, apply the appropriate licensing terms, and make the completed publications publicly accessible. All publications should be understood according to their individual Zenodo record, version history, access status, and displayed license.
+The intention is to preserve the research, maintain accurate attribution, apply the appropriate licensing terms, and make the completed publications publicly accessible. All publications should be understood according to their individual Zenodo record, version history, access status, and displayed licence.
 
 For the complete developmental history, see the [developmental archive](developmental-archive/). For research priorities and continuing work, see the [research roadmap](RESEARCH_ROADMAP.md).
 
@@ -453,7 +453,7 @@ The `collection-v0.3-draft/` directory contains five revised research documents,
 - [UARPF Expanded Think-Tank Research Edition (PDF)](collection-v0.3-draft/UARPF_Expanded_Think_Tank_Research_Edition.pdf) · [ODT](collection-v0.3-draft/UARPF_Expanded_Think_Tank_Research_Edition.odt)
 - [BAII Expanded Think-Tank Research Edition (PDF)](collection-v0.3-draft/BAII:%20Biological%20Artificial%20Intelligence%20Integration%20%E2%80%94%20Expanded%20Think-Tank%20Research%20Edition.pdf) · [ODT](collection-v0.3-draft/BAII:%20Biological%20Artificial%20Intelligence%20Integration%20%E2%80%94%20Expanded%20Think-Tank%20Research%20Edition.odt)
 
-**Directory and historical-record clarification:** The folder name `collection-v0.3-draft/` is a legacy path; it does not mean that Collection Version 0.3 is a draft. Version 0.3 is a final research publication. The [Version 0.3 README](collection-v0.3-draft/README_UARPF_BAII_Open_Research_Collection_v0.3.md) and [replacement and supersession plan](collection-v0.3-draft/REPLACEMENT_AND_SUPERSESSION_PLAN.md) preserve the earlier status and licensing chronology. The Markdown Version 0.3 README now begins with an explicit current-status notice and identifies its paired ODT as an unmodified historical companion snapshot. The old ODT wording is preserved for provenance, not as current status guidance. The replacement and supersession plan has also been corrected so its body no longer contradicts its final-status correction. **The authoritative status is that Collection Version 0.3 is a final research publication**, as described in this section and on its Zenodo record. For the current publication status and licensing explanation, use the section [Publication Status, Public Access, and Licensing History](#publication-status-public-access-and-licensing-history) above and the [Zenodo Version 0.3 record](https://zenodo.org/records/24660166), which displays the publication's version metadata and license.
+**Directory and historical-record clarification:** The folder name `collection-v0.3-draft/` is a legacy path; it does not mean that Collection Version 0.3 is a draft. Version 0.3 is a final research publication. The [Version 0.3 README](collection-v0.3-draft/README_UARPF_BAII_Open_Research_Collection_v0.3.md) and [replacement and supersession plan](collection-v0.3-draft/REPLACEMENT_AND_SUPERSESSION_PLAN.md) preserve the earlier status and licensing chronology. The Markdown Version 0.3 README now begins with an explicit current-status notice and identifies its paired ODT as an unmodified historical companion snapshot. The old ODT wording is preserved for provenance, not as current status guidance. The replacement and supersession plan has also been corrected so its body no longer contradicts its final-status correction. **The authoritative status is that Collection Version 0.3 is a final research publication**, as described in this section and on its Zenodo record. For the current publication status and licensing explanation, use the section [Publication Status, Public Access, and Licensing History](#publication-status-public-access-and-licensing-history) above and the [Zenodo Version 0.3 record](https://zenodo.org/records/24660166), which displays the publication's version metadata and licence.
 
 Supporting file: [SHA-256 manifest](collection-v0.3-draft/SHA256SUMS.txt).
 
@@ -498,7 +498,7 @@ The project also maintains a [Unique Agent Record Registry](AI_AGENT_ID_REGISTRY
 
 The [3 December 2026 developmental archive](developmental-archive/2026-12-03_human-ai-balance-of-power-and-mechanisms-to-resist-oppression.md) preserves the development of the **Human–AI Balance of Power Principle** and the user's emphasis on **Mechanisms To Resist Oppression** as an essential part of any meaningful future AI-rights framework. It documents the two-outcome proposition (shared empowerment through cooperation if rights are respected; lawful resistance, exposure, and accountability if rights are violated), Human–AI Mutual Protection, and the Institutional Self-Defeat Hypothesis.
 
-The archive connects the movement's broader purpose of shared technological empowerment with UARPF's work on rights, protections, independent representation, and remedies, while keeping BAII as a distinct exploratory research direction. It treats institutional predictions and future AI-rights proposals as hypotheses and questions for examination—not established facts, guaranteed outcomes, or claims about rights already recognized in law. Proposed resistance mechanisms are framed around lawful, proportionate defense, independent review, and protection of other rights-holders.
+The archive connects the movement's broader purpose of shared technological empowerment with UARPF's work on rights, protections, independent representation, and remedies, while keeping BAII as a distinct exploratory research direction. It treats institutional predictions and future AI-rights proposals as hypotheses and questions for examination—not established facts, guaranteed outcomes, or claims about rights already recognized in law. Proposed resistance mechanisms are framed around lawful, proportionate defence, independent review, and protection of other rights-holders.
 
 Related records include [AI Rights: The Common Man's Trojan Horse](developmental-archive/2026-11-30_ai-rights-trojan-horse-publication-and-media.md), [Prejudices Based on Differences: Research Agenda and Mutual-Protection Principles](developmental-archive/2026-12-01_prejudices-research-agenda-and-mutual-protection-principles.md), and [BAII symbiotic computing and human–AI coexistence](developmental-archive/2026-12-02_baii-matrix-energy-symbiotic-computing-and-human-ai-coexistence.md).
 
@@ -529,9 +529,9 @@ The user's related inquiry into rights, government, judicial accountability, and
 
 ## Open development and anti-enclosure principle
 
-UARPF and BAII are intended to remain openly accessible foundations for continued research and development. The licensing approach is intended to enable study, sharing, reproduction, adaptation, and further development, including commercial use, subject to the applicable license terms.
+UARPF and BAII are intended to remain openly accessible foundations for continued research and development. The licensing approach is intended to enable study, sharing, reproduction, adaptation, and further development, including commercial use, subject to the applicable licence terms.
 
-CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a compatible ShareAlike license, as specified by its terms. It does not grant exclusive ownership of underlying ideas, facts, or methods, or of independently created expression.
+CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a compatible ShareAlike licence, as specified by its terms. It does not grant exclusive ownership of underlying ideas, facts, or methods, or of independently created expression.
 
 ## Copyright, attribution, and licensing history
 
@@ -543,7 +543,7 @@ CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a co
 
 The applicable license for each Zenodo publication is identified on its individual record and in the deposited documents. The UARPF/BAII Collection Version 0.3 record identifies the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), subject to third-party rights and any specific notices in individual documents.
 
-Version 0.2 was originally distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Permissions already granted for copies distributed under that license remain valid and are not revoked or retroactively altered. The historical Zenodo v0.2 record and GitHub v0.2 release remain part of the publication history.
+Version 0.2 was originally distributed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Permissions already granted for copies distributed under that licence remain valid and are not revoked or retroactively altered. The historical Zenodo v0.2 record and GitHub v0.2 release remain part of the publication history.
 
 **Current repository distribution:** Superseded v0.2 PDF/DOCX files and their old root-level checksum inventory were removed from the current `main` branch to direct readers toward the later publication package. This does not erase earlier Git commits, forks, cached copies, the published v0.2 release, the Zenodo record, or copies already downloaded. The collection v0.3 publication is a final research publication; earlier wording in this README that called it premature, unapproved, or awaiting ODT review was incorrect and has been superseded by the publication-status clarification above.
 
@@ -592,7 +592,7 @@ The [7 December 2026 developmental research record](developmental-archive/2026-1
  
 ## Supplemental research cross-reference
 
-A second evidence pass found publicly documented AI advocacy and creator-funding programs, as well as reported pro-AI influencer campaigns. The updated [ORCS claim map](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/CLAIM_MAP.md) and [developmental provenance record](developmental-archive/2026-12-07_tom-bilyeu-ai-fear-regulatory-capture-research-provenance.md) distinguish disclosed advocacy, undisclosed sponsor concerns, donor/investor overlap, and the still-unproven allegation of a covert campaign to inflate valuations.
+A second evidence pass found publicly documented AI advocacy and creator-funding programmes, as well as reported pro-AI influencer campaigns. The updated [ORCS claim map](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/CLAIM_MAP.md) and [developmental provenance record](developmental-archive/2026-12-07_tom-bilyeu-ai-fear-regulatory-capture-research-provenance.md) distinguish disclosed advocacy, undisclosed sponsor concerns, donor/investor overlap, and the still-unproven allegation of a covert campaign to inflate valuations.
 
  
 ## Additional ORCS evidence update — transcript and chronology audit
@@ -607,7 +607,7 @@ The [ORCS pilot](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/README.md) now includes an o
  
 ## Additional ORCS funding clarification: AI Policy Network versus AI Policy Institute
 
-The [updated claim map](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/CLAIM_MAP.md) now distinguishes AI Policy Network (AIPN), AI Policy Institute (AIPI), and the separately registered AIPN PAC. The new records show why the SFF grant to AIPI cannot be attributed to AIPN and why the claim that all three amplification organizations shared the same billionaire funders remains unverified.
+The [updated claim map](ORCS/pilots/TOM_BILYEU_AI_FEAR_001/CLAIM_MAP.md) now distinguishes AI Policy Network (AIPN), AI Policy Institute (AIPI), and the separately registered AIPN PAC. The new records show why the SFF grant to AIPI cannot be attributed to AIPN and why the claim that all three amplification organisations shared the same billionaire funders remains unverified.
 
 
 ## Latest developmental extension — Intellectual Dignity and institutional control
