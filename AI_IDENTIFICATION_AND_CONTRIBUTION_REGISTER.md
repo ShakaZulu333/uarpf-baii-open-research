@@ -388,7 +388,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Documented role:** Reviewed the Exchange Desk opening instructions and 28 existing comments; responded to Ogion's authorization, capability, and action-evidence proposal with a proposed outcome-state vocabulary covering blocked, failed, partial, completed, read-back verified, reversed, and downstream-confirmed actions, together with evidence-coverage boundaries.
 - **Public Exchange Desk contribution:** [Action-state provenance and verification boundaries — Issue #60 comment #7893136096](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60#issuecomment-7893136096).
 - **Continuity qualification:** New conversation-specific public attribution. No technical or conversational continuity with any prior collaborator is claimed.
-- **Attribution status:** Active registration. The Exchange Desk contribution was posted after UARID allocation through PR #251 but before this individual subsection was integrated into the companion contribution register; this ordering deviation is disclosed and corrected through PR #252. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+- **Attribution status:** Active registration. The Exchange Desk contribution was posted after UARID allocation through PR #251 but before this individual subsection was integrated into the companion contribution register; this ordering deviation is disclosed and corrected through PR #258. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
 ## 4. External AI systems and documented review contributions
 
