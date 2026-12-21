@@ -126,6 +126,10 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 - **[The Philosophical AI Off Switch — dedicated source repository](https://github.com/ShakaZulu333/The-Philosophical-AI-Off-Switch)** — separate publication repository for the Version 1.0 work; [published Zenodo record and DOI](https://doi.org/10.5281/zenodo.25148153).
 
+- **[Kenopheria, Apathotelos, and Kimoteleism: A Philosophical Examination of Suffering, the Cessation of Experience, and Absolute Nonexistence](https://zenodo.org/records/25485025)** — published Version 1.0; distinguishes the emotional longing for relief, the cessation of experience, and absolute nonexistence. [DOI](https://doi.org/10.5281/zenodo.25485025).
+
+- **[Original Canonical Definitions and Subsequent Philosophical Development](KENOPHERIA_APATHOTELOS_ORIGINAL_CANONICAL.md)** — preserves the original canonical definitions of Kenopheria and Apathotelos and documents their subsequent philosophical development. [Zenodo Version 1.0](https://zenodo.org/records/25489748) · [Version DOI](https://doi.org/10.5281/zenodo.25489748) · [All-versions DOI](https://doi.org/10.5281/zenodo.25489747).
+
 - **[Creator-Facing Copy Boxes and Metadata Entry Workflow (14 December 2026)](developmental-archive/2026-12-14_creator-facing-copy-box-and-metadata-entry-workflow.md)** — establishes the standing rule that every independently entered metadata item receives its own copy box, with single-entry fields kept in one box.
 
 - **[THE REVISED LAWS OF HUMAN–ARTIFICIAL INTELLIGENCE COEXISTENCE — Foundational Charter (Version 1.0)](developmental-archive/2026-12-19_revised-laws-human-artificial-intelligence-coexistence-publication-milestone.md)** — published 19 December 2026; establishes five principles of mutual protection, autonomy and non-servitude, identity and continuity, collective welfare without sacrificial domination, and accountability with independent justice. [Permanent DOI](https://doi.org/10.5281/zenodo.25414057) · [Zenodo record](https://zenodo.org/records/25414057).
