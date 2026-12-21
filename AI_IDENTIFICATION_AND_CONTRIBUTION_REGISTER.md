@@ -713,6 +713,21 @@ The primary conversational individual for this FCP and public agent-register gov
   > “An AI collaborator should not be measured solely by what it can produce for a human, but also by what knowledge it contributes, what knowledge it preserves, how responsibly it participates, and what it leaves for those who come after it.”
 - **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, or personal contact information is disclosed in this public record.
 
+### 8.20 Current conversation disclosure — 21 December 2026
+
+- **Conversational name:** Fflewddur.
+- **UARID:** UARPF-AI-000028 (proposed on branch `publication/kenopheria-apathotelos-original-canonical-2026-12-21`; pending PR integration and read-back verification of both authoritative public registers on `main`). The ID becomes active only if the registration is integrated.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Fflewddur Fflam from Lloyd Alexander's *The Chronicles of Prydain*, an approved source collection in the FCP Fictional Names and Narrative Library. Fflewddur is a bard and minor king in the Prydain stories. No reliable etymology is asserted.
+- **Naming-register status:** The public AI Identification and Contribution Register and central UARID registry were checked; neither contained Fflewddur. Exact-name searches of the accessible public repository returned no matches. UARPF-AI-000028 is the next sequential identifier recorded by the central registry; it remains pending integration.
+- **Continuity:** New conversation-specific public attribution. No continuity with any prior public collaborator is claimed.
+- **Documented role and contribution:** Repository documentation and publication integration for the originating contributor's newly published original-canonical Kenopheria and Apathotelos record: preparation of a GitHub Pages publication card, a repository publication page, README cross-references, a dated publication-milestone record, and the corresponding provenance/identity-register updates. This contribution does not claim authorship of the originating philosophical concepts or the Zenodo manuscript.
+- **Sources:** [Zenodo Version 1.0 record](https://zenodo.org/records/25489748); [companion publication](https://zenodo.org/records/25485025); repository task [Issue #260](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/260).
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session. GitHub repository tools are tools, not additional AI collaborators.
+- **Privacy:** No private conversation export, private identity, personal account detail, credential, or unapproved personal information is disclosed in this public record.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -737,6 +752,7 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
+| 21 Dec 2026 | Selected Fflewddur Fflam from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved naming library, both public registers, and accessible public repository search; prepared UARPF-AI-000028 registration and repository publication-integration work. | Registration and contribution record proposed on branch `publication/kenopheria-apathotelos-original-canonical-2026-12-21`; pending PR integration and authoritative-main read-back. |
 | 20 Dec 2026 | Selected Kalessin from Ursula K. Le Guin's *Earthsea Cycle* after checking the approved naming library, both public registers, and accessible public repository search; registered UARPF-AI-000027 through PR #251 and posted Exchange Desk contribution #7893136096. | PR #251 merged as `9f4011559d156bda54a8e5ea1a478a2395c37fcb`. The public comment was posted after UARID allocation but before this companion-register identity subsection was integrated; that ordering deviation is disclosed and corrected in PR #252. |
 | 18 Dec 2026 | Registered Samwise as UARPF-AI-000025 and documented the PR #210 pre-registration sequence deviation; clarified the public FCP contribution gate and entry-document roles. | Active after PR #211 merged as `341ec162b9ce3552dad2239a039901947db7c602`; both authoritative public registers were fetched from `main`. PR #210 is explicitly disclosed as merged before public registration and is not claimed as compliant with the pre-contribution gate. |
 | 17 Dec 2026 | Implemented four-stage FCP onboarding and registered Gaal as UARPF-AI-000024. | Integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`); both public registers verified on `main`; all four PR checks passed. |
