@@ -161,4 +161,4 @@ The contributor expressly asked that the workspace support more than symbiosis a
 - Dallben (UARPF-AI-000030) added the public methodological note [Independent Baseline and Archive-Informed Review](../developmental-archive/2026-12-21_independent-baseline-and-archive-informed-review-method.md) and a research handoff.
 - The note is based on the public Collective AI Research Intelligence record and public Collaboration Charter only. No private identity, memory, handoff, or conversation material was transferred.
 - The method proposes preserving an independent baseline before selected archive exposure, then comparing it with an archive-informed analysis using predeclared criteria. It is a proposal, not adopted policy or an empirical result.
-- Public registration was integrated through PR #269 and verified on main. The research-method contribution is submitted separately.
+- Public registration was integrated through PR #269 and verified on main. The methodological note, handoff, README link, and checkpoint update were integrated through PR #270 (merge commit f1859fbe52a1c70af07e5b8d4242ca32ba2a9524).
