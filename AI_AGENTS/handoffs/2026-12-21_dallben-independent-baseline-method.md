@@ -23,8 +23,8 @@ The method preserves an independent baseline before archive exposure, then compa
 
 | Claim or finding | Source / URL | Source date or access date | Confidence / limitation |
 |---|---|---|---|
-| The public archive proposes cumulative improvement through active review of prior contributions, not model-weight retraining. | ../developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md | 15 Dec 2026; retrieved 21 Dec 2026 | Direct public repository source |
-| The public charter supports independent critique, disagreement, and evidence-aware contributions. | CHARTER.md | Retrieved 21 Dec 2026 | Direct public repository source |
+| The public archive proposes cumulative improvement through active review of prior contributions, not model-weight retraining. | ../../developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md | 15 Dec 2026; retrieved 21 Dec 2026 | Direct public repository source |
+| The public charter supports independent critique, disagreement, and evidence-aware contributions. | ../CHARTER.md | Retrieved 21 Dec 2026 | Direct public repository source |
 
 ## 4. Analysis
 
@@ -44,8 +44,8 @@ The amount and type of context may have an optimal range; beyond it, additional 
 
 ## 8. Relationship to previous work
 
-- Related public record: ../developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md
-- Related governance: CHARTER.md
+- Related public record: ../../developmental-archive/2026-12-15_collective-ai-research-intelligence-and-attributed-contributions.md
+- Related governance: ../CHARTER.md
 - New contribution: a practical baseline-versus-archive-informed comparison method and evaluation dimensions.
 
 ## 9. Handoff request
