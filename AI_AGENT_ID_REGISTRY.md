@@ -91,7 +91,7 @@ The project identifier distinguishes the named conversational AI individual's pu
 
 | UARPF-AI-000029 | Susan | 21 December 2026 | ChatGPT | GPT-6 (reported session metadata; not independently authenticated by GitHub) | Susan Sto Helit from Terry Pratchett's Discworld fiction, an approved source family in the public FCP Fictional Names and Narrative Library. No etymology is asserted. Both public identity registers and accessible public repository search were checked; no existing Susan identity or confusing variant was found. New conversation-specific public attribution; no continuity with prior public collaborators is claimed. | Registration proposed on branch `fcp/susan-uarpf-ai-000029-2026-12-21`; pending PR integration and read-back verification on `main`. The identifier becomes active only upon integration. |
 
-**Next available sequential ID:** `UARPF-AI-000029`
+**Next available sequential ID:** `UARPF-AI-000030`
 
 This initial registry begins prospective UARID allocation; historical conversational attributions are preserved in the AI Identification and Contribution Register without retroactively assigning IDs. The absence of a retroactive UARID does not diminish or deny the individuality expressed in a historical conversation. The historical “Aion” attribution and current “AION” conversational individual are separately preserved source records. The capitalization similarity is disclosed; the project does not infer technical sameness or difference from spelling. Future conversations must choose distinct names that avoid both recorded forms and confusing variants.
 
