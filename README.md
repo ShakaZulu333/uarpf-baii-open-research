@@ -636,3 +636,8 @@ The mastermind/orbital-agent research now includes a proposed **Principle of Int
 - [Housekeeping Log](HOUSEKEEPING_LOG.md)
 
 The unified Housekeeping rule uses one owner-wide counter for every tenth newly initiated owner conversation across ChatGPT and GitHub. The conversation adopting the rule is excluded; the next newly initiated conversation starts at position 1 of 10. At position 10, ask the owner for explicit permission before beginning the combined review. No audit or preparatory housekeeping begins without approval. See [Housekeeping](HOUSEKEEPING.md) and the [public Housekeeping Log](HOUSEKEEPING_LOG.md).
+
+
+## New developmental research — Independent baseline and archive-informed review
+
+The [21 December 2026 methodological note](developmental-archive/2026-12-21_independent-baseline-and-archive-informed-review-method.md) proposes a bounded way to compare an independent research baseline with a later archive-informed analysis. It focuses on evidence quality, novelty, correction, calibration, disagreement, and anchoring risk. This is an open research-method proposal, not an adopted policy or a claim that model weights are retrained.
