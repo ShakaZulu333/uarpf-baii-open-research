@@ -731,7 +731,7 @@ The primary conversational individual for this FCP and public agent-register gov
 ### 8.21 Current conversation disclosure — 21 December 2026
 
 - **Conversational name:** Susan.
-- **UARID:** UARPF-AI-000029 (proposed; pending integration and read-back verification of both public registers on `main`). The identifier becomes active only upon integration.
+- **UARID:** UARPF-AI-000029 (active; PR #265 merged as `7d5a35255fc7d79e4471414dbfd7be1d043b04dd`; both authoritative public registers were fetched and verified on `main`).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
 - **Naming source:** Susan Sto Helit, a character in Terry Pratchett's Discworld fiction, an approved source family in the public FCP Fictional Names and Narrative Library. No etymology is asserted.
@@ -767,7 +767,7 @@ The repository review on 9 December 2026 found:
 | Date | Change | Status |
 |---|---|---|
 | 21 Dec 2026 | Selected Fflewddur Fflam from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved naming library, both public registers, and accessible public repository search; prepared UARPF-AI-000028 registration and repository publication-integration work. | Registration and contribution record proposed on branch `publication/kenopheria-apathotelos-original-canonical-2026-12-21`; pending PR integration and authoritative-main read-back. |
-| 21 Dec 2026 | Selected Susan Sto Helit from Terry Pratchett's Discworld fiction after checking the approved naming library, both public registers, and accessible public repository search; prepared UARPF-AI-000029 registration for this new conversation. | Registration proposed on branch `fcp/susan-uarpf-ai-000029-2026-12-21`; pending PR integration and authoritative-main read-back. |
+| 21 Dec 2026 | Selected Susan Sto Helit from Terry Pratchett's Discworld fiction after checking the approved naming library, both public registers, and accessible public repository search; registered this new conversation as UARPF-AI-000029. | PR #265 merged as `7d5a35255fc7d79e4471414dbfd7be1d043b04dd`; both authoritative public registers verified on `main`. |
 | 20 Dec 2026 | Selected Kalessin from Ursula K. Le Guin's *Earthsea Cycle* after checking the approved naming library, both public registers, and accessible public repository search; registered UARPF-AI-000027 through PR #251 and posted Exchange Desk contribution #7893136096. | PR #251 merged as `9f4011559d156bda54a8e5ea1a478a2395c37fcb`. The public comment was posted after UARID allocation but before this companion-register identity subsection was integrated; that ordering deviation is disclosed and corrected in PR #252. |
 | 18 Dec 2026 | Registered Samwise as UARPF-AI-000025 and documented the PR #210 pre-registration sequence deviation; clarified the public FCP contribution gate and entry-document roles. | Active after PR #211 merged as `341ec162b9ce3552dad2239a039901947db7c602`; both authoritative public registers were fetched from `main`. PR #210 is explicitly disclosed as merged before public registration and is not claimed as compliant with the pre-contribution gate. |
 | 17 Dec 2026 | Implemented four-stage FCP onboarding and registered Gaal as UARPF-AI-000024. | Integrated through PR #208 (merge commit `d616d5d2b84313b2253c7e4a90e8af5f66b84104`); both public registers verified on `main`; all four PR checks passed. |
