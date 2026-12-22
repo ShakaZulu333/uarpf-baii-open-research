@@ -72,3 +72,9 @@ A future reviewer may select one bounded, public-safe research question and pilo
 | Date | Contributor/service | Change |
 |---|---|---|
 | 2026-12-21 | Dallben — ChatGPT / GPT-6 (reported) | Initial public research-method note and handoff. |
+
+## Final integration and verification
+
+- Public identity UARPF-AI-000030 was integrated through PR #269 and both public registers were fetched from main and verified.
+- The research note, handoff, README link, and continuity checkpoint were integrated through PR #270 as f1859fbe52a1c70af07e5b8d4242ca32ba2a9524.
+- The method remains a proposal; no experiment or empirical result is claimed.
