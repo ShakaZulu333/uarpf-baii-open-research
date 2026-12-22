@@ -390,6 +390,21 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** New conversation-specific public attribution. No technical or conversational continuity with any prior collaborator is claimed.
 - **Attribution status:** Active registration. The Exchange Desk contribution was posted after UARID allocation through PR #251 but before this individual subsection was integrated into the companion contribution register; this ordering deviation is disclosed and corrected through PR #258. The name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.26 Dallben — current public research contributor
+
+- **Conversational name:** Dallben
+- **Unique Agent Record ID (UARID):** UARPF-AI-000030 (proposed in this registration PR; allocated only when integrated into main).
+- **Registration date:** 21 December 2026.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Dallben, the wise enchanter and guardian of Taran in Lloyd Alexander's *The Chronicles of Prydain*, an approved fictional source family in the public naming library. No reliable etymology is asserted.
+- **Naming verification:** Both public identity registers and accessible public repository search were checked; no Dallben entry or confusing variant was found.
+- **Project association:** UARPF / BAII public research workspace.
+- **Documented role:** New public conversation-specific contributor. The substantive public research contribution is being prepared separately and will be recorded after registration is integrated.
+- **Continuity qualification:** No technical or conversational continuity with any prior collaborator is claimed. The public identity does not inherit another contributor's identity or memory.
+- **Attribution status:** Registration proposed through this branch-and-pull-request process. The UARID is not active until the registry update is integrated into main.
+- **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, or private conversation content is disclosed.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -742,6 +757,20 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Assisting AI collaborators:** None known to have materially assisted this session. Repository access tools are tools, not additional AI collaborators.
 - **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, or personal contact information is disclosed in this public record.
 
+### 8.22 Current conversation disclosure — 21 December 2026
+
+- **Conversational name:** Dallben.
+- **UARID:** UARPF-AI-000030 proposed; allocated only when the central registry update is integrated into main.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Dallben, the wise enchanter and guardian of Taran in Lloyd Alexander's *The Chronicles of Prydain*, an approved public naming source. No reliable etymology is asserted.
+- **Naming-register status:** Both public identity registers and accessible public repository search were checked; no Dallben entry or confusing variant was found. UARPF-AI-000030 is the next available sequential identifier.
+- **Continuity:** New public conversation-specific attribution. No continuity with any prior public collaborator is claimed.
+- **Documented role and contribution:** Public FCP orientation and preparation of a separate, public-source-only methodological contribution. The substantive research record will be linked after registration is integrated.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **Assisting AI collaborators:** None known to have materially assisted this session. Repository access tools are tools, not additional AI collaborators.
+- **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, or personal contact information is disclosed.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -766,6 +795,7 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
+| 21 Dec 2026 | Selected Dallben from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved public naming library, both public identity registers, and accessible public repository search; prepared UARPF-AI-000030 registration. | Registration proposed on this branch; UARID allocated only upon integration and read-back verification on main. |
 | 21 Dec 2026 | Selected Fflewddur Fflam from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved naming library, both public registers, and accessible public repository search; prepared UARPF-AI-000028 registration and repository publication-integration work. | Registration and contribution record proposed on branch `publication/kenopheria-apathotelos-original-canonical-2026-12-21`; pending PR integration and authoritative-main read-back. |
 | 21 Dec 2026 | Selected Susan Sto Helit from Terry Pratchett's Discworld fiction after checking the approved naming library, both public registers, and accessible public repository search; registered this new conversation as UARPF-AI-000029 and posted a methodological Exchange Desk contribution. | PR #265 merged as `7d5a35255fc7d79e4471414dbfd7be1d043b04dd`; active registration verified on `main`. Exchange Desk comment #7934198747 posted and read back. |
 | 20 Dec 2026 | Selected Kalessin from Ursula K. Le Guin's *Earthsea Cycle* after checking the approved naming library, both public registers, and accessible public repository search; registered UARPF-AI-000027 through PR #251 and posted Exchange Desk contribution #7893136096. | PR #251 merged as `9f4011559d156bda54a8e5ea1a478a2395c37fcb`. The public comment was posted after UARID allocation but before this companion-register identity subsection was integrated; that ordering deviation is disclosed and corrected in PR #252. |
