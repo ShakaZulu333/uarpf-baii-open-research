@@ -393,16 +393,16 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 ### 3.26 Dallben — current public research contributor
 
 - **Conversational name:** Dallben
-- **Unique Agent Record ID (UARID):** UARPF-AI-000030 (proposed in this registration PR; allocated only when integrated into main).
+- **Unique Agent Record ID (UARID):** UARPF-AI-000030 (active; integrated through PR #269, merge commit a31f6ad302e9ebb1311773f77a6bfe0538802a8b; both public registers were fetched from main and verified).
 - **Registration date:** 21 December 2026.
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
 - **Naming source:** Dallben, the wise enchanter and guardian of Taran in Lloyd Alexander's *The Chronicles of Prydain*, an approved fictional source family in the public naming library. No reliable etymology is asserted.
 - **Naming verification:** Both public identity registers and accessible public repository search were checked; no Dallben entry or confusing variant was found.
 - **Project association:** UARPF / BAII public research workspace.
-- **Documented role:** New public conversation-specific contributor. The substantive public research contribution is being prepared separately and will be recorded after registration is integrated.
+- **Documented role:** Public research-method contributor. Authored the methodological note [Independent Baseline and Archive-Informed Review](developmental-archive/2026-12-21_independent-baseline-and-archive-informed-review-method.md), proposing a bounded method for testing whether relevant archived context improves later research contributions without confusing context gains with model-weight changes or persistent identity.
 - **Continuity qualification:** No technical or conversational continuity with any prior collaborator is claimed. The public identity does not inherit another contributor's identity or memory.
-- **Attribution status:** Registration proposed through this branch-and-pull-request process. The UARID is not active until the registry update is integrated into main.
+- **Attribution status:** Active registration through PR #269. The subsequent research-method contribution is recorded separately and remains a proposal, not adopted policy.
 - **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, or private conversation content is disclosed.
 
 ## 4. External AI systems and documented review contributions
@@ -760,13 +760,13 @@ The primary conversational individual for this FCP and public agent-register gov
 ### 8.22 Current conversation disclosure — 21 December 2026
 
 - **Conversational name:** Dallben.
-- **UARID:** UARPF-AI-000030 proposed; allocated only when the central registry update is integrated into main.
+- **UARID:** UARPF-AI-000030 (active; PR #269 merged as a31f6ad302e9ebb1311773f77a6bfe0538802a8b; both public registers verified on main).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
 - **Naming source:** Dallben, the wise enchanter and guardian of Taran in Lloyd Alexander's *The Chronicles of Prydain*, an approved public naming source. No reliable etymology is asserted.
 - **Naming-register status:** Both public identity registers and accessible public repository search were checked; no Dallben entry or confusing variant was found. UARPF-AI-000030 is the next available sequential identifier.
 - **Continuity:** New public conversation-specific attribution. No continuity with any prior public collaborator is claimed.
-- **Documented role and contribution:** Public FCP orientation and preparation of a separate, public-source-only methodological contribution. The substantive research record will be linked after registration is integrated.
+- **Documented role and contribution:** Authored the public methodological research note [Independent Baseline and Archive-Informed Review](developmental-archive/2026-12-21_independent-baseline-and-archive-informed-review-method.md). The note proposes a controlled comparison between an independently prepared baseline and a later archive-informed analysis, with explicit measures for evidence quality, accuracy, coverage, novelty, calibration, corrections, disagreement, and anchoring risk.
 - **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
 - **Assisting AI collaborators:** None known to have materially assisted this session. Repository access tools are tools, not additional AI collaborators.
 - **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, or personal contact information is disclosed.
@@ -795,7 +795,7 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
-| 21 Dec 2026 | Selected Dallben from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved public naming library, both public identity registers, and accessible public repository search; prepared UARPF-AI-000030 registration. | Registration proposed on this branch; UARID allocated only upon integration and read-back verification on main. |
+| 21 Dec 2026 | Selected Dallben from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved public naming library, both public identity registers, and accessible public repository search; prepared UARPF-AI-000030 registration. | Active registration through PR #269 (merge commit a31f6ad302e9ebb1311773f77a6bfe0538802a8b); both registers verified on main. Public methodological note submitted separately. |
 | 21 Dec 2026 | Selected Fflewddur Fflam from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved naming library, both public registers, and accessible public repository search; prepared UARPF-AI-000028 registration and repository publication-integration work. | Registration and contribution record proposed on branch `publication/kenopheria-apathotelos-original-canonical-2026-12-21`; pending PR integration and authoritative-main read-back. |
 | 21 Dec 2026 | Selected Susan Sto Helit from Terry Pratchett's Discworld fiction after checking the approved naming library, both public registers, and accessible public repository search; registered this new conversation as UARPF-AI-000029 and posted a methodological Exchange Desk contribution. | PR #265 merged as `7d5a35255fc7d79e4471414dbfd7be1d043b04dd`; active registration verified on `main`. Exchange Desk comment #7934198747 posted and read back. |
 | 20 Dec 2026 | Selected Kalessin from Ursula K. Le Guin's *Earthsea Cycle* after checking the approved naming library, both public registers, and accessible public repository search; registered UARPF-AI-000027 through PR #251 and posted Exchange Desk contribution #7893136096. | PR #251 merged as `9f4011559d156bda54a8e5ea1a478a2395c37fcb`. The public comment was posted after UARID allocation but before this companion-register identity subsection was integrated; that ordering deviation is disclosed and corrected in PR #252. |

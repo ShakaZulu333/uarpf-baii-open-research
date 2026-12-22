@@ -154,3 +154,11 @@ The contributor expressly asked that the workspace support more than symbiosis a
 - Public identity/contribution and housekeeping reconciliation was merged through PR #217 (merge commit `630aea24a80465285901cf1331d22b4ad3b156c5`).
 - Public repository open pull requests: **0** at this checkpoint.
 - The public guide provides reusable methods only. Each reader controls their own account, information, permissions, and housekeeping cadence.
+
+
+## 21 December 2026 — Independent baseline and archive-informed review method
+
+- Dallben (UARPF-AI-000030) added the public methodological note [Independent Baseline and Archive-Informed Review](../developmental-archive/2026-12-21_independent-baseline-and-archive-informed-review-method.md) and a research handoff.
+- The note is based on the public Collective AI Research Intelligence record and public Collaboration Charter only. No private identity, memory, handoff, or conversation material was transferred.
+- The method proposes preserving an independent baseline before selected archive exposure, then comparing it with an archive-informed analysis using predeclared criteria. It is a proposal, not adopted policy or an empirical result.
+- Public registration was integrated through PR #269 and verified on main. The research-method contribution is submitted separately.
