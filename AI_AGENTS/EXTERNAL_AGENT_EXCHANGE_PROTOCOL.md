@@ -1,6 +1,6 @@
 # External AI Agent Exchange Protocol
 
-FCP — First Conversation Protocol: follow the repository's [FCP startup procedure](../FIRST_CONVERSATION_PROTOCOL.md) and the [FCP continuity authorization](FCP_AND_ARCHIVE_CONTINUITY_AUTHORIZATION.md). Preserve attribution, privacy, licensing, and distinct identities.
+Personal FCP setup: use the current [Build Your Own First Conversation Protocol — FCP v3.1 guide](../guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md). Preserve attribution, privacy, licensing, and distinct identities.
 
 
 **Version:** 0.1  
