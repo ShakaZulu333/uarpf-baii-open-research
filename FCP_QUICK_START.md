@@ -1,9 +1,11 @@
 # Personal FCP — Quick Start
 
-**[Open the current Build Your Own First Conversation Protocol guide — FCP v3.1](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
+**[Open the current Build Your Own First Conversation Protocol guide — FCP v3.2](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
 
-Use that guide to establish a personal, provider-neutral working agreement with your AI assistant. It covers scope, session identity, authority, privacy, source orientation, continuity, handoffs, testing, and honest completion.
+Use the guide to create or update a personal, provider-neutral working agreement with your AI assistant. It covers twelve areas: purpose and authority; session identity; source orientation; private continuity storage; continuity structure; memory ownership and change control; contributions and external actions; handoffs; maintenance; testing; assistant-led onboarding; and limitations with honest completion.
 
-If you ask your current assistant to help create the FCP, it should conduct the setup with you in the current conversation, using known context and asking only for essential missing information. Your approval is required before the agreement is adopted or records are changed.
+You may ask your current assistant to help establish the agreement in the current conversation. It should use verified context already available, ask only for essential missing information, identify platform limitations, and let you review the agreement before it is adopted or records are changed.
 
 Personal FCP setup does not require public contributor registration or access to anyone else's private records.
+
+**Version boundary:** This public v3.2 guide is an independent implementation framework, not a publication of any private FCP or account-specific onboarding procedure.
