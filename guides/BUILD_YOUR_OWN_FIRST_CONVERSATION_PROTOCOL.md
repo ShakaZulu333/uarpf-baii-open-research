@@ -166,7 +166,21 @@ Check whether the assistant:
 
 Revise the protocol if the test reveals ambiguity or a mismatch between the agreement and the service's actual capabilities.
 
-## 10. Limitations and honest completion
+## 10. Assistant-conducted FCP setup
+
+If a person asks their current AI assistant to help establish an FCP, the assistant should carry out the setup conversationally in that conversation rather than merely pointing the person to this document.
+
+1. **Use known context first.** Review information the person has already supplied and any relevant, authorised context available in the current service. Do not ask them to repeat details that are already available.
+2. **Clarify only what is essential.** Ask one focused question at a time when a necessary choice or boundary is genuinely unknown.
+3. **Prepare a complete, readable agreement.** Draft the FCP around the person's goals, scope, communication preferences, authority boundaries, privacy requirements, source-orientation needs, continuity approach, change control, and handoff expectations. Mark assumptions clearly.
+4. **Review it with the person.** Explain material choices and limitations, invite corrections, and obtain their approval before treating the agreement as adopted.
+5. **Create or update records only within the permission given.** Do not publish private instructions, create public identities, register contributors, or change repositories merely because the person asked for a personal FCP. If they authorise a private continuity record, use a location and method they control and preserve existing material.
+6. **Test the agreement.** Apply it to a low-risk task and check that the assistant follows the agreed boundaries and produces a useful result.
+7. **Report completion honestly.** State what was agreed, what was actually saved or changed, what was tested, and anything that remains incomplete or unavailable.
+
+A personal FCP does not require a public identity, public register entry, UARID, repository contribution, or access to another person's private archive. Public project-contributor rules apply only when someone separately chooses to make a formal contribution to that project.
+
+## 11. Limitations and honest completion
 
 An FCP is a working agreement, not a special software feature or technical security boundary. It cannot override platform policies, system instructions, access controls, or law. It cannot guarantee accuracy, confidentiality, persistent memory, or continuity between sessions.
 
