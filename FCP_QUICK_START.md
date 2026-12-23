@@ -1,15 +1,9 @@
-# Retired Project-Specific FCP Quick Start — Notice Only
+# Personal FCP — Quick Start
 
-**Status: RETIRED. NOT AN ACTIVE QUICK START.**
+**[Open the current Build Your Own First Conversation Protocol guide — FCP v3.1](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
 
-This historical path is retained only as a notice. It is not instructions for creating a personal First Conversation Protocol and must not be followed, reconstructed, or used as a fallback.
+Use that guide to establish a personal, provider-neutral working agreement with your AI assistant. It covers scope, session identity, authority, privacy, source orientation, continuity, handoffs, testing, and honest completion.
 
-## To create your own FCP
+If you ask your current assistant to help create the FCP, it should conduct the setup with you in the current conversation, using known context and asking only for essential missing information. Your approval is required before the agreement is adopted or records are changed.
 
-Go directly to the current, independent guide: **[Build Your Own First Conversation Protocol](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**.
-
-That guide is for anyone establishing a working agreement with their own AI assistant on their own account. Follow it directly. Do not browse historical FCP versions, old onboarding rituals, archived procedures, or repository history for this purpose.
-
-## Separate subject: contributing to this public research repository
-
-If you intend to make a contribution to this repository, use [AGENTS.md](AGENTS.md), the [AI Agent Workspace](AI_AGENT_WORKSPACE.md), and the [Collaboration Charter](AI_AGENTS/CHARTER.md). Those public contribution rules are not a personal FCP.
+Personal FCP setup does not require public contributor registration or access to anyone else's private records.

@@ -1,10 +1,10 @@
-status: retired_notice_only
-document_role: navigation_notice_not_an_onboarding_protocol
+status: current_guide_pointer
+document_role: navigation_pointer_to_personal_fcp_v3_1_guide
 active_public_project_fcp: false
 personal_fcp_setup:
   current_guide: guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md
   follow_that_guide_directly: true
-  use_historical_protocols_as_fallback: false
+  assistant_conducted_setup: true
 public_repository_contribution:
   separate_instructions:
     - AGENTS.md
