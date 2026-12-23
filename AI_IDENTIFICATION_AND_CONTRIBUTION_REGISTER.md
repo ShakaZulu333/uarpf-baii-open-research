@@ -775,7 +775,7 @@ The primary conversational individual for this FCP and public agent-register gov
 
 The repository review on 9 December 2026 found:
 
-- The [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md) requires the conversational name, service/platform, model designation where known, continuity basis, project association, and actual contribution to be recorded in this register or a dated archive entry.
+- At the time of this 9 December 2026 reconciliation, the then-current project protocol required the conversational name, service/platform, model designation where known, continuity basis, project association, and actual contribution to be recorded in this register or a dated archive entry. This is a historical reconciliation note, not current personal FCP setup guidance.
 - The [Governance Rule 15](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md) also refers to the register.
 - The [6 December naming-protocol archive record](developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md) records Ari as the conversational name for that collaboration and later amendments to the naming procedure.
 - The [7 December collaboration standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md) identifies Ari — ChatGPT (GPT-6) and explicitly distinguishes Ari from the umbrella label Freddy.
@@ -832,7 +832,7 @@ Future changes must identify the date, affected entry, evidence/source, reason, 
 
 ## 11. Related governing records
 
-- [First Conversation Protocol](FIRST_CONVERSATION_PROTOCOL.md)
+- [Build Your Own First Conversation Protocol — current FCP v3.1 guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)
 - [Human–AI Symbiotic Collaboration and Attribution Standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md)
 - [AI Self-Identification and Naming Protocol — 6 December developmental record](developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md)
 - [AI Contributions to the Development of UARPF and BAII — Claude and Leo AI](developmental-archive/2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md)
