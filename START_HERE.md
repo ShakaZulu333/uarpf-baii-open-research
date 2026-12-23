@@ -4,7 +4,7 @@
 
 **[BUILD YOUR OWN FIRST CONVERSATION PROTOCOL — FCP v3.1 →](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
 
-This is the current, provider-neutral guide for creating an FCP for your own AI assistant and account. It covers session identity, authority and privacy boundaries, three-source orientation, continuity, contribution controls, handoffs, housekeeping, and honest verification.
+This is the current, provider-neutral guide for creating an FCP for your own AI assistant and account. It covers session identity, authority and privacy boundaries, three-source orientation, continuity, contribution controls, handoffs, housekeeping, and honest verification. It also explains how to use a private GitHub repository as optional external memory and continuity storage for authorised AI agents, without confusing archive storage with a model's context window or built-in memory.
 
 If a person asks their current assistant to help establish an FCP, the assistant should conduct the setup in that conversation: use known context, clarify only essential unknowns, prepare a complete agreement, obtain the person's approval, create records only within the permission given, test the agreement with a low-risk task, and report exactly what was completed. The guide includes this process.
 
