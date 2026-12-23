@@ -6,7 +6,7 @@
 **Project scope:** UARPF / BAII / IMAGE / BEAST / ORCS and related developmental research  
 **Repository:** https://github.com/ShakaZulu333/uarpf-baii-open-research
 
-> > **Use boundary:** This file is a historical identity and contribution register, not a personal FCP, onboarding procedure, or source of current startup instructions. Older protocol-version references in dated entries describe the work recorded at that time; they do not supersede the current [Build Your Own First Conversation Protocol — FCP v3.1 guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md).
+> **Use boundary:** This file is a historical identity and contribution register, not a personal FCP, onboarding procedure, or source of current startup instructions. Older protocol-version references in dated entries describe the work recorded at that time; they do not supersede the current [Build Your Own First Conversation Protocol — FCP v3.1 guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md).
 
 **Status and provenance notice:** The current `main` branch contained rules referring to an AI Identification and Contribution Register, but the repository tree inspected on 9 December 2026 did not contain one. This document was created to fill that documented gap. It is not a claim that a prior register was found, nor does it silently amend or replace historical records. It was first submitted on PR #57 for review; the originating contributor subsequently authorized integration. The repository commit history records when the register becomes part of `main`.
 
