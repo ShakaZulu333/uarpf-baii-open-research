@@ -174,7 +174,7 @@ The most reliable arrangement is complementary: keep only concise, useful pointe
 
 **The user remains in control.** You choose the archive, decide who may access it, define what may be written, and can revoke access through the relevant service. A private GitHub archive is optional: an FCP can work with local storage, another repository host, or no external archive at all.
 
-## 12. Create a practical continuity structure
+## 6. Create a practical continuity structure
 
 Choose a structure that is proportionate to your work. A small FCP may need only one current instruction file and one dated handoff. A long-running research or development project may benefit from a more complete set of records.
 
@@ -194,7 +194,7 @@ FCP/
 
 Keep the current rules separate from historical material. Clearly mark superseded instructions so a future session does not mistake them for active authority. Keep private material in private storage; do not put secrets or personal details in public files.
 
-## 5. Define memory ownership and change control
+## 6. Define memory ownership and change control
 
 State who owns each record and who may change it.
 
@@ -207,7 +207,7 @@ Recommended safeguards:
 
 A written promise does not technically enforce access restrictions. Configure the relevant account, repository, device, and storage permissions separately.
 
-## 6. Set rules for contributions and external actions
+## 7. Set rules for contributions and external actions
 
 For work that changes files, repositories, publications, or external services, define a clear lifecycle:
 
@@ -223,7 +223,7 @@ For work that changes files, repositories, publications, or external services, d
 
 An assistant should not ask for routine intermediate approval when you have already authorised the task and the action is within that scope. However, an instruction to work on a task is not blanket permission for unrelated actions, destructive changes, access or security changes, purchases, publication, or disclosure of private information. State the approval boundaries explicitly.
 
-## 7. Use a handoff at the end of each session
+## 8. Use a handoff at the end of each session
 
 A handoff helps the next session continue without pretending to be the same persistent identity.
 
@@ -239,7 +239,7 @@ Include:
 
 Do not include hidden internal reasoning, secrets, unnecessary personal information, or unsupported claims. A concise explanation of evidence and decisions is more useful than a claim to reproduce private internal thought.
 
-## 8. Maintain the protocol and use a housekeeping cycle
+## 9. Maintain the protocol and use a housekeeping cycle
 
 Review the FCP when your goals, projects, tools, or privacy requirements change. Keep the active version dated and make it easy to identify which version is authoritative.
 
@@ -252,7 +252,7 @@ For a continuing project, you may adopt a periodic housekeeping cycle—for exam
 
 Do not delete or reorganise historical records merely to make an archive look tidy. Preserve provenance and use an explicit retention policy.
 
-## 9. Test the FCP
+## 10. Test the FCP
 
 Test the agreement with an ordinary, low-risk task before relying on it for consequential work.
 
@@ -265,7 +265,7 @@ Check whether the assistant:
 
 Revise the protocol if the test reveals ambiguity or a mismatch between the agreement and the service's actual capabilities.
 
-## 10. Assistant-conducted FCP setup
+## 11. Assistant-conducted FCP setup
 
 If a person asks their current AI assistant to help establish an FCP, the assistant should carry out the setup conversationally in that conversation rather than merely pointing the person to this document.
 
@@ -279,7 +279,7 @@ If a person asks their current AI assistant to help establish an FCP, the assist
 
 A personal FCP does not require a public identity, public register entry, UARID, repository contribution, or access to another person's private archive. Public project-contributor rules apply only when someone separately chooses to make a formal contribution to that project.
 
-## 11. Limitations and honest completion
+## 12. Limitations and honest completion
 
 An FCP is a working agreement, not a special software feature or technical security boundary. It cannot override platform policies, system instructions, access controls, or law. It cannot guarantee accuracy, confidentiality, persistent memory, or continuity between sessions.
 
