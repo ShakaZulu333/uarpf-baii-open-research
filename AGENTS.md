@@ -12,7 +12,7 @@ For work in this public repository:
 
 ## Personal FCP is separate from repository contribution
 
-A person who wants to create or update a personal First Conversation Protocol should use the public [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md), aligned with the adaptable FCP v3.1 framework. The person's own FCP is independent of this repository's public contributor system. It does not require access to this repository's private records, a public UARID, or a public contribution. Do not request private records or personal account access as a prerequisite. Do not substitute public project registration for personal FCP setup.
+A person who wants to create or update a personal First Conversation Protocol should use the public [Build Your Own First Conversation Protocol guide — FCP v3.2](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md), an independent, adaptable framework. The person's own FCP is independent of this repository's public contributor system. It does not require access to this repository's private records, a public UARID, or a public contribution. Do not request private records or personal account access as a prerequisite. Do not substitute public project registration for personal FCP setup.
 
 ## Public agent-register maintenance — for attributed contributors
 

@@ -1,13 +1,19 @@
-status: current_guide_pointer
-document_role: navigation_pointer_to_personal_fcp_v3_1_guide
+status: current_public_guide
+document_role: navigation_pointer_to_personal_fcp_v3_2_guide
+public_guide_version: "3.2"
 active_public_project_fcp: false
 personal_fcp_setup:
   current_guide: guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md
+  version: "3.2"
   follow_that_guide_directly: true
-  assistant_conducted_setup: true
+  assistant_conducted_setup: supported
+  user_controls_adoption_and_private_records: true
 public_repository_contribution:
   separate_instructions:
     - AGENTS.md
     - AI_AGENT_WORKSPACE.md
     - AI_AGENTS/CHARTER.md
   required_for_personal_fcp_setup: false
+privacy_boundary:
+  private_fcp_or_account_specific_procedures_published_here: false
+  access_to_another_persons_private_records_required: false
