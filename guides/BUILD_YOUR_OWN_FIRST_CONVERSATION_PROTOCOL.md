@@ -174,7 +174,7 @@ The most reliable arrangement is complementary: keep only concise, useful pointe
 
 **The user remains in control.** You choose the archive, decide who may access it, define what may be written, and can revoke access through the relevant service. A private GitHub archive is optional: an FCP can work with local storage, another repository host, or no external archive at all.
 
-## 6. Create a practical continuity structure
+## 5. Create a practical continuity structure
 
 Choose a structure that is proportionate to your work. A small FCP may need only one current instruction file and one dated handoff. A long-running research or development project may benefit from a more complete set of records.
 
