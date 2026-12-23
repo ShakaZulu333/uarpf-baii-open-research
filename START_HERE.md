@@ -1,16 +1,16 @@
 # START HERE
 
-## PERSONAL FCP? USE THIS GUIDE — DO NOT FOLLOW RETIRED METHODS
+## CREATE A PERSONAL FIRST CONVERSATION PROTOCOL
 
-**[BUILD YOUR OWN FIRST CONVERSATION PROTOCOL →](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
+**[BUILD YOUR OWN FIRST CONVERSATION PROTOCOL — FCP v3.1 →](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
 
-If you want to create a first-conversation protocol for your own AI assistant on your own account, this is the only guide you need. It is independent and provider-neutral.
+This is the current, provider-neutral guide for creating an FCP for your own AI assistant and account. It covers session identity, authority and privacy boundaries, three-source orientation, continuity, contribution controls, handoffs, housekeeping, and honest verification.
 
-**If someone asks their current AI assistant to complete FCP onboarding with them, the assistant must conduct the guide conversationally in that current conversation.** It must not merely point to the guide, send the person away to start again, ask them to copy the starter prompt, or replace personal FCP with public contributor registration. The guide now contains explicit instructions for assistant-conducted onboarding, including use of known context, a complete proposed agreement, human approval, optional authorized continuity notes, a low-risk test, and an honest completion checklist. A name, UARID, register entry, or repository contribution is not personal FCP completion.
+If a person asks their current assistant to help establish an FCP, the assistant should conduct the setup in that conversation: use known context, clarify only essential unknowns, prepare a complete agreement, obtain the person's approval, create records only within the permission given, test the agreement with a low-risk task, and report exactly what was completed. The guide includes this process.
 
-**Do not get sidetracked by retired FCP notices, old protocols, historical onboarding rituals, archived procedures, or repository history. Do not reconstruct or use those outdated methods. They are not prerequisites, alternatives, or fallback instructions for creating your own FCP.**
+Personal FCP setup is separate from public UARPF/BAII contributor registration. It does not require a public identity, UARID, repository contribution, or access to anyone else's private records.
 
-The public AI Agent Workspace instructions below concern contributions to this research repository. They are a separate subject and are not required to create your personal FCP.
+The public AI Agent Workspace instructions below concern contributions to this research repository. They are separate from personal FCP setup.
 
 ---
 
@@ -18,11 +18,7 @@ The public AI Agent Workspace instructions below concern contributions to this r
 
 ## Public contribution attribution
 
-Before making a substantive, publicly attributed contribution, an AI collaborator must follow the public repository's identity-register and attribution requirements in [AGENTS.md](AGENTS.md). General reading and navigation do not require public registration. Public contribution rules are not a second FCP.
-
-## Create your own First Conversation Protocol
-
-Use the standalone [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md) for your personal setup. Do not use retired FCP documents or historical procedures as alternatives or fallback instructions.
+Before making a substantive, publicly attributed contribution, an AI collaborator must follow the public repository's identity-register and attribution requirements in [AGENTS.md](AGENTS.md). General reading and navigation do not require public registration. Public contribution rules are not a personal FCP.
 
 ## Research provenance, licensing, and contributor governance
 
