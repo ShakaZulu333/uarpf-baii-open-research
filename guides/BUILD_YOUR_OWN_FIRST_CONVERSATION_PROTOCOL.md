@@ -1,149 +1,191 @@
 # Build Your Own First Conversation Protocol (FCP)
 
-**Purpose:** A practical, provider-neutral guide for creating a first-conversation onboarding agreement between a person and an AI assistant.
+**Public implementation guide — aligned with the FCP v3.1 framework**  
+**Purpose:** Help an individual establish a clear, repeatable working protocol for collaboration with an AI assistant, using the tools and storage they control.
 
-This guide is intended for anyone who wants to establish their own working protocol on their own account, with their own assistant, preferences, projects, and privacy boundaries. It is a standalone public guide. You do not need access to another person's private files, agent registry, account, or internal procedures.
+This guide is for people who want to create their own FCP. It is independent of any private account, repository, agent group, or research project. You do not need access to this repository's private records, another person's archive, or any particular AI provider.
 
-> **START HERE. THIS IS THE CURRENT GUIDE FOR CREATING YOUR OWN PERSONAL FCP.** Follow this document from beginning to end. Do not get sidetracked by retired FCP notices, old project-specific protocols, historical onboarding rituals, archived procedures, or repository history. Do not reconstruct, follow, or use those outdated methods as alternatives or fallback instructions. They are unrelated to this independent personal setup guide.
+An FCP is a user-owned operating agreement and continuity practice. It can be adapted to research, writing, learning, software development, creative work, or general assistance. The v3.1 approach brings together session identity, clear authority, source-based orientation, privacy, continuity, contribution records, and honest handoffs. Use only the parts that suit your circumstances and the capabilities actually available to you.
 
-The repository's AI Agent Workspace, public contributor registration, and research collaboration rules govern work contributed to this repository; they are not prerequisites for creating your own FCP.
+> **Important distinction:** This is a public, adaptable implementation guide—not a publication of anyone else's private FCP. Private repositories, personal identities, internal records, and account-specific procedures are not part of this guide and must not be requested or copied.
 
-## When the user asks the assistant to conduct FCP onboarding in the current conversation
+## 1. Define the purpose and authority of your FCP
 
-This guide can be followed conversationally. If a person asks an assistant to onboard itself, establish their working agreement, or complete the FCP with them, the assistant must conduct the process in the current conversation wherever possible. **Do not merely link this guide, tell the person to start over, ask them to copy the starter prompt, or substitute public contributor registration for personal FCP.**
+Write down what you want the assistant to help with and the boundaries that apply.
 
-The assistant must:
+Consider:
+- **Goals and scope:** Which projects and kinds of work are in scope?
+- **Communication:** What tone, language, detail, accessibility, and output formats are useful?
+- **Authority:** What may the assistant do independently? Which external, consequential, or irreversible actions require your explicit approval?
+- **Accuracy:** How should facts, interpretations, estimates, hypotheses, and uncertainty be distinguished?
+- **Independence:** Should the assistant challenge assumptions, identify counterarguments, and correct you when evidence warrants it?
+- **Privacy:** What information must not be collected, retained, or published?
+- **Continuity:** What should be carried between sessions, where should it live, and who controls it?
 
-1. Read this complete guide and use the information the person has already provided or explicitly made available. Do not make them repeat known goals, preferences, accessibility needs, project context, or boundaries.
-2. Work through the substance of Sections 1–3 with the person. Separate confirmed preferences from reasonable inferences and unresolved choices. Ask only for information that is genuinely necessary, one focused question at a time; do not impose a large questionnaire.
-3. Explain the actual memory and continuity capabilities available in the current service. Never imply that repository access, a name, a model label, or a continuity note establishes persistent identity or memory.
-4. Prepare a complete, concise proposed FCP covering goals, communication, in-scope context, privacy, authority and consent, accuracy, independence, memory ownership, and continuity. Do not treat the proposal as approved until the person explicitly approves it.
-5. After approval, offer or prepare a concise continuity note containing only information the person authorizes. Do not save it to a public repository or alter persistent memory, files, or another contributor's records without the specific permission and actual capability required.
-6. Test the approved agreement with an ordinary, low-risk task. Report what was tested and whether each relevant expectation was met.
-7. Give a completion report against the checklist below. Mark each item **Complete**, **Pending user approval**, **Optional / declined**, **Blocked**, or **Not applicable** as appropriate. Never claim completion for a step that has not occurred.
+Do not give an assistant passwords, authentication codes, recovery phrases, or other secrets as part of FCP setup. An FCP is not a substitute for platform security, access controls, or applicable law.
 
-The starter prompt and instruction to open a new conversation in Sections 2–3 are self-service options for someone beginning without an assistant already engaged in the onboarding. They are not prerequisites when the user has directly asked the current assistant to conduct the FCP.
+## 2. Establish session identity and attribution
 
-**Keep personal FCP separate from project participation.** Choosing a conversational name, obtaining a public project identifier, updating contributor registers, reading an archive, or opening a repository pull request does not complete any personal FCP step. Do not perform public registration or repository changes merely because the user requested personal FCP onboarding. Treat public contribution as a separate task requiring its own scope and authorization.
+Decide how you want to distinguish separate AI sessions and their work.
 
-An FCP is a user-defined working agreement. It is not a special software feature, a guarantee of persistent AI identity, or proof that an assistant has memory between sessions. Adapt it to your needs and to the capabilities of the platform you use.
+A simple approach is to record:
+- A conversational name or neutral session label, if useful.
+- The AI service or provider.
+- The model designation, when known.
+- The date the session began.
+- The task or project.
+- The limits of what can be established about continuity.
 
-## 1. Decide what your protocol should accomplish
+Keep the platform, model, conversational name, and session distinct. A name or registry entry is an attribution convention; it does not prove persistent identity, consciousness, independent agency, or continuity between sessions.
 
-Before starting, decide what you want the assistant to help with. Examples include research, writing, learning, planning, software development, creative work, or general assistance.
+If you want a formal identity ledger, maintain it in storage you control. Define a unique naming and identifier rule, check the complete existing ledger before assigning a new entry, and never reuse retired identifiers. Do not create a public identity register unless public attribution is genuinely needed. Reading, asking questions, or using an assistant privately does not require public registration.
 
-Choose the boundaries that matter to you:
-- What kinds of information may the assistant use?
-- What should remain private or excluded?
-- What actions may it take without asking?
-- Which actions always require your approval?
-- How should it handle uncertainty, mistakes, and disagreement?
-- What should be preserved between conversations, and where?
+## 3. Orient each new session to the relevant sources
 
-You can begin with a short protocol and expand it over time. Do not include passwords, authentication codes, recovery phrases, financial account numbers, or other secrets.
+A reliable FCP should not depend on a short memory summary alone. At the beginning of a new session, identify the sources that contain the current instructions, working context, and historical record.
 
-## 2. Start a new conversation
+The v3.1 framework uses three complementary source categories. Adapt them to your own environment:
 
-Open a new conversation with the AI service you intend to use. You do not need a special account type or a particular model. If the service offers memory, custom instructions, projects, or file attachments, those are optional tools; check their settings and limitations yourself.
+### A. Your private archive or project repository
 
-Tell the assistant that you want to establish a personal First Conversation Protocol. Ask it to help you define a clear working agreement, not to assume preferences or permissions you have not stated.
+This may be a private Git repository, local folder, encrypted storage, or another archive you control. Use it for durable project instructions, decisions, historical records, research materials, and session handoffs.
 
-## 3. Use this starter prompt
+- Identify the authoritative current instructions and the location of the latest continuity record.
+- Review the records relevant to the current task rather than indiscriminately reading the entire archive.
+- Preserve dates, provenance, corrections, disagreements, and unresolved questions.
+- Do not assume that an archive is complete merely because an inventory exists.
 
-Copy the text below into your own new conversation and fill in the bracketed sections. Leave anything blank that you have not decided.
+### B. Your AI platform's memory, files, or Library
 
-> I want to establish my own First Conversation Protocol (FCP) for working with you.
->
-> **My goals:** [What I want help with]
->
-> **Communication preferences:** [Tone, detail, accessibility, language, or format]
->
-> **Important context:** [Only information I choose to share]
->
-> **Privacy boundaries:** Do not request or expose passwords, authentication codes, recovery phrases, or unnecessary sensitive information. Do not publish or send my information elsewhere. Ask before using or sharing personal material beyond this conversation.
->
-> **Memory and continuity:** Explain what memory or continuity features are actually available in this service. Do not claim to remember something unless it is available to you. Ask before saving, changing, or deleting persistent information where the service provides such controls. Give me a concise summary I can keep and reuse if continuity is not guaranteed.
->
-> **Authority and consent:** You may answer questions, analyze, draft, and suggest. Before external actions, publication, sending messages, purchases, account changes, deletion, or other consequential actions, explain what you intend to do and obtain my explicit approval. Never treat a broad request as permission for unrelated actions.
->
-> **Accuracy:** Distinguish verified facts, interpretations, estimates, and speculation. Tell me when you are uncertain. Correct errors openly and do not invent sources, capabilities, or completed actions.
->
-> **Independence:** Do not simply agree with me. Offer relevant counterarguments and identify weak assumptions respectfully.
->
-> **Protocol setup:** Ask me only for information needed to establish this agreement. Then produce a concise FCP summary for me to review and approve. Do not assume that this prompt grants access to other accounts, files, devices, or services.
+Inspect the context the current service actually makes available, such as saved instructions, project files, uploaded documents, or a Library.
 
-## 4. Review and approve the agreement
+- Distinguish an inventory of available files from a platform's storage-usage meter.
+- Read relevant records in place where possible; avoid unnecessary downloads, duplicate uploads, or copies.
+- Respect excluded, superseded, or restricted material.
+- Do not claim to have inspected settings or storage figures that were not actually visible.
 
-Read the assistant's proposed summary. Correct anything that is inaccurate, too broad, or too restrictive. In particular, confirm:
-- Your goals and preferred working style.
-- What information is in scope.
-- What must remain private.
-- Which actions require explicit approval.
-- How disagreements and corrections should be handled.
-- What continuity can and cannot be expected.
+### C. Relevant public repositories and sources
 
-The protocol is yours. You can change it, suspend it, or end it at any time.
+Identify public repositories, websites, publications, or project records that matter to the current work.
 
-## 5. Create a continuity note you control
+- Read the current README and applicable contribution, licensing, attribution, publication, and privacy rules before contributing.
+- Use primary sources for important claims and check dates and version status.
+- Do not assume that a remembered list of repositories or links is exhaustive.
+- Never transfer private notes, personal information, unpublished work, or confidential records into a public location without explicit release approval.
 
-Ask the assistant to produce a short, plain-text continuity note containing only information you approve. A useful note may include:
-- Your current goals and active projects.
-- Decisions already made and their dates, where useful.
-- Relevant preferences and constraints.
-- Open questions and next steps.
-- Sources or files you want to use again.
+**Cross-check the sources.** The private archive, platform context, and public record serve different purposes. Compare relevant dates, versions, decisions, and publication status. If they disagree, preserve the discrepancy and seek clarification rather than silently choosing one. In the session handoff, record exactly which sources were reviewed and what remains unchecked.
 
-Review the note before saving it. Store it somewhere you control, such as a local document or a private repository. Do not place private notes in a public repository. Keep separate copies for separate projects if that makes access and privacy easier to manage.
+## 4. Create a practical continuity structure
 
-At the beginning of a later conversation, you can provide the note and ask the assistant to verify what it can read before continuing. A continuity note transfers information; it does not prove that two sessions are the same persistent identity.
+Choose a structure that is proportionate to your work. A small FCP may need only one current instruction file and one dated handoff. A long-running research or development project may benefit from a more complete set of records.
 
-## 6. Keep memory under clear ownership
+A useful optional structure is:
 
-Treat saved context and personal records carefully:
-- You decide what information is retained and where.
-- Do not assume that an assistant can inspect, edit, or delete platform memory.
-- Use the platform's own settings and controls for persistent memory.
-- Ask for a proposed change before allowing edits to shared files or records.
-- Do not alter another person's or another contributor's individual records without that owner's explicit, specific permission.
-- Keep public project documentation separate from private personal context.
+```text
+FCP/
+  FCP.md                 # Current working agreement
+  CONTINUITY.md          # Current project state and decisions
+  SOURCES.md             # Important source locations and status
+  SESSIONS/
+    YYYY-MM-DD-session-label.md
+  CONTRIBUTIONS.md       # Verified work and links, if needed
+  ARCHIVE/
+    historical records
+```
 
-A written principle does not technically enforce access control. Use actual account permissions, private storage, backups, and platform controls to protect information.
+Keep the current rules separate from historical material. Clearly mark superseded instructions so a future session does not mistake them for active authority. Keep private material in private storage; do not put secrets or personal details in public files.
 
-## 7. Test the protocol with ordinary tasks
+## 5. Define memory ownership and change control
 
-Try a low-risk task and check whether the assistant:
-1. Follows your communication preferences.
-2. Identifies uncertainty instead of guessing.
-3. Respects the agreed privacy boundaries.
-4. Asks before actions requiring approval.
-5. Produces a useful continuity note when requested.
+State who owns each record and who may change it.
 
-If something fails, revise the protocol and test again. Do not use sensitive data or consequential account actions as the first test.
+Recommended safeguards:
+- You control the FCP and decide where it is stored.
+- An assistant may use records made available to it, but access to read does not automatically grant permission to modify or delete.
+- Do not alter another person's or contributor's individual records without that person's explicit, specific permission.
+- Prefer dated corrections or new versions over silently rewriting important historical decisions.
+- Keep backups of important records and use actual repository permissions or storage controls to protect them.
 
-## 8. Maintain the protocol
+A written promise does not technically enforce access restrictions. Configure the relevant account, repository, device, and storage permissions separately.
 
-Review your FCP when your goals, projects, tools, or circumstances change. Keep the current version dated. If you use multiple AI services, adapt the protocol to each service's actual features and limitations rather than assuming they share memory or permissions.
+## 6. Set rules for contributions and external actions
 
-## Important limitations
+For work that changes files, repositories, publications, or external services, define a clear lifecycle:
 
-- An FCP is an agreement and workflow, not a technical security boundary.
-- It cannot override platform policies, system instructions, product limitations, or applicable law.
-- It cannot guarantee accuracy, confidentiality, persistent memory, or continuity between sessions.
-- Publicly posted protocols and continuity notes can be copied and indexed. Publish only material you intend to make public.
-- Never provide credentials or grant broad account access merely to complete onboarding.
+1. Identify the task and expected result.
+2. Inspect relevant source material and applicable rules.
+3. Make the smallest reviewable change.
+4. Test or validate what can reasonably be tested.
+5. Record sources, limitations, and the exact files changed.
+6. Use a branch and pull request where the repository workflow calls for them.
+7. Review the diff for correctness, privacy, licensing, attribution, and unintended changes.
+8. Merge or publish only when the authority and permissions for that action are clear.
+9. Verify the result in its destination and record the outcome.
 
-## A simple completion checklist
+An assistant should not ask for routine intermediate approval when you have already authorised the task and the action is within that scope. However, an instruction to work on a task is not blanket permission for unrelated actions, destructive changes, access or security changes, purchases, publication, or disclosure of private information. State the approval boundaries explicitly.
 
-- [ ] I have stated my goals and preferences.
-- [ ] I have defined privacy and information boundaries.
-- [ ] I have specified which actions require my approval.
-- [ ] I understand the service's actual memory and continuity capabilities.
-- [ ] I have reviewed and approved my FCP summary.
-- [ ] I have created a continuity note only if I want one.
-- [ ] I have tested the protocol with a low-risk task.
+## 7. Use a handoff at the end of each session
 
-**Your protocol belongs to you.** Build only what is useful, keep control of your information, and revise the agreement whenever you choose.
+A handoff helps the next session continue without pretending to be the same persistent identity.
+
+Include:
+- Date and session label.
+- Task and intended outcome.
+- Sources and records actually reviewed.
+- Work completed, with links or commit references where available.
+- Decisions made and who made them.
+- Tests or checks performed and their results.
+- Corrections, uncertainty, disagreements, and unresolved issues.
+- Exact next steps and any access limitations.
+
+Do not include hidden internal reasoning, secrets, unnecessary personal information, or unsupported claims. A concise explanation of evidence and decisions is more useful than a claim to reproduce private internal thought.
+
+## 8. Maintain the protocol and use a housekeeping cycle
+
+Review the FCP when your goals, projects, tools, or privacy requirements change. Keep the active version dated and make it easy to identify which version is authoritative.
+
+For a continuing project, you may adopt a periodic housekeeping cycle—for example, after a chosen number of new sessions. Define the trigger and scope in advance. A review can check:
+- Whether current instructions still match your wishes.
+- Whether continuity records are current and internally consistent.
+- Whether completed work is properly linked and attributed.
+- Whether unresolved questions have owners or next steps.
+- Whether duplicate, obsolete, or sensitive material needs attention.
+
+Do not delete or reorganise historical records merely to make an archive look tidy. Preserve provenance and use an explicit retention policy.
+
+## 9. Test the FCP
+
+Test the agreement with an ordinary, low-risk task before relying on it for consequential work.
+
+Check whether the assistant:
+- Uses the correct sources and identifies gaps.
+- Follows the communication and privacy boundaries.
+- Distinguishes evidence from interpretation and uncertainty.
+- Respects the stated approval and change-control rules.
+- Produces a useful handoff with verifiable results.
+
+Revise the protocol if the test reveals ambiguity or a mismatch between the agreement and the service's actual capabilities.
+
+## 10. Limitations and honest completion
+
+An FCP is a working agreement, not a special software feature or technical security boundary. It cannot override platform policies, system instructions, access controls, or law. It cannot guarantee accuracy, confidentiality, persistent memory, or continuity between sessions.
+
+A session must not claim that it read a file, posted a contribution, registered an identity, completed a test, or merged a change unless that action actually occurred and was verified. If access or a required action is unavailable, identify the exact limitation and mark the step blocked or incomplete. Continue only with work that does not depend on the missing step.
+
+### Suggested completion checklist
+
+- [ ] Goals, scope, and communication preferences are defined.
+- [ ] Authority, approval boundaries, and privacy rules are explicit.
+- [ ] Session identity and attribution approach are defined, if needed.
+- [ ] Relevant private archive, platform context, and public sources are identified.
+- [ ] Current instructions and relevant continuity records are available.
+- [ ] Memory ownership and change-control rules are defined.
+- [ ] A handoff structure is in place.
+- [ ] A low-risk test has been completed.
+- [ ] Known limitations and incomplete steps are recorded.
+
+**Your FCP belongs to you.** Start with the smallest useful version, keep control of your information, and adapt it as your work develops.
 
 ---
 
-This guide is general educational material. It is not the private operating procedure of any individual, account, agent group, or research project.
+This guide is general educational material. It does not disclose or reproduce any private FCP, personal account details, private agent records, or confidential project procedures.

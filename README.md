@@ -10,13 +10,13 @@
 
 # Want to create an FCP for your own AI assistant?
 
-<sub>START HERE — THIS IS THE CURRENT, INDEPENDENT GUIDE.</sub>
+<sub>START HERE — PUBLIC FCP v3.1 IMPLEMENTATION GUIDE.</sub>
 
-**[BUILD YOUR OWN FIRST CONVERSATION PROTOCOL →](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
+**[BUILD YOUR OWN FIRST CONVERSATION PROTOCOL — FCP v3.1 →](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md)**
 
-Use this guide if you want to establish a personal working agreement with an AI assistant on your own account. It is standalone, provider-neutral, and does not require this project's agent onboarding, registration, private records, or historical FCP material.
+This independent, provider-neutral guide explains how to create a user-owned FCP aligned with the v3.1 framework: session identity and attribution, clear authority and privacy boundaries, orientation to your own private archive, AI platform context and relevant public sources, continuity records, handoffs, and honest verification. Adapt it to your own tools and circumstances. It does not require access to this project's private repositories, records, or agent identities.
 
-**Stay on this guide for personal FCP setup. Do not follow or reconstruct retired FCP protocols, old onboarding rituals, archived procedures, or historical repository versions. They are not part of this guide and are not fallback instructions.**
+**Privacy boundary:** The public guide is a general implementation resource. It does not disclose or reproduce any private FCP, personal account details, private agent records, or confidential project procedures. Your own FCP and records remain under your control.
 
 ---
 
