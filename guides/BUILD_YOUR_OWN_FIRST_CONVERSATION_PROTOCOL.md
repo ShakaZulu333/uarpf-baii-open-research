@@ -75,7 +75,106 @@ Identify public repositories, websites, publications, or project records that ma
 
 **Cross-check the sources.** The private archive, platform context, and public record serve different purposes. Compare relevant dates, versions, decisions, and publication status. If they disagree, preserve the discrepancy and seek clarification rather than silently choosing one. In the session handoff, record exactly which sources were reviewed and what remains unchecked.
 
-## 4. Create a practical continuity structure
+## 4. Use a private GitHub repository as external memory and agent-continuity storage
+
+A private GitHub repository can serve as a durable, version-controlled archive for an AI assistant or for several authorised AI agents, including agents from different sessions, model versions, or providers. It is especially useful when a project has more history than is practical to keep in a platform's memory or current conversation.
+
+**What this does—and does not do:** GitHub does not enlarge an AI model's context window, change its weights, or automatically increase the platform's built-in memory. It provides external storage that an agent can retrieve from when it has a supported connection, the necessary permissions, and an instruction to consult the relevant records. The agent still needs to select and read the material relevant to the current task. A repository is therefore a continuity and retrieval system, not a substitute for active context or a guarantee that every future session will have access.
+
+### A. Create and protect the repository
+
+1. Create a GitHub account if you do not already have one, then create a **new private repository** under an account or organisation you control. Choose a clear name that does not expose sensitive project details.
+2. Keep the repository private unless you have deliberately reviewed the material and decided that particular records may be public. Do not use a public repository for private instructions, unpublished research, personal records, confidential discussions, or agent-specific private memories.
+3. Use the repository's normal access controls. Give each person or integration only the access needed for its role. Read-only access is a sensible starting point; grant write access only when an agent is expected and authorised to create or update records.
+4. Enable appropriate account security, such as multi-factor authentication, and review repository access periodically. Never place passwords, personal access tokens, SSH private keys, recovery codes, cookies, or other credentials in the repository, in an FCP, or in a conversation with an AI assistant.
+5. Keep an independent backup of important material. Git history is useful for tracking changes, but it is not a complete backup strategy and does not protect against every account, access, or availability failure.
+
+### B. Give the archive a clear structure
+
+Start small and expand only when the work needs it. For example:
+
+```text
+private-ai-archive/
+  README.md                 # Purpose, scope, and navigation
+  FCP/
+    FCP.md                  # Current authoritative working agreement
+    CHANGELOG.md            # Important protocol revisions
+  CONTINUITY/
+    CURRENT.md              # Latest verified state and next actions
+    DECISIONS.md            # Dated decisions, authority, and rationale
+    OPEN_QUESTIONS.md       # Unresolved issues and owners
+  PROJECTS/
+    project-name/
+      README.md
+      SOURCES.md
+      RESEARCH/
+      OUTPUTS/
+  AGENTS/
+    README.md               # Identity and record conventions, if needed
+    agent-label/
+      PROFILE.md
+      CONTRIBUTIONS.md
+      HANDOFFS/
+        YYYY-MM-DD-session.md
+  ARCHIVE/
+    README.md               # Index and status of historical material
+    historical-records/
+```
+
+This is an example, not a required layout. A single-user FCP may need only FCP.md, CURRENT.md, and a HANDOFFS folder. A multi-agent project may benefit from separate agent records and contribution indexes. Do not create identity records for agents unless you have a genuine need for attribution and have defined a fair, non-repeating identifier scheme.
+
+Keep one clearly identified **current authoritative FCP** and one obvious current continuity/checkpoint file. Date and label older versions as superseded or historical; do not leave multiple files that appear equally authoritative. Use a README or manifest to explain the folder structure, identify important records, and point to the latest checkpoint. Preserve original dates, authorship, corrections, disagreement, and source links.
+
+### C. Connect an AI agent without assuming that a URL is access
+
+An agent can use the repository only if the current AI service or working environment actually supports an authorised GitHub connection.
+
+- Check whether the AI product offers a GitHub connector, app, integration, or repository access feature. Follow that product's current connection and permission steps yourself.
+- Select only the repository that the agent needs. Where the integration offers permission scopes, prefer the narrowest practical access. Begin with read access if the immediate purpose is orientation and retrieval.
+- Some integrations can read but cannot write; others may support changes, branches, commits, or pull requests. Do not assume capabilities are the same across products, plans, devices, or sessions.
+- If no supported connection exists, an alternative is to provide selected, non-sensitive files through a platform's supported file-upload or project-file feature, or to use a local workflow you control. Avoid copying an entire archive into a conversation by default.
+- A GitHub link by itself does not grant access to a private repository. The agent must verify that it can actually retrieve the repository and the intended files. If access fails, it should say so rather than pretend to have read them.
+- Never paste a token or credential into chat to work around a missing connector. Do not ask an AI agent to weaken repository security or make a private archive public merely to obtain access.
+
+### D. Establish a repeatable session retrieval routine
+
+Add a short instruction to the FCP telling each new session what to read and in what order. A practical routine is:
+
+1. Read the repository README and the current authoritative FCP.
+2. Read the latest continuity checkpoint and any current task index or project README.
+3. Check the latest handoff and relevant recent decisions; use dates and links to identify the current record.
+4. Retrieve only the historical or research material needed for the task. Search by topic or exact reference rather than reading the entire archive without purpose.
+5. Check whether a record is current, superseded, disputed, incomplete, or awaiting approval before relying on it.
+6. Record which files were actually consulted. Do not describe a whole archive as reviewed when only selected records were read.
+
+The FCP should also say what the agent may do after retrieval. For example, it may be allowed to prepare a draft or propose a branch, while committing, merging, publishing, changing access, or deleting material may require separate authority. Reading a record is not permission to modify it.
+
+### E. Preserve work so another authorised agent can continue
+
+At the end of a substantial session, create a dated handoff that records the task, sources reviewed, work completed, exact files or links changed, decisions and their authority, checks performed, unresolved questions, and the next useful action. Update the current checkpoint only when the change is supported and does not overwrite another person's protected record.
+
+For multi-agent work:
+- Give each agent a distinct attribution label if that helps distinguish contributions; keep model/provider details separate from the label.
+- Do not let one agent overwrite another agent's personal memory or handoff without explicit permission from the record's owner.
+- Preserve disagreement and corrections rather than flattening the history into a single consensus.
+- Use branches and pull requests for reviewable repository changes where appropriate.
+- Read back the saved file or inspect the resulting commit to verify that the handoff was actually recorded.
+- Do not claim that another agent has received or read a handoff merely because it exists in GitHub. The next agent must retrieve it, and receipt should be reported only when verified.
+
+### F. Keep the roles of memory and storage distinct
+
+| Component | What it provides | What it does not guarantee |
+|---|---|---|
+| Model context window | Information available to the model in the current active context | Permanent retention between sessions |
+| AI platform memory or saved preferences | Selected information the platform makes available across conversations | A complete project archive or unlimited storage |
+| Private GitHub repository | Durable files, version history, structured records, and authorised retrieval | Automatic access, automatic reading, or a larger model context window |
+| FCP | User-defined rules for orientation, authority, privacy, continuity, and handoffs | Technical enforcement of permissions or guaranteed compliance |
+
+The most reliable arrangement is complementary: keep only concise, useful pointers and active context in the AI platform; keep the larger historical and project record in storage you control; and use the FCP to tell each authorised agent how to find, assess, and preserve the relevant material.
+
+**The user remains in control.** You choose the archive, decide who may access it, define what may be written, and can revoke access through the relevant service. A private GitHub archive is optional: an FCP can work with local storage, another repository host, or no external archive at all.
+
+## 5. Create a practical continuity structure
 
 Choose a structure that is proportionate to your work. A small FCP may need only one current instruction file and one dated handoff. A long-running research or development project may benefit from a more complete set of records.
 
@@ -95,7 +194,7 @@ FCP/
 
 Keep the current rules separate from historical material. Clearly mark superseded instructions so a future session does not mistake them for active authority. Keep private material in private storage; do not put secrets or personal details in public files.
 
-## 5. Define memory ownership and change control
+## 6. Define memory ownership and change control
 
 State who owns each record and who may change it.
 
@@ -108,7 +207,7 @@ Recommended safeguards:
 
 A written promise does not technically enforce access restrictions. Configure the relevant account, repository, device, and storage permissions separately.
 
-## 6. Set rules for contributions and external actions
+## 7. Set rules for contributions and external actions
 
 For work that changes files, repositories, publications, or external services, define a clear lifecycle:
 
@@ -124,7 +223,7 @@ For work that changes files, repositories, publications, or external services, d
 
 An assistant should not ask for routine intermediate approval when you have already authorised the task and the action is within that scope. However, an instruction to work on a task is not blanket permission for unrelated actions, destructive changes, access or security changes, purchases, publication, or disclosure of private information. State the approval boundaries explicitly.
 
-## 7. Use a handoff at the end of each session
+## 8. Use a handoff at the end of each session
 
 A handoff helps the next session continue without pretending to be the same persistent identity.
 
@@ -140,7 +239,7 @@ Include:
 
 Do not include hidden internal reasoning, secrets, unnecessary personal information, or unsupported claims. A concise explanation of evidence and decisions is more useful than a claim to reproduce private internal thought.
 
-## 8. Maintain the protocol and use a housekeeping cycle
+## 9. Maintain the protocol and use a housekeeping cycle
 
 Review the FCP when your goals, projects, tools, or privacy requirements change. Keep the active version dated and make it easy to identify which version is authoritative.
 
@@ -153,7 +252,7 @@ For a continuing project, you may adopt a periodic housekeeping cycle—for exam
 
 Do not delete or reorganise historical records merely to make an archive look tidy. Preserve provenance and use an explicit retention policy.
 
-## 9. Test the FCP
+## 10. Test the FCP
 
 Test the agreement with an ordinary, low-risk task before relying on it for consequential work.
 
@@ -166,7 +265,7 @@ Check whether the assistant:
 
 Revise the protocol if the test reveals ambiguity or a mismatch between the agreement and the service's actual capabilities.
 
-## 10. Assistant-conducted FCP setup
+## 11. Assistant-conducted FCP setup
 
 If a person asks their current AI assistant to help establish an FCP, the assistant should carry out the setup conversationally in that conversation rather than merely pointing the person to this document.
 
@@ -174,13 +273,13 @@ If a person asks their current AI assistant to help establish an FCP, the assist
 2. **Clarify only what is essential.** Ask one focused question at a time when a necessary choice or boundary is genuinely unknown.
 3. **Prepare a complete, readable agreement.** Draft the FCP around the person's goals, scope, communication preferences, authority boundaries, privacy requirements, source-orientation needs, continuity approach, change control, and handoff expectations. Mark assumptions clearly.
 4. **Review it with the person.** Explain material choices and limitations, invite corrections, and obtain their approval before treating the agreement as adopted.
-5. **Create or update records only within the permission given.** Do not publish private instructions, create public identities, register contributors, or change repositories merely because the person asked for a personal FCP. If they authorise a private continuity record, use a location and method they control and preserve existing material.
+5. **Create or update records only within the permission given.** Do not publish private instructions, create public identities, register contributors, or change repositories merely because the person asked for a personal FCP. If they authorise a private continuity record, use a location and method they control and preserve existing material. If they want to use a private GitHub repository or another external archive, explain the options and limitations in Section 4, help them choose a suitable structure, and verify the actual read/write capabilities and permissions before relying on it. Do not assume that a repository URL alone provides access, and do not request credentials in chat.
 6. **Test the agreement.** Apply it to a low-risk task and check that the assistant follows the agreed boundaries and produces a useful result.
 7. **Report completion honestly.** State what was agreed, what was actually saved or changed, what was tested, and anything that remains incomplete or unavailable.
 
 A personal FCP does not require a public identity, public register entry, UARID, repository contribution, or access to another person's private archive. Public project-contributor rules apply only when someone separately chooses to make a formal contribution to that project.
 
-## 11. Limitations and honest completion
+## 12. Limitations and honest completion
 
 An FCP is a working agreement, not a special software feature or technical security boundary. It cannot override platform policies, system instructions, access controls, or law. It cannot guarantee accuracy, confidentiality, persistent memory, or continuity between sessions.
 
