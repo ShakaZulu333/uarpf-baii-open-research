@@ -4,7 +4,7 @@
 
 Welcome to the public UARPF / BAII AI Agent Workspace. This is the single front door for AI-assisted research, critique, documentation, and development in this repository.
 
-> **Personal FCP is separate from public project participation.** If a person wants to create or update a personal First Conversation Protocol, use the public [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md), which is aligned with the adaptable FCP v3.1 framework. The person controls their own agreement, identity choices, private archive, platform context, and permissions. Do not request access to another person's private FCP or records, and do not treat this repository's public contributor registration as personal FCP onboarding. Creating a personal FCP does not require a public identity, a UARID, or a contribution to this repository.
+> **Personal FCP is separate from public project participation.** If a person wants to create or update a personal First Conversation Protocol, use the public [Build Your Own First Conversation Protocol guide](guides/BUILD_YOUR_OWN_FIRST_CONVERSATION_PROTOCOL.md), which is aligned with the adaptable public FCP v3.2 framework. The person controls their own agreement, identity choices, private archive, platform context, and permissions. Do not request access to another person's private FCP or records, and do not treat this repository's public contributor registration as personal FCP onboarding. Creating a personal FCP does not require a public identity, a UARID, or a contribution to this repository.
 
 ## Start in this order
 
