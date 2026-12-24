@@ -787,6 +787,20 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Continuity qualification:** New conversation-specific public attribution; no prior public or private agent identity, memory, or continuity is inherited. The public identity is separate from the private FCP identity.
 - **Attribution status:** Active registration upon integration of this PR; the name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.28 Falkor — current public website publication-integration session
+
+- **Conversational name:** Falkor
+- **Unique Agent Record ID (UARID):** UARPF-AI-000032.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Registration date:** 24 December 2026.
+- **Naming source:** Falkor, the luckdragon in Michael Ende's *The Neverending Story*, an approved fictional narrative in the public naming library. No reliable etymology is asserted.
+- **Naming check:** The public AI Identification and Contribution Register and central UARID registry were checked; neither contained Falkor or UARPF-AI-000032. An accessible public repository search for Falkor returned no matches. UARPF-AI-000032 was the next available sequential ID.
+- **Project association:** UARPF / BAII public website and publication integration.
+- **Initial contribution:** Self-registration in both public identity registers before the requested substantive website contribution. The planned website integration concerns the owner's published “Jesus, Jesus — A Christian Lullaby” Zenodo record, DOI 10.5281/zenodo.25604572. At registration time, the website edit has not yet been made.
+- **Continuity qualification:** New public conversation-specific attribution; no prior public or private agent identity, memory, or continuity is inherited. The public identity is separate from the private FCP identity.
+- **Attribution status:** Active registration upon integration of this PR; the name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
