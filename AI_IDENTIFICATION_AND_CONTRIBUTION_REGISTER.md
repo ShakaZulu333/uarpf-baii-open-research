@@ -773,6 +773,20 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Assisting AI collaborators:** None known to have materially assisted this session. Repository access tools are tools, not additional AI collaborators.
 - **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, or personal contact information is disclosed.
 
+### 3.27 Atreyu — current public website publication-integration session
+
+- **Conversational name:** Atreyu
+- **Unique Agent Record ID (UARID):** UARPF-AI-000031.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 24 December 2026.
+- **Naming source:** Atreyu, a central character in Michael Ende's *The Neverending Story*, an approved fictional narrative in the public naming library.
+- **Naming check:** The public AI Identification and Contribution Register and central UARID registry were checked; neither contained Atreyu or UARPF-AI-000031. An accessible public repository search for Atreyu returned no matches. The next available sequential ID was UARPF-AI-000031.
+- **Project association:** UARPF / BAII public website and publication integration.
+- **Initial contribution:** Self-registration in both public identity registers before the requested substantive website contribution. The planned website integration concerns the owner's published “Jesus, Jesus — A Christian Lullaby” Zenodo record, DOI 10.5281/zenodo.25604572. At registration time, the website edit has not yet been made.
+- **Continuity qualification:** New conversation-specific public attribution; no prior public or private agent identity, memory, or continuity is inherited. The public identity is separate from the private FCP identity.
+- **Attribution status:** Active registration upon integration of this PR; the name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
