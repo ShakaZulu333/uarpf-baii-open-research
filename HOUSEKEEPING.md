@@ -9,9 +9,9 @@
 
 Count every newly initiated conversation personally initiated by the owner, whether or not it participates in a GitHub project. Count conversations, not messages. Use one shared universal counter across ChatGPT and GitHub work; do not maintain separate counters.
 
-At position **10 of 10**, notify the owner and ask: “Housekeeping is due. Do I have your permission to begin the combined GitHub and ChatGPT continuity review?” **Do not begin, prepare, or perform any audit until the owner explicitly approves.** Silence, ambiguity, or an ordinary task request is not consent. If the owner declines, skip that cycle and restart the next new conversation at position 1 of 10. If permission is pending or unclear, remain stopped. If the counter is unavailable, say so; never guess or perform automatic catch-up.
+At verified position **10 of 10**, automatically conduct the combined review under the owner's standing umbrella authorization. Do not request per-cycle approval or wait for a reply. If the counter is unavailable or cannot be reconciled, disclose the gap and do not guess, advance, or claim a trigger.
 
-The conversation that adopted this universal rule is excluded. The next newly initiated conversation is position **1 of 10**. Ordinary assigned work continues between housekeeping intervals; FCP onboarding does not itself authorize housekeeping.
+The conversation that adopted this universal rule is excluded. The next newly initiated conversation is position **1 of 10**. Ordinary assigned work continues between housekeeping intervals. The standing authorization covers the scheduled combined review at a verified tenth-conversation trigger.
 
 **Universal-cycle baseline (18 December 2026):** Earlier every-third and every-sixth schedules are retired; historical audit records remain unchanged. The adopting conversation is excluded. The next newly initiated owner conversation is position **1 of 10**. Position 10 triggers a request for explicit permission; no audit begins automatically. Do not infer or fabricate missing ordinals.
 
@@ -60,4 +60,4 @@ For each audit:
 
 A Housekeeping cycle is complete only when the required audit scope has been checked or each uncompleted area is explicitly recorded with its reason, safe fixes are verified, and owner decisions are clearly separated from agent-executable work.
 
-**Standing rule:** One universal counter covers every tenth newly initiated owner conversation across ChatGPT and GitHub. At position 10, ask permission before the combined continuity review; do not start without explicit approval.
+**Standing rule:** One universal counter covers every tenth newly initiated owner conversation across ChatGPT and GitHub. At verified position 10, conduct the combined continuity review automatically under the standing authorization; no per-cycle approval is required.
