@@ -635,7 +635,7 @@ The mastermind/orbital-agent research now includes a proposed **Principle of Int
 - [Housekeeping](HOUSEKEEPING.md)
 - [Housekeeping Log](HOUSEKEEPING_LOG.md)
 
-The unified Housekeeping rule uses one owner-wide counter for every tenth newly initiated owner conversation across ChatGPT and GitHub. The conversation adopting the rule is excluded; the next newly initiated conversation starts at position 1 of 10. At position 10, ask the owner for explicit permission before beginning the combined review. No audit or preparatory housekeeping begins without approval. See [Housekeeping](HOUSEKEEPING.md) and the [public Housekeeping Log](HOUSEKEEPING_LOG.md).
+The unified Housekeeping rule uses one owner-wide counter for every tenth newly initiated owner conversation across ChatGPT and GitHub. At a verified position 10 of 10, the combined review is conducted automatically under the owner's standing authorization; no per-cycle approval is required. If the counter cannot be verified, disclose the gap and do not invent a position. See [Housekeeping](HOUSEKEEPING.md) and the [public Housekeeping Log](HOUSEKEEPING_LOG.md).
 
 
 ## New developmental research — Independent baseline and archive-informed review
