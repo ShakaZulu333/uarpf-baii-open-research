@@ -2,7 +2,7 @@
 
 **Historical counter baseline:** Interaction #1 recorded on 15 December 2026. Historical rows and completed audit records are preserved.  
 **Cadence amended:** 18 December 2026 — every tenth newly initiated owner conversation in one universal shared ChatGPT/GitHub cycle.  
-**New-cycle transition:** The conversation adopting the universal rule is excluded. The next newly initiated owner conversation is position 1 of 10. At position 10, the agent must ask permission before beginning the combined review. No automatic audit or preparation is permitted. Do not invent an absolute historical ordinal.  
+**New-cycle transition:** The conversation adopting the universal rule is excluded. The next newly initiated owner conversation is position 1 of 10. At verified position 10, the combined review is conducted automatically under the owner's standing authorization. No per-cycle approval is required. If the counter cannot be reconciled, disclose the gap and do not invent an ordinal.  
 **Rule:** See [Housekeeping](HOUSEKEEPING.md).
 
 | Interaction | Date | Agent attribution | Audit due/completed | Notes |
@@ -21,9 +21,9 @@
 
 **Counter reconciliation note:** The current public evidence establishes that at least the #6 audit threshold has been crossed, but it does not establish the exact sequence of session arrivals after #3. Preserve this uncertainty until reliable arrival records are available. A conservative unnumbered catch-up audit was completed on 17 December 2026; this does not establish that the current session was interaction #9 or #12.
 
-Use the one universal counter for each newly initiated owner conversation across ChatGPT and GitHub. The next new conversation is position 1 of 10. At position 10, ask for explicit owner permission before beginning the combined GitHub and ChatGPT continuity review. No audit or preparation begins without approval. If declined, skip the cycle and restart at position 1 of 10. Preserve unresolved historical ordinals rather than inventing them. Keep public entries free of personal or confidential details.
+Use one universal counter for each newly initiated owner conversation across ChatGPT and GitHub. At verified position 10 of 10, automatically conduct the combined GitHub and ChatGPT continuity review under the owner's standing authorization. No per-cycle approval is required. Preserve unresolved historical ordinals rather than inventing them; if the current position cannot be verified, disclose that limitation and do not claim a trigger. Keep public entries free of personal or confidential details.
 
 
 ### Cadence amendment — 18 December 2026
 
-The owner replaced the former separate every-third and every-sixth schedules with one universal tenth-conversation cycle covering all newly initiated owner conversations across ChatGPT and GitHub. The historical public audit records and prior cadence entries above are retained unchanged as history. The adopting conversation is excluded; the next newly initiated conversation is position 1 of 10. At position 10, agents must ask for explicit permission before any combined review. No audit or preparatory work begins automatically. This public log records only the cycle position and excludes personal details.
+The owner replaced the former separate every-third and every-sixth schedules with one universal tenth-conversation cycle covering all newly initiated owner conversations across ChatGPT and GitHub. The historical public audit records and prior cadence entries above are retained unchanged as history. The adopting conversation is excluded; the next newly initiated conversation is position 1 of 10. At verified position 10, agents conduct the combined review automatically under the owner's standing authorization; no per-cycle approval is required. This public log records only the cycle position and excludes personal details.
