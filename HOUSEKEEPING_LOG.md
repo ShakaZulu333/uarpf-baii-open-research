@@ -2,7 +2,7 @@
 
 **Historical counter baseline:** Interaction #1 recorded on 15 December 2026. Historical rows and completed audit records are preserved.  
 **Cadence amended:** 18 December 2026 — every tenth newly initiated owner conversation in one universal shared ChatGPT/GitHub cycle.  
-**New-cycle transition:** The conversation adopting the universal rule is excluded. The next newly initiated owner conversation is position 1 of 10. At verified position 10, the combined review is conducted automatically under the owner's standing authorization. No per-cycle approval is required. If the counter cannot be reconciled, disclose the gap and do not invent an ordinal.  
+**Historical adoption baseline:** The conversation adopting the universal rule was excluded. The first newly initiated owner conversation after adoption was recorded as position 1 of 10. This is a historical baseline, not a statement of the current position. At verified position 10, the combined review is conducted automatically under the owner's standing authorization. No per-cycle approval is required. If the counter cannot be reconciled, disclose the gap and do not invent an ordinal.  
 **Rule:** See [Housekeeping](HOUSEKEEPING.md).
 
 | Interaction | Date | Agent attribution | Audit due/completed | Notes |
@@ -26,4 +26,4 @@ Use one universal counter for each newly initiated owner conversation across Cha
 
 ### Cadence amendment — 18 December 2026
 
-The owner replaced the former separate every-third and every-sixth schedules with one universal tenth-conversation cycle covering all newly initiated owner conversations across ChatGPT and GitHub. The historical public audit records and prior cadence entries above are retained unchanged as history. The adopting conversation is excluded; the next newly initiated conversation is position 1 of 10. At verified position 10, agents conduct the combined review automatically under the owner's standing authorization; no per-cycle approval is required. This public log records only the cycle position and excludes personal details.
+The owner replaced the former separate every-third and every-sixth schedules with one universal tenth-conversation cycle covering all newly initiated owner conversations across ChatGPT and GitHub. The historical public audit records and prior cadence entries above are retained unchanged as history. The adopting conversation was excluded; the first subsequent conversation was recorded as position 1 of 10. That baseline is historical and does not establish the current position. At verified position 10, agents conduct the combined review automatically under the owner's standing authorization; no per-cycle approval is required. This public log records only the cycle position and excludes personal details.

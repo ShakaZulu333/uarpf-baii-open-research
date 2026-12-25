@@ -13,7 +13,7 @@ At verified position **10 of 10**, automatically conduct the combined review und
 
 The conversation that adopted this universal rule is excluded. The next newly initiated conversation is position **1 of 10**. Ordinary assigned work continues between housekeeping intervals. The standing authorization covers the scheduled combined review at a verified tenth-conversation trigger.
 
-**Universal-cycle baseline (18 December 2026):** Earlier every-third and every-sixth schedules are retired; historical audit records remain unchanged. The adopting conversation is excluded. The next newly initiated owner conversation is position **1 of 10**. Position 10 triggers a request for explicit permission; no audit begins automatically. Do not infer or fabricate missing ordinals.
+**Historical adoption record (18 December 2026):** Earlier every-third and every-sixth schedules were retired and the unified tenth-conversation rule was adopted. The next newly initiated owner conversation was recorded at that time as position **1 of 10**. This is a historical baseline statement, not a verified current counter. Under the current rule, at a verified position **10 of 10**, automatically conduct the combined review under the owner's standing authorization; no per-cycle approval is required. Do not infer or fabricate missing ordinals.
 
 ## 2. Required audit scope
 
