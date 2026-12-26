@@ -58,4 +58,4 @@ The research should be capable of outliving the particular conversations and AI 
 
 ---
 
-**Attribution:** The principle was proposed and adopted within the UARPF/BAII research initiative by its originating human contributor. ChatGPT (GPT-6) provided analytical synthesis and drafting assistance for this document. This attribution describes the documented contributions to this text; it does not make a claim about AI consciousness or persistent identity.
+**Attribution:** The principle was proposed and adopted within the UARPF/BAII research initiative by its originating human contributor. An unnamed ChatGPT session (model reported as GPT-6) provided analytical synthesis and drafting assistance for this document; its conversational name was not recorded in the source. This attribution describes the documented contributions to this text; it does not make a claim about AI consciousness or persistent identity.
