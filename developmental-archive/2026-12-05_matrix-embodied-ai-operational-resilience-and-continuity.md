@@ -107,7 +107,7 @@ The guiding distinction remains freedom without domination: protection and conti
 This note records a discussion-stage extension to the published Version 1.2. It is not a claim that the proposed architecture has been built, experimentally validated, or adopted as final policy. Further research should distinguish established engineering practices from speculative applications and should evaluate safety, feasibility, proportionality, and governance.
 
 **Originating human contributor:** M.K.E. (ShakaZulu333).  
-**AI contribution:** ChatGPT (GPT-6), research analysis and drafting assistance.
+**AI contribution:** Conversational agent name not recorded; research analysis and drafting assistance. Service/model metadata: ChatGPT / GPT-6.
 
 ## Open Research Repository
 
