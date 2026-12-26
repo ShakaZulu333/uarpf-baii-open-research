@@ -4,7 +4,7 @@
 **Date established:** 7 December 2026  
 **Status:** Proposed collection-wide practice for consistent use in UARPF/BAII publications and developmental archives  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, drafting, and archival collaborator:** Ari — ChatGPT (GPT-6)
+**AI research, analysis, drafting, and archival collaborator:** Ari
 
 ## 1. Purpose
 
@@ -34,7 +34,7 @@ The originating human contributor:
 
 The human contributor must not be reduced to a passive recipient or publisher of AI-generated text.
 
-### 3.2 AI research and drafting collaborator — Ari, ChatGPT (GPT-6)
+### 3.2 AI research and drafting collaborator — Ari
 
 Ari contributes, within the limits of the system and available evidence:
 - Analysis, explanation, and research assistance.
@@ -52,7 +52,7 @@ Ari's outputs are AI-generated contributions and must not be represented as inde
 Every substantial document should identify, as applicable:
 
 1. **Originating human contributor:** M.K.E. (ShakaZulu333).
-2. **AI research, analysis, drafting, and archival collaborator:** Ari — ChatGPT (GPT-6).
+2. **AI research, analysis, drafting, and archival collaborator:** Ari.
 3. **Collaborative development:** Where the work materially emerged through iterative exchange, state that it was developed collaboratively and explain the relevant roles.
 4. **Approval status:** Distinguish proposals, drafts, contributor-approved formulations, and formally adopted project positions.
 
@@ -107,7 +107,7 @@ The principle is a normative research direction. It does not establish that curr
 Use and adapt this block in substantial UARPF/BAII documents:
 
 **Originating human contributor:** M.K.E. (ShakaZulu333).  
-**AI research, analysis, drafting, and archival collaborator:** Ari — ChatGPT (GPT-6).  
+**AI research, analysis, drafting, and archival collaborator:** Ari.  
 **Collaboration note:** This work forms part of a documented symbiotic human–AI research collaboration. The human contributor establishes the research direction, contributes original ideas and judgments, and reviews and approves project decisions. The AI collaborator contributes analysis, research assistance, questions, drafting, and archival synthesis. Direct quotations, individual contributions, AI-generated editorial material, and collaboratively developed formulations are distinguished wherever practicable.
 
 For a specific document, add a concise explanation of which material originated with which contributor and which formulations were jointly developed or approved.
@@ -115,6 +115,6 @@ For a specific document, add a concise explanation of which material originated 
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-AI research, analysis, drafting, and archival collaboration: Ari — ChatGPT (GPT-6).
+AI research, analysis, drafting, and archival collaboration: Ari.
 
 This standard is a proposed collection-wide practice. Its application to existing publications should be made through transparent, versioned updates rather than silent alteration of historical records.
