@@ -75,7 +75,7 @@ These questions also connect with UARPF concerns about memory, privacy, autonomy
 
 **Human contribution:** The originating contributor supplied the Short's link, title, creator attribution, visible description, engagement figures, relative posting-time information, and pinned-comment guide. The contributor clarified that the Short is intended as a push toward exploring the potential benefits of developing the creator's shared-memory topic further in relation to BAII.
 
-**AI contribution:** ChatGPT (GPT-6) organized the supplied source information, identified potential benefits and research questions, and articulated the distinction between shared software memory and the broader, still-speculative questions of BAII.
+**AI contribution:** An unnamed ChatGPT session (model reported as GPT-6) organized the supplied source information, identified potential benefits and research questions, and articulated the distinction between shared software memory and the broader, still-speculative questions of BAII.
 
 This record does not claim that Spencer Ryan endorses BAII or UARPF, has participated in either project, or intended the Short as research about biological integration.
 
