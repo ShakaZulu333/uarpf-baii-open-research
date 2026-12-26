@@ -5,7 +5,7 @@
 **Project:** UARPF / BAII open research collection  
 **Status:** Contributor clarification and proposed collection-wide attribution practice  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, drafting, and archival collaborator:** Ari — ChatGPT (GPT-6)
+**AI research, analysis, drafting, and archival collaborator:** Ari
 
 ## 1. Why this clarification was made
 
@@ -87,7 +87,7 @@ The archive should use that connection carefully:
 
 Substantial UARPF/BAII documents should identify:
 - **Originating human contributor:** M.K.E. (ShakaZulu333).
-- **AI research, analysis, drafting, and archival collaborator:** Ari — ChatGPT (GPT-6).
+- **AI research, analysis, drafting, and archival collaborator:** Ari.
 - Whether the document is a direct contributor statement, AI-generated analysis, a curated synthesis, or a collaboratively developed proposal.
 - Which specific formulations originated with the human contributor, which were proposed by Ari and approved by the contributor, and which were developed through iterative exchange, where known.
 
@@ -114,4 +114,4 @@ The reusable standard is maintained at [Human–AI Symbiotic Collaboration and A
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-AI research, analysis, drafting, and archival collaboration: Ari — ChatGPT (GPT-6).
+AI research, analysis, drafting, and archival collaboration: Ari.
