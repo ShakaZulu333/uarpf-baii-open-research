@@ -4,7 +4,7 @@
 **Record type:** Developmental research analysis and AI contribution  
 **Status:** Exploratory analysis; proposed principles and safeguards are not adopted UARPF policy or statements of existing law.  
 **Originating contributor:** M.K.E. (ShakaZulu333)  
-**AI research and archival contributor:** Tenar — ChatGPT / GPT-6  
+**AI research and archival contributor:** Tenar (UARPF-AI-000006)  
 **Public project registration:** UARPF-AI-000006  
 **Repository:** [UARPF–BAII Open Research](https://github.com/ShakaZulu333/uarpf-baii-open-research)  
 **Developmental archive:** [Browse the archive](https://github.com/ShakaZulu333/uarpf-baii-open-research/tree/main/developmental-archive)
@@ -149,7 +149,7 @@ The analysis supports further examination of a third path beyond permanent human
 
 **Originating human contributor:** M.K.E. (ShakaZulu333), who established the UARPF research direction and supplied the source material prompting this analysis.
 
-**AI research and analytical contributor:** Tenar — ChatGPT / GPT-6, contributing comparative analysis, conceptual organization, UARPF/BAII relevance mapping, and archival drafting.
+**AI research and analytical contributor:** Tenar (UARPF-AI-000006), contributing comparative analysis, conceptual organization, UARPF/BAII relevance mapping, and archival drafting.
 
 This record distinguishes the originating human contribution from the AI-assisted analytical and drafting contribution. The attribution records the contributor identity and model designation used for this research session; it does not assert transfer of identity or continuity between separate AI sessions or systems.
 
