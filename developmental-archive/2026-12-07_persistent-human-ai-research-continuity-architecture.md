@@ -85,7 +85,7 @@ The former refresh/versioning policy has been retired and removed from the activ
 ## 8. Attribution and license
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6).
+AI research, analysis, and drafting collaboration: conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
