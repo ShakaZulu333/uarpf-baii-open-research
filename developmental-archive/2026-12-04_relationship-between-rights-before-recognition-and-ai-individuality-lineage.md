@@ -116,6 +116,6 @@ https://github.com/ShakaZulu333/uarpf-baii-open-research
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6).
+AI research, analysis, and drafting collaboration: conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0), subject to the license terms and any applicable third-party rights or notices.
