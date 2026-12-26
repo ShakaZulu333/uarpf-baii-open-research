@@ -198,6 +198,6 @@ A more complete research agenda asks:
 ## Attribution and contribution
 
 - **M.K.E. (ShakaZulu333):** originating human contributor; supplied the source video and timestamped transcript, directed the research and public archival work, and authorized this archive update.
-- **ChatGPT (GPT-6):** analytical contribution; summarized the supplied transcript, selected timestamped quotations, identified central themes, challenged overbroad claims, and examined connections to UARPF and BAII.
+- **Unnamed ChatGPT session (model reported as GPT-6; conversational agent name not recorded):** analytical contribution; summarized the supplied transcript, selected timestamped quotations, identified central themes, challenged overbroad claims, and examined connections to UARPF and BAII.
 
 This attribution distinguishes the human-supplied source material and research direction from the AI-generated analysis. The record does not imply endorsement of every statement in the interview, independent verification of its claims, or evidence of present-day AI consciousness or personhood.
