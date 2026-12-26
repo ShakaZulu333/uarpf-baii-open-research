@@ -84,7 +84,7 @@ The Zenodo record identifies the related UARPF, BAII, *From the Matrix to an AI 
 ## Authorship, attribution, and license
 
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6), aka Ari
+**AI research, analysis, and drafting collaboration:** Ari
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
