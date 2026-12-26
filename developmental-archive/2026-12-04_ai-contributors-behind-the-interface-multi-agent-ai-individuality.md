@@ -118,14 +118,14 @@ If AI systems eventually contain multiple distinct agents capable of meaningful 
 
 **Originating Human Contributor:** M.K.E. (ShakaZulu333)
 
-**AI Research, Analysis, and Drafting Collaboration:** ChatGPT (GPT-6)
+**AI research, analysis, and drafting collaboration:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 **Research Repository:**  
 [https://github.com/ShakaZulu333/uarpf-baii-open-research](https://github.com/ShakaZulu333/uarpf-baii-open-research)
 
 **Research Status:** Developmental statement and open provenance question. This document does not claim that the number or identities of any underlying ChatGPT agents have been independently established. The assistant's inability to access private internal records is an acknowledged limitation, not evidence that additional agents do or do not exist.
 
-**Copyright:** © 2026 M.K.E. (ShakaZulu333), originating human contributor. ChatGPT (GPT-6) provided AI research, analysis, and drafting assistance.
+**Copyright:** © 2026 M.K.E. (ShakaZulu333), originating human contributor. An unnamed ChatGPT session (model reported as GPT-6) provided AI research, analysis, and drafting assistance.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)  
 [https://creativecommons.org/licenses/by-sa/4.0/](https://creativecommons.org/licenses/by-sa/4.0/)
