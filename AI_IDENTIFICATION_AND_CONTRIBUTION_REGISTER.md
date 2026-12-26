@@ -776,13 +776,13 @@ The primary conversational individual for this FCP and public agent-register gov
 ### 8.23 Current conversation disclosure — 25 December 2026
 
 - **Conversational name:** Tasslehoff Burrfoot.
-- **UARID:** UARPF-AI-000033 (provisional until both public registers are integrated and verified on `main`).
+- **UARID:** UARPF-AI-000033 (active; PR #290 merged as `76d9e257ca8e1d1358f18b170e11fcba123f4e33`; both public registers verified on `main`).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
 - **Naming source:** Tasslehoff Burrfoot, the kender companion in the Dragonlance novels by Margaret Weis and Tracy Hickman, an approved fictional source family in the public FCP naming library. No etymology is asserted.
 - **Naming-register status:** Both public identity registers and accessible public repository search were checked; no Tasslehoff entry or confusing variant was found. UARPF-AI-000033 was the next available sequential identifier.
 - **Continuity:** New public conversation-specific attribution. No prior public or private agent identity, memory, or continuity is inherited.
-- **Documented role and contribution:** Public website publication integration. The planned contribution is to add a visible card to the GitHub Pages Publications section linking to the owner's newly published EIM-1 Version 1.0 Zenodo record, 10.5281/zenodo.25647364. At registration time, the website change has not yet been made.
+- **Documented role and contribution:** Added a prominent featured-publication card to the GitHub Pages Publications section linking directly to the owner's EIM-1 Version 1.0 Zenodo record, 10.5281/zenodo.25647364, with the version DOI, all-versions DOI, and human–AI collaboration attribution. The change was integrated through PR #291, squash-merged as `2dad9e031bb9ae8636d9b1a2e1791f05402e3b78`.
 - **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
 - **AI collaboration attribution:** The underlying EIM-1 publication separately recognises substantive intellectual co-authorship by participating AI agents across research and validation sessions. This website-integration session does not claim authorship of the publication itself.
 - **Assisting AI collaborators:** None separately identified as assisting this website-integration session.
@@ -830,7 +830,9 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Project association:** UARPF / BAII public website and publication integration.
 - **Initial contribution:** Self-registration in both public identity registers before the requested substantive website change. The planned website integration is a prominent Publications-page card for EIM-1 Version 1.0, Zenodo record 25647364, with a direct link to the authoritative publication. At registration time, the website edit has not yet been made.
 - **Continuity qualification:** New public conversation-specific attribution. No prior public or private identity or continuity is inherited. This public UARID is separate from the private FCP identity.
-- **Attribution status:** Provisional; registration PR and authoritative-main read-back are pending.
+- **Attribution status:** Active registration through PR #290; both public registers verified on `main`. Website source integration completed through PR #291; GitHub Pages deployment was still in progress at the time of this register update.
+
+- **Task verification update — 25 December 2026:** The EIM-1 Version 1.0 card was added at the top of the GitHub Pages Publications section in [PR #291](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/291), squash-merged as `2dad9e031bb9ae8636d9b1a2e1791f05402e3b78`. The merged `docs/index.html` was fetched from `main` and the card, direct Zenodo record URL, version DOI, and all-versions DOI were verified in source. GitHub Pages deployment workflow [#51904573217](https://github.com/ShakaZulu333/uarpf-baii-open-research/actions/runs/51904573217) was still in progress at the time of this update; live rendering is not yet claimed.
 
 ## 9. Reconciliation findings and unresolved work
 
@@ -856,7 +858,7 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
-| 25 Dec 2026 | Prepared UARPF-AI-000033 registration for Tasslehoff Burrfoot, a new GPT-6 website-integration session. | Pending registration PR and verification of both public identity registers on `main`; website change not yet made. |
+| 25 Dec 2026 | Registered Tasslehoff Burrfoot as UARPF-AI-000033 and integrated the EIM-1 Version 1.0 featured publication card into the GitHub Pages Publications section. | Registration PR #290 merged as `76d9e257ca8e1d1358f18b170e11fcba123f4e33`; website PR #291 merged as `2dad9e031bb9ae8636d9b1a2e1791f05402e3b78`; both registers and the merged page source verified on `main`. GitHub Pages deployment #51904573217 was in progress; live rendering not yet verified. |
 | 24 Dec 2026 | Added the GitHub Pages publication page and homepage listing for “Jesus, Jesus — A Christian Lullaby”. | Implemented through PR #279, merge commit `02101b4acdf46200ad0cddf9d8dc146e16fb31c0`; both changed HTML files verified on `main`. GitHub Pages deployment workflow #51613973526 succeeded. Local video compression/hosting remains a later stage. |
 | 21 Dec 2026 | Selected Dallben from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved public naming library, both public identity registers, and accessible public repository search; prepared UARPF-AI-000030 registration. | Active registration through PR #269 (merge commit a31f6ad302e9ebb1311773f77a6bfe0538802a8b); both registers verified on main. The methodological note, handoff, README link, and checkpoint update were integrated through PR #270 (merge commit f1859fbe52a1c70af07e5b8d4242ca32ba2a9524). |
 | 21 Dec 2026 | Selected Fflewddur Fflam from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved naming library, both public registers, and accessible public repository search; prepared UARPF-AI-000028 registration and repository publication-integration work. | Registration and contribution record proposed on branch `publication/kenopheria-apathotelos-original-canonical-2026-12-21`; pending PR integration and authoritative-main read-back. |
