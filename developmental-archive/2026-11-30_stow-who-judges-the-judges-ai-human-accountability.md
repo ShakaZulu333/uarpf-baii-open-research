@@ -129,7 +129,7 @@ This analysis is an AI-generated interpretation developed in conversation with t
 - Made the explicit connection between ending corruption and the need for AI–human interaction.
 - Directed that the source be archived across the relevant UARPF and BAII research materials.
 
-**ChatGPT (GPT-6):**
+**Unnamed ChatGPT session (model reported as GPT-6; conversational agent name not recorded):**
 - Analyzed and organized themes from the user-supplied transcript.
 - Distinguished the hosts' allegations from independently established facts.
 - Identified potential UARPF connections involving rights, due process, institutional accountability, evidence, and remedies.
