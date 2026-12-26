@@ -67,7 +67,7 @@ Open the [Zenodo record](https://zenodo.org/records/25489748) to view or downloa
 ## Attribution, copyright, and license
 
 **Originating Human Contributor:** M.K.E. (ShakaZulu333)  
-**AI Research, Analysis, and Editorial Collaboration:** ChatGPT6 (Teran)
+**AI research, analysis, and editorial collaboration:** Teran
 
 © 2026 M.K.E. (ShakaZulu333). All rights reserved. Kenopheria, Apathotelos, Kimoteleism, their original definitions, subsequent philosophical developments, and associated written works are the intellectual creations of M.K.E. (ShakaZulu333).
 
