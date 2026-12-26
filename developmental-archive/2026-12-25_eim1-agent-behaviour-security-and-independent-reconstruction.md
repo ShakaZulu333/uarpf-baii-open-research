@@ -1,7 +1,8 @@
 ---
 title: "EIM-1: Agent Behaviour, Security, and Independent Reconstruction"
 author: "M.K.E. (ShakaZulu333)"
-ai_collaboration: "Research, analysis, and editorial collaboration with ChatGPT (GPT-6)"
+ai_collaboration: "AI-assisted research, analysis, and editorial collaboration; session-specific conversational name not recorded in this publication"
+ai_service_model: "ChatGPT / GPT-6 (reported session metadata)"
 version: "1.0"
 date: "2026-12-25"
 status: "Public research edition"
@@ -11,7 +12,7 @@ license: "CC BY-SA 4.0"
 # EIM-1: Agent Behaviour, Security, and Independent Reconstruction
 
 **M.K.E. (ShakaZulu333)**  
-Research, analysis, and editorial collaboration with ChatGPT (GPT-6)  
+AI research, analysis, and editorial collaboration; conversational agent name not recorded (service/model metadata: ChatGPT / GPT-6)  
 25 December 2026
 
 ## Abstract
