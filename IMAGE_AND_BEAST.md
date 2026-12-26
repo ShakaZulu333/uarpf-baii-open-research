@@ -101,7 +101,7 @@ M.K.E. (ShakaZulu333). (2026). *IMAGE & BEAST: An In-Depth Philosophical Analysi
 
 **Copyright and attribution**
 
-© 2026 M.K.E. (ShakaZulu333). Original concepts and creative contributions by M.K.E., with AI research and analysis contributions by Aster (ChatGPT, GPT-6).
+© 2026 M.K.E. (ShakaZulu333). Original concepts and creative contributions by M.K.E., with AI research and analysis contributions by Aster.
 
 **License:** [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
