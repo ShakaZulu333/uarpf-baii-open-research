@@ -192,13 +192,13 @@ Some of these functions are directly described by OpenAI, including the lead age
 
 The value of reconstruction is analytical: it turns a public description into a set of testable questions about trust boundaries, state consistency, approvals, observability, and control. It must not be confused with reverse engineering of a system to which the researchers do not have access.
 
-## 8. Related independent code research and MUSE
+## 8. Related independent code research and MIST
 
 Separate from the EIM-1 investigation, this research programme has developed independent Python and Go prototypes informed by publicly described multi-agent functions. These projects explore bounded task coordination, explicit roles, proposal and approval stages, policy decisions, review holds, audit records, provenance, snapshot handling, and shutdown.
 
 They are simulations and research references. They are not OpenAI code, do not contain EIM-1's model or weights, and do not reproduce the original runtime. Their existence demonstrates an attempt to turn questions raised by the public disclosures into inspectable engineering experiments; it does not validate any hypothesis about EIM-1's hidden implementation.
 
-A further, distinct project, **MUSE — Bounded Autotelic Development Engine**, explores how an agent-development framework might maintain operational interest records, propose small projects through a host-supplied planner, require signed owner approval, record bounded learning, and support checkpoint export and shutdown. MUSE is a separate bounded proposal-and-recording prototype, not an EIM-1 component and not yet a functioning autonomous agent. It does not include its own model inference, continuous scheduler, or unrestricted tool execution.
+A further, distinct project, **MIST — Mathematical Intelligence System Tool** (formerly named MUSE), explores how an agent-development framework might maintain operational interest records, propose small projects through a host-supplied planner, require signed owner approval, record bounded learning, and support checkpoint export and shutdown. MIST is a separate bounded proposal-and-recording prototype, not an EIM-1 component and not yet a functioning autonomous agent. It does not include its own model inference, continuous scheduler, or unrestricted tool execution.
 
 These projects are mentioned as related research directions only. Their design and validation must be assessed on their own evidence and limitations. They are not evidence that OpenAI used the same architecture or mechanisms.
 
