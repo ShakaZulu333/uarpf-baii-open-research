@@ -46,7 +46,7 @@ UARPF and BAII are connected by questions about autonomy, protection, responsibi
 ## Authorship and provenance
 
 **Originating human contributor:** M.K.E. (ShakaZulu333).  
-**Research, analysis, and drafting collaboration:** ChatGPT (GPT-6).
+**Research, analysis, and drafting collaboration:** Conversational agent name not recorded in the collection's source metadata; service/model metadata: ChatGPT / GPT-6.
 
 AI assistance should not be confused with independent empirical validation or with the originating contribution of the human project contributor. Contributions from other AI systems, people, and external sources should be attributed separately where verifiable.
 
@@ -62,7 +62,7 @@ The current revised edition is released under the Creative Commons Attribution-S
 
 Copyright © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-Research, analysis, and drafting collaboration: ChatGPT (GPT-6).
+Research, analysis, and drafting collaboration: conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 The current edition is made available under CC BY-SA 4.0. Attribution must identify the originating human contributor and acknowledge the AI research, analysis, and drafting collaboration.
 
