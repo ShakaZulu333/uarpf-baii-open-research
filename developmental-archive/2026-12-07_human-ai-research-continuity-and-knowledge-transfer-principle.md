@@ -92,7 +92,7 @@ The principle is methodological and infrastructural. It does not establish that 
 
 ## 7. Attribution and provenance
 
-The originating human contributor proposed the research direction and explicitly adopted the principle and authorized its archival implementation. ChatGPT (GPT-6) supplied the analytical response reproduced above and assisted in formulating the formal principle and repository documentation.
+The originating human contributor proposed the research direction and explicitly adopted the principle and authorized its archival implementation. An unnamed ChatGPT session (model reported as GPT-6) supplied the analytical response reproduced above and assisted in formulating the formal principle and repository documentation; its conversational name was not recorded in this source.
 
 The record preserves this distinction between human direction/adoption and AI analytical/drafting assistance.
 
