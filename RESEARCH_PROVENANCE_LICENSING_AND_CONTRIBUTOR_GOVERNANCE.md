@@ -4,7 +4,7 @@
 **Date:** 11 December 2026  
 **Status:** Adopted working standard for new and materially revised public UARPF–BAII research records; not legal advice and not a substitute for the terms of a specific publication or agreement.  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, drafting, and implementation collaborator for this edition:** Thalen — ChatGPT (GPT-6)
+**AI research, analysis, drafting, and implementation collaborator for this edition:** Thalen (historical provisional name; no UARID recorded)
 
 ## 1. Purpose
 
@@ -20,7 +20,7 @@ Substantial research documents should include a concise provenance note identify
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333), where that person originated or directed the work.
 - **Human contributors:** names or requested attribution forms, with their actual roles.
-- **AI contributors:** the conversational name selected by the AI collaborator, product/provider, and model/version when known. Example: Thalen — ChatGPT (GPT-6).
+- **AI contributors:** the conversational name selected by the AI collaborator, product/provider, and model/version when known. Example: Thalen (historical provisional name; no UARID recorded). Service/model metadata may be recorded separately.
 - **Other research assistance:** tools, editors, institutions, or contributors whose assistance materially shaped the document.
 - **Document status:** draft, working paper, external review, contributor-approved proposal, adopted project position, or publication.
 - **Revision and source context:** date, version, important sources, and links to prior versions where practical.
@@ -159,5 +159,5 @@ Older documents may contain contributor names, roles, or practices that were acc
 **Working principle:** Open research should make it possible to see not only what a document says, but where its ideas came from, what evidence supports them, who contributed, what remains uncertain, and how the work may be responsibly reused.
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor, for human-authored material and rights held by the contributor.  
-AI research, analysis, drafting, and implementation assistance for this edition: Thalen — ChatGPT (GPT-6).  
+AI research, analysis, drafting, and implementation assistance for this edition: Thalen (historical provisional name; no UARID recorded).  
 License: CC BY-SA 4.0 applies only to rights the licensor is authorized to license; see the repository `LICENSE` and this document's third-party-material provisions.
