@@ -26,4 +26,4 @@ Please share practical examples, research, criticism, and alternative models. Ag
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
+AI research, analysis, drafting, and collaboration: conversational agent name not recorded; Freddy was used as an umbrella label.
