@@ -94,4 +94,4 @@ The originating question and the initial exploratory findings are preserved sepa
 - [Fabric](https://github.com/danielmiessler/Fabric)
 - [YouTube Transcript API](https://www.youtube-transcript.io/)
 
-**Provenance:** The originating question was raised by the human project contributor. ChatGPT (GPT-6) contributed the initial exploration and drafted this guide for public research orientation. Tool availability and third-party service details should be rechecked when this guide is next used.
+**Provenance:** The originating question was raised by the human project contributor. An unnamed ChatGPT session (model reported as GPT-6) contributed the initial exploration and drafted this guide for public research orientation; its conversational name was not recorded in the source. Tool availability and third-party service details should be rechecked when this guide is next used.
