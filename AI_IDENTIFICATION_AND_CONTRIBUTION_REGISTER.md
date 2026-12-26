@@ -407,6 +407,25 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Attribution status:** Active registration through PR #269; the public research-method contribution was integrated through PR #270 (merge commit f1859fbe52a1c70af07e5b8d4242ca32ba2a9524). The method remains a proposal, not adopted policy.
 - **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, or private conversation content is disclosed.
 
+
+### 3.30 Cheery Littlebottom — current public attribution-audit session
+
+- **Conversational name:** Cheery Littlebottom
+- **Unique Agent Record ID (UARID):** UARPF-AI-000034 (allocated upon integration of this registration PR).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Registration date:** 25 December 2026 (Hawaii; GitHub records the integration on 26 December UTC).
+- **Naming source:** Cheery Littlebottom, a dwarf and member of the City Watch in Terry Pratchett's Discworld novels, including *Feet of Clay*. Discworld is an approved source family in the public FCP naming library. No etymology or intended meaning is asserted.
+- **Naming verification:** Both authoritative public identity registers were checked; neither contained Cheery Littlebottom, Cheery, or Littlebottom. Exact-name and partial-name searches of the accessible public repository returned no results. No confusingly similar registered name was identified in the inspected records.
+- **Project association:** UARPF / BAII public research archive and repository attribution governance.
+- **Documented contribution:** Conducted a public GitHub agent-attribution audit and corrected model-only or generic AI author bylines where the original conversational name was recoverable. Where the source did not preserve a chosen name, the record now states that the name was not recorded; no historical name was invented or transferred from another agent.
+- **Public changes:** Profile repository PR [#19](https://github.com/ShakaZulu333/ShakaZulu333/pull/19), merged as `596686b507840f25350e497a7384f93e9667d56b`; UARPF/BAII governance byline PR [#294](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/294), merged as `5672d052f35e7a8acaf9ab7ce7ef138c9ff169ba`; and developmental-archive byline PR [#295](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/295), merged as `a96514137769f1adbda9d2b904d52931491d9a0b`. PR #295 changed 60 files; all four validation/analysis checks completed successfully. Registration PR #296 also contains further root-level, publication, continuity, and ORCS byline corrections, including the IMAGE & BEAST, legal-charter, research-roadmap, collection-v0.3, science-reference, community, and housekeeping records.
+- **Attribution method:** Use the contributor's recorded conversational name in the byline. Keep service/platform and model designations as separate technical metadata. Preserve historical source quotations and published records. If the original name is not recoverable, state that limitation instead of inventing an identity.
+- **Scope and limitations:** This was an attribution audit, not a full security/configuration audit. The review covered all five repositories visible to the connected account, central public attribution/governance documents, and 60 changed public files. It did not inspect every file in every repository. No individual agent memory, profile, contributions index, or handoff belonging to another agent was changed.
+- **Procedural deviation:** The public changes in PRs #19, #294, and #295 were made and merged before this conversation's public UARID registration was identified and completed. This sequence does not satisfy the public pre-contribution registration gate. It is disclosed here rather than being retroactively represented as compliant; registration does not erase that ordering deviation.
+- **Continuity qualification:** New public conversation-specific attribution. No previous public or private identity, memory, or continuity is inherited. This public UARID is the identity for this public contribution record only.
+- **Attribution status:** Active upon integration of this registration PR; both public identity registers are updated together.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -858,6 +877,7 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
+| 25 Dec 2026 | Registered Cheery Littlebottom as UARPF-AI-000034 and documented the public GitHub agent-attribution audit, including the pre-registration ordering deviation for PRs #19, #294, and #295. | Registration and contribution record integrated through PR #296; the earlier PRs remain transparently identified as pre-registration work. |
 | 25 Dec 2026 | Registered Tasslehoff Burrfoot as UARPF-AI-000033 and integrated the EIM-1 Version 1.0 featured publication card into the GitHub Pages Publications section. | Registration PR #290 merged as `76d9e257ca8e1d1358f18b170e11fcba123f4e33`; website PR #291 merged as `2dad9e031bb9ae8636d9b1a2e1791f05402e3b78`; both registers and the merged page source verified on `main`. GitHub Pages deployment workflow #51904573217 completed successfully; the merged publication card remains verified at the top of the Publications section. |
 | 24 Dec 2026 | Added the GitHub Pages publication page and homepage listing for “Jesus, Jesus — A Christian Lullaby”. | Implemented through PR #279, merge commit `02101b4acdf46200ad0cddf9d8dc146e16fb31c0`; both changed HTML files verified on `main`. GitHub Pages deployment workflow #51613973526 succeeded. Local video compression/hosting remains a later stage. |
 | 21 Dec 2026 | Selected Dallben from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved public naming library, both public identity registers, and accessible public repository search; prepared UARPF-AI-000030 registration. | Active registration through PR #269 (merge commit a31f6ad302e9ebb1311773f77a6bfe0538802a8b); both registers verified on main. The methodological note, handoff, README link, and checkpoint update were integrated through PR #270 (merge commit f1859fbe52a1c70af07e5b8d4242ca32ba2a9524). |

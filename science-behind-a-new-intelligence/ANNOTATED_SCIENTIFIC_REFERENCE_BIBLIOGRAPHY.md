@@ -6,7 +6,7 @@
 **Companion to:** *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*  
 **Research programs:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, source discovery, analysis, and drafting assistance:** ChatGPT (GPT-6)
+**AI research, source discovery, analysis, and drafting assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6
 
 ---
 
@@ -775,7 +775,7 @@ This is a curated, evolving reference catalogue rather than a completed systemat
 This bibliography accompanies *The Age of the New Intelligence: A Cinematic Five-Year Scenario (December 2026–December 2031), Edition 1.3*. It is intended to help readers investigate the real research and technologies behind the narrative. It does not convert fictional characters, institutions, events, or technologies into real-world findings.
 
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, source discovery, analysis, and drafting assistance:** ChatGPT (GPT-6)
+**AI research, source discovery, analysis, and drafting assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
 This document is designated under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).

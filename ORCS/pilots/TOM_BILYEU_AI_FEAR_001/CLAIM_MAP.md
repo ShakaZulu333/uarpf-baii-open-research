@@ -46,7 +46,7 @@ A report that a statement was made does not prove the statement true. Financial 
 6. Examine the academic review and IMF working paper methods and limitations.
 7. Add counterevidence and update claim outcomes when new sources are examined.
 
-**Attribution:** M.K.E. (ShakaZulu333), originating human contributor; Ari — ChatGPT (GPT-6), research analysis and drafting collaboration. This is a preliminary evidence map, not an independent external review.
+**Attribution:** M.K.E. (ShakaZulu333), originating human contributor; Ari, research analysis and drafting collaborator. This is a preliminary evidence map, not an independent external review.
 
 
 ## Supplemental evidence pass — 7 December 2026

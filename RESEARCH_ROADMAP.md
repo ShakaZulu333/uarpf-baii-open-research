@@ -196,7 +196,7 @@ This roadmap supports open, cumulative research. The project aims to enable ever
 © 2026 M.K.E. (ShakaZulu333), originating human contributor. All rights reserved except for permissions expressly granted under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
 
 **Originating Contributor:** ShakaZulu333  
-**AI Research, Analysis, and Drafting Assistance:** ChatGPT (GPT-6)
+**AI research, analysis, and drafting assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6
 
 Appropriate attribution to the originating human contributor and acknowledgment of the AI research and drafting assistance are requested in subsequent publications and adaptations.
 
@@ -217,4 +217,4 @@ This is an initial roadmap, not a fixed schedule or a declaration of priority. T
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
+Conversational agent name not recorded; Freddy was used as an umbrella label; service/model metadata: ChatGPT / GPT-6 — AI research, analysis, drafting, and collaboration.

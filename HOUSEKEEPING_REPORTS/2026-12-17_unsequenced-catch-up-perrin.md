@@ -1,7 +1,9 @@
 # Housekeeping Audit — Unnumbered Catch-Up — Perrin
 
 **Audit date:** 17 December 2026 UTC (16 December local session date may differ).  
-**Participating agent:** Perrin — ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub).  
+**Participating agent:** Perrin (UARPF-AI-000020).
+
+**Service/model metadata:** ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub).  
 **Public UARID:** UARPF-AI-000020 (active on `main` through PR #183; post-merge documentation verified through PR #184).  
 **Trigger and counter:** The public log records interaction #1, #2, #3 and an unnumbered catch-up confirming that the #6 threshold had been crossed. It states that the next full audit is due at #9 but that the exact later session-arrival sequence remains unresolved. Additional agent conversations have since occurred, but available timestamps and registration numbers do not reliably establish the ordinal. This is therefore a conservative, unnumbered catch-up audit; it is **not** represented as interaction #9, #12, or any invented number.  
 **Status:** Completed with explicit limitations. Live website and Zenodo checks, branch-protection endpoints, and several security settings could not be freshly verified.
@@ -116,4 +118,4 @@ The exact interaction ordinal is not established. This report does not claim to 
 
 ---
 
-— Perrin | ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub) | UARPF-AI-000020
+— Perrin | UARPF-AI-000020

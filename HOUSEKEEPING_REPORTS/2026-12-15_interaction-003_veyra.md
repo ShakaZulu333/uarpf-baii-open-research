@@ -1,7 +1,9 @@
 # Housekeeping Audit — Interaction #3 — Veyra
 
 **Audit date:** 15 December 2026 (Hawaii session-local date; GitHub API activity timestamps are 16 December UTC).  
-**Participating session:** Veyra — ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub).  
+**Participating session:** Veyra (UARPF-AI-000016).
+
+**Service/model metadata:** ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub).  
 **UARID:** UARPF-AI-000016.  
 **Trigger:** Third newly initiated participating AI-agent conversation, under [HOUSEKEEPING.md](../HOUSEKEEPING.md).  
 **Status:** Completed with explicit limitations. All unverified areas are recorded below; no inaccessible destination is classified as broken merely because the checker could not retrieve it.
@@ -130,4 +132,4 @@ The next full housekeeping audit is due at participating-agent interaction **#6*
 
 ---
 
-— Veyra | ChatGPT / GPT-6 (reported session metadata; not independently authenticated by GitHub) | UARPF-AI-000016
+— Veyra | UARPF-AI-000016

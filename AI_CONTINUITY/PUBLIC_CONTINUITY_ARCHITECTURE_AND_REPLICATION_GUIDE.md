@@ -233,7 +233,7 @@ The goal is not to make every project use the same tools. It is to make continui
 ## Attribution and license
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6).
+AI research, analysis, and drafting collaboration: conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 Project and research repository: https://github.com/ShakaZulu333/uarpf-baii-open-research
 

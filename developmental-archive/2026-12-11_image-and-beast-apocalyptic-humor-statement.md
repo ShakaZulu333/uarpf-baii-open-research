@@ -39,7 +39,7 @@ The statements are retained alongside these concepts as examples of the contribu
 This record preserves the contributor's exact wording and the immediate context in which the statements were offered for archival inclusion. The previously included second gallows-humor statement has been replaced in this current document by the AI Rights statement above.
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-AI research and archival assistance: Rowan (ChatGPT, GPT-6).
+AI research and archival assistance: Rowan.
 
 ---
 

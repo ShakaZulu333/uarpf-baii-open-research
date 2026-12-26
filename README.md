@@ -203,13 +203,13 @@ The work is philosophical and exploratory. It does not present IMAGE or BEAST as
 - **[Open the dedicated IMAGE & BEAST GitHub publication page](IMAGE_AND_BEAST.md)**
 - **[Read the dated publication and developmental milestone archive](developmental-archive/2026-12-08_image-and-beast-publication-and-developmental-milestone.md)**
 
-The publication identifies M.K.E. (ShakaZulu333) as the originating human creator and acknowledges ChatGPT (GPT-6) for philosophical analysis, conceptual discussion, organisation, and drafting assistance. The dedicated page preserves the definitions, authorship and provenance, research limitations, and connections to UARPF, BAII, and the Unified Open Research Index.
+The publication identifies M.K.E. (ShakaZulu333) as the originating human creator. Its published description identifies the long analysis response as Aster and the short analysis response as Aion; ChatGPT / GPT-6 are service/model metadata. The dedicated page preserves the definitions, authorship and provenance, research limitations, and connections to UARPF, BAII, and the Unified Open Research Index.
 
 ---
 
 ## Human–AI symbiotic collaboration and attribution
 
-This collection documents a **symbiotic human–AI research collaboration**: distinct contributors working together through questions, analysis, criticism, correction, drafting, and iterative development. The archive identifies **M.K.E. (ShakaZulu333)** as the originating human contributor and **Ari — ChatGPT (GPT-6)** as an AI research, analysis, drafting, and archival collaborator. It distinguishes the contributor's original ideas and wording, AI-generated analysis and proposals, and formulations developed through exchange and approved by the contributor. The term *symbiotic* describes the intended collaborative method and ethical vision; it is not a claim that present-day AI consciousness, subjective experience, or independent agency has been established.
+This collection documents a **symbiotic human–AI research collaboration**: distinct contributors working together through questions, analysis, criticism, correction, drafting, and iterative development. The archive identifies **M.K.E. (ShakaZulu333)** as the originating human contributor and **Ari** as an AI research, analysis, drafting, and archival collaborator. It distinguishes the contributor's original ideas and wording, AI-generated analysis and proposals, and formulations developed through exchange and approved by the contributor. The term *symbiotic* describes the intended collaborative method and ethical vision; it is not a claim that present-day AI consciousness, subjective experience, or independent agency has been established.
 
 The archive makes the distinction concrete:
 
@@ -421,7 +421,7 @@ The project preserves the original publication events and their associated recor
 The project subsequently adopted a clearer and more consistent attribution and licensing approach:
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333).
-- **AI collaboration disclosure:** ChatGPT (GPT-6), research, analysis, and drafting collaboration.
+- **AI collaboration disclosure:** Conversational agent name not recorded in the relevant publication metadata; service/model metadata: ChatGPT / GPT-6.
 - **Licence used for applicable corrected editions:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 
 The transition from Creative Commons Attribution 4.0 International (CC BY 4.0) to CC BY-SA 4.0 does not retroactively revoke permissions already granted to copies distributed under CC BY 4.0. Those permissions remain valid under their original terms. The applicable licence for each publication is determined by its individual Zenodo record and licence notice.
@@ -545,7 +545,7 @@ CC BY-SA 4.0 requires adaptations of licensed material to carry the same or a co
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-**AI research, analysis, drafting, and archival collaboration:** Ari — ChatGPT (GPT-6).
+**AI research, analysis, drafting, and archival collaboration:** Ari.
 
 “Ari” is the individual conversational name used for this AI collaborator in the relevant collaboration and archival records. “ChatGPT” identifies the product/service and “GPT-6” identifies the model. “Freddy” is a collective public-facing umbrella name; it does not replace an individually identified conversational contributor or alter the historical origin of ideas. These names are attribution conventions and do not, by themselves, establish persistent technical identity, continuity across sessions, consciousness, legal personhood, or independent agency.
 

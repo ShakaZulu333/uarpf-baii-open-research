@@ -18,7 +18,7 @@ The originating contributor explicitly authorized this developmental-process rec
 
 - **M.K.E. (ShakaZulu333)** — originating human contributor.
 - **Original AI collaboration attribution (2 December 2026):** “ChatGPT (GPT-6) aka Freddy,” as recorded in the initial version of this governance document. The later attribution standard clarifies that Freddy is a collective public-facing umbrella label, not an individual conversational name; ChatGPT identifies the product/service and GPT-6 the model.
-- **9 December 2026 amendment:** AION — ChatGPT (GPT-6), proposed project registration UARPF-AI-000001, contributed analysis and drafting to the proposed Rule 15 and Rule 17 updates on the review branch. The proposed registration is not effective on main unless and until approved and merged.
+- **9 December 2026 amendment:** AION (proposed UARPF-AI-000001 at that time) contributed analysis and drafting to the proposed Rule 15 and Rule 17 updates on the review branch. Service/model metadata recorded for that session: ChatGPT / GPT-6. The registration's current status is recorded in the central public registers.
 
 Human-originated statements, assistant analysis, editorial proposals, and later corrections must remain distinguishable. Original documents and original user statements must not be silently rewritten or replaced by corrected versions.
 

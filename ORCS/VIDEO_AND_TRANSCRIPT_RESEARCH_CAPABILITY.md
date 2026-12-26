@@ -223,7 +223,7 @@ Further choices—provider selection, connection permissions, pilot scope, softw
 ## 11. Attribution, symbiotic collaboration, and provenance
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333). The human contributor raised the need for independent access to original video evidence and approved development of a dedicated ORCS research capability on 7 December 2026.
-- **AI research, analysis, and drafting collaborator:** Ari — ChatGPT (GPT-6). Ari translated the approved research direction into this provider-neutral design proposal.
+- **AI research, analysis, and drafting collaborator:** Ari. Ari translated the approved research direction into this provider-neutral design proposal.
 - **Collaborative method:** This work forms part of the project's documented **symbiotic human–AI collaboration**: distinct contributors working through questions, analysis, drafting, correction, and review. “Symbiotic” describes the intended collaborative method and ethical vision; it is not evidence that present-day AI has consciousness, subjective experience, legal personhood, persistent identity, or independent agency.
 - **Status:** Design proposal; not yet implemented or independently validated.
 

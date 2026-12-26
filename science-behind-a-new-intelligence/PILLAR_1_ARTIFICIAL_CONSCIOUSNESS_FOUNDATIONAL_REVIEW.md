@@ -224,7 +224,7 @@ This is an evolving research brief prepared for *The Science Behind a New Intell
 The companion work is intended to support, qualify, revise, or contradict elements of the fictional scenario *The Age of the New Intelligence*. Fictional events and technologies remain fictional unless independently demonstrated.
 
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, and drafting assistance:** ChatGPT (GPT-6)
+**AI research, analysis, and drafting assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6
 
 
 ## 11. Additional 2026 theory-comparison literature

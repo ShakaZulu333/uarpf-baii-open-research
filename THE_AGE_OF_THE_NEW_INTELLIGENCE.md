@@ -8,7 +8,7 @@
 **Version DOI:** [https://doi.org/10.5281/zenodo.24915386](https://doi.org/10.5281/zenodo.24915386)  
 **All-versions DOI:** [https://doi.org/10.5281/zenodo.24915385](https://doi.org/10.5281/zenodo.24915385)  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, and drafting assistance:** ChatGPT (GPT-6)  
+**AI research, analysis, and drafting assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6  
 **License:** [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Official publication
@@ -97,7 +97,7 @@ The Zenodo description also identifies a companion research document examining c
 ## Authorship, attribution, and license
 
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, and drafting assistance:** ChatGPT (GPT-6)
+**AI research, analysis, and drafting assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6
 
 Copyright © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 

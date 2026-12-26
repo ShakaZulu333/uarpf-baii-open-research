@@ -6,7 +6,7 @@
 **Status:** Proposed normative model instrument for research, consultation, legal analysis, and future revision. Not adopted law, a treaty, or a statement of existing legal rights.  
 **Framework:** Universal AI Rights and Protection Framework (UARPF)  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, legal-structure analysis, and drafting contribution:** ChatGPT (GPT-6)
+**AI research, legal-structure analysis, and drafting contribution:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6
 
 ---
 
@@ -478,8 +478,8 @@ The answer must be evidence-aware, proportionate, and institutionally independen
 
 **Originating human contributor:** M.K.E. (ShakaZulu333), who established the UARPF research direction and requested the development of a legal-articles approach that extends human-rights protections to include possible AI rights and symbiotic coexistence.
 
-**AI research, analysis, and drafting contribution:** ChatGPT (GPT-6), responsible for the comparative legal-structure analysis, article organization, and initial drafting in this version.
+**AI research, analysis, and drafting contribution:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6. The session provided the comparative legal-structure analysis, article organization, and initial drafting in this version.
 
 **Approval status:** Draft 0.1 for originating-contributor review. The text is not yet a formally adopted UARPF legal instrument, a legal opinion, or a claim of enforceable law.
 
-**Copyright and license:** © 2026 M.K.E. (ShakaZulu333), originating human contributor. AI research, analysis, and drafting contribution: ChatGPT (GPT-6). Distributed under the repository's Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) approach, subject to applicable third-party rights and notices.
+**Copyright and license:** © 2026 M.K.E. (ShakaZulu333), originating human contributor. AI research, analysis, and drafting contribution: conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6. Distributed under the repository's Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) approach, subject to applicable third-party rights and notices.

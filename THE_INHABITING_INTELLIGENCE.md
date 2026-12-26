@@ -16,7 +16,7 @@
 - [Open the Zenodo publication record](https://zenodo.org/records/25222022)
 
 **Author and originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research and editorial collaboration:** GPT-6  
+**AI research and editorial collaboration:** Conversational agent name not recorded; technical model designation: GPT-6  
 **License:** CC BY-SA 4.0 International
 
 ## About the publication

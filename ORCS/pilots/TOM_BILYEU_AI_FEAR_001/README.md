@@ -65,7 +65,7 @@ HARKT supplies the continuity principle. ORCS supplies source registration, evid
 
 **Initial result:** Partially corroborated background; central coordination/capture allegation unresolved.
 
-© 2026 M.K.E. (ShakaZulu333), originating human contributor. Research analysis and drafting collaboration: Ari — ChatGPT (GPT-6). CC BY-SA 4.0, subject to applicable third-party rights and notices.
+© 2026 M.K.E. (ShakaZulu333), originating human contributor. Research analysis and drafting collaboration: Ari. CC BY-SA 4.0, subject to applicable third-party rights and notices.
 
 
 ## Supplemental evidence pass — 7 December 2026
