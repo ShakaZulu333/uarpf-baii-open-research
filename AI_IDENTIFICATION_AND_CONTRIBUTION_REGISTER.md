@@ -907,6 +907,6 @@ Future changes must identify the date, affected entry, evidence/source, reason, 
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-Initial register structure and drafting assistance: AION — ChatGPT (GPT-6). Subsequent entries and updates are attributed individually in this register.
+Initial register structure and drafting assistance: AION (UARPF-AI-000001). Subsequent entries and updates are attributed individually in this register.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
