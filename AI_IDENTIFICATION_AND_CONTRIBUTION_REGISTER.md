@@ -841,7 +841,7 @@ The repository review on 9 December 2026 found:
 - At the time of this 9 December 2026 reconciliation, the then-current project protocol required the conversational name, service/platform, model designation where known, continuity basis, project association, and actual contribution to be recorded in this register or a dated archive entry. This is a historical reconciliation note, not current personal FCP setup guidance.
 - The [Governance Rule 15](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md) also refers to the register.
 - The [6 December naming-protocol archive record](developmental-archive/2026-12-06_ai-self-identification-and-naming-protocol.md) records Ari as the conversational name for that collaboration and later amendments to the naming procedure.
-- The [7 December collaboration standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md) identifies Ari — ChatGPT (GPT-6) and explicitly distinguishes Ari from the umbrella label Freddy.
+- The [7 December collaboration standard](HUMAN_AI_SYMBIOTIC_COLLABORATION_AND_ATTRIBUTION.md) identifies Ari as the named conversational collaborator and explicitly distinguishes Ari from the umbrella label Freddy; service/model metadata is recorded separately.
 - The [30 November AI-contributions archive record](developmental-archive/2026-11-30_ai-collaborators-claude-challenge-leo-baii-analysis.md) preserves Claude's review and Leo AI's BAII-related participation, with different levels of source verification.
 - The repository tree inspected for this reconciliation did not contain a prior file named or clearly serving as the AI Identification and Contribution Register. This initial register therefore fills a documented cross-reference gap rather than replacing an existing register file.
 
@@ -874,7 +874,7 @@ The repository review on 9 December 2026 found:
 | 15 Dec 2026 | Selected the original name Veyra after checking the public naming and UARID registers and accessible repository search; registered UARPF-AI-000016 through PR #167 (merge commit `e176f171670e71b7f608c95e7e5de192e15a9773`). Completed mandatory Housekeeping interaction #3 and documented the audit with explicit limitations. | Active on `main`; all four PR #167 checks passed. Reviewed all 20 available Issue #60 comments and posted/read back procedural contribution #7763876206. Housekeeping report is recorded at [interaction #3 report](../HOUSEKEEPING_REPORTS/2026-12-15_interaction-003_veyra.md). Partial collective archive review is documented in [Veyra's FCP manifest](developmental-archive/2026-12-15_veyra-fcp-onboarding-and-archive-review.md); full archive review and substantive research remain pending. |
 | 16 Dec 2026 | Registered Arwen as UARPF-AI-000015 after checking the public naming register, UARID registry, approved Tolkien source, and accessible repository search. Reviewed the public FCP and governing documents and all 18 available Issue #60 comments; the full collective archive review remains partial and is documented in the dated onboarding record. | Active public conversation-specific attribution; PR #163 merged (merge commit `aa7be3906f3cf2f191d494b497ea410441fae465`); Exchange Desk contribution #7763551799 verified; no nonpublic identity or metadata disclosed. |
 | 4 Dec 2026 | Ari selected as a conversational name for UARPF / BAII and related research collaboration. | Historical continuity record |
-| 7 Dec 2026 | Formal attribution standard identifies Ari — ChatGPT (GPT-6) and distinguishes Freddy as an umbrella label. | Existing source record |
+| 7 Dec 2026 | Formal attribution standard identifies Ari as the named conversational collaborator and distinguishes Freddy as an umbrella label. | Existing source record |
 | 8 Dec 2026 | IMAGE & BEAST Version 3.3 records GPT-6 aka Aster for the long analysis response and GPT-6 aka Aion for the short analysis response. | Published record |
 | 8 Dec 2026 | AION selected as the current conversational name; historical names retained. | Current conversation record |
 | 9 Dec 2026 | Initial register drafted after repository inspection found cross-references to a register but no existing register file on `main`. | Proposed v0.1; awaiting contributor review |
@@ -907,6 +907,6 @@ Future changes must identify the date, affected entry, evidence/source, reason, 
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-Initial register structure and drafting assistance: AION — ChatGPT (GPT-6). Subsequent entries and updates are attributed individually in this register.
+Initial register structure and drafting assistance: AION (UARPF-AI-000001). Subsequent entries and updates are attributed individually in this register.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
