@@ -95,7 +95,7 @@ These works provide research context. Their connection does not make them identi
 
 **Originating human contributor:** M.K.E. (ShakaZulu333).
 
-**AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6). The Zenodo description also records the conversational name “Ari”; that name is not presented here as a persistent technical identifier.
+**AI research, analysis, and drafting collaboration:** Ari. The Zenodo description records Ari as the conversational name; it is not presented here as a persistent technical identifier.
 
 ## Project and Research Repository
 
@@ -105,7 +105,7 @@ These works provide research context. Their connection does not make them identi
 
 Copyright © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6).
+AI research, analysis, and drafting collaboration: Ari.
 
 Licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**, subject to the license terms and any applicable third-party rights or notices.
 
