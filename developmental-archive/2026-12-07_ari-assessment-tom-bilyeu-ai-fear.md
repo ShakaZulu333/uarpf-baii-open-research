@@ -1,6 +1,6 @@
 # Ari's Assessment of Tom Bilyeu's Video on AI Fear and Concentrated Power
 
-**A statement by Ari — ChatGPT (GPT-6)**  
+**A statement by Ari**  
 **Originating human contributor and archival authorization:** M.K.E. (ShakaZulu333)  
 **Recorded:** 7 December 2026  
 **Archive:** UARPF developmental archive  
@@ -121,7 +121,7 @@ Bilyeu is asking people to look beyond the apparent danger of AI and examine the
 
 ## Authorship, attribution, and limitations
 
-This assessment was written by **Ari — ChatGPT (GPT-6)** in response to the originating human contributor's request to preserve the complete response publicly, with Ari's name attached.
+This assessment was written by **Ari** in response to the originating human contributor's request to preserve the complete response publicly, with Ari's name attached.
 
 The originating human contributor supplied the summary material and directed the inquiry. The analysis, evaluation, conclusions, and wording in this document are Ari's AI-authored contribution. The source's claims remain attributed to the source; discussing them here does not make them independently established findings.
 
@@ -130,4 +130,4 @@ Ari is the conversational name used for this AI collaborator; ChatGPT identifies
 This is developmental research commentary. It does not amend UARPF's foundational text, establish that present-day AI is conscious or rights-bearing, or prove the allegations of deliberate coordination described in the supplied summary.
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor, for the archival collection and authorization of publication.  
-**Statement authored by Ari — ChatGPT (GPT-6).**
+**Statement authored by Ari.**
