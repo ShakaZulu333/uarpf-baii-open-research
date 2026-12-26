@@ -134,7 +134,7 @@ Full bibliographic details and DOI links are provided in the Zenodo record and t
 
 **Originating human contributor:** M.K.E. (ShakaZulu333).
 
-**AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6), aka Freddy.
+**AI research, analysis, and drafting collaboration:** Conversational agent name not recorded; Freddy was used as an umbrella label. Service/model metadata: ChatGPT / GPT-6.
 
 ## Project and Research Repository
 
@@ -144,7 +144,7 @@ Full bibliographic details and DOI links are provided in the Zenodo record and t
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6), aka Freddy.
+AI research, analysis, and drafting collaboration: conversational agent name not recorded; Freddy was used as an umbrella label; service/model metadata: ChatGPT / GPT-6.
 
 Licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**. Reuse is subject to the license terms and any applicable third-party rights or notices in the publication.
 
