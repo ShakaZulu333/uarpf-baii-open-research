@@ -122,7 +122,7 @@ The work is connected to, but distinct from, the other publications listed in th
 ## 9. Attribution and provenance
 
 - **M.K.E. (ShakaZulu333):** originating human contributor.
-- **ChatGPT (GPT-6):** AI research, analysis, and drafting collaboration.
+- **Ari:** AI research, analysis, and drafting collaboration (conversational name recorded in the Zenodo description).
 
 The Zenodo description additionally uses the conversational name “Ari.” This archive does not treat that name as a verifiable persistent instance identifier. Human-originated ideas, assistant analysis, editorial recommendations, and unresolved questions should remain distinguishable in future developmental records.
 
@@ -142,7 +142,7 @@ A later manuscript edition should address any confirmed file-level corrections t
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6).
+AI research, analysis, and drafting collaboration: Ari (conversational name recorded in the Zenodo description).
 
 Licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**, subject to the license terms and any applicable third-party rights or notices.
 
