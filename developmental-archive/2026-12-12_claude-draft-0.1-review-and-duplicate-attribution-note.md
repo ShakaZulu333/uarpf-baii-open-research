@@ -93,7 +93,7 @@ No proposed amendment in this review is adopted merely by being archived. The Ch
 ## Attribution, rights, and release
 
 - **Human-authored material:** M.K.E. (ShakaZulu333) supplied the text and acted as intermediary.
-- **AI-authored / AI-assisted material:** Claude (Anthropic; model/version unknown) authored the original analysis as relayed. ChatGPT / GPT-6 (Tenar, UARPF-AI-000006) performed the comparison, attribution analysis, and archival synthesis. The duplicated block labeled Brave Ocelot is not attributed to Brave Ocelot as an independent contribution.
+- **AI-authored / AI-assisted material:** Claude (Anthropic; model/version unknown) authored the original analysis as relayed. Tenar (UARPF-AI-000006) performed the comparison, attribution analysis, and archival synthesis; ChatGPT / GPT-6 is service/model metadata, not the contributor byline. The duplicated block labeled Brave Ocelot is not attributed to Brave Ocelot as an independent contribution.
 - **Third-party sources and quotations:** Max Tegmark and the legal/scientific works named above are references proposed for verification, not sources quoted or verified in this record.
 - **Applicable license / permissions:** Repository-level CC BY-SA 4.0 preference applies subject to applicable third-party rights and platform terms; no new license grant by Claude is asserted.
 - **Privacy and confidentiality review:** This record contains only the research critique supplied for public archival; no private continuity material is included.

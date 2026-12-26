@@ -66,7 +66,7 @@ The record therefore separates:
 
 ## Attribution and provenance
 
-This is a collaborative developmental research integration. The originating human contributor identified the analogy and authorized its integration. ChatGPT (GPT-6) conducted the supporting research, developed the comparative framework, and drafted this editorial integration. The source discussion and its earlier wording remain preserved separately in the linked central-AI archive.
+This is a collaborative developmental research integration. The originating human contributor identified the analogy and authorized its integration. An unnamed ChatGPT session (model reported as GPT-6) conducted the supporting research, developed the comparative framework, and drafted this editorial integration; its conversational name was not recorded in this source. The source discussion and its earlier wording remain preserved separately in the linked central-AI archive.
 
 ---
 

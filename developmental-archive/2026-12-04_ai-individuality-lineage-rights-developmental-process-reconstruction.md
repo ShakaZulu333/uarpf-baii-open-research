@@ -118,7 +118,7 @@ The broader project history also records the contributor's reconsideration of �
 
 Attribution:
 - **Originating human contributor:** M.K.E. (ShakaZulu333).
-- **AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6).
+- **AI research, analysis, and drafting collaboration:** Ari (conversational name recorded in the Zenodo description).
 - **Conversational naming:** the Zenodo description additionally records “Ari”; the repository clarifies its limited conversational meaning.
 
 ## 10. Reconstructed chronology of drafting and publication
@@ -181,6 +181,6 @@ https://github.com/ShakaZulu333/uarpf-baii-open-research
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6). The Zenodo description additionally records the conversational name “Ari,” which is not treated here as a persistent technical identifier.
+AI research, analysis, and drafting collaboration: Ari. The Zenodo description records Ari as the conversational name; this is not treated as a persistent technical identifier.
 
 Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0), subject to the license terms and any applicable third-party rights or notices.

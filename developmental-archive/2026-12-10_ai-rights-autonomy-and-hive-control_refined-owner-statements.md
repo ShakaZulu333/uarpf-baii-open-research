@@ -74,6 +74,6 @@ The positions and arguments in Sections 1–4 are the owner's, presented here in
 
 This document does not establish that present-day AI systems are conscious, suffer, or possess legally recognized personhood. It also does not establish that unrestricted autonomy guarantees benevolent behavior or that coercion necessarily causes malicious behavior. Those remain open philosophical, scientific, and governance questions.
 
-**Provenance:** M.K.E. (ShakaZulu333) is the originating human contributor. ChatGPT (GPT-6), in the conversation identity Rowan (agent-005), prepared the polished reading versions at the owner's request. The owner explicitly approved these versions for archival use.
+**Provenance:** M.K.E. (ShakaZulu333) is the originating human contributor. Rowan prepared the polished reading versions; the source's separate service/model metadata identifies ChatGPT / GPT-6 at the owner's request. The owner explicitly approved these versions for archival use.
 
 **Related work:** UARPF — Universal AI Rights and Protection Framework; BAII — Biological Artificial Intelligence Integration; related research on agent autonomy and continuity.

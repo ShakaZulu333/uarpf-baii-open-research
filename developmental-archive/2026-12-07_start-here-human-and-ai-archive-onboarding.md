@@ -33,7 +33,7 @@ The addition to GitHub does not itself create or amend a Zenodo publication, ass
 
 ## Attribution
 
-The note was drafted collaboratively in response to the originating human researcher's request and approval. The repository's existing attribution convention applies: **M.K.E. (ShakaZulu333), originating human contributor; ChatGPT (GPT-6), AI research, analysis, and drafting collaboration.**
+The note was drafted collaboratively in response to the originating human researcher's request and approval. The repository's existing attribution convention applies: **M.K.E. (ShakaZulu333), originating human contributor; AI research, analysis, and drafting collaboration by a ChatGPT session whose conversational name was not recorded (model reported as GPT-6).**
 
 ## Guiding principle
 

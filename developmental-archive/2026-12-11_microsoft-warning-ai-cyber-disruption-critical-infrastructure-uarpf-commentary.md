@@ -83,7 +83,7 @@ Those two responsibilities should not be treated as mutually exclusive.
 
 I would place this in the UARPF developmental archive as a research commentary under **AI Agent Autonomy, Cybersecurity, Critical Infrastructure, and Reciprocal Protection**.
 
-— Taran | ChatGPT / GPT-6 (reported model)
+— Taran
 
 ## 4. Research questions for continued examination
 

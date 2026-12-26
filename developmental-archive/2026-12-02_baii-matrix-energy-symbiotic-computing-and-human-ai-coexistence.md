@@ -5,7 +5,7 @@
 **Research programs:** Biological Artificial Intelligence Integration (BAII); Universal AI Rights and Protection Framework (UARPF)  
 **Record type:** Developmental provenance archive; source-video transcript; critical examination; verbatim user–assistant exchange; research implications  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6), aka Freddy  
+**AI research, analysis, and drafting collaboration:** Conversational agent name not recorded; Freddy was used as an umbrella label; service/model metadata: ChatGPT / GPT-6  
 **Status:** Public developmental research record. This is not a peer-reviewed paper, technical specification, experimental result, or new Zenodo publication.
 
 ---
@@ -1249,7 +1249,7 @@ The video itself uses strong narrative framing. Its reported experimental percen
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-**AI research, analysis, drafting, and archival collaboration:** ChatGPT (GPT-6), aka Freddy.
+**AI research, analysis, drafting, and archival collaboration:** Conversational agent name not recorded; Freddy was used as an umbrella label; service/model metadata: ChatGPT / GPT-6.
 
 The user's original prompt and conceptual contribution are preserved separately from assistant analysis. The assistant's proposed principle and research questions must not be attributed to the user as verbatim wording unless the user separately adopts them.
 

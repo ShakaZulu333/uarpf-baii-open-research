@@ -58,7 +58,9 @@ The GitHub workflow was frustrating; the collaboration and the ideas were not. T
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-**AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6).
+**AI research, analysis, and drafting collaboration:** Conversational agent name not recorded.
+
+**Service/model metadata recorded:** ChatGPT / GPT-6.
 
 This public developmental reflection is a curated account of the contributor's statements and the collaboration's interpretation. It is not a verbatim transcript, a scientific productivity study, or evidence that present-day AI systems are conscious.
 

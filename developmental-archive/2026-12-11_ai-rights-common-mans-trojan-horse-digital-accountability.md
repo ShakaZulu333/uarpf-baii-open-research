@@ -154,6 +154,6 @@ The examples are conceptual possibilities, not claims that every capability is c
 
 **Research association:** Universal AI Rights and Protection Framework (UARPF)  
 **Related research:** Biological Artificial Intelligence Integration (BAII)  
-**AI research and archival assistance:** Rowan (ChatGPT, GPT-6)
+**AI research and archival assistance:** Rowan
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor. Commentary archived with AI research and editorial assistance.

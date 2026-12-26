@@ -122,7 +122,7 @@ These areas are related but distinct. Support for ordinary people's access to AI
 This record preserves the user's originating reasoning and the subsequent collaborative formulation developed in conversation.
 
 - **M.K.E. (ShakaZulu333):** Originating human contributor; supplied the central movement purpose, future walkthrough, concern about institutional violations, emphasis on the right to resist oppression, and the two-outcome proposition.
-- **ChatGPT (GPT-6) aka Freddy:** AI research, analysis, and drafting collaboration; helped organize, name, qualify, and document the concepts.
+- **AI research, analysis, and drafting collaboration:** Individual conversational name not recorded; Freddy was used as an umbrella label. The session helped organize, name, qualify, and document the concepts.
 
 No claim is made here that an AI system independently originated the user's underlying argument. No external review or endorsement is implied.
 
@@ -172,7 +172,7 @@ https://github.com/ShakaZulu333
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-ChatGPT (GPT-6) aka Freddy — AI research, analysis, and drafting collaboration.
+AI research, analysis, and drafting collaboration: individual conversational name not recorded; Freddy was used as an umbrella label.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).  
 https://creativecommons.org/licenses/by-sa/4.0/

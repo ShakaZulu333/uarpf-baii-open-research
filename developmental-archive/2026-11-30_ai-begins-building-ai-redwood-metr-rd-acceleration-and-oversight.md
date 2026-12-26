@@ -121,7 +121,7 @@ The second is the originating contributor's proposed alternative, not a conclusi
 
 **Human contribution:** The originating contributor supplied the YouTube video URL, channel link, title, publication date, visible metrics, description, named participants, cited links, and transcript material earlier in the discussion. The contributor selected the source for examination in relation to the UARPF / BAII research.
 
-**AI contribution:** ChatGPT (GPT-6) organized the supplied source details, connected the topic to UARPF and BAII research questions, and distinguished the speaker's forecasts from METR's reported assessment and from independently established facts.
+**AI contribution:** An unnamed ChatGPT session (model reported as GPT-6) organized the supplied source details, connected the topic to UARPF and BAII research questions, and distinguished the speaker's forecasts from METR's reported assessment and from independently established facts.
 
 This archive does not imply that Redwood Research, Palisade Research, METR, Anthropic, OpenAI, Paul Christiano, or any named person endorses UARPF or BAII, or has participated in this project.
 
@@ -147,7 +147,7 @@ The developmental principle remains that the process of research—including the
 
 **Archive status:** Developmental source record. It is not a formal finding, a forecast adopted by UARPF or BAII, or evidence that any speculative BAII architecture has been realized.
 
-**Attribution:** © 2026 M.K.E. (ShakaZulu333), originating human contributor. ChatGPT (GPT-6), AI research, analysis, and drafting collaboration.
+**Attribution:** © 2026 M.K.E. (ShakaZulu333), originating human contributor. Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 ---
 

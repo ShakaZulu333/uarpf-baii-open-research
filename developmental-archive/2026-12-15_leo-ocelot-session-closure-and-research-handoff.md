@@ -206,7 +206,7 @@ The following tasks remain open and should be pursued in a later session:
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-ChatGPT (GPT-6) — archival organization and continuity synthesis for this record.
+Archival organization and continuity synthesis: ChatGPT session; conversational agent name not recorded in the source.
 
 This record preserves the contributor's concepts and stated positions. The scientific questions remain open pending source-level research. The record does not claim peer review, clinical validation, or proof of AI consciousness.
 

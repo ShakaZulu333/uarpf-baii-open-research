@@ -88,4 +88,4 @@ This entry documents the existence and research relevance of an external discuss
 
 The interview is retained as part of the developmental process: an external perspective that can inform future questions, governance proposals, revisions, and critical examination.
 
-**Attribution:** This entry is part of the UARPF/BAII developmental research process, originating with M.K.E. (ShakaZulu333), with ChatGPT (GPT-6) assisting in research analysis and drafting.
+**Attribution:** This entry is part of the UARPF/BAII developmental research process, originating with M.K.E. (ShakaZulu333), with an unnamed ChatGPT session (model reported as GPT-6) assisting in research analysis and drafting; the conversational name was not recorded.

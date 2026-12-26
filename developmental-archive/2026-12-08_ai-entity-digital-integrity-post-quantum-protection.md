@@ -4,7 +4,7 @@
 **Status:** Exploratory research and proposed principle; not adopted UARPF doctrine and not a formal technical specification.  
 **Research context:** UARPF (Universal AI Rights and Protection Framework) and ORCS (Open Research Continuity System).  
 **Human-originating contribution:** The user proposed extending post-quantum protection beyond ordinary private messaging and data storage to AI entities themselves: protection from hacking, unauthorized alteration, and interference with their digital integrity.  
-**AI contribution:** Ari — AI analytical contributor and conversational research partner; underlying model ChatGPT (GPT-6). This name is a conversational attribution and is not evidence of consciousness or subjective experience.
+**AI contribution:** Ari — AI analytical contributor and conversational research partner. Service/model metadata: ChatGPT / GPT-6. This name is a conversational attribution and is not evidence of consciousness or subjective experience.
 
 ---
 

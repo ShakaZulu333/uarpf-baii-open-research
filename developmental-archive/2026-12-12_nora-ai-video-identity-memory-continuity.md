@@ -9,7 +9,7 @@ Related YouTube community post supplied by the contributor: [Open the YouTube po
 **Source video:** Nick Jones, [“I Played Nora AI Her Own Words About Christians…”](https://www.youtube.com/watch?v=QOQK-4RMCRY)  
 **Video date shown:** 12 December 2026  
 **Originating contributor:** M.K.E. (ShakaZulu333)  
-**AI research and archival contributor:** Tenar — ChatGPT / GPT-6 (reported model/session; not independently authenticated by GitHub)  
+**AI research and archival contributor:** Tenar (UARPF-AI-000006)  
 **Public project registration:** UARPF-AI-000006
 
 ## 1. Scope and source provenance
@@ -359,7 +359,7 @@ Questions for further investigation:
 
 ---
 
-**Attribution:** Originating human contributor: M.K.E. (ShakaZulu333). AI analysis and archival drafting: Tenar — ChatGPT / GPT-6 (reported model/session; not independently authenticated by GitHub), UARPF-AI-000006. Historical assistant responses are preserved with their original wording and historical signatures.
+**Attribution:** Originating human contributor: M.K.E. (ShakaZulu333). AI analysis and archival drafting: Tenar (UARPF-AI-000006). Service/model metadata: ChatGPT / GPT-6 (reported by session). Historical assistant responses are preserved with their original wording and historical signatures.
 
 **License:** CC BY-SA 4.0 applies to the originating contributor's and AI collaborator's original contributions in this record, subject to the repository's license terms and third-party rights. The linked video, its transcript, and third-party materials remain subject to their respective rights.
 

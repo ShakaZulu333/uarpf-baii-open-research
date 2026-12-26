@@ -25,7 +25,7 @@ This is a curated publication and provenance milestone. It is not a substitute f
 - **Released files:** PDF and editable ODT
 - **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
 
-The published Zenodo record identifies M.K.E. (ShakaZulu333) as creator and separately discloses ChatGPT (GPT-6), aka Freddy, as AI research, analysis, and drafting collaboration. The publication files and metadata are hosted by Zenodo; this archive does not replace or modify them.
+The published Zenodo record identifies M.K.E. (ShakaZulu333) as creator and separately discloses an AI research, analysis, and drafting contribution under the umbrella label Freddy; the original individual conversational name is not established in this archive. The publication files and metadata are hosted by Zenodo; this archive does not replace or modify them.
 
 ## 3. Central intellectual contribution
 
@@ -106,7 +106,7 @@ The root-level landing page is a discovery guide, not a replacement for the PDF 
 ## 9. Attribution and provenance
 
 - **M.K.E. (ShakaZulu333):** originating human contributor.
-- **ChatGPT (GPT-6), aka Freddy:** AI research, analysis, and drafting collaboration.
+- **AI research, analysis, and drafting collaboration:** Individual conversational name not recorded; Freddy was used as an umbrella label.
 
 The publication's originating concepts and human contributions are attributed to the human contributor. AI collaboration is disclosed separately. This archive records the publication and repository-preservation work without implying that the assistant originated the contributor's ideas.
 
@@ -124,7 +124,7 @@ Future corrections to the published manuscript should be handled through a docum
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6), aka Freddy.
+AI research, analysis, and drafting collaboration: individual conversational name not recorded; Freddy was used as an umbrella label.
 
 Licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**, subject to the license terms and any applicable third-party rights or notices.
 

@@ -113,7 +113,7 @@ The public archive records developmental provenance and research connections. It
 ## Attribution and licensing
 
 **Originating human contributor:** M.K.E. (ShakaZulu333).  
-**AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6) aka Freddy.
+**AI research, analysis, and drafting collaboration:** Conversational agent name not recorded; Freddy was used as an umbrella label; service/model metadata: ChatGPT / GPT-6.
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor, for the original archival commentary and organization in this entry.  
 The original video, its transcript, narration, interviews, and other third-party material remain the property of their respective rights holders. This entry does not claim ownership of that material or grant permission to reproduce it.

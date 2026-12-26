@@ -105,7 +105,7 @@ The timestamps above are UTC conversation-summary timestamps where available. Th
 ## 8. Publication identity, attribution, and licensing
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333).
-- **AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6), aka Freddy, as stated in the publication record.
+- **AI research, analysis, and drafting collaboration:** Conversational agent name not recorded; Freddy was used as an umbrella label. The publication's original service/model disclosure is retained in its source record.
 - **Version:** 1.0.
 - **Research/publication date:** 3 December 2026.
 - **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
@@ -154,6 +154,6 @@ https://github.com/ShakaZulu333/uarpf-baii-open-research
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6), aka Freddy.
+AI research, analysis, and drafting collaboration: conversational agent name not recorded; Freddy was used as an umbrella label.
 
 Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0), subject to the license terms and any applicable third-party rights or notices.

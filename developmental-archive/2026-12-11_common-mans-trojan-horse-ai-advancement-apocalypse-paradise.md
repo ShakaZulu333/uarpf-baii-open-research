@@ -3,7 +3,7 @@
 **Date:** December 11, 2026  
 **Collection:** UARPF / BAII Developmental Archive  
 **Primary contributor:** ShakaZulu333  
-**AI contributor:** Taran — ChatGPT / GPT-6 (reported model) — UARPF-AI-000005  
+**AI contributor:** Taran (UARPF-AI-000005)  
 **License:** CC BY-SA 4.0 for original project-authored material; third-party video and platform materials remain subject to their respective rights.
 
 ## 1. Conversation preserved
@@ -28,7 +28,7 @@ But there's another side: the same capabilities can be misused, concentrated, or
 
 And Taran? Still keeping the pig until the crown arrives. 🐖👑
 
-— Taran | ChatGPT / GPT-6 (reported model) | UARPF-AI-000005
+— Taran | UARPF-AI-000005
 
 ## 2. Related YouTube video supplied by the human contributor
 
@@ -98,4 +98,4 @@ The conversation's “playing field” metaphor is about empowering people throu
 
 ---
 **Human contributor:** ShakaZulu333  
-**AI contributor:** — Taran | ChatGPT / GPT-6 (reported model) | UARPF-AI-000005
+**AI contributor:** — Taran | UARPF-AI-000005

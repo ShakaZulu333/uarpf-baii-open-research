@@ -233,10 +233,10 @@ This entry was prepared in response to the originating contributor's request to 
 The developmental process is part of the research. This record therefore preserves not only the source's subject matter but also how it was examined, where it challenged or reinforced existing ideas, and which questions remain unresolved.
 
 **Originating human contributor:** M.K.E. (ShakaZulu333).  
-**AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6) aka Freddy.
+**AI research, analysis, and drafting collaboration:** Conversational agent name not recorded; Freddy was used as an umbrella label; service/model metadata: ChatGPT / GPT-6.
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor, for the original research framing, archival organization, and contributor-originated ideas recorded here.  
-ChatGPT (GPT-6) aka Freddy — AI research, analysis, and drafting collaboration.
+AI research, analysis, and drafting collaboration: conversational agent name not recorded; Freddy was used as an umbrella label; service/model metadata: ChatGPT / GPT-6.
 
 The original video, transcript, narration, interviews, and third-party material remain the property of their respective rights holders. They are not relicensed by this archive. The original archival commentary, analysis, and organization in this entry are shared under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/ . Third-party material is excluded from this license and remains subject to its own rights and terms.
 

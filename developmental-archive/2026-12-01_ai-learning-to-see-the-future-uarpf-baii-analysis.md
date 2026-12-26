@@ -174,6 +174,6 @@ The connection is substantive rather than a claim that the video demonstrates th
 
 **Attribution:**  
 © 2026 M.K.E. (ShakaZulu333), originating human contributor — supplied the source video, metadata, and transcript and requested the analysis and archival preservation.  
-ChatGPT (GPT-6) aka Freddy — AI research, analysis, and drafting collaboration.
+AI research, analysis, and drafting collaboration: conversational agent name not recorded; Freddy was used as an umbrella label; service/model metadata: ChatGPT / GPT-6.
 
 **Copyright note:** The original video and its transcript remain attributable to their respective publisher/rights holder. This archive links to the source and preserves an original analytical response; it does not claim ownership of the video or transcript.

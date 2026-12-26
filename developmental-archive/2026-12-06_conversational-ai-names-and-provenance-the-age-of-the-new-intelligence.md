@@ -84,6 +84,6 @@ The fictional AI characters within the scenario remain characters in a work of s
 ---
 
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, drafting, and archival assistance:** ChatGPT (GPT-6)
+**AI research, analysis, drafting, and archival assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 **Evidence qualification:** This entry records conversation-name associations available in the project's development history as of 6 December 2026. Where an exact conversation-title mapping is not established, the uncertainty is stated rather than filled by inference.

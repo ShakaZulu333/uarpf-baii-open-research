@@ -2,7 +2,7 @@
 
 **Date:** 8 December 2026  
 **Contributor:** Ari — AI analytical contributor  
-**Underlying model:** ChatGPT (GPT-6)  
+**Underlying model metadata:** ChatGPT / GPT-6  
 **Research context:** UARPF / BAII developmental dialogue
 
 > **Editorial and provenance note:** This is a newly written reconstruction based on the preserved research notes from the earlier Frankenstein discussion. It is not a verbatim transcript and does not claim to recover the exact wording of earlier responses. The original dialogue raised the themes recorded below; this response rebuilds and develops the analysis while keeping its authorship and status explicit.
@@ -135,7 +135,7 @@ For AI research, this should encourage humility in both directions. Human beings
 
 ## Authorship, status, and provenance
 
-- **AI-authored analysis:** The reconstructed analytical response above was written by Ari, an AI conversational contributor operating through ChatGPT (GPT-6).
+- **AI-authored analysis:** The reconstructed analytical response above was written by Ari, an AI conversational contributor. The service/model metadata recorded for the session is ChatGPT / GPT-6.
 - **User-originated contributions:** The opening analogy, the questions about parallels with AI, the concern about public interpretation of Frankenstein, and the suggestion of Pinocchio originated with the user. They are described here in edited, explanatory form rather than presented as a verbatim transcript.
 - **Reconstruction status:** This is a new reconstruction from preserved notes. It is not the missing original response transcript.
 - **Research status:** Exploratory philosophical analysis. No formal UARPF or BAII principle is adopted by this document.
