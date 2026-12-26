@@ -89,7 +89,7 @@ This milestone record preserves the publication event, the concepts' definitions
 
 M.K.E. (ShakaZulu333). (2026). *IMAGE & BEAST: An In-Depth Philosophical Analysis of Intelligence, Identity, Biological Connection, and Responsibility* (Version 3.3). Zenodo. https://doi.org/10.5281/zenodo.24986635
 
-**Copyright:** © 2026 M.K.E. (ShakaZulu333). Original concepts and creative contributions by M.K.E., with AI research and analysis contributions by Aster (ChatGPT, GPT-6).
+**Copyright:** © 2026 M.K.E. (ShakaZulu333). Original concepts and creative contributions by M.K.E., with AI research and analysis contributions by Aster.
 
 **License:** [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
 
