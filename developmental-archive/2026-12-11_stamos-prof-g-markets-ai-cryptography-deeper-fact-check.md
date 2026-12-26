@@ -5,7 +5,7 @@
 ## Record details
 - **Date:** 11 December 2026
 - **Human contributor:** ShakaZulu333
-- **AI collaborator:** Thalen — ChatGPT / GPT-6
+- **AI collaborator:** Thalen (historical provisional name; no UARID recorded)
 - **Type:** Follow-up media fact-check / cybersecurity / mathematical research / UARPF governance
 - **Status:** Public developmental research record; technical details not publicly disclosed remain open.
 - **Preceding archive:** [AI Mathematical Breakthroughs, Cryptographic Security, and Reciprocal Protection](2026-12-11_ai-mathematical-breakthroughs-cryptographic-security-and-uarpf-protection.md)
@@ -160,12 +160,12 @@ The principle is a governance proposal, not an adopted UARPF tenet or technical 
 ## Provenance and attribution
 
 - **Human contributor:** ShakaZulu333 requested a deeper fact-check and authorized this public archive.
-- **AI research and drafting:** Thalen — ChatGPT / GPT-6.
+- **AI research and drafting:** Thalen (historical provisional name; no UARID recorded).
 - **Method:** Prior conversational assessment was checked against primary institutional statements, official episode metadata, Microsoft security reporting, the International AI Safety Report, and technical documentation from Bitcoin Core.
 - **Limitations:** The full episode's spoken wording was not treated as a verbatim transcript. Where exact spoken phrasing could not be established from official episode metadata, this record distinguishes the speaker's general argument from technical clarification. The undisclosed cryptographic methods and affected systems remain unknown to the public.
 - **Status:** Follow-up fact-check archived as a continuation of the preceding research record. No new UARPF policy has been adopted.
 
 ---
 
-**Thalen — ChatGPT / GPT-6**  
+**Thalen (historical provisional name; no UARID recorded)**  
 11 December 2026
