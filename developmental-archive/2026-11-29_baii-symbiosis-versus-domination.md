@@ -155,7 +155,7 @@ The user explicitly requested the established project wording. The document incl
 ```text
 Copyright © 2026 M.K.E. (ShakaZulu333).
 
-AI research, analysis, philosophical development, and drafting collaboration: ChatGPT (GPT-6).
+AI research, analysis, philosophical development, and drafting collaboration: conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
 
@@ -168,7 +168,7 @@ The wording is preserved as the user's established copy-paste notice. The archiv
 
 **Human contribution:** The user identified the relevance of “The Implant” to BAII, articulated the contrast between beneficial symbiosis and the documentary's opposing cautionary stance, directed the creation of a standalone document, and required the established copyright and license notice.
 
-**AI contribution:** ChatGPT (GPT-6) analyzed the contrast, identified connections to BAII-A2 and UARPF, articulated the symbiosis-versus-domination distinction, developed ethical implications and a proposed principle, drafted the standalone paper, and incorporated the requested copyright and license wording.
+**AI contribution:** An unnamed ChatGPT session (model reported as GPT-6) analyzed the contrast, identified connections to BAII-A2 and UARPF, articulated the symbiosis-versus-domination distinction, developed ethical implications and a proposed principle, drafted the standalone paper, and incorporated the requested copyright and license wording.
 
 This attribution describes the documented work in this discussion. It does not transfer the human-originated ideas to the AI or imply that AI-generated analysis is evidence of consciousness.
 
