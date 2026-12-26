@@ -52,7 +52,7 @@ The archive must preserve this as the user's view and aspiration, not convert it
 
 ChatGPT's analysis interpreted the Trojan Horse hypothesis as a rights-based institutional paradox. The key reasoning was that a society or institution may initially consider AI rights a narrow issue concerning a new class of systems, yet the principles needed to administer such rights—clear definitions, consistent standards, due process, independent review, privacy, accountability, and constraints on arbitrary power—can raise questions about how those same institutions treat people.
 
-This analysis was developed as interpretation and discussion in collaboration with the human contributor. It should be attributed to ChatGPT (GPT-6) as analytical and drafting assistance, while the project's originating direction and central human purpose remain attributed to M.K.E. (ShakaZulu333).
+This analysis was developed as interpretation and discussion in collaboration with the human contributor. The original conversational agent name was not recorded; the source identifies ChatGPT / GPT-6 as the service/model metadata. The project's originating direction and central human purpose remain attributed to M.K.E. (ShakaZulu333).
 
 The analysis does not establish that AI is conscious, that AI has presently demonstrated subjective experience, or that AI rights would automatically produce human liberation. It identifies a possible consequence of consistent application of rights principles and leaves that proposition open to examination.
 
@@ -74,7 +74,7 @@ The record identifies **M.K.E. (ShakaZulu333)** as its human creator.
 
 The publication's copyright and acknowledgment statement reads:
 
-> © 2026 M.K.E. (ShakaZulu333), originating human contributor. AI research, analysis, interpretation, intellectual discussion, and drafting contributions by ChatGPT (GPT-6) are acknowledged as part of the collaborative development of this work. Licensed under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license. Third-party material remains subject to its respective rights. No ownership of third-party material is claimed.
+> © 2026 M.K.E. (ShakaZulu333), originating human contributor. AI research, analysis, interpretation, intellectual discussion, and drafting contributions by an unnamed ChatGPT session (model reported as GPT-6) are acknowledged as part of the collaborative development of this work. Licensed under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license. Third-party material remains subject to its respective rights. No ownership of third-party material is claimed.
 
 This wording acknowledges research assistance and the documented development process while retaining the originating human contribution.
 
