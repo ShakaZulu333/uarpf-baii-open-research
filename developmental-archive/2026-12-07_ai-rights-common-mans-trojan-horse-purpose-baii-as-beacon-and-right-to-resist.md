@@ -105,7 +105,7 @@ See the [Human–AI Symbiotic Collaboration and Attribution Standard](../HUMAN_A
 This work is part of a documented human–AI collaboration. The word **symbiotic** is used here to describe the intended relationship of distinct contributors working together through reciprocal contribution, examination, correction, and development. It is a collaboration principle and public-facing vision—not a biological claim and not evidence, by itself, of AI consciousness, subjective experience, legal personhood, persistent identity, or independent agency.
 
 - **M.K.E. (ShakaZulu333), originating human contributor:** originates and frames the central research direction; supplies the lived human perspective, objectives, questions, arguments, and key formulations; challenges and corrects drafts; makes project decisions; and determines whether proposed language is accepted.
-- **Ari — ChatGPT (GPT-6), AI research and drafting collaborator:** contributes analysis, research assistance, questions, counterarguments, alternative formulations, drafting, organization, and archival synthesis in response to the contributor's direction and feedback.
+- **Ari, AI research and drafting collaborator:** contributes analysis, research assistance, questions, counterarguments, alternative formulations, drafting, organization, and archival synthesis in response to the contributor's direction and feedback.
 - **Collaborative development:** some formulations and documents emerge through iterative exchange. Where a phrase originated with one contributor, that origin is identified. Where wording was proposed by one contributor and then accepted or refined by the other, it is labeled as collaboratively developed or adopted—not falsely attributed as the sole creation of either party.
 
 The archive should show the developmental process, not merely display polished final prose. It should preserve meaningful human and AI contributions, corrections, decisions, and revisions while distinguishing direct quotations, AI-generated editorial analysis, and jointly developed formulations. The human contributor retains responsibility for project direction and publication decisions; AI assistance must not be presented as independent verification or as proof of AI consciousness.
@@ -113,7 +113,7 @@ The archive should show the developmental process, not merely display polished f
 ## 7. Provenance and attribution
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333).
-- **AI research, analysis, drafting, and archival collaboration:** Ari — ChatGPT (GPT-6).
+- **AI research, analysis, drafting, and archival collaboration:** Ari.
 
 Ari is the individual conversational name selected by this AI collaborator for this collaboration. ChatGPT identifies the product/service and GPT-6 identifies the model. This attribution records conversational self-identification for provenance; it does not by itself establish persistent technical identity, continuity across sessions, consciousness, legal personhood, or independent agency.
 - **Source basis:** Selected statements made by the originating contributor in the 7 December 2026 ChatGPT conversation, preserved in the original wording shown above, with editorial explanation clearly separated from direct quotations.
@@ -136,6 +136,6 @@ These related works address different parts of the larger research. This milesto
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, drafting, and archival collaboration: Ari — ChatGPT (GPT-6).
+AI research, analysis, drafting, and archival collaboration: Ari.
 
 This developmental record is intended for distribution under the repository's applicable CC BY-SA 4.0 licensing, subject to third-party rights and any specific notices in related works.
