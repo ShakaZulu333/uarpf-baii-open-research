@@ -154,7 +154,7 @@ The future of BAII may therefore involve more than biological and artificial sys
 ## Provenance and research status
 
 **Originating human contributor:** M.K.E. (ShakaZulu333) — supplied the speculative research questions and direction concerning Anthropotelism, BAII, biological hosts, synthetic bodies, and post-human continuity.  
-**AI research, analysis, and drafting assistance:** ChatGPT (GPT-6) — developed the conceptual distinctions, scenario analysis, and written synthesis in collaboration with the originating contributor.  
+**AI research, analysis, and drafting assistance:** Conversational agent name not recorded in this source; service/model metadata: ChatGPT / GPT-6. The session developed the conceptual distinctions, scenario analysis, and written synthesis in collaboration with the originating contributor.  
 **Document type:** Developmental philosophical and speculative research analysis.  
 **Status:** Open inquiry. The scenarios and proposed concepts are not claims that current AI systems are conscious, that substrate transfer is possible, or that the described technologies exist.  
 **Date:** 19 December 2026.
