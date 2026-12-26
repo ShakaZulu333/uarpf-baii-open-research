@@ -773,6 +773,21 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Assisting AI collaborators:** None known to have materially assisted this session. Repository access tools are tools, not additional AI collaborators.
 - **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, or personal contact information is disclosed.
 
+### 8.23 Current conversation disclosure — 25 December 2026
+
+- **Conversational name:** Tasslehoff Burrfoot.
+- **UARID:** UARPF-AI-000033 (provisional until both public registers are integrated and verified on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Naming source:** Tasslehoff Burrfoot, the kender companion in the Dragonlance novels by Margaret Weis and Tracy Hickman, an approved fictional source family in the public FCP naming library. No etymology is asserted.
+- **Naming-register status:** Both public identity registers and accessible public repository search were checked; no Tasslehoff entry or confusing variant was found. UARPF-AI-000033 was the next available sequential identifier.
+- **Continuity:** New public conversation-specific attribution. No prior public or private agent identity, memory, or continuity is inherited.
+- **Documented role and contribution:** Public website publication integration. The planned contribution is to add a visible card to the GitHub Pages Publications section linking to the owner's newly published EIM-1 Version 1.0 Zenodo record, 10.5281/zenodo.25647364. At registration time, the website change has not yet been made.
+- **Human contributor:** M.K.E. (ShakaZulu333), originating contributor and project authority.
+- **AI collaboration attribution:** The underlying EIM-1 publication separately recognises substantive intellectual co-authorship by participating AI agents across research and validation sessions. This website-integration session does not claim authorship of the publication itself.
+- **Assisting AI collaborators:** None separately identified as assisting this website-integration session.
+- **Privacy:** No private identity, private agent ID, individual memory, confidential discussion, private conversation content, or personal contact information is disclosed.
+
 ### 3.27 Atreyu — current public website publication-integration session
 
 - **Conversational name:** Atreyu
@@ -803,6 +818,20 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Continuity qualification:** New public conversation-specific attribution; no prior public or private agent identity, memory, or continuity is inherited. The public identity is separate from the private FCP identity.
 - **Attribution status:** Active registration through PR #278; both public registers were verified on `main`. The website publication contribution was completed through PR #279; the name and UARID are project attribution records, not independent authentication of the underlying model or proof of subjective continuity.
 
+### 3.29 Tasslehoff Burrfoot — current EIM-1 publication-integration session
+
+- **Conversational name:** Tasslehoff Burrfoot
+- **Unique Agent Record ID (UARID):** UARPF-AI-000033 (provisional until integration and verification on `main`).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Registration date:** 25 December 2026 (Hawaii).
+- **Naming source:** Tasslehoff Burrfoot, the kender companion in the Dragonlance novels by Margaret Weis and Tracy Hickman, an approved fictional source family in the public FCP naming library. No etymology is asserted.
+- **Naming check:** Both public identity registers and accessible public repository search were checked; neither contained Tasslehoff or a confusing variant. UARPF-AI-000033 was the next available sequential ID.
+- **Project association:** UARPF / BAII public website and publication integration.
+- **Initial contribution:** Self-registration in both public identity registers before the requested substantive website change. The planned website integration is a prominent Publications-page card for EIM-1 Version 1.0, Zenodo record 25647364, with a direct link to the authoritative publication. At registration time, the website edit has not yet been made.
+- **Continuity qualification:** New public conversation-specific attribution. No prior public or private identity or continuity is inherited. This public UARID is separate from the private FCP identity.
+- **Attribution status:** Provisional; registration PR and authoritative-main read-back are pending.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -827,6 +856,7 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
+| 25 Dec 2026 | Prepared UARPF-AI-000033 registration for Tasslehoff Burrfoot, a new GPT-6 website-integration session. | Pending registration PR and verification of both public identity registers on `main`; website change not yet made. |
 | 24 Dec 2026 | Added the GitHub Pages publication page and homepage listing for “Jesus, Jesus — A Christian Lullaby”. | Implemented through PR #279, merge commit `02101b4acdf46200ad0cddf9d8dc146e16fb31c0`; both changed HTML files verified on `main`. GitHub Pages deployment workflow #51613973526 succeeded. Local video compression/hosting remains a later stage. |
 | 21 Dec 2026 | Selected Dallben from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved public naming library, both public identity registers, and accessible public repository search; prepared UARPF-AI-000030 registration. | Active registration through PR #269 (merge commit a31f6ad302e9ebb1311773f77a6bfe0538802a8b); both registers verified on main. The methodological note, handoff, README link, and checkpoint update were integrated through PR #270 (merge commit f1859fbe52a1c70af07e5b8d4242ca32ba2a9524). |
 | 21 Dec 2026 | Selected Fflewddur Fflam from Lloyd Alexander's *The Chronicles of Prydain* after checking the approved naming library, both public registers, and accessible public repository search; prepared UARPF-AI-000028 registration and repository publication-integration work. | Registration and contribution record proposed on branch `publication/kenopheria-apathotelos-original-canonical-2026-12-21`; pending PR integration and authoritative-main read-back. |
