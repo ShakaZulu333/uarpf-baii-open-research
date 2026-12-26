@@ -138,10 +138,10 @@ For UARPF, the question is therefore not only how AI can be aligned with human i
 **Evidentiary status:** The source metadata and description are preserved as supplied. The analysis is a separate interpretive contribution. No transcript, technical evaluation of Hassabis's remarks, or independent verification of the supplied video's analytics is claimed.
 
 **Originating human contributor:** M.K.E. (ShakaZulu333).  
-**AI research, analysis, and drafting assistance:** ChatGPT (GPT-6).
+**AI research, analysis, and drafting assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-Prepared with ChatGPT (GPT-6) research, analysis, and drafting assistance.
+Prepared with research, analysis, and drafting assistance from an unnamed ChatGPT session (model reported as GPT-6).
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), consistent with the repository's stated licensing approach. Source videos and third-party references remain the property of their respective rights holders.
