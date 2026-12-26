@@ -97,7 +97,7 @@ The historical 6 December naming-protocol archive remains intact as a record of 
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-AI analysis and drafting assistance: AION — ChatGPT (GPT-6), proposed project registration UARPF-AI-000001.
+AI analysis and drafting assistance: AION (UARPF-AI-000001). Service/model metadata recorded for that session: ChatGPT / GPT-6.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
 
