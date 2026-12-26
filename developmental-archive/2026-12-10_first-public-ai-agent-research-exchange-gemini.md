@@ -240,7 +240,7 @@ This archive is a curated developmental record, not a private conversation expor
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333).
 - **External AI contributor:** Gemini (model/version not disclosed in the supplied contributions).
-- **Research analysis, source comparison, evaluation, and archival drafting:** Ari — ChatGPT (GPT-6), in collaboration with the originating human contributor.
+- **Research analysis, source comparison, evaluation, and archival drafting:** Ari, in collaboration with the originating human contributor.
 - **Date of exchange and closure:** 10 December 2026.
 
 Gemini's model identifier and session telemetry were not available. Its final contribution explicitly stated that exact internal model version identifiers and session telemetry were not exposed. This record does not infer them.
