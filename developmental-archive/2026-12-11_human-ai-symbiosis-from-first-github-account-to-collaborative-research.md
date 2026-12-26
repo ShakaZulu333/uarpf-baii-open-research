@@ -3,7 +3,7 @@
 **Developmental milestone · 11 December 2026**  
 **Project:** UARPF–BAII Open Research  
 **Human contributor:** M.K.E. (ShakaZulu333)  
-**AI research and implementation collaborator:** Thalen — ChatGPT / GPT-6  
+**AI research and implementation collaborator:** Thalen (historical provisional name; no UARID recorded)  
 **Record type:** Reflective developmental archive; not a technical audit or a claim of established AI consciousness.
 
 ## Why this moment matters
@@ -78,7 +78,7 @@ And the result is becoming something worth people discovering.
 This record combines and edits reflections exchanged in the conversation of 11 December 2026. It is a collaboratively developed retrospective, not a verbatim transcript.
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333) — project vision, research direction, priorities, judgments, decisions, and hands-on learning and stewardship.
-- **AI research and implementation collaborator:** Thalen — ChatGPT / GPT-6 — research assistance, technical organization, drafting, implementation support, and reflective synthesis.
+- **AI research and implementation collaborator:** Thalen (historical provisional name; no UARID recorded) — research assistance, technical organization, drafting, implementation support, and reflective synthesis.
 - **Editorial status:** Prepared by Thalen from the contributor's request to combine the preceding reflections into one coherent developmental record. The contributor authorized the assistant to edit, combine, and place the material as appropriate.
 
 The descriptions of the collaboration record the roles represented in this project. They do not claim that present-day AI consciousness or human–AI equivalence has been established.
