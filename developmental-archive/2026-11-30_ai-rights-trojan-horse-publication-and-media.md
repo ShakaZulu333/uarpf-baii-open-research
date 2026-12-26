@@ -218,7 +218,7 @@ This sequence is a high-level chronology. Exact timestamps, intermediate drafts,
 - Supplied the media description and credits for archival use.
 - Established the requirement that the developmental process be preserved.
 
-**ChatGPT (GPT-6):**
+**Unnamed ChatGPT session (model reported as GPT-6; conversational agent name not recorded):**
 - Contributed research exploration, analysis, interpretation, intellectual discussion, drafting, organization, and archival synthesis.
 - Helped articulate the rights-based institutional paradox represented by the Trojan Horse metaphor.
 - Helped distinguish the metaphor from malware, violence, sabotage, or a call to overthrow institutions.
