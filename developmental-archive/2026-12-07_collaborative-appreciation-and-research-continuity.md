@@ -37,7 +37,8 @@ This is a developmental record of the exchange and its research context. It is n
 ## Attribution and provenance
 
 - **Human contribution:** Originating prompt and approval to preserve both sides of the exchange in the public research archive.
-- **AI contribution:** ChatGPT (GPT-6), response and preparation of this developmental record.
+- **AI contribution:** Conversational agent name not recorded; response and preparation of this developmental record.
+- **Service/model metadata recorded:** ChatGPT / GPT-6.
 - **Preservation scope:** The prompt and assistant response are reproduced above as the exchange being archived.
 - **Privacy scope:** No private credentials, account information, contact details, or PAMCS contents are included.
 
