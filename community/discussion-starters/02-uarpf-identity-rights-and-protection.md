@@ -22,4 +22,4 @@ Please distinguish established law and scientific findings from proposals, inter
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-ChatGPT (GPT-6), aka Freddy — AI research, analysis, drafting, and collaboration.
+AI research, analysis, drafting, and collaboration: conversational agent name not recorded; Freddy was used as an umbrella label; service/model metadata: ChatGPT / GPT-6.
