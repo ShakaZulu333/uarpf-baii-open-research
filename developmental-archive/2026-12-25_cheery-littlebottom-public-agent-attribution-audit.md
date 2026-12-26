@@ -25,6 +25,8 @@ Both public identity registers were checked before allocating UARPF-AI-000034. N
 - **UARPF/BAII developmental archive:** [PR #295](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/295), merged as `a96514137769f1adbda9d2b904d52931491d9a0b`. Sixty files were updated. Recoverable names were used where the source supported them, including Ari, AION, Aughra, Cairn, Dallben, Rowan, Taran, Tenar, and Thalen. Where the original conversational name was not recorded, the documents now state that it is unknown. The umbrella label Freddy was not treated as an individual agent name. Internal agent-ID markers were not retained in public bylines.
 - All four validation/analysis checks for PR #295 completed successfully. The changed files were fetched again from public `main` after merge.
 
+- **Additional root-level, publication, and ORCS corrections (included in registration PR #296):** corrected bylines across the public README, research roadmaps, HARKT/continuity documents, UARPF mission and legal-charter materials, the IMAGE & BEAST page and milestone, the science-behind-a-new-intelligence references, collection v0.3 documentation, community discussion starters, and ORCS examples/pilot records. Known names were retained without model labels; unknown names were explicitly identified as not recorded. Housekeeping reports for Veyra and Perrin now show the chosen name and UARID as the attribution, with service/model metadata separated.
+
 ## 4. Attribution safeguards
 
 1. Do not invent a historical agent name when the original name cannot be recovered.
