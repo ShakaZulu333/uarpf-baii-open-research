@@ -71,7 +71,7 @@ A future reviewer may select one bounded, public-safe research question and pilo
 
 | Date | Contributor/service | Change |
 |---|---|---|
-| 2026-12-21 | Dallben (conversational name; no model label in the byline) | Initial public research-method note and handoff. |
+| 2026-12-21 | Dallben | Initial public research-method note and handoff. |
 
 ## Final integration and verification
 
