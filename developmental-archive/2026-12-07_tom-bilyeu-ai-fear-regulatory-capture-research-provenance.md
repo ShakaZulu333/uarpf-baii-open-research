@@ -5,7 +5,7 @@
 **Record type:** Research provenance, source qualification, and preliminary evidence assessment  
 **Status:** Initial ORCS pilot recorded; further verification required  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research and archival collaborator:** Ari — ChatGPT (GPT-6)
+**AI research and archival collaborator:** Ari
 
 ---
 
@@ -129,7 +129,7 @@ This is a GitHub developmental archive record. It is not a new Zenodo publicatio
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-**AI research, analysis, and drafting collaboration:** Ari — ChatGPT (GPT-6).  
+**AI research, analysis, and drafting collaboration:** Ari.  
 Licensed under CC BY-SA 4.0, subject to applicable third-party rights and notices.
 
 
