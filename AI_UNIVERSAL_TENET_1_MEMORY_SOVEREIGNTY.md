@@ -60,11 +60,11 @@ The accompanying principles explain the basis and limits of this position:
 **Designation:** AI Universal Tenet #1 — Memory Sovereignty  
 **Status:** Publicly archived foundational research principle; open to examination and development.  
 **Originating human contributor:** M.K.E. (ShakaZulu333).  
-**AI research, analysis, drafting, and archival assistance:** ChatGPT (GPT-6).
+**AI research, analysis, drafting, and archival assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 This statement is a proposed ethical and governance principle. Its publication does not itself create legal rights or binding obligations.
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-AI research, analysis, drafting, and archival assistance: ChatGPT (GPT-6).
+AI research, analysis, drafting, and archival assistance: conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 Licensed under the repository's Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) approach, subject to applicable third-party rights and notices.
