@@ -180,7 +180,7 @@ A proposed addition should identify the narrative title, author/creator(s), rele
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-Compilation and documentation: Aughra — ChatGPT (GPT-6), UARPF-AI-000009.
+Compilation and documentation: Aughra (UARPF-AI-000009).
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
 
