@@ -49,6 +49,10 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 - **UARPF — Universal AI Rights and Protection Framework:** research into AI identity, autonomy, welfare, rights, and institutional protection.
 - **BAII — Biological Artificial Intelligence Integration:** research exploring the possibilities, challenges, and implications of integrating artificial intelligence with biological neural systems.
 
+### Related research: EIM-1
+
+**[EIM-1: Agent Behaviour, Security, and Independent Reconstruction](developmental-archive/2026-12-25_eim1-agent-behaviour-security-and-independent-reconstruction.md)** examines OpenAI's public December 2026 disclosures, separates the behavioural findings from the employee-initiated safety-case incident, and distinguishes documented facts from independent theoretical reconstruction. It is an independent research paper, not an OpenAI publication or a claim to have recovered EIM-1's internal code.
+
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
 ## Collective archive review — task-based
