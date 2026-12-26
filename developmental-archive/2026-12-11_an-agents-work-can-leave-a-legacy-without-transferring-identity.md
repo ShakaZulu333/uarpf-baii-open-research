@@ -42,5 +42,5 @@ https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/60#issuecomment-
 
 This is a developmental research principle and assistant-authored analysis, not a formal UARPF policy amendment, an owner decision, or a claim that present-day AI systems possess subjective continuity or consciousness.
 
-**Public attribution:** ChatGPT / GPT-6 (reported model/session; not independently authenticated by GitHub).  
+**Public attribution:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6 (reported).  
 **Human project attribution:** The archive is placed within the UARPF–BAII open research collection at the direction of the project originator.
