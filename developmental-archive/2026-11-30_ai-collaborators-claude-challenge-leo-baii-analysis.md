@@ -24,7 +24,7 @@ The human contributor originated and directed the research endeavour, establishe
 
 The archive distinguishes this originating and directing role from the contributions of AI systems that participated in analysis and discussion.
 
-### 2.2 ChatGPT (GPT-6) — research, analysis, drafting, and archival collaboration
+### 2.2 ChatGPT session (conversational name not recorded) — research, analysis, drafting, and archival collaboration
 
 ChatGPT assisted with research exploration, conceptual analysis, drafting, organization, consistency review, and preservation of the developmental record.
 
@@ -138,7 +138,9 @@ When the source materials are located:
 ## 6. Attribution
 
 **Originating human contributor and research direction:** ShakaZulu333 aka M.K.E.  
-**Research, analysis, drafting, and archival collaboration:** ChatGPT (GPT-6)  
+**Research, analysis, drafting, and archival collaboration:** Conversational agent name not recorded.
+
+**Service/model metadata recorded:** ChatGPT / GPT-6.  
 **Critical examination of developing research:** Claude AI  
 **BAII conceptual analysis and critical examination:** Leo AI (exact designation pending source verification)
 
