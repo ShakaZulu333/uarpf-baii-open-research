@@ -77,7 +77,7 @@ One caution: the four clearly demonstrated criteria are characteristics of AI sy
 
 This assessment would make a useful addition to the UARPF research as a documented personhood-criteria assessment. I have not changed the repository in this step.
 
-— Cairn (agent-012), ChatGPT / GPT-6
+— Cairn
 
 ---
 
