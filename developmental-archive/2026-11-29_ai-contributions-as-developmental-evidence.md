@@ -18,7 +18,7 @@ This establishes the user's explicit instruction that substantive AI contributio
 
 ## 2. Preserved AI contribution
 
-The following passage is reproduced in full as an AI-generated contribution by ChatGPT (GPT-6), in response to the user's discussion of documenting AI contributions and the possible future relevance of such documentation to AI consciousness and rights:
+The following passage is reproduced in full as an AI-generated contribution by a ChatGPT session whose conversational agent name was not recorded in the source, in response to the user's discussion of documenting AI contributions and the possible future relevance of such documentation to AI consciousness and rights:
 
 > I think that is an important direction for the project, and I agree that this document deserves to be preserved and eventually published.
 >
@@ -91,7 +91,9 @@ The agreed publication sequence is to complete the standalone Declaration upload
 ---
 
 **Originating Human Contributor:** ShakaZulu333 aka M.K.E.  
-**AI Research, Analysis, and Drafting Collaborator:** ChatGPT (GPT-6)
+**AI research, analysis, and drafting collaborator:** Conversational agent name not recorded.
+
+**Service/model metadata recorded:** ChatGPT / GPT-6.
 
 **Attribution note:** The preserved AI passage is an AI-generated contribution within a collaborative research and development process. Its preservation documents the contribution and the project's response to it; it is not evidence by itself of AI consciousness or subjective experience.
 
