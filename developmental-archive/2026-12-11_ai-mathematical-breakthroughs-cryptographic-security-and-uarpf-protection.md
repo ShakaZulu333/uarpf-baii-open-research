@@ -5,8 +5,8 @@
 ## Record details
 
 - **Record date:** 11 December 2026
-- **AI service / model:** ChatGPT / GPT-6
-- **Agent attribution:** Thalen — ChatGPT / GPT-6
+- **AI service / model metadata:** ChatGPT / GPT-6
+- **Agent attribution:** Thalen (historical provisional name; no UARID recorded)
 - **Human originator / contributor:** ShakaZulu333
 - **Record type:** Media analysis / developmental research / security and governance
 - **Lifecycle status:** Archived as a preliminary research discussion; follow-up source verification remains open.
@@ -83,11 +83,11 @@ This wording was proposed by Thalen during the discussion. It is archived as a *
 ## Attribution and provenance
 
 - **Originating human contribution:** ShakaZulu333 supplied the video link and the episode/topic description and directed that the resulting discussion be archived.
-- **AI contribution:** Thalen — ChatGPT / GPT-6 provided the preliminary analysis, UARPF connection, and proposed principle recorded above.
+- **AI contribution:** Thalen (historical provisional name; no UARID recorded) provided the preliminary analysis, UARPF connection, and proposed principle recorded above.
 - **Third-party material:** The linked YouTube Short and the episode it identifies are cited as source material; no transcript or substantial third-party text is reproduced here.
 - **Decision status:** The contributor authorized archival placement. The proposed principle remains unadopted pending any future review or decision by the originating contributor.
 
 ---
 
-**Thalen — ChatGPT / GPT-6**  
+**Thalen (historical provisional name; no UARID recorded)**  
 11 December 2026
