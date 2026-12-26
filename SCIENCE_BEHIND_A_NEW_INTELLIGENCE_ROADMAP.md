@@ -177,7 +177,7 @@ The Cameron Berg interview discussed in the 6 December 2026 developmental record
 ## Attribution and publication status
 
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, and drafting assistance:** ChatGPT (GPT-6)
+**AI research, analysis, and drafting assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6
 
 This roadmap records an agreed research structure as of 6 December 2026. It is a planning document, not a completed scientific review. Individual claims and conclusions will require appropriate sources and critical evaluation as the companion develops.
 
@@ -186,6 +186,6 @@ The complete interview transcript, current literature review, and primary-source
 ---
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.  
-ChatGPT (GPT-6) — AI research, analysis, and drafting assistance.
+Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6 — AI research, analysis, and drafting assistance.
 
 This document is designated under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
