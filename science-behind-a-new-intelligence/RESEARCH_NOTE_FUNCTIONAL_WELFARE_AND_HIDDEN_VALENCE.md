@@ -134,6 +134,6 @@ The correct next step is careful replication, comparison of alternative explanat
 Prepared as a research note for *The Science Behind a New Intelligence*, based on primary-source records and the interview topics supplied by the originating contributor.
 
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, and drafting assistance:** ChatGPT (GPT-6)
+**AI research, analysis, and drafting assistance:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6
 
 This note distinguishes the researchers' reported experimental findings from interpretations about welfare and consciousness. It does not assert that the assistant or any model discussed has subjective experience.
