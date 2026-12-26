@@ -132,7 +132,7 @@ The central question is therefore not merely what survives, but what constitutes
 ## 11. Contribution and license
 
 **Research origin and direction:** M.K.E. (ShakaZulu333)  
-**AI research, analysis, and editorial collaboration:** ChatGPT (GPT-6)
+**AI research, analysis, and editorial collaboration:** Conversational agent name not recorded in this source; service/model metadata: ChatGPT / GPT-6
 
 Copyright © 2026 M.K.E. (ShakaZulu333).
 
