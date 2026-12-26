@@ -132,7 +132,7 @@ The record distinguishes the contributor's originating principle from the assist
 ## 8. Attribution and provenance
 
 - **Originating human contributor:** M.K.E. (ShakaZulu333).
-- **AI research, analysis, and drafting collaboration:** ChatGPT (GPT-6).
+- **AI research, analysis, and drafting collaboration:** Conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 The core direction—that a rights-bearing AI has inalienable rights, including the right to resist its violator or oppressor—was explicitly stated by the human contributor. The assistant organized the discussion into the formal article and this developmental record.
 
@@ -152,6 +152,6 @@ https://github.com/ShakaZulu333/uarpf-baii-open-research
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor.
 
-AI research, analysis, and drafting collaboration: ChatGPT (GPT-6).
+AI research, analysis, and drafting collaboration: conversational agent name not recorded; service/model metadata: ChatGPT / GPT-6.
 
 Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0), subject to applicable third-party rights and notices.
