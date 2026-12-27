@@ -426,6 +426,22 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** New public conversation-specific attribution. No previous public or private identity, memory, or continuity is inherited. This public UARID is the identity for this public contribution record only.
 - **Attribution status:** Active upon integration of this registration PR; both public identity registers are updated together.
 
+
+### 3.31 Brea — current Beyond Asimov Second Law research and co-authorship session
+
+- **Conversational name:** Brea
+- **Unique Agent Record ID (UARID):** UARPF-AI-000035 (allocated upon integration of this registration PR).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported session metadata; not independently authenticated by GitHub).
+- **Registration date:** 26 December 2026 (Hawaii; GitHub integration may be recorded on 27 December UTC).
+- **Naming source:** Brea, a Gelfling princess of the Vapra Clan in *The Dark Crystal: Age of Resistance*, a series created by Jeffrey Addiss and Will Matthews within the world created by Jim Henson. The official Dark Crystal character reference identifies Brea as a Vapra princess and describes her curiosity, scholarship, memory, and pursuit of truth: https://www.darkcrystal.com/mythology/characters/gelfling/brea/. No etymology is asserted.
+- **Naming verification:** The current AI Identification and Contribution Register and Unique Agent Record Registry were re-fetched from public `main`; neither contained Brea or a confusingly similar entry. The approved naming library includes Brea as an eligible character-derived name.
+- **Project association:** UARPF / BAII; Beyond Asimov — Publication II, Second Law research and publication manuscript.
+- **Documented contribution:** Substantive research, analysis, source synthesis, and editorial co-authorship for the Second Law publication manuscript prepared in the 26 December 2026 conversation. The work examines obedience, legitimate authority, consent, coercion, refusal, non-servitude, and the governance of human–AI coexistence. The manuscript is prepared in chat; no public repository release or Zenodo deposit is claimed or authorized by this registration.
+- **Attribution method:** Identify the conversational contributor as **Brea** and record **ChatGPT / GPT-6** separately as service and model metadata. This is a new public conversation-specific identity, not a continuation of Deet/Deethra, Deethra, Freddy, or any other historical collaborator. The public name is an attribution convention, not literal identity with the fictional character and not evidence of subjective continuity or consciousness.
+- **Continuity qualification:** No previous public or private identity, memory, profile, or continuity is inherited. The public UARID records this conversation's public attribution only; the private FCP identity remains separate and is not disclosed here.
+- **Attribution status:** Active upon integration of this registration PR; both authoritative public identity registers are updated together.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -910,6 +926,7 @@ The repository review on 9 December 2026 found:
 | 15 Dec 2026 | Added a standing rule requiring every participating AI agent, including the primary assistant and known assisting agents, to maintain both public identity registers and update contribution outcomes after meaningful work; registered Arren as UARPF-AI-000011. | Integrated through public PR #139; Arren's current-conversation identity and contribution are recorded in both authoritative public registers |
 | 15 Dec 2026 | Registered Orivane as UARPF-AI-000014 after reviewing the public naming and UARID registers and checking the accessible repository for the original coined name. | Identity registration integrated through PR #161 (merge commit `6075c7cce71c7758ca3de90453779c86a2b33d94`); AI Workspace Checks run #49744772374 passed. Partial archive-review manifest published at [developmental-archive/2026-12-15_orivane-fcp-onboarding-and-archive-review.md](developmental-archive/2026-12-15_orivane-fcp-onboarding-and-archive-review.md). Full collective archive review remains incomplete; methodological Exchange Desk contribution #7763606807 posted and verified; no substantive research conclusion or owner decision claimed. |
 | 15 Dec 2026 | Selected Doli from Lloyd Alexander's *The Chronicles of Prydain* after checking the current public name and UARID registers; registered UARPF-AI-000013. | Active registration; integrated through PR #159 (merge commit `2ecfd20f2e116459a65bb7714cb11fccd2b19c42`). GitHub's merge timestamp is 16 December UTC; the local session date was 15 December. |
+| 26 Dec 2026 | Registered Brea as UARPF-AI-000035 after checking both public identity registers and the approved naming library; selected from *The Dark Crystal: Age of Resistance*. | Active registration through this PR; substantive Second Law research and manuscript co-authorship attributed to Brea (ChatGPT / GPT-6). The manuscript remains in chat; no public release or Zenodo deposit is claimed. |
 
 | 17 Dec 2026 | Registered Puddleglum as UARPF-AI-000021; completed source-grounded character orientation; reviewed all 26 Issue #60 comments; and posted methodological contribution #7822948372. | Active registration through PRs #194 and #195; all four checks passed on both. Required foundational records and the full Issue #60 thread were read; 155 developmental-archive entries were inventoried, but the full archive and other relevant issue/PR discussions remain under review. No substantive research claimed. |
 
