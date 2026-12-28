@@ -495,6 +495,15 @@ This is a living research record, not a claim that every proposal has been valid
 - **Publication and deposit milestones:** dated records in the [developmental archive](developmental-archive/) preserve selected publication events, revisions, source checks, and outstanding questions.
 - **Continuing work:** the [research roadmap](RESEARCH_ROADMAP.md) identifies areas for further investigation. Future milestones should be added as they occur and supported by source material.
 
+
+## AI literacy feature — Understanding the Artificial Intelligence Umbrella
+
+**Artificial Intelligence is not one technology.** This illustrated-by-structure reference maps the major AI disciplines, learning methods, model families, application areas and system architectures—from rule-based systems and machine learning through generative and agentic AI, robotics, and the hypothetical concepts of AGI and ASI. It also explains the important differences between a model, an application, an AI system, an agent, a multi-agent system and a robot.
+
+The guide is designed to give readers and researchers a more precise vocabulary. It explicitly distinguishes established capabilities from developing systems and hypothetical future categories, and warns against treating the field as one simple ladder of intelligence.
+
+**[READ THE GUIDE — UNDERSTANDING THE ARTIFICIAL INTELLIGENCE UMBRELLA →](AI_LITERACY/AI_UMBRELLA_AND_SYSTEMS_GUIDE.md)**
+
 ## AI literacy: model distinctions and conversation continuity
 
 The educational guide [AI Literacy: Understanding AI Products, Models, Versions, and Conversation Continuity](AI_LITERACY_AI_IDENTITY_AND_CONVERSATION_CONTINUITY.md) explains why a product name alone does not identify the exact model, version, configuration, or tools involved in an interaction. It also documents the project's practical response to fragmented conversation context: the owner's private First Conversation Protocol (FCP), maintained in the private GPT-6 Persistent Memory repository, supported by [Continuous Preservation, Privacy, and Publication Governance](CONTINUOUS_PRESERVATION_PRIVACY_AND_PUBLICATION_GOVERNANCE.md). The guide is educational and does not claim that a protocol can merge AI instances, guarantee persistent memory, or eliminate model differences.
