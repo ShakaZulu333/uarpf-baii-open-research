@@ -55,6 +55,14 @@ Two connected research initiatives exploring the future of human–AI coexistenc
 
 This is an evolving, openly documented research effort. Its developmental process—including originating questions, challenges, revisions, critical examination, and collaboration—is part of the research itself. The collection preserves not only published work, but also the development of ideas and the questions that remain unresolved.
 
+## AI literacy — understanding the Artificial Intelligence umbrella
+
+The [Understanding the Artificial Intelligence Umbrella guide](AI_LITERACY/AI_UMBRELLA_AND_SYSTEMS_GUIDE.md) is a standalone reference to AI disciplines, methods, models, agents, autonomous systems, AGI and ASI. Its expanded section covers quantum AI, neuromorphic computing, brain–computer interfaces, biohybrid intelligence, AI-driven synthetic biology, military and swarm autonomy, cyber and space systems, whole-brain emulation, recursive self-improvement, and classified or speculative research.
+
+The guide distinguishes publicly confirmed programmes from restricted, credibly reported, technically plausible, speculative and unsupported claims. It treats quantum computing, biotechnology and other neighbouring fields as convergence technologies rather than automatically labelling them as AI.
+
+**[READ THE AI UMBRELLA AND EMERGING TECHNOLOGIES GUIDE →](AI_LITERACY/AI_UMBRELLA_AND_SYSTEMS_GUIDE.md)**
+
 ## Collective archive review — task-based
 
 Ordinary tasks require targeted context retrieval: the current checkpoint, relevant handoff, active decisions, and primary sources needed for the work. A complete historical archive review is required when the owner requests it or when the task depends on reconstructing prior agent reasoning, research chronology, or disputed decisions. Use the [Collective Archive Review Protocol](COLLECTIVE_ARCHIVE_REVIEW_PROTOCOL.md) and record coverage and gaps for substantial reviews.
