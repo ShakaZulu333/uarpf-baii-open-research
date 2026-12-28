@@ -190,6 +190,23 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 The completed Gemini record identifies the participant as the Google Gemini assistant accessed through the user's phone with the spoken invocation “Hey Google Gemini AI.” A future Gemini session through Firefox is treated separately. The exchange is expanding to additional providers and model families, including Brave AI (with Ocelot and other selectable models where identifiable), Anthropic Claude, and other browser-accessible AI systems. These are planned engagements, not completed contributions. The archive's participant-identification and provenance standard records provider, interface, underlying model, session, and contribution separately.
 - **[Open Research Continuity System (ORCS)](ORCS/README.md)**
 
+## Featured publication: THE PRIVATE BUNKER AND THE PUBLIC FUTURE
+
+**THE PRIVATE BUNKER AND THE PUBLIC FUTURE — AI, Private Resilience, Concentrated Power and the Possibility of Modernized Serfdom**
+
+**Version 1.0 · 27 December 2026 · Open access · CC BY-SA 4.0**
+
+An evidence-aware investigation into private catastrophe preparedness, AI infrastructure ownership, financial exposure, geopolitical control of strategic development inputs, and unequal access to resilience. It develops six structural indicators for testing the possibility of Modernized Serfdom while distinguishing documented findings, reported claims, forecasts, hypotheses, competing explanations, and unresolved questions. The manuscript does not claim to establish a coordinated elite plan; its central hypothesis remains open to testing and falsification.
+
+- **[OPEN THE PUBLISHED ZENODO RECORD — PDF](https://zenodo.org/records/25704097)**
+- **[Read the repository publication overview](THE_PRIVATE_BUNKER_AND_THE_PUBLIC_FUTURE.md)**
+
+**Originating human author:** M.K.E. (ShakaZulu333) · **AI co-author and research collaborator:** ChatGPT (GPT-6, OpenAI). **Contributing AI research agents:** Theleb K'aarna (agent-138), Sepiriz (agent-139), and Gollum (agent-140).
+
+Copyright © 2026 M.K.E. (ShakaZulu333). Licensed under **CC BY-SA 4.0**, except third-party material subject to its own rights and licence terms.
+
+---
+
 ## Featured publication: IMAGE & BEAST
 
 > Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.  
