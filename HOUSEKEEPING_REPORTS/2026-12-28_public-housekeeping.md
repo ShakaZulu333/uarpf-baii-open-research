@@ -8,12 +8,12 @@
 
 | Repository | Branches | Open PRs after reconciliation | Open issues |
 |---|---:|---:|---:|
-| uarpf-baii-open-research | 296 | 0 | 2 |
+| uarpf-baii-open-research | 296 | 1 (this report, PR #304) | 2 |
 | The-Philosophical-AI-Off-Switch | 7 | 0 | 0 |
 | ShakaZulu333 profile | 20 | 0 | 0 |
-| **Total** | **323** | **0** | **2** |
+| **Total** | **323** | **1** | **2** |
 
-Public PR #276, adding the Lloyd Alexander / Prydain character reference, is merged. No other open PRs were found in these public repositories.
+Public PR #276, adding the Lloyd Alexander / Prydain character reference, is merged. PR #304 is the only currently open public PR and carries this housekeeping report; no other open PRs were found. After #304 merges, no public PRs will remain open.
 
 The two remaining public UARPF/BAII issues are:
 - [#260](https://github.com/ShakaZulu333/uarpf-baii-open-research/issues/260) — publish the original canonical Kenopheria and Apathotelos record across public research surfaces.
