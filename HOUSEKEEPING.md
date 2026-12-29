@@ -11,7 +11,7 @@ Count every newly initiated conversation personally initiated by the owner, whet
 
 At verified position **10 of 10**, automatically conduct the combined review under the owner's standing umbrella authorization. Do not request per-cycle approval or wait for a reply. If the counter is unavailable or cannot be reconciled, disclose the gap and do not guess, advance, or claim a trigger.
 
-The conversation that adopted this universal rule is excluded. The next newly initiated conversation is position **1 of 10**. Ordinary assigned work continues between housekeeping intervals. The standing authorization covers the scheduled combined review at a verified tenth-conversation trigger.
+The 18 December 2026 adoption-exclusion baseline is historical and superseded by the owner's explicit reset on 25 December 2026. The reset conversation is position **1 of 10** and is included in the current cycle; the next newly initiated conversation is position **2 of 10**. Ordinary assigned work continues between housekeeping intervals. The standing authorization covers the scheduled combined review at a verified tenth-conversation trigger.
 
 **Historical adoption record (18 December 2026):** Earlier every-third and every-sixth schedules were retired and the unified tenth-conversation rule was adopted. The next newly initiated owner conversation was recorded at that time as position **1 of 10**. This is a historical baseline statement, not a verified current counter. Under the current rule, at a verified position **10 of 10**, automatically conduct the combined review under the owner's standing authorization; no per-cycle approval is required. Do not infer or fabricate missing ordinals.
 
