@@ -46,10 +46,10 @@ No branch deletion, history rewrite, or visibility change was performed. Destruc
 
 ## 5. Websites and Zenodo
 
-- The public UARPF/BAII README links to the Google Sites home page and the GitHub Pages site.
+- The public UARPF/BAII README and Pages source link to the Google Sites home page and the GitHub Pages site. The Pages source's Google Sites link was aligned to the canonical /home URL used in the README.
 - Direct rendering of the Google Sites URL was unavailable through the web tool; the Google Sites site is not marked verified.
-- GitHub Pages deployment success is verified, but direct visual inspection was unavailable.
-- The public README contains 28 unique Zenodo DOI references. Direct Zenodo record pages and DataCite API endpoints were inaccessible through the available web tool. The DOI strings and cross-references were inspected in GitHub, but record-level metadata, version, licence, creator, and file availability were not independently verified.
+- GitHub Pages source navigation and relative links were reviewed across index.html, the Phantom page, the Jesus Jesus page, and the video page; no obvious placeholder links were found. GitHub Pages deployment success is verified, but direct visual rendering was unavailable.
+- The public README contains 28 unique Zenodo DOI references; the README and GitHub Pages source together contain 32 unique DOI references. Direct Zenodo record pages and DataCite API endpoints were inaccessible through the available web tool. The DOI strings and cross-references were inspected in GitHub, but record-level metadata, version, licence, creator, and file availability were not independently verified.
 - No Google Sites content, Zenodo record, metadata, licence, or access setting was changed.
 
 ## 6. Backup and recovery
