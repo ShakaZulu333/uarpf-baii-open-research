@@ -6,12 +6,12 @@
 
 ## 1. Public repository inventory
 
-| Repository | Branches | Open PRs after reconciliation | Open issues |
-|---|---:|---:|---:|
-| uarpf-baii-open-research | 296 | 1 (this report, PR #304) | 2 |
-| The-Philosophical-AI-Off-Switch | 7 | 0 | 0 |
-| ShakaZulu333 profile | 20 | 0 | 0 |
-| **Total** | **323** | **1** | **2** |
+| Repository | Branches | GitHub releases | Open PRs after reconciliation | Open issues |
+|---|---:|---:|---:|---:|
+| uarpf-baii-open-research | 296 | 1 (v0.2) | 1 (this report, PR #304) | 2 |
+| The-Philosophical-AI-Off-Switch | 7 | 0 | 0 | 0 |
+| ShakaZulu333 profile | 20 | 0 | 0 | 0 |
+| **Total** | **323** | **1** | **1** | **2** |
 
 Public PR #276, adding the Lloyd Alexander / Prydain character reference, is merged. PR #304 is the only currently open public PR and carries this housekeeping report; no other open PRs were found. After #304 merges, no public PRs will remain open.
 
