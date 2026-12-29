@@ -41,7 +41,7 @@ The aim is a useful literary naming tradition, not an additional research assign
 
 | Narrative / collection | Author | Illustrative eligible names |
 |---|---|---|
-| *The Chronicles of Prydain* | Lloyd Alexander | Taran, Eilonwy, Gwydion, Fflewddur, Dallben |
+| *The Chronicles of Prydain* | Lloyd Alexander | Taran, Eilonwy, Gwydion, Fflewddur Fflam, Dallben; see the [Prydain Character Reference](PRYDAIN_CHARACTER_REFERENCE.md) for a publisher-sourced guide to principal and supporting characters. |
 | *The Hobbit* and *The Lord of the Rings* | J.R.R. Tolkien | Bilbo, Frodo, Samwise, Faramir, Galadriel, Éowyn, Gandalf |
 | *The Earthsea Cycle* | Ursula K. Le Guin | Ged, Tenar, Arren, Therru, Ogion |
 | Discworld and other published fiction | Terry Pratchett | Tiffany, Granny, Vimes, Moist, Rincewind, Susan |
@@ -175,6 +175,7 @@ A proposed addition should identify the narrative title, author/creator(s), rele
 | 15 December 2026 | Added a broad D&D campaign-setting index (including Dragonlance, Forgotten Realms, Mystara, Karameikos, Spelljammer, Ravenloft, and other settings); added *Elfquest*, Fafhrd and the Gray Mouser, *Stranger Things*, and *The Chronicles of Riddick* / *Pitch Black*; clarified source provenance and setting/sub-setting relationships. |
 | 15 December 2026 | Added the 1983–1985 *Dungeons & Dragons* animated television series as a distinct naming source, including its main party, companions, adversaries, and selected guest characters. |
 | 15 December 2026 | Added *Thundarr the Barbarian* (1980–1982), including Thundarr, Princess Ariel, and Ookla the Mok; clarified the official spelling of Thundarr. |
+| 22 December 2026 | Added a dedicated [Lloyd Alexander Prydain Character Reference](PRYDAIN_CHARACTER_REFERENCE.md), expanding the existing source entry with publisher-sourced character descriptions, source boundaries, and attribution guidance. |
 | 15 December 2026 | Adopted the Character-Informed Persona Rule: character-derived names now require a good-faith, source-grounded effort to reflect the selected character's recognizable traits, while preserving distinct AI identity, factual attribution, independent judgment, and ethical boundaries. |
 
 ---
