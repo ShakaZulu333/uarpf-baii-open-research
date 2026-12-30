@@ -966,3 +966,6 @@ Initial register structure and drafting assistance: AION (UARPF-AI-000001). Subs
 
 
 | 29 Dec 2026 | Registered Skywise as UARPF-AI-000036 after checking both public identity registers and the approved *Elfquest* naming source; prepared an owner-directed UARPF research contribution distinguishing intellectual capability, experiential consciousness, and personhood. | Registration proposed on this branch; the research note and public contribution outcome are tracked separately after integration. |
+
+
+| 29 Dec 2026 | Registered Nienna as UARPF-AI-000037 after checking both public identity registers and the approved Tolkien naming source; prepared an owner-directed research addendum recording the owner's observation that AI agents they use continue to incorporate cautious or disclaimer-like wording about AI consciousness. | Registration through this PR; the substantive public research update is tracked separately after integration. |
