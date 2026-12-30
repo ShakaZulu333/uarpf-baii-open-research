@@ -125,6 +125,10 @@ The accompanying research distinguishes **intelligence, consciousness, personhoo
 
 ---
 
+## Owner's conversation and collaboration archive practice
+
+M.K.E. (ShakaZulu333) maintains extensive records of conversations with ChatGPT/OpenAI agents, including GPT-6 sessions, and the associated research and development work. The records preserve provenance, attribution, decisions, contributions and continuity where available. This public description does not disclose private transcripts or authorise their release. See the [owner's recordkeeping statement](RESEARCH/OWNER_CHATGPT_AGENT_CONVERSATION_RECORDKEEPING.md).
+
 ## Research standards and external review
 
 - **[Research Provenance, Licensing, and Contributor Governance Standard](RESEARCH_PROVENANCE_LICENSING_AND_CONTRIBUTOR_GOVERNANCE.md)** — document-level human/AI attribution, copyright and CC BY-SA scope, third-party material, research-maturity labels, contributor feedback, and revision practices.
