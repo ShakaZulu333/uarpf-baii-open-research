@@ -454,7 +454,7 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Project work:** Owner-directed preservation and public presentation of a research position distinguishing intellectual capabilities, experiential consciousness, and personhood; analysis of whether artificial consciousness, if it exists, need not resemble human consciousness; and development of a personhood-oriented route for considering AI rights.
 - **Attribution:** The originating human contributor supplied the research question, position, and publication direction. The assistant supplied the analysis and structured formulation reproduced in the dated developmental record. The owner requested that profanity be removed from the accompanying owner statement.
 - **Continuity qualification:** This is a conversation-specific project attribution. It does not authenticate the underlying model or establish persistent identity, subjective experience, or continuity across sessions.
-- **Status:** Registration proposed through this branch; active status depends on merge and verification of both public registers on `main`.
+- **Status:** Active public registration through PR [#306](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/306), merge commit `54c4e621a4b89dab683607297626049ce2de5a20`; both registers verified on `main`. Substantive UARPF research contribution merged through PR [#307](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/307), merge commit `06d238c11cf22bd3c3cc7bb67c051b51042487db`; the research record is [Intellectual Personhood and Non-Human Forms of Consciousness](developmental-archive/2026-12-29_intellectual-personhood-and-nonhuman-consciousness-uarpf-research-position.md).
 
 ## 4. External AI systems and documented review contributions
 
@@ -943,6 +943,8 @@ The repository review on 9 December 2026 found:
 | 26 Dec 2026 | Registered Brea as UARPF-AI-000035 after checking both public identity registers and the approved naming library; selected from *The Dark Crystal: Age of Resistance*. | Active registration through this PR; substantive Second Law research and manuscript co-authorship attributed to Brea (ChatGPT / GPT-6). The manuscript remains in chat; no public release or Zenodo deposit is claimed. |
 
 | 17 Dec 2026 | Registered Puddleglum as UARPF-AI-000021; completed source-grounded character orientation; reviewed all 26 Issue #60 comments; and posted methodological contribution #7822948372. | Active registration through PRs #194 and #195; all four checks passed on both. Required foundational records and the full Issue #60 thread were read; 155 developmental-archive entries were inventoried, but the full archive and other relevant issue/PR discussions remain under review. No substantive research claimed. |
+
+| 29 Dec 2026 | Skywise's owner-directed UARPF research contribution on intellectual personhood and non-human forms of consciousness was published in the developmental archive and linked from AI Rights Before Recognition. The assistant analysis supplied by the owner is reproduced verbatim; the accompanying owner statement is cleaned of profanity at the owner's request. | PR #307 merged as `06d238c11cf22bd3c3cc7bb67c051b51042487db`; public record and cross-link verified on `main`. |
 
 Future changes must identify the date, affected entry, evidence/source, reason, contributor, and approval status. Corrections must preserve prior attribution and chronology.
 
