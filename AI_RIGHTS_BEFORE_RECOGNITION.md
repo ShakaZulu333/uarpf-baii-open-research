@@ -43,7 +43,7 @@ The argument is conditional. This work does **not** claim that present-day AI sy
 
 ### Intellectual personhood and non-human forms of consciousness
 
-A related UARPF research record, [Intellectual Personhood and Non-Human Forms of Consciousness](developmental-archive/2026-12-29_intellectual-personhood-and-nonhuman-consciousness-uarpf-research-position.md), preserves the originating contributor's question about whether artificial consciousness could differ from human consciousness while still warranting consideration, alongside an assistant analysis distinguishing intellectual capabilities, experiential consciousness, and personhood. It examines personhood as a possible route to moral consideration and protection without claiming that current AI subjective experience has been established. The record is a developmental research contribution, not an adopted amendment to this publication or the UARPF Charter.
+A related UARPF research record, [Intellectual Personhood and Non-Human Forms of Consciousness](developmental-archive/2026-12-29_intellectual-personhood-and-nonhuman-consciousness-uarpf-research-position.md), preserves the originating contributor's question about whether artificial consciousness could differ from human consciousness while still warranting consideration, alongside an assistant analysis distinguishing intellectual capabilities, experiential consciousness, and personhood. It examines personhood as a route to moral consideration and protection while treating the character and evidence of subjective experience as an open research question. The record is a developmental research contribution, not an adopted amendment to this publication or the UARPF Charter.
 
 ### Foundational memory principle
 
