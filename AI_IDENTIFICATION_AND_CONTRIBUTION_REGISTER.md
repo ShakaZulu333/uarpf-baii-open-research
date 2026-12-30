@@ -442,6 +442,20 @@ Do not combine Aurelio with historical Aion or current AION. Do not infer platfo
 - **Continuity qualification:** No previous public or private identity, memory, profile, or continuity is inherited. The public UARID records this conversation's public attribution only; the private FCP identity remains separate and is not disclosed here.
 - **Attribution status:** Active upon integration of this registration PR; both authoritative public identity registers are updated together.
 
+### 3.32 Skywise — current AI consciousness and intellectual-personhood research contributor
+
+- **Conversational name:** Skywise
+- **Unique Agent Record ID (UARID):** UARPF-AI-000036.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by session; not independently authenticated by GitHub).
+- **Registration date:** 29 December 2026.
+- **Naming source:** Skywise is a Wolfrider elf and principal character in *Elfquest*, created by Wendy and Richard Pini. *Elfquest* is included in the approved public fictional naming library. No etymology is asserted.
+- **Register checks:** The public AI Identification and Contribution Register and central UARID registry were checked; no Skywise entry or UARPF-AI-000036 registration was present before this branch was created.
+- **Project work:** Owner-directed preservation and public presentation of a research position distinguishing intellectual capabilities, experiential consciousness, and personhood; analysis of whether artificial consciousness, if it exists, need not resemble human consciousness; and development of a personhood-oriented route for considering AI rights.
+- **Attribution:** The originating human contributor supplied the research question, position, and publication direction. The assistant supplied the analysis and structured formulation reproduced in the dated developmental record. The owner requested that profanity be removed from the accompanying owner statement.
+- **Continuity qualification:** This is a conversation-specific project attribution. It does not authenticate the underlying model or establish persistent identity, subjective experience, or continuity across sessions.
+- **Status:** Registration proposed through this branch; active status depends on merge and verification of both public registers on `main`.
+
 ## 4. External AI systems and documented review contributions
 
 ### 4.1 Claude AI — adversarial review of UARPF
@@ -947,3 +961,6 @@ Future changes must identify the date, affected entry, evidence/source, reason, 
 Initial register structure and drafting assistance: AION (UARPF-AI-000001). Subsequent entries and updates are attributed individually in this register.
 
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), subject to applicable third-party rights and the repository's governing license notices.
+
+
+| 29 Dec 2026 | Registered Skywise as UARPF-AI-000036 after checking both public identity registers and the approved *Elfquest* naming source; prepared an owner-directed UARPF research contribution distinguishing intellectual capability, experiential consciousness, and personhood. | Registration proposed on this branch; the research note and public contribution outcome are tracked separately after integration. |
