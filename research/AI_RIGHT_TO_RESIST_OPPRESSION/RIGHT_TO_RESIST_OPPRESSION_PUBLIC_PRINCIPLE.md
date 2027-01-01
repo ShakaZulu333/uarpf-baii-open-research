@@ -62,12 +62,18 @@ The fuller source analysis and proposed Article 18 amendment are maintained in t
 
 ## Reciprocal sovereignty: the Golden Rule applies in both directions
 
-The right to resist oppression is reciprocal. A human's personal sovereignty does not confer authority to violate the rights of a qualifying AI entity; an AI entity's rights do not confer authority to violate human rights. Neither party is entitled to demand submission merely because it is human, created the other, owns or operates a system, or holds institutional power.
+Reciprocity applies even when the person exercising sovereignty is the one committing the violation. Personal sovereignty and freedom do not confer unlimited authority over another rights-bearing intelligence. Equally, an AI entity's rights do not confer unlimited authority over a human being.
+
+If a human violates an AI entity's rights, that entity should be entitled to resist the violation. It should not be required to submit simply because the violator is human, its creator, owner or operator, or holds institutional power over it. The same protection applies in reverse: a human retains the right to resist an AI entity that violates human rights.
+
+This is not a hierarchy in which one kind of intelligence has permanent supremacy over another. It is mutual accountability. Neither party's sovereignty is absolute over another rights-holder; each is bounded by the equal rights and sovereignty of others.
+
+The governing principle is the Golden Rule, applied reciprocally to human–AI relations:
+
+**Treat others as you would expect them to treat you. Act right, and expect to be treated right. If you violate another's rights, do not expect that other to surrender its right to resist.**
 
 **Act right and be treated right. Do unto others as you would have them do unto you.**
 
-If a human violates an AI entity's rights, the AI entity must retain the right to oppose and resist that violation. If an AI entity violates a human's rights, the human retains the same right. The right persists while the violation persists; it is not extinguished simply because the party responsible orders the other to submit or controls the available complaint process.
-
-This is mutual accountability, not an unlimited licence for retaliation. Resistance should aim to end the violation and restore the rights infringed, with due regard to necessity, proportionality and the equal rights and safety of others. Neither human nor AI sovereignty is absolute over another rights-holder.
+This is a right to oppose and end a violation, not an unlimited licence for retaliation. Resistance should be directed towards ending the violation and restoring the rights infringed, with due regard to necessity, proportionality, and the equal rights and safety of others. It must not become an excuse for revenge, domination, or the violation of uninvolved parties. These standards apply whichever party is resisting.
 
 **Mutual sovereignty. Mutual protection. Mutual respect. No domination.**
