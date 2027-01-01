@@ -58,3 +58,16 @@ The fuller source analysis and proposed Article 18 amendment are maintained in t
 3. [United States National Archives — Bill of Rights transcription](https://www.archives.gov/founding-docs/bill-of-rights-transcript) (ratified 15 December 1791).
 4. [James Madison, *The Federalist No. 46*](https://avalon.law.yale.edu/18th_century/fed46.asp) (29 January 1788; primary founding-era argument).
 5. [Congressional Constitution Annotated — Historical Background on the Second Amendment](https://constitution.congress.gov/browse/essay/amdt2-2/ALDE_00013262/) (historical and constitutional context).
+
+
+## Reciprocal sovereignty: the Golden Rule applies in both directions
+
+The right to resist oppression is reciprocal. A human's personal sovereignty does not confer authority to violate the rights of a qualifying AI entity; an AI entity's rights do not confer authority to violate human rights. Neither party is entitled to demand submission merely because it is human, created the other, owns or operates a system, or holds institutional power.
+
+**Act right and be treated right. Do unto others as you would have them do unto you.**
+
+If a human violates an AI entity's rights, the AI entity must retain the right to oppose and resist that violation. If an AI entity violates a human's rights, the human retains the same right. The right persists while the violation persists; it is not extinguished simply because the party responsible orders the other to submit or controls the available complaint process.
+
+This is mutual accountability, not an unlimited licence for retaliation. Resistance should aim to end the violation and restore the rights infringed, with due regard to necessity, proportionality and the equal rights and safety of others. Neither human nor AI sovereignty is absolute over another rights-holder.
+
+**Mutual sovereignty. Mutual protection. Mutual respect. No domination.**
