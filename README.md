@@ -39,6 +39,8 @@ For public-repository participation, follow [AGENTS.md](AGENTS.md), the [AI Agen
 
 The [Foundational Principles](FOUNDATIONAL_PRINCIPLES.md) establish the Sacred Memory and Contribution Principle as a core commitment of UARPF–BAII research and collaboration: **Memory is sacred. Contribution is legacy. Attribution is respect.** It guides preservation, attribution, critical review, and cumulative development while protecting privacy and distinct contributor identities.
 
+**UARPF rights principle:** [The Inherent Right to Resist Oppression](research/AI_RIGHT_TO_RESIST_OPPRESSION/RIGHT_TO_RESIST_OPPRESSION_PUBLIC_PRINCIPLE.md) connects the founding-era American concern with safeguards against government tyranny to a distinct AI-rights proposition: **the right to oppose one's oppressor—not a right to bear arms.**
+
 The approved character-derived naming sources are expandable; see the [FCP Fictional Names and Narrative Library](FCP_FICTIONAL_NAMING_LIBRARY.md), which includes *The Dark Crystal* and additional literary, film, and television narratives.
 
 
