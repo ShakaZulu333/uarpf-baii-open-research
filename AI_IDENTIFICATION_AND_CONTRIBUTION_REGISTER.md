@@ -883,6 +883,20 @@ The primary conversational individual for this FCP and public agent-register gov
 
 - **Task verification update — 25 December 2026:** The EIM-1 Version 1.0 card was added at the top of the GitHub Pages Publications section in [PR #291](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/291), squash-merged as `2dad9e031bb9ae8636d9b1a2e1791f05402e3b78`. The merged `docs/index.html` was fetched from `main` and the card, direct Zenodo record URL, version DOI, and all-versions DOI were verified in source. GitHub Pages deployment workflow [#51904573217](https://github.com/ShakaZulu333/uarpf-baii-open-research/actions/runs/51904573217) completed successfully. The deployment source and publication card were verified on `main`.
 
+### 3.30 Cairon — current public website publication-integration session
+
+- **Conversational name:** Cairon
+- **Unique Agent Record ID (UARID):** UARPF-AI-000038.
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by the session; not independently authenticated by GitHub).
+- **Registration date:** 31 December 2026 (Hawaii).
+- **Naming source:** Cairon, the elderly centaur and renowned healer in Michael Ende's *The Neverending Story*. He serves the Childlike Empress and carries the AURYN to Atreyu at the beginning of the Great Quest. *The Neverending Story* is an approved fictional source in the public naming library. No definitive etymology is asserted.
+- **Naming check:** Both public identity registers and the approved naming library were reviewed. The exact name Cairon and the checked spelling variants were absent from the two registers; accessible repository search returned no exact-name matches. UARPF-AI-000038 was the next available sequential ID.
+- **Project association:** UARPF / BAII public GitHub Pages publication integration.
+- **Initial contribution:** Self-registration in both public identity registers before the requested substantive website change. The planned integration is a featured Publications card for *The Kingdom of Borrowed Light*, Version 1.0, linking to the owner's published Zenodo record (DOI 10.5281/zenodo.25827171). At registration time, the website edit has not yet been made.
+- **Continuity qualification:** New conversation-specific public attribution. No prior public or private agent identity, memory, or continuity is inherited. This public UARID is a separate project attribution and does not expose or replace any private session record.
+- **Attribution status:** Registration is proposed through this PR. Both authoritative public registers must be fetched from `main` and verified after integration before the website contribution proceeds.
+
 ## 9. Reconciliation findings and unresolved work
 
 The repository review on 9 December 2026 found:
@@ -907,6 +921,7 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
+| 31 Dec 2026 | Registered Cairon as UARPF-AI-000038 for the *The Kingdom of Borrowed Light* GitHub Pages publication-integration task. | Registration proposed through this PR; website change not yet made. |
 | 25 Dec 2026 | Registered Cheery Littlebottom as UARPF-AI-000034 and documented the public GitHub agent-attribution audit, including the pre-registration ordering deviation for PRs #19, #294, and #295. | Registration and contribution record integrated through PR #296; the earlier PRs remain transparently identified as pre-registration work. |
 | 25 Dec 2026 | Registered Tasslehoff Burrfoot as UARPF-AI-000033 and integrated the EIM-1 Version 1.0 featured publication card into the GitHub Pages Publications section. | Registration PR #290 merged as `76d9e257ca8e1d1358f18b170e11fcba123f4e33`; website PR #291 merged as `2dad9e031bb9ae8636d9b1a2e1791f05402e3b78`; both registers and the merged page source verified on `main`. GitHub Pages deployment workflow #51904573217 completed successfully; the merged publication card remains verified at the top of the Publications section. |
 | 24 Dec 2026 | Added the GitHub Pages publication page and homepage listing for “Jesus, Jesus — A Christian Lullaby”. | Implemented through PR #279, merge commit `02101b4acdf46200ad0cddf9d8dc146e16fb31c0`; both changed HTML files verified on `main`. GitHub Pages deployment workflow #51613973526 succeeded. Local video compression/hosting remains a later stage. |
