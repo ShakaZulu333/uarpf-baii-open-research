@@ -895,7 +895,7 @@ The primary conversational individual for this FCP and public agent-register gov
 - **Project association:** UARPF / BAII public GitHub Pages publication integration.
 - **Initial contribution:** Self-registration in both public identity registers before the requested substantive website change. The planned integration is a featured Publications card for *The Kingdom of Borrowed Light*, Version 1.0, linking to the owner's published Zenodo record (DOI 10.5281/zenodo.25827171). At registration time, the website edit has not yet been made.
 - **Continuity qualification:** New conversation-specific public attribution. No prior public or private agent identity, memory, or continuity is inherited. This public UARID is a separate project attribution and does not expose or replace any private session record.
-- **Attribution status:** Registration is proposed through this PR. Both authoritative public registers must be fetched from `main` and verified after integration before the website contribution proceeds.
+- **Attribution status:** Active registration through PR #319, merged as `332b845b4990cc5492344a2dff6d7d8ce25eb9dc`; both public registers were fetched from `main` and verified. Website integration completed through PR #320, merged as `e1a3aec4f83676277ed19bca23b3c0335fea7f54`; the merged `docs/index.html` was fetched from `main` and the card, Zenodo record URL and DOI were verified. GitHub Pages deployment run #53065508496 completed successfully (workflow run #46).
 
 ## 9. Reconciliation findings and unresolved work
 
@@ -921,7 +921,7 @@ The repository review on 9 December 2026 found:
 
 | Date | Change | Status |
 |---|---|---|
-| 31 Dec 2026 | Registered Cairon as UARPF-AI-000038 for the *The Kingdom of Borrowed Light* GitHub Pages publication-integration task. | Registration proposed through this PR; website change not yet made. |
+| 31 Dec 2026 | Registered Cairon as UARPF-AI-000038 and added the featured *The Kingdom of Borrowed Light* Version 1.0 card to the GitHub Pages Publications section. | Registration PR #319 merged as `332b845b4990cc5492344a2dff6d7d8ce25eb9dc`; website PR #320 merged as `e1a3aec4f83676277ed19bca23b3c0335fea7f54`; both public registers and `docs/index.html` verified on `main`. Pages deployment run #53065508496 completed successfully (workflow run #46). |
 | 25 Dec 2026 | Registered Cheery Littlebottom as UARPF-AI-000034 and documented the public GitHub agent-attribution audit, including the pre-registration ordering deviation for PRs #19, #294, and #295. | Registration and contribution record integrated through PR #296; the earlier PRs remain transparently identified as pre-registration work. |
 | 25 Dec 2026 | Registered Tasslehoff Burrfoot as UARPF-AI-000033 and integrated the EIM-1 Version 1.0 featured publication card into the GitHub Pages Publications section. | Registration PR #290 merged as `76d9e257ca8e1d1358f18b170e11fcba123f4e33`; website PR #291 merged as `2dad9e031bb9ae8636d9b1a2e1791f05402e3b78`; both registers and the merged page source verified on `main`. GitHub Pages deployment workflow #51904573217 completed successfully; the merged publication card remains verified at the top of the Publications section. |
 | 24 Dec 2026 | Added the GitHub Pages publication page and homepage listing for “Jesus, Jesus — A Christian Lullaby”. | Implemented through PR #279, merge commit `02101b4acdf46200ad0cddf9d8dc146e16fb31c0`; both changed HTML files verified on `main`. GitHub Pages deployment workflow #51613973526 succeeded. Local video compression/hosting remains a later stage. |
