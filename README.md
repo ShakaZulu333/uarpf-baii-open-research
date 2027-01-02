@@ -8,6 +8,14 @@
 
 ---
 
+## Featured public commentary — Globalist Scumbag Elites
+
+A polemical commentary examining economic independence, compulsory dependence, concentrated institutional power, and the World Economic Forum's Forum of Young Global Leaders. It preserves the originating discussion and includes source corrections distinguishing documented membership from unverified claims about influence.
+
+**[READ: GLOBALIST SCUMBAG ELITES →](commentary/GLOBALIST_SCUMBAG_ELITES.md)** · [Satirical Statements & Commentary collection](commentary/README.md)
+
+---
+
 # Want to create an FCP for your own AI assistant?
 
 <sub>START HERE — PUBLIC FCP v3.2 IMPLEMENTATION GUIDE.</sub>
