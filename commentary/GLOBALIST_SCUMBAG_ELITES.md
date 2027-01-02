@@ -6,6 +6,10 @@
 **Date:** 2 January 2027  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
 **AI research, source verification, analysis, and drafting assistance:** Hup — ChatGPT (GPT-6), UARPF-AI-000039  
+
+**Personal note from the originating contributor:**
+
+> ⚠️ so my chat GPT agents word things in a way to protect my ass... they actually look out for me, believe it or not, it's a pretty trippy) I worded things stronger...
 **Project context:** UARPF — Universal AI Rights and Protection Framework  
 **License:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), for original material the originating contributor is authorized to license. Third-party sources retain their own rights and terms.
 
