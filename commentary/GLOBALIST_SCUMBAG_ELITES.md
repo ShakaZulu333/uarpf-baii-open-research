@@ -1294,14 +1294,14 @@ Their inclusion establishes membership in the announced advisory forum and acces
 
 ### 11.6. Evidence assessment and next research priorities
 
-The three profiles reveal different mechanisms through which private and public power can intersect:
+The four profiles reveal different mechanisms through which private and public power can intersect:
 
 1. **Witkoff:** a diplomatic envoy's financial relationship with a cryptocurrency venture co-founded with the President's family, alongside a major investment backed by a foreign government figure and a disputed question about the relationship between investment and technology policy.
 2. **Lutnick:** a former financial-services executive's transition into a regulatory and industrial-policy role, a documented divestiture into family-controlled structures, a limited ethics waiver and allegations concerning policies affecting former business interests and clients.
 3. **Schwarzman:** a global investment manager's sovereign-wealth partnerships, disclosed membership in international business forums, formal leadership of a presidential advisory forum and publicly declared political support.
 4. **Hines:** a White House digital-assets adviser who retained a reported one-third interest in a consulting firm receiving Tether payments while he worked on stablecoin legislation, followed by employment with Tether after leaving government.
 
-These are not interchangeable cases. The relevant evidence differs: ownership and payment records for Witkoff; ethics agreements, family trust documents, regulatory decisions and communications for Lutnick; and investment mandates, policy-advisory records and lobbying disclosures for Schwarzman.
+These are not interchangeable cases, and the fact that both the Witkoff and Hines profiles involve Tether does not by itself establish coordination between them. The relevant evidence differs: ownership and payment records for Witkoff; ethics agreements, family trust documents, regulatory decisions and communications for Lutnick; investment mandates, policy-advisory records and lobbying disclosures for Schwarzman; and corporate ownership records, financial disclosures, payment trails, communications, employment negotiations and ethics filings for Hines.
 
 The central research standard remains unchanged: distinguish ownership from assets under management; commitments from money actually deployed; family control from an individual's personal ownership; event participation from membership; and a potential conflict from proof of an improper exchange. Where a person or institution disputes an allegation, include the response. Where a source is an advocacy organisation, identify it as such. Where a question remains unanswered, preserve it as an open research question rather than filling the gap with speculation.
 
