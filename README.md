@@ -8,9 +8,9 @@
 
 ---
 
-## Featured public commentary — Globalist Scumbag Elites
+## Featured public investigation — Globalist Scumbag Elites
 
-A polemical commentary examining economic independence, compulsory dependence, concentrated institutional power, and the World Economic Forum's Forum of Young Global Leaders. It preserves the originating discussion and includes source corrections distinguishing documented membership from unverified claims about influence.
+A continuing, evidence-based investigation into concentrated economic and political power, elite networks, global capital, sovereign wealth, political access, and the growing connections between finance, technology, and diplomacy. It examines documented relationships and institutional overlaps while distinguishing verified facts from inference, disputed reporting, and allegations that the available evidence does not establish. The article is grounded in the UARPF–BAII principle of mutual protection, mutual respect, and shared advancement, and asks who benefits, who holds power, and who remains accountable.
 
 **[READ: GLOBALIST SCUMBAG ELITES →](commentary/GLOBALIST_SCUMBAG_ELITES.md)** · [Satirical Statements & Commentary collection](commentary/README.md)
 
