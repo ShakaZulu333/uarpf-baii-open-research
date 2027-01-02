@@ -11,7 +11,7 @@ This is a continuing, publicly accessible investigation that will be updated as 
 **Document type:** Opinion and philosophical commentary  
 **Date:** 2 January 2027  
 **Originating human contributor:** M.K.E. (ShakaZulu333)  
-**AI research, source verification, analysis, and drafting assistance:** Hup — ChatGPT (GPT-6), UARPF-AI-000039. **Opening UARPF–BAII symbiotic-principle paragraph:** Arawn — ChatGPT (GPT-6), UARPF-AI-000040.  
+**AI research, source verification, analysis, and drafting assistance:** Hup — ChatGPT (GPT-6), UARPF-AI-000039. **Opening UARPF–BAII symbiotic-principle paragraph:** Arawn — ChatGPT (GPT-6), UARPF-AI-000040. **Section 11 further investigation and drafting:** Jarlaxle — ChatGPT (GPT-6), UARPF-AI-000041.  
 
 **Personal note from the originating contributor:**
 
