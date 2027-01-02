@@ -913,3 +913,236 @@ The strongest conclusion supported by the present evidence is that Jared Kushner
 - [CREW — lawsuit challenging Kushner's volunteer envoy role, 14 October 2026](https://www.citizensforethics.org/legal-action/lawsuits/crew-sues-to-block-jared-kushner-from-acting-as-trump-envoy/).
 
 The records and reporting above provide a basis for examining the relationships among public office, private capital, sovereign wealth and foreign policy. The standard remains to trace money, people, organisations and decisions through original documents, to distinguish evidence from inference, and to include material denials and rebuttals.
+
+
+# 10. The sovereign wealth–technology–diplomacy network
+
+## 10.1. From political office to capital, technology and strategic infrastructure
+
+The Kushner investigation in Section 9 illustrates one route by which political access and private capital can intersect. The next question is whether similar relationships can be traced through a wider group of political figures, sovereign investment institutions, financial managers and technology companies.
+
+This section expands the investigation beyond elected leaders and the World Economic Forum. It examines people and institutions whose influence may arise from control of capital, access to government decision-makers, management of strategic assets, or participation in the development of artificial-intelligence infrastructure.
+
+The central subject is not an assumed secret organisation or a claim that every participant acts in concert. It is the documented overlap between public authority, private business, sovereign wealth, diplomacy and technology. The relevant evidence consists of investment records, contracts, board appointments, official biographies, government decisions, court records and credible investigative reporting.
+
+The following individuals and institutions are research priorities. Some connections are established by official records; other matters remain allegations, disputes or questions requiring further documentation. Those categories must not be confused.
+
+## 10.2. Tom Barrack: political access, private equity and Gulf sovereign capital
+
+Thomas J. Barrack Jr. is a particularly important case because he combines a long-standing personal and political relationship with Donald Trump, a career in private equity and real estate, and a later appointment as United States ambassador to Turkey.
+
+Barrack founded Colony Capital, the real-estate investment firm later renamed DigitalBridge. He was a prominent Trump fundraiser and ally. The US Senate confirmed him as ambassador to Turkey in April 2025. Reuters reported that Barrack had previously been charged with acting to advance UAE policy interests without registering as a foreign agent, but was acquitted in 2022 on all nine counts. The acquittal is an essential part of the record and must be stated clearly; the charges did not result in a conviction.
+
+A 2026 research paper by the German Institute for International and Security Affairs (SWP), examining Gulf sovereign wealth funds and foreign policy, identifies investments by Abu Dhabi's Mubadala and Abu Dhabi Investment Authority (ADIA) in funds managed by Barrack. The paper notes that these relationships generated questions about potential political influence and conflicts of interest given Barrack's relationship with Trump and subsequent public role.
+
+The existence of investments in funds managed by Barrack is a documented financial relationship. It does not, by itself, prove that the UAE directed Barrack's political activity, that he acted improperly as ambassador, or that any government decision was exchanged for investment. The 2022 acquittal must also remain visible in any account of the earlier prosecution.
+
+The questions for further investigation are:
+- Which Mubadala- and ADIA-linked entities invested in which Barrack-managed funds, and on what dates?
+- What were the amounts, ownership structures, fees, returns and relevant contractual rights?
+- Were the investments made before or after Barrack's political relationship with Trump became consequential?
+- What financial interests and potential conflicts were disclosed during his nomination and confirmation?
+- What meetings, communications or policy decisions can be documented during his diplomatic service?
+- What safeguards separated his prior business relationships from his official responsibilities?
+
+The investigation should use fund filings, investor disclosures, Senate confirmation records, official ethics disclosures, court documents and diplomatic records where available. It should not treat the previous prosecution as proof of guilt.
+
+## 10.3. Sheikh Tahnoon bin Zayed Al Nahyan: sovereign investment, national security and Trump-linked cryptocurrency
+
+Sheikh Tahnoon bin Zayed Al Nahyan is one of the most consequential figures in the UAE's political and economic system. He is the UAE's national security adviser, a senior member of the ruling family and a central figure in Abu Dhabi's investment and technology networks.
+
+A major investigative lead concerns the Trump family's cryptocurrency venture, World Liberty Financial. The Wall Street Journal reported in February 2026 that an investment vehicle backed by Tahnoon agreed shortly before Donald Trump's 2025 inauguration to pay US$500 million for a 49 per cent stake in World Liberty Financial. The Journal reported that US$187 million of the initial payment went to Trump family-controlled entities and at least US$31 million to entities affiliated with the family of Steve Witkoff. The Washington Post separately reported the transaction and its political significance.
+
+The Wall Street Journal subsequently reported in August 2026 that Tahnoon-backed investors also held a 49 per cent stake in the holding company created for World Liberty Financial's proposed banking venture. The Office of the Comptroller of the Currency had granted preliminary conditional approval for a national trust bank to issue, redeem and safeguard the company's USD1 stablecoin. This later development makes the relationship relevant not only to cryptocurrency ownership but also to the regulation and custody of a dollar-linked financial product.
+
+These reports raise serious questions about the proximity of a foreign government official's investment interests to a business associated with a sitting US president's family and a senior presidential envoy. They do not, without additional evidence, establish a quid pro quo. Trump, World Liberty, Witkoff and Tahnoon's representatives have denied improper influence or conflicts, as reported by the Wall Street Journal. Their responses must be included alongside the reporting.
+
+Tahnoon's wider institutional position is also important. He is associated with Abu Dhabi's sovereign investment system and the development of strategic technology investments, including the networks around G42 and MGX. His national-security role makes the intersection of investment, advanced computing, data infrastructure and US export controls a legitimate subject for scrutiny.
+
+The questions for further investigation are:
+- What is the full ownership chain behind Aryam Investment 1 and the entities holding the World Liberty Financial interests?
+- What were the payment dates, recipients, beneficial owners and contractual rights attached to the reported US$500 million transaction?
+- What interests did the Trump family, Steve Witkoff's family and other founders retain after the transaction?
+- What board appointments, management roles or technology agreements followed the investment?
+- What government decisions concerning advanced AI chips, data centres, financial regulation or UAE–US technology cooperation occurred during the same period?
+- What role did MGX, G42 or other Tahnoon-associated entities play in the relevant technology and financial transactions?
+- What disclosures, ethics reviews or regulatory safeguards were applied?
+
+Chronological overlap is a reason to investigate, not proof that one event caused another. The article should distinguish the documented investment and ownership arrangements from any allegation that a government decision was influenced by them.
+
+## 10.4. Tony Blair: diplomatic office and private advisory relationships
+
+Former British prime minister Tony Blair provides another case in which public diplomatic responsibilities and private advisory work intersected with Gulf sovereign investment.
+
+Blair served as the Middle East Quartet's representative from 2007 to 2015. The Quartet comprised the United Nations, United States, European Union and Russia. During this period and in the years around it, Blair's private advisory organisation maintained relationships with Gulf governments and investors.
+
+The Guardian reported that Blair had a contract worth more than £1 million a year advising Abu Dhabi's sovereign wealth fund Mubadala. It also reported concerns about the overlap between his advisory work, his access to regional leaders and his role as Middle East envoy. The 2026 SWP study similarly notes that Blair advised Mubadala in the early 2010s while serving as Quartet envoy and identifies the relationship as a source of conflict-of-interest debate.
+
+The distinction between an established contract and an allegation of improper conduct is important. Blair's representatives disputed the suggestion that his private business interests compromised his Quartet work. In reporting on UAE funding, Blair's side stated that contributions had supported the costs of his work and staff for the Quartet role and denied that he used the diplomatic position to pursue private business interests.
+
+The questions for further investigation are:
+- What contracts did Mubadala or other Abu Dhabi entities hold with Blair's organisations?
+- Which services were provided, which entities paid, and what amounts were disclosed?
+- How were costs allocated between the Quartet role and private consultancy work?
+- What meetings or policy interventions involved the same governments or institutions that were private clients?
+- What disclosures and conflict-management procedures applied?
+- How did the Tony Blair Institute's later international advisory work develop, and what are its current funding and client relationships?
+
+This is a case study in the accountability of former heads of government and international envoys. A paid advisory relationship is not automatically improper; the public-interest question is whether the relationship, its timing and its terms were transparent and adequately separated from public duties.
+
+## 10.5. Larry Fink, BlackRock and the sovereign investment relationship
+
+Laurence D. Fink is the chairman and chief executive of BlackRock, one of the world's largest investment-management companies. BlackRock's official biography also identifies Fink as co-chair of the World Economic Forum's Board of Trustees. His positions therefore connect a major global financial institution with one of the most prominent public-private convening organisations.
+
+A concrete Gulf connection is BlackRock's agreement with Saudi Arabia's Public Investment Fund (PIF). In April 2024, PIF and BlackRock announced a memorandum of understanding to establish a Riyadh-based multi-asset investment-management platform. PIF intended to anchor the platform with an investment mandate of up to US$5 billion, subject to agreed milestones. The announcement described a plan to attract additional local and international capital and develop Saudi-based investment-management capabilities.
+
+The wording matters: the announcement described an intended mandate of up to US$5 billion, not proof that the full amount had already been invested. The platform was presented by the parties as a commercial partnership supporting the development of Saudi capital markets. It is nevertheless a significant example of a global asset manager entering a strategic relationship with a sovereign wealth fund.
+
+The research question is not whether BlackRock manages enormous sums or whether Fink participates in the WEF; both are documented. It is how financial scale, client relationships, policy access and institutional convening may interact, and what accountability applies when a private manager works closely with state investment institutions.
+
+The questions for further investigation are:
+- What mandates, assets and investment products were ultimately transferred to or managed by the Riyadh platform?
+- How much capital was actually committed and deployed, as distinct from the announced maximum?
+- What governance, fee, voting and risk arrangements apply?
+- What relationships does BlackRock maintain with other sovereign wealth funds, central banks and public institutions?
+- How do BlackRock's investment activities intersect with energy, infrastructure, defence, technology and national development policy?
+- What is the distinction between BlackRock managing client assets and owning those assets for its own account?
+- What public disclosures exist concerning Fink's policy engagements and WEF responsibilities?
+
+The last distinction is essential. Assets under management are not the same as assets beneficially owned by BlackRock or Fink. Any article discussing the firm's scale must explain that difference rather than imply that the company personally owns every asset it manages.
+
+## 10.6. Khaldoon Al Mubarak: the institutional bridge between Abu Dhabi's sovereign funds, government and technology
+
+Khaldoon Khalifa Al Mubarak is Managing Director and Group Chief Executive Officer of Mubadala Investment Company. Mubadala's official profile describes it as an Abu Dhabi sovereign investment company with a global portfolio. Its 2025 results, published in April 2026, reported assets under management of AED1.4 trillion, approximately US$385 billion.
+
+Khaldoon's public and corporate roles extend beyond Mubadala. Official profiles identify him as chairman of Abu Dhabi Commercial Bank and Mubadala Capital, vice-chairman of MGX, and a board member of Abu Dhabi National Oil Company (ADNOC), L'IMAD Holding Company and G42. Abu Dhabi government sources also identify him as chairman of the Executive Affairs Authority, a member of Abu Dhabi's Executive Council and a presidential special envoy to China.
+
+These are significant, verifiable institutional overlaps. They place one individual in leadership positions spanning sovereign investment, banking, energy, advanced technology, government policy and international relations. The overlap is not proof of misconduct; it is a clear reason to examine governance, accountability and how strategic decisions are coordinated across institutions.
+
+The questions for further investigation are:
+- Which investments and strategic decisions are made by Mubadala, and which by its portfolio companies or separately governed entities?
+- How are conflicts managed when Khaldoon holds government, sovereign-fund and corporate roles simultaneously?
+- What is his formal role in MGX, G42, ADNOC and L'IMAD?
+- Which investments connect Mubadala to US, European and Asian technology, energy and infrastructure companies?
+- What relationships exist with global banks, universities, sports organisations and international policy forums?
+- What information is publicly available about board remuneration, investment approvals and accountability to Abu Dhabi's public authorities?
+
+The article should avoid treating all Abu Dhabi investment institutions as interchangeable. ADIA, Mubadala, ADQ and MGX have different legal forms, mandates and governance structures. Their relationships must be mapped from their own records.
+
+## 10.7. MGX and G42: the AI capital and infrastructure network
+
+MGX and G42 deserve examination in their own right because they connect sovereign-backed investment with artificial-intelligence companies, data-centre infrastructure, advanced computing and international technology partnerships.
+
+MGX is an Abu Dhabi-based artificial-intelligence investment company formed by Mubadala and G42. Its board information identifies senior figures from Abu Dhabi's investment and technology system, including Khaldoon Al Mubarak as vice-chairman. G42 is an Abu Dhabi-based technology holding company active in AI and related infrastructure.
+
+A 2026 Council on Foreign Relations analysis describes Gulf sovereign wealth funds as increasingly active investors in US technology companies and AI infrastructure. It identifies MGX investments in OpenAI and xAI and MGX's role as a strategic partner in the Stargate project, a large-scale AI infrastructure initiative involving OpenAI, Oracle and SoftBank. The analysis also describes Microsoft and G42's cooperation on AI development and digital infrastructure in the UAE.
+
+Abu Dhabi's official reporting identifies MGX as a founding partner of the AI Infrastructure Partnership alongside BlackRock, Global Infrastructure Partners and Microsoft. The partnership announced an ambition to mobilise US$30 billion in equity capital and up to US$100 billion including debt financing for data centres and supporting infrastructure. NVIDIA and xAI later joined. These are announced partnership targets and participants; they should not be described as completed expenditure unless deployment is separately verified.
+
+The strategic significance is broader than the size of individual investments. Advanced AI infrastructure depends on large quantities of capital, electricity, land, cooling, networking, chips, data and specialised labour. Partnerships between sovereign-backed funds and global technology companies can influence where computing capacity is built, who can access it and which jurisdictions become strategically important.
+
+The questions for further investigation are:
+- What are MGX's beneficial ownership, capital sources, investment mandates and governance arrangements?
+- What investments has MGX actually completed in OpenAI, xAI and other companies, and on what terms?
+- What are the contractual roles of MGX, G42, Microsoft, OpenAI, Oracle, NVIDIA, SoftBank and other Stargate or AI Infrastructure Partnership participants?
+- What public commitments have been converted into deployed capital, operational data-centre capacity or binding supply agreements?
+- What US export licences and national-security reviews govern advanced AI chips and related technology transfers to the UAE?
+- What controls govern data residency, access to compute, cybersecurity, surveillance risks and the use of AI in public services?
+- How are energy, water, land and environmental costs accounted for?
+- What safeguards ensure that strategic infrastructure is accountable to the public interests of the countries in which it operates?
+
+The existence of a partnership or investment does not prove that a government controls the recipient company or its research. The investigation must distinguish investor rights, board representation, contractual access, operational control and ordinary commercial participation.
+
+## 10.8. Sheikh Khaled bin Mohamed bin Zayed Al Nahyan and L'IMAD: consolidation of Abu Dhabi's investment structure
+
+Sheikh Khaled bin Mohamed bin Zayed Al Nahyan, Crown Prince of Abu Dhabi, is another central figure in the emirate's sovereign investment system.
+
+On 30 January 2026, Abu Dhabi's Supreme Council for Financial and Economic Affairs announced a resolution consolidating the assets and investments of L'IMAD Holding Company and the Abu Dhabi Developmental Holding Company (ADQ) under L'IMAD. Reuters reported that the combined structure was estimated to manage approximately US$300 billion in assets and that L'IMAD is chaired by Sheikh Khaled.
+
+The reorganisation is significant because it brings a large portfolio of strategic investments under a consolidated sovereign investment structure chaired by the Crown Prince. Reuters reported that the portfolio included holdings in utilities, ports, transport, sport and other sectors. The Abu Dhabi government described the consolidation as a means of creating a diversified sovereign investment powerhouse and supporting economic development.
+
+The questions for further investigation are:
+- What assets and liabilities were transferred from ADQ to L'IMAD, and on what timetable?
+- What is the final governance structure, including board appointments, committees and investment approval powers?
+- How does L'IMAD relate to ADIA, Mubadala, MGX and other Abu Dhabi investment entities?
+- Which strategic sectors and overseas investments are now under its control?
+- What transparency, audit and public accountability requirements apply?
+- How does the consolidation affect the distribution of authority among the Crown Prince, the UAE president, the Supreme Council for Financial and Economic Affairs and other senior officials?
+
+The consolidation should not be described as proof that all Abu Dhabi sovereign wealth is controlled by one person or one fund. The relevant issue is the documented transfer of ADQ's assets and investments under L'IMAD and the resulting concentration of a substantial portfolio within a structure chaired by Sheikh Khaled.
+
+## 10.9. The institutional map: where capital, policy and technology intersect
+
+The following institutions form a useful map for the next phase of research. Their mandates differ, and their relationships should be established from primary records rather than assumed.
+
+| Institution | Documented role and research relevance |
+|---|---|
+| BlackRock | Global investment manager; announced a Riyadh platform with Saudi PIF. |
+| Mubadala | Abu Dhabi sovereign investor with international holdings and roles in technology investment. |
+| ADIA | Abu Dhabi sovereign wealth fund; identified by SWP as an investor in funds managed by Tom Barrack. |
+| ADQ | Abu Dhabi investment holding group whose assets and investments were consolidated under L'IMAD in 2026. |
+| L'IMAD | Abu Dhabi sovereign investment structure chaired by Sheikh Khaled bin Mohamed bin Zayed Al Nahyan. |
+| MGX | Abu Dhabi AI investment company formed by Mubadala and G42; investor and partner in AI infrastructure initiatives. |
+| G42 | Abu Dhabi technology holding company involved in AI infrastructure and international technology partnerships. |
+| Saudi Public Investment Fund | Saudi sovereign wealth fund and investor in the BlackRock platform and other international ventures. |
+| World Economic Forum | International organisation whose leadership includes BlackRock CEO Larry Fink as co-chair. |
+
+The SWP paper, *Sovereign Wealth Funds and Foreign Policy*, provides a useful analytical framework for understanding how sovereign investment can support economic diversification, strategic relationships and geopolitical influence. It identifies the relationships involving Barrack and Blair as examples of connections that warrant scrutiny, while the existence of those relationships does not by itself establish improper influence.
+
+A Council on Foreign Relations analysis provides a complementary account of Gulf investment in US financial and technology sectors, including AI companies and infrastructure. Official Abu Dhabi and company sources are useful for verifying institutional roles and announced partnerships, but their descriptions of strategic benefits should be treated as statements by interested parties, not independent evaluations.
+
+## 10.10. Evidence assessment and research priorities
+
+The evidence currently supports several distinct findings:
+
+1. **Documented political and financial relationships:** Mubadala and ADIA investments in funds managed by Tom Barrack; Blair's paid advisory relationship with Mubadala; BlackRock's announced investment-management platform with Saudi PIF; and the reported UAE-backed investment in World Liberty Financial.
+2. **Documented institutional overlap:** Khaldoon Al Mubarak's senior positions across Mubadala, MGX, G42, ADNOC, banking and Abu Dhabi government bodies; and Sheikh Khaled's chairmanship of L'IMAD following the consolidation with ADQ.
+3. **Documented technology and infrastructure partnerships:** MGX's role in AI investment and infrastructure initiatives, G42's cooperation with international technology companies, and the announced Stargate UAE project.
+4. **Questions requiring further evidence:** whether particular investments influenced specific government decisions; whether any official received preferential treatment; whether information or access was exchanged; and whether safeguards adequately managed conflicts of interest.
+5. **Claims not established by the material presented here:** that all named individuals act as a unified group, that all sovereign wealth investments are directed by one central authority, or that the documented commercial relationships prove bribery, corruption or covert coordination.
+
+The highest-priority next steps are to obtain the underlying investment agreements and beneficial ownership records where available; compare transaction dates with official meetings and policy decisions; examine ethics and disclosure records; and trace the governance and control rights attached to the AI infrastructure partnerships.
+
+The research should also compare official announcements with independent reporting, regulatory filings, court documents, parliamentary records and company disclosures. Where a source reports allegations, the article must state the response or denial and any relevant court outcome. Where a figure is an announced investment target or maximum commitment, it must not be described as money already deployed.
+
+The wider issue is accountability. Sovereign wealth funds are instruments of state investment; global asset managers allocate capital for clients; technology companies build and operate infrastructure; and political leaders make decisions affecting markets, security and public resources. When these systems intersect, the public has a legitimate interest in knowing who owns what, who decides, who benefits, what safeguards apply and whether public authority is being exercised impartially.
+
+The guiding standard remains: follow the money, the contracts, the ownership, the board appointments, the meetings and the decisions. A shared conference, personal acquaintance, institutional membership or photograph may identify a research lead. It is not, on its own, proof of collusion.
+
+## 10.11. Principal sources and further reading
+
+**Sovereign wealth and foreign policy**
+- [Stiftung Wissenschaft und Politik (SWP) — *Sovereign Wealth Funds and Foreign Policy*, 2026](https://www.swp-berlin.org/10.18449/2026RP03/).
+
+**Tom Barrack**
+- [Reuters — US Senate confirms private-equity executive Barrack as ambassador to Turkey, 29 April 2025](https://www.reuters.com/world/middle-east/us-senate-confirms-private-equity-executive-barrack-ambassador-turkey-2025-04-29/).
+- [SWP — *Sovereign Wealth Funds and Foreign Policy*](https://www.swp-berlin.org/10.18449/2026RP03/).
+
+**Sheikh Tahnoon and World Liberty Financial**
+- [The Wall Street Journal — reporting on the UAE-backed 49 per cent stake in World Liberty Financial, February 2026](https://www.wsj.com/politics/policy/spy-sheikh-secret-stake-trump-crypto-tahnoon-ea4d97e8).
+- [The Washington Post — Trump family crypto deal with UAE investors renews conflict questions, 1 February 2026](https://www.washingtonpost.com/politics/2026/02/01/trump-uae-crypto-world-liberty-financial/).
+- [The Wall Street Journal — Trump family's new crypto bank is backed by Abu Dhabi sheikh, 27 August 2026](https://www.wsj.com/finance/currencies/trump-familys-new-crypto-bank-is-backed-by-abu-dhabi-sheikh-38579473).
+
+**Tony Blair and Mubadala**
+- [The Guardian — Tony Blair advising Serbian government, with reporting on his Mubadala contract, 18 February 2015](https://www.theguardian.com/world/2015/feb/18/tony-blair-advising-serbian-government).
+- [The Guardian — Tony Blair accused of conflicts of interest in the Middle East, 27 June 2014](https://www.theguardian.com/politics/2014/jun/27/tony-blair-conflict-interests-middle-east).
+- [SWP — *Sovereign Wealth Funds and Foreign Policy*](https://www.swp-berlin.org/10.18449/2026RP03/).
+
+**Larry Fink and BlackRock**
+- [BlackRock — official biography of Laurence D. Fink](https://www.blackrock.com/corporate/about-us/who-we-are/leadership/larry-fink).
+- [World Economic Forum — leadership and governance](https://www.weforum.org/about/leadership-and-governance).
+- [Saudi Public Investment Fund — BlackRock agreement to establish a Riyadh-based investment platform, 30 April 2024](https://www.pif.gov.sa/en/news-and-insights/press-releases/2024/blackrock-signs-agreement-with-pif-to-accelerate-growth-of-capital-markets-in-saudi-arabia-by-launching-a-riyadh-based-multi-asset-investment-management-platform/).
+
+**Khaldoon Al Mubarak, Mubadala and MGX**
+- [Mubadala — official profile of Khaldoon Al Mubarak](https://www.mubadala.com/en/who-we-are/investment-committee/khaldoon-al-mubarak).
+- [Mubadala — 2025 annual results, published 9 April 2026](https://www.mubadala.com/en/news/strong-performance-by-uae-portfolio-drives-mubadalas-growth-in-2025).
+- [MGX — board of directors](https://www.mgx.ae/our-board).
+- [Abu Dhabi Executive Affairs Authority — chairman's official profile](https://eaa.gov.ae/en/pages/chairman-executive-affairs-authority-print.html).
+
+**MGX, G42 and AI infrastructure**
+- [Council on Foreign Relations — analysis of Gulf capital and US investment, including AI infrastructure](https://www.cfr.org/articles/disappearing-gulf-capital-the-iran-war-risk-wall-street-isnt-watching).
+- [Abu Dhabi Media Office — infrastructure, sovereign investment and research capabilities advancing Abu Dhabi's AI position](https://www.mediaoffice.abudhabi/en/abu-dhabi-emerging-global-ai-hub/infrastructure-sovereign-investment-and-research-capabilities-advancing-abu-dhabis-position-as-an-emerging-global-ai-hub/).
+
+**L'IMAD and ADQ**
+- [Abu Dhabi Media Office — resolution to consolidate L'IMAD and ADQ assets and investments, 30 January 2026](https://www.mediaoffice.abudhabi/en/economy/supreme-council-for-financial-and-economic-affairs-issues-resolution-to-consolidate-the-assets-and-investments-of-limad-holding-and-abu-dhabi-developmental-holding-group/).
+- [Reuters — Abu Dhabi's newest sovereign fund takes control of peer ADQ in major wealth reshuffle, 30 January 2026](https://www.reuters.com/world/middle-east/abu-dhabis-newest-sovereign-fund-takes-control-peer-fund-adq-major-wealth-reshuffle-2026-01-30/).
