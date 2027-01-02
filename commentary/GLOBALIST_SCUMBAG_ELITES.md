@@ -1152,3 +1152,142 @@ The guiding standard remains: follow the money, the contracts, the ownership, th
 **L'IMAD and ADQ**
 - [Abu Dhabi Media Office — resolution to consolidate L'IMAD and ADQ assets and investments, 30 January 2026](https://www.mediaoffice.abudhabi/en/economy/supreme-council-for-financial-and-economic-affairs-issues-resolution-to-consolidate-the-assets-and-investments-of-limad-holding-and-abu-dhabi-developmental-holding-group/).
 - [Reuters — Abu Dhabi's newest sovereign fund takes control of peer ADQ in major wealth reshuffle, 30 January 2026](https://www.reuters.com/world/middle-east/abu-dhabis-newest-sovereign-fund-takes-control-peer-fund-adq-major-wealth-reshuffle-2026-01-30/).
+
+
+---
+
+## 11. Further investigation: Steve Witkoff, Howard Lutnick and Stephen Schwarzman
+
+**Research update:** 2 January 2027
+
+This section follows three additional figures whose documented positions connect diplomacy, financial regulation, private investment, sovereign wealth and political access. The evidence warrants scrutiny, but it does not establish that the individuals belong to one coordinated organisation or that any particular transaction was criminal. Allegations are attributed to their sources; official records and responses are included.
+
+### 11.1. Steve Witkoff: diplomacy, World Liberty Financial and Emirati capital
+
+Steve Witkoff is a real-estate investor who became a senior Trump administration envoy while maintaining business relationships connected to World Liberty Financial (WLF), the cryptocurrency venture co-founded by the Trump and Witkoff families.
+
+The *Wall Street Journal* reported, based on company documents and people familiar with the transaction, that an investment vehicle backed by Sheikh Tahnoon bin Zayed Al Nahyan agreed shortly before Donald Trump's second inauguration to pay $500 million for a 49 per cent stake in WLF. The agreement was signed by Eric Trump. The Journal reported that $187 million of the initial payment was directed to Trump family entities and that at least $31 million was slated for entities affiliated with the Witkoff family.
+
+This connects directly to the Tahnoon and Abu Dhabi investment network examined in Section 10.3. Tahnoon is the UAE's national security adviser and oversees major state-linked investment and technology interests, including G42. The Journal reported that Tahnoon's interest in WLF overlapped with his efforts to secure access to advanced US AI chips and subsequent meetings with Trump administration officials. The sequence is significant, but it does not by itself prove that the investment purchased a policy decision.
+
+In November 2025, US senators Elizabeth Warren and Chris Murphy wrote to the administration questioning whether Witkoff had advocated for an advanced AI-chip export arrangement involving the UAE while a UAE-backed entity was investing $2 billion in WLF's stablecoin. They requested information about Witkoff's financial interests, ethics review and role in the export decision. Reuters reported that the White House and WLF denied a connection between the two deals. A person close to Witkoff said he was not involved in the AI-chip negotiations, although he had been briefed on them. Those denials belong in the record.
+
+A financial disclosure reported by ABC News in September 2026 adds another dimension. ABC reported that Witkoff received nearly $107 million in 2025 from a holding company affiliated with WLF. The disclosure did not identify how much of that amount came specifically from WLF or from the reported Tahnoon-backed investment. The White House said Witkoff had fully divested from WLF and that his earlier commercial activities were unrelated to his diplomatic work. WLF had previously said he was divesting and had no operational role or financial interest in its deals during that process.
+
+The $107 million figure must not be represented as money paid directly by Tahnoon, nor as the proven value of Witkoff's WLF interest. It is reported income from an affiliated holding company; the underlying breakdown requires further examination.
+
+Citizens for Responsibility and Ethics in Washington (CREW) separately sought government records concerning the travel and expenses of Witkoff and Jared Kushner. CREW noted that Witkoff was acting as a high-level foreign-policy negotiator while maintaining business relationships connected to WLF. Its request is an oversight action, not a finding of wrongdoing.
+
+**Questions requiring further investigation:**
+
+- What were the complete terms of the $500 million WLF share purchase, including the purchasing vehicle's beneficial owners, payment schedule, voting rights and board appointments?
+- Which Witkoff family entities received or were entitled to receive the reported $31 million, and what were the final amounts and dates?
+- What does the underlying 2025 financial disclosure say about the holding company that reported nearly $107 million in income?
+- When did Witkoff's divestiture become legally and economically effective, and what interests, if any, remained with family members or trusts?
+- What communications exist between Witkoff, Tahnoon, G42, WLF and US officials concerning AI-chip exports and stablecoins?
+- What ethics reviews, recusals or written waivers applied to Witkoff's official work?
+
+The strongest finding is the existence of a major foreign-backed investment in a company co-founded by the President's family and Witkoff, alongside Witkoff's diplomatic role and reported income from an affiliated holding company. The alleged exchange between investment and technology policy remains unproven and has been denied by the administration and the company.
+
+### 11.2. Howard Lutnick: Cantor Fitzgerald, family control and federal policy
+
+Howard Lutnick's case concerns the transition from a major financial-services business into a senior government role overseeing commerce, trade, export controls and industrial policy.
+
+Before becoming US Secretary of Commerce, Lutnick led Cantor Fitzgerald and held interests in related entities, including BGC Group and Newmark. His official ethics agreement required him to resign from specified positions and divest his interests. It also stated that he would not participate in particular matters affecting Cantor's financial interests before divestiture unless he first obtained a written waiver or qualified for an exemption.
+
+The official records give a more precise account than a simple claim that he either did or did not sell the business on time. The ethics agreement provided for sale agreements to be entered into within 90 days of confirmation, with completion following required regulatory approvals. Lutnick's Office of Government Ethics transaction report records that the relevant transactions were entered into on 16 May 2025 and consummated on 6 October 2025 after regulatory approvals. The report lists sales involving Cantor Fitzgerald, CF Group Management and BGC interests.
+
+The SEC filing by BGC Group provides further detail about where control went. It states that Lutnick completed his divestiture on 6 October 2025 and no longer had voting or dispositive power over BGC securities. It also records that the voting shares of CFGM, the managing general partner of Cantor, were transferred to trusts controlled by his son Brandon Lutnick. The filing describes Brandon as the controlling investment trustee under a family voting agreement. As of the 2025 annual-report disclosure, Brandon was reported as beneficially owning shares representing 75.2 per cent of BGC Group's total voting power. This is a statement about BGC Group's voting structure, not a claim that Brandon personally owns all of Cantor Fitzgerald.
+
+The distinction matters. The official record supports the conclusion that Howard Lutnick divested his own voting and economic interests under the disclosed arrangements, while control of important family business structures remained with his son and family trusts. It would be inaccurate to say that Lutnick retained the same ownership or voting rights after the completed divestiture. It is equally relevant to examine whether decisions taken by a government official can affect businesses still controlled by close family members.
+
+A December 2026 report by Democracy Defenders Fund and Platkin LLP alleges that Lutnick's policy decisions benefited Cantor Fitzgerald, its affiliates or clients. It identifies stablecoin regulation and Cantor's relationship with Tether; federal support for critical-minerals and mining projects; export controls affecting data-centre projects; and changes at the US Patent and Trademark Office that could affect a patent naming Lutnick as a co-inventor. The report also raises questions about family trusts and communications between Cantor and Commerce Department officials. These are claims and investigative arguments made by an advocacy organisation and its legal partner, not judicial findings. Each alleged policy-to-beneficiary link requires independent verification.
+
+The Senate Banking Committee held an oversight hearing with Lutnick on 17 December 2026. In his testimony, Lutnick said that he had divested in accordance with ethics requirements and denied discussing Cantor business with his sons. He disputed claims that Commerce had already paid money to USA Rare Earth, describing the proposed $1.6 billion arrangement as conditional on the company meeting milestones. Senator Elizabeth Warren's opening statement set out allegations concerning Nvidia, export controls and Cantor's financial relationships. Those allegations and Lutnick's responses should be read alongside the hearing record rather than treated as established conclusions.
+
+**Questions requiring further investigation:**
+
+- What are the full terms of the Lutnick family voting and transfer agreements, and what rights do the family trusts retain?
+- Which Cantor affiliates and clients have received federal contracts, financing, regulatory relief or other government decisions since Lutnick took office?
+- For each alleged benefit, what was Lutnick's actual role, which officials made the final decision, and what ethics waiver or recusal applied?
+- What communications occurred between Commerce officials, Cantor, BGC, Tether, USA Rare Earth and the other named companies?
+- What are the conditions, milestones and actual disbursements associated with federal mining and critical-minerals arrangements?
+- Did the Patent and Trademark Office changes affect the specific patent or litigation identified by the report, and what independent review was available?
+
+The verified facts are that Lutnick held major interests before entering government, signed an ethics agreement, completed the disclosed divestiture after regulatory approvals, and transferred specified voting interests to trusts controlled by his son. The broader allegations that his policy decisions improperly benefited family businesses or clients require transaction-level evidence and a fair account of his denials.
+
+### 11.3. Stephen Schwarzman: Blackstone, Saudi sovereign capital and White House access
+
+Stephen Schwarzman is chairman, chief executive and co-founder of Blackstone. Blackstone's own biography reports that the firm had nearly $1.4 trillion in assets under management as of 30 September 2026. These are client assets managed by the firm, not money personally owned by Schwarzman or Blackstone. Blackstone states that its institutional clients include sovereign wealth funds, pension systems, endowments and insurance companies.
+
+Schwarzman's institutional connections are also documented by Blackstone itself. The company's biography lists him as a member of the Council on Foreign Relations, the Business Council, the Business Roundtable and the World Economic Forum's International Business Council. These are disclosed affiliations. Membership does not establish that every member shares the same political programme or acts in coordination with others.
+
+A particularly important financial relationship is Blackstone's infrastructure partnership with Saudi Arabia's Public Investment Fund (PIF). In May 2017, Blackstone and PIF announced a planned infrastructure investment vehicle with an anchor commitment of up to $20 billion from PIF. The stated plan was to raise $40 billion in equity commitments and, with additional debt financing, invest more than $100 billion in infrastructure projects, principally in the United States. Blackstone announced in July 2019 that the first fundraising phase for Blackstone Infrastructure Partners had closed with $14 billion in total commitments. The firm described the vehicle as having been formed with a $20 billion long-term matching anchor commitment from PIF.
+
+The figures must not be conflated. The $20 billion was the announced long-term anchor commitment; the $14 billion was the total commitment at the first fundraising close in 2019. Neither figure means that $20 billion had already been spent on completed projects. The partnership is nevertheless a substantial example of Saudi sovereign capital helping establish and support a major US infrastructure investment platform.
+
+Schwarzman also occupied a formal political-advisory role during Trump's first transition. In December 2016, the president-elect announced that Schwarzman would chair the President's Strategic and Policy Forum. The announcement said that the group would meet frequently with the President and provide direct input on how government policy affected economic growth, employment and productivity. Its listed members included Jamie Dimon of JPMorgan Chase, Larry Fink of BlackRock, Mary Barra of General Motors, Bob Iger of Disney and Bayo Ogunlesi of Global Infrastructure Partners, alongside other corporate leaders.
+
+This is a direct, documented channel between major corporate executives and the incoming president. It does not prove that the forum dictated policy or that every member obtained a private benefit. It does establish that a selected group of business leaders was formally invited to provide advice to the President outside the ordinary process of public elections and legislative representation. The composition, access and policy discussions of such a body are legitimate subjects for scrutiny.
+
+In May 2024, Schwarzman publicly announced his support for Trump's presidential campaign and said he planned to donate to Trump and Republican Senate candidates. Axios reported that his support also gave Trump access to a donor network Schwarzman had cultivated. This is a documented political-finance relationship, distinct from Blackstone's commercial dealings with sovereign wealth funds.
+
+**Questions requiring further investigation:**
+
+- What was the actual amount and timing of PIF capital called, committed and deployed through Blackstone Infrastructure Partners?
+- Which infrastructure assets and projects received investment, who owns them, and what public or private returns were generated?
+- What other sovereign wealth funds are major Blackstone investors, and through which funds or mandates?
+- What lobbying, policy consultations and government meetings have involved Blackstone and its portfolio companies?
+- What advice did the President's Strategic and Policy Forum provide, and are records of its meetings, recommendations or follow-up decisions available?
+- How should the public distinguish ordinary investment management for sovereign clients from the political influence that can arise when the same executives have privileged access to government?
+
+The evidence establishes a significant intersection of private capital, sovereign investment and political access. It does not establish that Schwarzman or Blackstone acted improperly. The next step is to follow actual investment mandates, government decisions, lobbying records and meeting documents.
+
+### 11.4. Additional names emerging from the documented policy-advisory network
+
+The 2016 Strategic and Policy Forum roster provides a verified starting point for further individual research. In addition to Schwarzman, it included:
+
+- **Jamie Dimon**, then chairman and chief executive of JPMorgan Chase.
+- **Bayo Ogunlesi**, then chairman and managing partner of Global Infrastructure Partners.
+- **Mary Barra**, chairman and chief executive of General Motors.
+- **Bob Iger**, then chairman and chief executive of The Walt Disney Company.
+- **Larry Fink**, chairman and chief executive of BlackRock, already examined in Section 10.5.
+
+Their inclusion establishes membership in the announced advisory forum and access to a formal business-to-presidency consultation channel. It does not establish misconduct, a shared agenda or control over government policy. These individuals should be investigated separately through company disclosures, government meeting records, lobbying filings, investment relationships and documented policy outcomes. One person's conduct or interests must not be attributed to another.
+
+### 11.5. Evidence assessment and next research priorities
+
+The three profiles reveal different mechanisms through which private and public power can intersect:
+
+1. **Witkoff:** a diplomatic envoy's financial relationship with a cryptocurrency venture co-founded with the President's family, alongside a major investment backed by a foreign government figure and a disputed question about the relationship between investment and technology policy.
+2. **Lutnick:** a former financial-services executive's transition into a regulatory and industrial-policy role, a documented divestiture into family-controlled structures, and allegations that later policy decisions benefited businesses connected to those structures or their clients.
+3. **Schwarzman:** a global investment manager's sovereign-wealth partnerships, disclosed membership in international business forums, formal leadership of a presidential advisory forum and publicly declared political support.
+
+These are not interchangeable cases. The relevant evidence differs: ownership and payment records for Witkoff; ethics agreements, family trust documents, regulatory decisions and communications for Lutnick; and investment mandates, policy-advisory records and lobbying disclosures for Schwarzman.
+
+The central research standard remains unchanged: distinguish ownership from assets under management; commitments from money actually deployed; family control from an individual's personal ownership; event participation from membership; and a potential conflict from proof of an improper exchange. Where a person or institution disputes an allegation, include the response. Where a source is an advocacy organisation, identify it as such. Where a question remains unanswered, preserve it as an open research question rather than filling the gap with speculation.
+
+### 11.6. Principal sources and documents
+
+**Steve Witkoff and World Liberty Financial**
+- [The Wall Street Journal — “Spy Sheikh” bought secret stake in Trump company](https://www.wsj.com/politics/policy/spy-sheikh-secret-stake-trump-crypto-tahnoon-ea4d97e8).
+- [Reuters — Senators press Trump administration over envoy's possible financial conflicts, 18 November 2025](https://www.reuters.com/world/us/senators-press-trump-administration-over-envoys-possible-financial-conflicts-2025-11-18/).
+- [ABC News — Steve Witkoff earned nearly $107 million from Trump-affiliated crypto venture, disclosures show, 9 September 2026](https://abcnews.com/US/steve-witkoff-earned-107m-trump-affiliated-crypto-venture/story?id=136307300).
+- [CREW — FOIA requests concerning taxpayer costs and business ties of Special Envoys Kushner and Witkoff, 14 October 2026](https://www.citizensforethics.org/reports-investigations/foia-requests/crew-requests-records-on-taxpayer-costs-of-international-travel-for-special-envoys-jared-kushner-and-steve-witkoff/).
+
+**Howard Lutnick and Cantor Fitzgerald**
+- [US Office of Government Ethics — Howard Lutnick ethics agreement, January 2025](https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/436440318CFB67BE85258C1C003219C1/%24FILE/Lutnick%2C%20Howard%20%20finalEA.pdf).
+- [US Office of Government Ethics — Howard Lutnick periodic transaction report, filed 5 November 2025](https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/8C12E5475578E84385258D5C00345940/%24FILE/Howard-Lutnick-11.05.2025-278T.pdf).
+- [SEC — BGC Group 2025 Form 10-K, including Lutnick divestiture and family voting arrangements](https://www.sec.gov/Archives/edgar/data/1094831/000162828026013162/bgcg-20251231.htm).
+- [Democracy Defenders Fund and Platkin LLP — *Lutnick: Financial Interests and Family Ties*, 14 December 2026](https://www.democracydefenders.org/resource/lutnick-financial-interests-and-family-ties/).
+- [US Senate Committee on Banking — Oversight of U.S. Export Controls hearing, 17 December 2026](https://www.banking.senate.gov/hearings/).
+- [US Senate Committee on Banking — Senator Warren's opening statement at the Lutnick hearing, 17 December 2026](https://www.banking.senate.gov/newsroom/minority/warren-opening-statement-at-hearing-with-commerce-secretary-howard-lutnick/).
+
+**Stephen Schwarzman, Blackstone and Saudi PIF**
+- [Blackstone — Stephen A. Schwarzman official biography and disclosed affiliations](https://www.blackstone.com/the-firm/our-people/).
+- [Blackstone — Blackstone Infrastructure Partners first fundraising close, 18 July 2019](https://www.blackstone.com/news/press/blackstone-infrastructure-partners-closes-on-14bn-in-commitments-in-its-inaugural-fundraising-phase/).
+- [Saudi Public Investment Fund — Blackstone infrastructure partnership announcement, 25 October 2017](https://www.pif.gov.sa/en/news-and-insights/press-releases/2017/blackstone-infrastructure-business/).
+- [The American Presidency Project — President-elect Trump establishes the President's Strategic and Policy Forum, 2 December 2016](https://www.presidency.ucsb.edu/documents/press-release-president-elect-trump-establishes-the-presidents-strategic-and-policy-forum).
+- [Axios — Blackstone's Steve Schwarzman backs Trump, 24 May 2024](https://www.axios.com/2024/05/24/trump-2024-stephen-schwarzman-blackstone).
+
+**Research note:** The sources above establish the relationships and reported claims described in this section. They do not all carry the same evidentiary weight: government ethics filings, SEC filings and official institutional records establish formal transactions, roles and disclosures; journalism provides reported details and context; advocacy reports and lawmakers' letters identify allegations and questions that require independent corroboration.
