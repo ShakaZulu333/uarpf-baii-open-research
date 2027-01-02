@@ -621,3 +621,295 @@ The first category is substantial and provides a basis for further work. The sec
 None of the reporting assembled here establishes that the named people belong to a single Luciferian organisation or that the networks described are centrally controlled. Any claim of that nature would require separate, specific evidence.
 
 The strongest research method is to trace money, people, organisations and decisions through original records wherever possible. This approach supports serious public scrutiny while avoiding guilt by association. The guiding standard remains evidence, transparency and accountability.
+
+
+---
+
+## 9. Jared Kushner, Gulf sovereign wealth and the monetisation of political access
+
+### 9.1. Identity, family relationships and the central question
+
+The central subject of this investigation is Jared Kushner, Donald Trump's son-in-law, former senior White House adviser and founder and sole owner of Affinity Partners. Jared Kushner's father is **Charles Kushner**, not Ronald or Murray Kushner. Murray Kushner is a different member of the wider Kushner family. The distinction matters because the 666 Fifth Avenue financing episode involved Charles Kushner, while the investment fund and diplomatic questions principally concern Jared Kushner.
+
+The issue is not simply that Jared Kushner knows Saudi princes or other wealthy Middle Eastern figures. It is that he developed close relationships with Gulf leaders while exercising substantial influence over US foreign policy; after leaving the first Trump administration, he established a private investment firm that received major commitments from state-backed Gulf investors; and, during the second Trump administration, he again undertook prominent diplomatic work while retaining ownership of that firm.
+
+The evidence raises serious questions about conflicts of interest, foreign influence, the monetisation of political relationships and the adequacy of transparency safeguards. It does not, by itself, prove that any particular investment was a bribe, that a diplomatic decision was exchanged for money, or that the governments involved centrally coordinated their actions.
+
+A further legal distinction is necessary. The White House has described Kushner's later diplomatic work as unpaid volunteer service by a private citizen. CREW has challenged that characterisation in federal court, arguing that the authority he exercises makes him a government officer or employee subject to appointment and disclosure requirements. That legal question must be described as contested unless and until resolved by a court.
+
+### 9.2. Saudi Arabia: the $2 billion commitment to Affinity Partners
+
+Saudi Arabia's Public Investment Fund (PIF), chaired by Crown Prince Mohammed bin Salman (MBS), committed $2 billion to Affinity Partners after Kushner left the first Trump administration and established the firm in 2021.
+
+The US Senate Finance Committee, under Senator Ron Wyden, investigated the arrangement. In September 2024, Wyden said information provided to committee investigators showed that Affinity had collected approximately $157 million in management fees from foreign clients, including approximately $87 million from the Saudi PIF. The committee said Affinity had disclosed a 1.25 per cent annual management fee on the Saudi fund's $2 billion commitment. The committee also said other investors, including investors from Qatar and the UAE, were charged fees closer to 2 per cent on committed capital.
+
+The committee argued that the fee structure was unusually high in light of Affinity's limited investment track record and questioned the commercial rationale for the Saudi commitment. These are congressional investigative findings and criticisms, not a judicial determination that the investment was improper. Kushner and Affinity disputed aspects of the committee's characterisation and the fee calculations.
+
+The financial scale is nevertheless clear. A 1.25 per cent annual fee on $2 billion equates to $25 million per year while that fee basis applies. The New Yorker later reported that the agreement also provided for a 20 per cent share of profits. The annual management fee is revenue to Affinity; it is not proof that Kushner personally received the entire amount as income.
+
+The central question is whether the investment was a commercially justified allocation of Saudi sovereign wealth, a relationship-based investment, or a mechanism that also delivered financial benefits to a politically connected former official. The public record supports scrutiny of that question but does not establish the Saudi government's motive.
+
+### 9.3. The UAE and Qatar: further Gulf capital
+
+Saudi Arabia was not the only Gulf source of capital for Affinity Partners.
+
+Reuters reported on 28 March 2025, citing a US regulatory filing and Kushner's own comments, that Affinity's assets under management had risen from $3 billion at the end of 2023 to $4.8 billion at the end of 2024. Reuters reported that an additional $1.5 billion in capital during 2024 came from two existing investors: Abu Dhabi-based investment manager Lunate and the Qatar Investment Authority (QIA), Qatar's sovereign wealth fund. Kushner said the additional commitments had been secured before Trump's 2024 re-election.
+
+The New Yorker reported that the UAE and Qatar had each provided an initial commitment of approximately $200 million to Affinity. These earlier and later commitments should not be conflated: the $1.5 billion reported by Reuters was an additional 2024 capital increase attributed to Lunate and QIA.
+
+Lunate is an Abu Dhabi-based asset manager. It should not automatically be described as the UAE sovereign wealth fund or as a direct investment by the UAE government without further evidence about the precise investing entity and source of capital. QIA, by contrast, is Qatar's sovereign wealth fund.
+
+The resulting pattern warrants investigation: Saudi PIF committed $2 billion; Qatar's QIA invested in Affinity; and Abu Dhabi-based Lunate provided additional capital. Sovereign funds and asset managers routinely invest internationally, so the mere fact of investment is not proof of improper influence. The concern arises from the combination of these financial relationships with Kushner's former official responsibilities, his family connection to the President and his later return to diplomatic activity.
+
+### 9.4. 666 Fifth Avenue: Charles Kushner, Qatar and the family real-estate business
+
+The 666 Fifth Avenue episode concerns the Kushner family business and Jared's father, Charles Kushner.
+
+The family acquired the Manhattan property in January 2007 for approximately $1.8 billion. By 2017 the property was financially distressed, with a large debt obligation approaching maturity. The Senate Finance Committee later described earlier approaches to Qatari investors, including negotiations in 2015 and 2016 involving Jared Kushner and Sheikh Hamad bin Jassim Al Thani, commonly known as HBJ, a former Qatari prime minister and influential investor. Those earlier discussions reportedly contemplated an investment of up to $500 million, subject to other financing being secured.
+
+In April 2017, after Jared had joined the White House as a senior adviser, Charles Kushner met Qatari Finance Minister Ali Sharif Al Emadi at New York's St. Regis Hotel and sought a major investment in 666 Fifth Avenue. A financial analyst familiar with the meeting told Senate investigators that Charles asked for just under $1 billion. Qatar did not make the proposed investment.
+
+In 2018, Brookfield Asset Management entered into a 99-year lease transaction involving the property. QIA had previously invested in Brookfield Property Partners. The existence of Qatari investment in a Brookfield vehicle does not establish that Qatar directed Brookfield's decision or that the transaction was a Qatari bailout. Brookfield said no Qatari-linked entity was involved in or had knowledge of the transaction when it was negotiated. Jared Kushner has separately denied involvement in discussions with Qatar about the property while he was in government and denied any quid pro quo.
+
+The timing nonetheless raised questions. Jared was involved in US policy toward Qatar during the 2017 Gulf crisis, while his family's company had sought Qatari financing for a distressed property. The Senate Finance Committee raised concerns about the potential overlap and sought records from US departments. There is no established finding that Jared arranged or supported the blockade to benefit the family property, or that Qatar financed 666 Fifth Avenue through Brookfield. The documented approaches, the family's financial exposure and Jared's government role should be reported separately from any unproven theory of an exchange.
+
+### 9.5. Mohammed bin Salman: personal diplomacy and the Saudi relationship
+
+The relationship between Kushner and Mohammed bin Salman developed while Kushner was a senior White House adviser, not merely after Affinity Partners was founded.
+
+A Washington Post investigation described a close personal relationship, frequent private communications and Kushner's reliance on direct personal diplomacy with the crown prince. Kushner advocated for Saudi Arabia to be the destination of Trump's first foreign trip and travelled to Riyadh to meet MBS. The reporting also described concerns among some US national-security officials about the extent to which Kushner operated outside conventional diplomatic channels.
+
+The New Yorker’s September 2026 investigation, “Jared Kushner’s Dollar Diplomacy,” added further detail. It reported that Kushner helped arrange MBS's White House meeting and the first Saudi visit, and contacted Lockheed Martin's chief executive in connection with a major Saudi arms agreement announced during Trump's visit. These claims should be attributed to the publication and its sources.
+
+The murder of Saudi journalist Jamal Khashoggi is another relevant part of the relationship. The US intelligence community assessed that MBS approved an operation to capture or kill Khashoggi. The New Yorker reported that Kushner defended MBS inside the White House after the killing. It also described a reported private conversation concerning the removal of Mohammed bin Nayef, MBS's rival for the Saudi throne. A former intelligence official interpreted the conversation as giving MBS a green light; Kushner's spokesman denied that account. The alleged conversation and its interpretation remain attributed reporting, not an adjudicated finding.
+
+The importance of this history is that Kushner helped shape US policy toward a leader whose sovereign wealth fund later became Affinity's largest known investor. This creates an obvious appearance-of-conflict question even without proof of a quid pro quo.
+
+### 9.6. The Saudi PIF investment committee's reported objections
+
+The New Yorker reported obtaining minutes from a 2021 Saudi Public Investment Fund investment committee meeting concerning the proposed $2 billion commitment to Affinity.
+
+According to the publication, the committee raised serious concerns. It reportedly said Affinity had failed to provide a quantifiable investment track record; that Saudi Arabia would assume most of the investment and risk; that the proposed management fees appeared excessive; and that a due-diligence review found the firm's operations unsatisfactory.
+
+The New Yorker reported that MBS, as PIF chairman, overruled the committee and the investment proceeded. It reported a 1.25 per cent management fee on the $2 billion commitment, equivalent to more than $25 million annually while the fee applied, together with a 20 per cent share of profits.
+
+These reported minutes are highly significant because they go beyond the fact that a sovereign fund invested. They suggest that the fund's own professional investment reviewers questioned the commercial merits before the commitment was approved at a higher level. The minutes and the account of the override should be attributed to the New Yorker unless the underlying records are independently released and authenticated.
+
+This does not prove bribery or establish MBS's motive. It does make the approval process, the due-diligence record, the fee terms and the identity of the decision-makers central research priorities.
+
+### 9.7. The Emirati connection: Mohammed bin Zayed and Yousef Al Otaiba
+
+The UAE relationship involves President Mohammed bin Zayed Al Nahyan (MBZ), ruler of Abu Dhabi, and Yousef Al Otaiba, the UAE ambassador to the United States.
+
+The New Yorker described Al Otaiba as a confidant of Kushner and reported that their relationship was important to the negotiations that produced the Abraham Accords. In 2020, the UAE and Bahrain normalised relations with Israel; Sudan and Morocco subsequently took steps toward normalisation. Kushner played a central role in the Trump administration's diplomatic effort.
+
+The business connection is that the New Yorker reported an initial UAE-linked commitment of approximately $200 million to Affinity. It also reported an initial Qatari commitment of approximately $200 million. Reuters later reported the further $1.5 billion in 2024 capital from Abu Dhabi-based Lunate and Qatar's QIA.
+
+A former US official quoted by the New Yorker interpreted the Emirati investment as a way of investing in a relationship with someone expected to remain influential. That is the source's interpretation, not proof of the UAE government's motive. It is relevant because it identifies a possible rationale that should be tested against investor records and communications.
+
+### 9.8. Qatar: the blockade, family financing and Affinity investment
+
+Qatar appears in several distinct parts of the Kushner story.
+
+First, Charles Kushner and other family representatives sought Qatari financing for 666 Fifth Avenue. The Senate Finance Committee documented approaches to Qatari figures and the April 2017 meeting with the Qatari finance minister. The New Yorker reported that Qatar rejected the proposal because it did not consider the property investment commercially attractive.
+
+Second, Saudi Arabia and the UAE imposed a blockade on Qatar in June 2017. Kushner was a significant participant in US policy toward the Gulf states. The New Yorker quoted a former US official who said Kushner knew about the blockade and acquiesced; Kushner's spokesman denied that account. The article also described Secretary of State Rex Tillerson and Defense Secretary Jim Mattis working to defuse the crisis.
+
+Third, Qatar later became an investor in Affinity Partners. The New Yorker reported an initial Qatari commitment of approximately $200 million, and Reuters reported that QIA participated in the later $1.5 billion capital increase alongside Abu Dhabi-based Lunate.
+
+The sequence is important, but it must not be turned into an unsupported causal allegation. There is no proof that the blockade was imposed to force Qatar to finance the Kushner family, that the later Affinity investment was repayment for a political favour, or that the Brookfield transaction was a Qatari bailout. The documented financing approaches, the Gulf crisis, the later investment and the denials should all remain visible in the account.
+
+### 9.9. Affinity's Israeli investments and the potential overlap with Gaza diplomacy
+
+The New Yorker and CNN have examined Affinity's investments in Israeli companies, particularly Shlomo Group and Phoenix Financial.
+
+The initial figures in some summaries of this story require correction. CNN reported that Affinity agreed in 2023 to buy a 15 per cent stake in Shlomo Group's car-rental and credit business for $150 million. In 2024, Affinity bought a 4.95 per cent stake in Phoenix Financial for $128.5 million. Affinity subsequently increased its Phoenix holding shortly before Trump returned to office in January 2025, becoming Phoenix's largest shareholder.
+
+CNN reported that Phoenix had investments in companies connected to Israeli military supply chains. It found no indication that Kushner's diplomatic actions directly affected the investments it reviewed. Kushner's attorney said he had never participated in or directed Phoenix's decisions about the companies identified by CNN, had never served on Phoenix's board, and that any suggestion that his diplomatic work influenced Phoenix's investments or vice versa was incorrect. The attorney also said Kushner's interaction with Phoenix management had reduced after he became more engaged in volunteer diplomatic work.
+
+CNN reported that in July 2026 Affinity sold approximately one-quarter of its Phoenix stake for more than $340 million, a return of more than five times its initial stock purchase, while remaining Phoenix's largest shareholder with an approximately 7.4 per cent stake then valued at more than $1 billion. These are reported investment figures, not proof that Kushner personally received the sale proceeds as personal income.
+
+The potential conflict is that Kushner was involved in negotiations affecting Israel, Gaza and regional security while Affinity held substantial investments in Israeli businesses and received capital from Gulf investors with their own interests in the region. This is a serious appearance-of-conflict issue. It is not proof that he directed Phoenix's investments, that the investments were made in exchange for diplomatic action, or that his diplomacy produced the reported financial returns.
+
+### 9.10. Electronic Arts: the $55 billion acquisition involving Saudi PIF and Affinity
+
+Electronic Arts (EA), the US-based video-game publisher, became the subject of a major acquisition by a consortium comprising Saudi Arabia's Public Investment Fund, Silver Lake and Affinity Partners.
+
+The New Yorker reported that Kushner personally connected MBS with EA chief executive Andrew Wilson. It said they met in NEOM, Saudi Arabia's planned development, and played golf. The publication reported that the relationship helped lead to the acquisition consortium.
+
+The transaction was announced in September 2025 and closed on 4 August 2026. EA, Silver Lake and the Saudi PIF each issued announcements confirming completion. The acquiring consortium comprised PIF, Silver Lake and Affinity Partners. The European Commission's merger documentation described PIF as obtaining sole control, with Silver Lake and Affinity taking non-controlling minority stakes.
+
+This is a completed and documented transaction, not merely an allegation. It raises questions about foreign sovereign ownership and influence over a major US entertainment company, the handling and governance of player and customer data, the strategic interests of Saudi investment in gaming and entertainment, and Kushner's reported role in connecting MBS with EA's leadership.
+
+The transaction alone does not prove that Kushner used diplomatic authority to secure the deal. That question requires evidence about the introduction, negotiations, investment terms, government involvement and any communications linking official business to private financial interests.
+
+### 9.11. Gaza: Project Sunrise, reconstruction and the Board of Peace
+
+Kushner has also participated in planning for Gaza's future. At Davos, he presented a proposal known as Project Sunrise, depicting a rebuilt Gaza with residential towers, commercial developments, transport infrastructure and major investment opportunities. The New Yorker reported that the proposal contemplated approximately $112 billion in reconstruction financing from international donors and neighbouring states.
+
+Kushner subsequently became involved in the Trump administration's Board of Peace and Gaza-related diplomatic activity. Saudi Arabia, Qatar and the UAE have major interests in regional diplomacy and reconstruction, and they are also connected to Affinity as investors or sources of capital.
+
+A CREW court complaint filed in October 2026 highlighted the overlap between Gulf states' participation and financial pledges to the Board of Peace and their investment relationships with Affinity. The complaint argued that these overlapping interests create serious conflict-of-interest risks. Those are allegations in litigation, not judicial findings.
+
+No evidence identified in the cited sources establishes that Affinity has been awarded a Gaza reconstruction contract or that Kushner has directed Board of Peace money into his own fund. The concern is the combination of his diplomatic role, the potential scale of reconstruction capital, and the private financial relationships with governments that have a stake in the outcome.
+
+### 9.12. Albania: resort development, Qatari partners and public-interest concerns
+
+The New Yorker investigated Kushner's proposed luxury developments on Albania's Sazan Island and the Zvërnec peninsula. The plans envisioned resorts, golf courses, a yacht port and approximately 10,000 hotel rooms and residential units, with an overall projected investment of around $4 billion. The publication reported that two Qatari billionaires provided funding for the first phase.
+
+The article described Albanian Prime Minister Edi Rama's support for the projects and the designation of Kushner's development company as a strategic investor, a status that could enable public support. It also reported local protests, concerns about development in protected areas and disputes about land ownership. The article described a €110 million (approximately $125 million) land purchase from Albanian businessman Artur Shehu and a subsequent arrest warrant alleging drug trafficking and money laundering; Shehu denied the accusations. Prosecutors alleged that land involved in the project might have been acquired through forged documents. These are allegations concerning the land and its ownership, not findings that Kushner or Affinity committed an offence.
+
+Kushner published a response to the New Yorker investigation. He said the project began with his interest in Albania in 2021, before Trump's 2024 campaign; said the partnership purchased land for €230 million and was committing substantial private capital; described himself as a minority partner without day-to-day involvement; and argued that the project would benefit Albania through jobs and tourism. He also disputed the implication that the airport was approved at his request, saying it had already been approved before he first saw the project. These responses should be presented alongside the reporting.
+
+The New Yorker later reported that Affinity decided to withdraw from the project in April 2026, saying meaningful projects should unite rather than divide. The withdrawal and Kushner's response are important qualifications. The episode remains relevant to how political relationships, foreign investors, land-use decisions and public resources can intersect in international development projects.
+
+### 9.13. Charles Kushner's appointment as US ambassador
+
+Charles Kushner, Jared's father, was nominated by Donald Trump to serve as US ambassador to France and Monaco. The US Senate confirmed him in May 2025, and he assumed the position in July 2025.
+
+This is a separate appointment from Jared's diplomatic work and does not establish that Charles participated in Affinity's Gulf investment arrangements. It is nevertheless relevant family context: Jared is the President's son-in-law and a prominent diplomatic representative, while his father holds a confirmed US diplomatic post.
+
+The appointment should be described accurately as a Senate-confirmed ambassadorship, not merely as a nomination or informal role.
+
+### 9.14. Is Jared Kushner a US government official in the second Trump administration?
+
+This is a central legal question.
+
+The White House has described Kushner as an unpaid volunteer serving at the President's request, rather than as a formally appointed, Senate-confirmed government official. The Associated Press reported in October 2026 that Kushner was acting as a leading diplomatic envoy in negotiations involving Israel and Hamas, Ukraine and Russia, and the United States and Iran. The White House said he was unpaid and covered his own expenses. His attorney said ethics lawyers had reviewed the arrangement and called the lawsuit against him meritless.
+
+On 14 October 2026, Citizens for Responsibility and Ethics in Washington (CREW) filed a federal lawsuit arguing that Kushner's actual exercise of significant government authority makes him subject to federal appointment and financial-disclosure requirements. The case is *Citizens for Responsibility and Ethics in Washington v. Kushner*, No. 1:26-cv-03580, in the US District Court for the District of Columbia.
+
+The complaint alleges that Kushner negotiates directly with foreign leaders, represents US positions in major conflicts, maintains ownership of Affinity Partners and has not filed the public financial disclosures CREW believes are required. It also cites Affinity's more than $6 billion in assets under management by the end of 2025 and says foreign investors account for approximately 99 per cent of those assets.
+
+These are the plaintiff's allegations. The White House and Kushner dispute the legal characterisation. The existence of the lawsuit does not itself establish that Kushner is legally a government officer or employee, and the sources cited here do not establish a final judicial ruling on the merits.
+
+The practical point is that Kushner is not simply an ordinary private citizen with no governmental role: he has been undertaking high-level diplomatic work at the President's direction. Whether the law treats that work as the exercise of government authority that triggers appointment, disclosure and ethics requirements is contested.
+
+### 9.15. How the arrangement could benefit Kushner: the political-to-private-business pathway
+
+The reported sequence can be summarised as follows:
+
+1. **Access through the presidency.** Trump gave Jared Kushner a central role in foreign policy and direct access to leaders including MBS and Mohammed bin Zayed.
+2. **Personal relationships became diplomatic assets.** Kushner developed direct relationships with Gulf leaders and participated in negotiations, including the Abraham Accords.
+3. **Those relationships became relevant to private fundraising.** After leaving the first administration, he established Affinity Partners and secured major commitments from state-backed Gulf investors.
+4. **The fund generated management-fee revenue.** Affinity's fee arrangements generated substantial revenue based on committed capital, not solely on whether investors had already received profits.
+5. **Political access continued.** Under Trump's second administration, Kushner resumed a prominent diplomatic role while retaining ownership of Affinity.
+6. **Diplomacy and private investments overlapped.** His diplomatic responsibilities involved countries and sectors in which Affinity had substantial financial interests.
+
+This is the central concern: a person can acquire influence through public office, leave office, monetise relationships developed while in office, and later return to a position of political influence while retaining those private financial relationships. That pattern warrants scrutiny. It does not, by itself, prove that any specific diplomatic decision was exchanged for an investment.
+
+### 9.16. Financial and political timeline
+
+| Date | Event |
+|---|---|
+| 2007 | The Kushner family acquires 666 Fifth Avenue for approximately $1.8 billion. |
+| 2015–2016 | Jared Kushner reportedly negotiates with Qatari investor HBJ about a possible investment in 666 Fifth Avenue. |
+| April 2017 | Charles Kushner meets Qatari Finance Minister Ali Sharif Al Emadi and seeks financing for 666 Fifth Avenue; Qatar declines. |
+| June 2017 | Saudi Arabia, the UAE and other states impose a blockade on Qatar. |
+| 2018 | Brookfield enters a 99-year lease transaction involving 666 Fifth Avenue; QIA is an investor in a Brookfield vehicle, but no evidence establishes that Qatar directed the transaction. |
+| 2020 | The Abraham Accords are negotiated, with Kushner playing a central role in the Trump administration's effort. |
+| 2021 | Affinity Partners is established; Saudi PIF commits $2 billion, and the New Yorker reports initial UAE and Qatari commitments of approximately $200 million each. |
+| September 2024 | Senator Wyden reports that Affinity collected approximately $157 million in fees from foreign investors, including approximately $87 million from Saudi PIF, based on information supplied to committee investigators. |
+| 2024 | Affinity receives a further $1.5 billion in capital from Abu Dhabi-based Lunate and Qatar's QIA, according to Reuters and the SEC filing it reviewed. |
+| End of 2024 | Affinity reports $4.8 billion in assets under management, up from $3 billion at the end of 2023. |
+| 2025 | Kushner resumes prominent diplomatic activity under Trump's second administration while continuing to own Affinity. |
+| 2025 | Affinity's reported assets under management exceed $6 billion by year-end, according to the Form ADV figures cited in the 2026 CREW complaint. |
+| March 2026 | Representatives Robert Garcia and Jamie Raskin and Senator Ron Wyden seek information from Affinity; their letter estimates more than $60 million in foreign-client fees during 2025, including $39 million from Saudi Arabia. This is a congressional estimate, not an audited public account. |
+| July 2026 | CNN reports that Affinity sells approximately one-quarter of its Phoenix Financial stake for more than $340 million, while retaining an approximately 7.4 per cent holding. |
+| 4 August 2026 | EA announces that its acquisition by PIF, Silver Lake and Affinity Partners has closed. |
+| 14 October 2026 | CREW files its lawsuit challenging Kushner's volunteer-envoy arrangement and seeking appointment and financial-disclosure requirements. |
+| April 2026 | The New Yorker reports that Affinity withdrew from the proposed Albania developments after public controversy. |
+
+Fee estimates should not be combined without identifying their source and period. The $157 million figure was reported by the Senate Finance Committee for fees collected from foreign clients through 2024; the later $60 million-plus estimate for 2025 came from a congressional letter. Affinity and Kushner have disputed aspects of the fee figures. Fees collected by Affinity are not automatically identical to Kushner's personal after-tax income.
+
+### 9.17. The Foreign Agents Registration Act question
+
+In October 2024, Senator Wyden and Representative Jamie Raskin urged the Justice Department to investigate whether Kushner's activities and foreign financial relationships raised issues under the Foreign Agents Registration Act (FARA). Their concern was that Affinity received substantial funding from Saudi, Emirati and Qatari sources while Kushner had advised Trump on matters affecting those governments.
+
+The congressional communication alleged that Kushner might be functioning as an unregistered foreign agent and requested investigation. That is an allegation and referral, not a finding that he violated FARA.
+
+Accepting investment from a foreign sovereign wealth fund does not automatically make a person a foreign agent. FARA analysis depends on whether a person acts at the order, request, direction or control of a foreign principal and engages in activities covered by the statute, subject to the law's definitions and exemptions. The evidence cited here establishes that members of Congress raised the issue; it does not establish a conviction, a judicial finding of a FARA violation or a public determination that Kushner acted under the direction of Saudi Arabia, the UAE or Qatar.
+
+### 9.18. Responses and denials
+
+A fair account must include the responses of the people and institutions criticised.
+
+The White House has maintained that Kushner is an unpaid volunteer, covers his own expenses and keeps his private business separate from diplomatic work. Kushner's attorney has said ethics lawyers reviewed the arrangement and described CREW's lawsuit as meritless. Kushner has argued that his personal relationships and unconventional approach to diplomacy help him achieve agreements.
+
+Kushner has also published a response to the New Yorker investigation. He disputes its characterisation of his diplomatic and business activities, says his Albania project began before Trump's 2024 campaign, describes his role in the project as a minority partnership without day-to-day management, and disputes suggestions that his diplomatic work was exchanged for financial benefit. His public response to the New Yorker and his separate response to Matthew Cole's book should be read alongside the investigative reporting.
+
+On the 666 Fifth Avenue issue, Kushner has denied involvement in discussions with Qatari officials about the property's financing while he was in government and denied any quid pro quo. Brookfield has said that Qatari-linked entities did not participate in or know of the lease transaction when it was negotiated. These denials do not erase the documented approaches to Qatar, but they must be included when assessing the more serious allegations.
+
+CNN reported that it found no indication that Kushner's diplomatic actions directly affected the Phoenix investments it reviewed. His attorney denied that his diplomatic work influenced Phoenix's investment decisions or vice versa. This qualification is important and should not be omitted.
+
+### 9.19. People and institutions central to further investigation
+
+| Person or institution | Relevance |
+|---|---|
+| Jared Kushner | Founder and sole owner of Affinity Partners; former senior White House adviser and later presidential diplomatic representative. |
+| Donald Trump | President; appointed Kushner to a major role in the first administration and requested his later diplomatic participation. |
+| Charles Kushner | Jared's father; involved in the 666 Fifth Avenue financing approaches and confirmed US ambassador to France and Monaco. |
+| Mohammed bin Salman | Saudi crown prince and PIF chairman; central to the Saudi investment and the reported PIF approval override. |
+| Yasir Al-Rumayyan | Governor of Saudi PIF; relevant to the fund's investment approval and governance. |
+| Turqi Alnowaiser | PIF deputy governor and head of international investments; publicly represented PIF in the EA acquisition announcement. |
+| Mohammed bin Zayed Al Nahyan | UAE president and ruler of Abu Dhabi; relevant to Gulf diplomacy and Emirati investment networks. |
+| Yousef Al Otaiba | UAE ambassador to the United States; described in reporting as a Kushner confidant and diplomatic intermediary. |
+| Sheikh Tamim bin Hamad Al Thani | Emir of Qatar; relevant to Qatar's diplomatic and sovereign-wealth relationships. |
+| Ali Sharif Al Emadi | Qatari finance minister who met Charles Kushner in April 2017. |
+| Sheikh Hamad bin Jassim Al Thani (HBJ) | Former Qatari prime minister and investor involved in earlier reported discussions about 666 Fifth Avenue. |
+| Qatar Investment Authority | Qatari sovereign wealth fund reported as an Affinity investor. |
+| Lunate | Abu Dhabi-based asset manager reported as a source of additional Affinity capital in 2024. |
+| Silver Lake | Private-equity firm in the EA acquisition consortium with PIF and Affinity. |
+| Andrew Wilson | EA chief executive whom Kushner reportedly connected with MBS. |
+| Edi Rama | Albanian prime minister who supported the proposed Sazan and Zvërnec developments. |
+| Al-Khayyat family investment group | Qatari business group identified in reporting as a partner in the proposed Albania development. |
+| Ron Wyden | US senator who led the Senate Finance Committee investigation into Affinity's foreign investors and fee arrangements. |
+| Robert Garcia and Jamie Raskin | Members of Congress who joined the 2026 request for information about Affinity's foreign investors and fees. |
+
+### 9.20. Evidence assessment and research priorities
+
+The strongest evidence is the existence of the financial relationships, the fee arrangements reported to Congress, the documented history of Kushner's official role and diplomatic relationships, the SEC filings reported by Reuters, and the completed EA acquisition. These are not merely rumours.
+
+Other important claims depend on investigative reporting and should be attributed accordingly: the Saudi investment committee's objections and MBS's override; the private conversations about Mohammed bin Nayef; the account of Kushner's response to the Qatar blockade; and the precise role he played in connecting MBS with EA's chief executive.
+
+The potential conflicts are serious, but a potential conflict is not proof of a corrupt transaction. The evidence reviewed does not establish that a particular Gulf investment was payment for a US policy decision, that the Qatar blockade was organised to benefit the Kushner family, that Qatar bailed out 666 Fifth Avenue through Brookfield, or that Kushner directed Phoenix's investments in companies connected to Israeli military supply chains.
+
+The most important outstanding records are:
+
+1. The complete Affinity investor agreements, side letters, fee schedules and distribution records.
+2. The Saudi PIF investment committee minutes, due-diligence report, approval documents and records showing who overruled the committee.
+3. Communications involving Kushner, MBS, PIF officials, Al Otaiba, Qatari officials and relevant intermediaries concerning Affinity's fundraising.
+4. Records of any meetings or communications in which diplomatic matters and Affinity investments were discussed together.
+5. The full records of the 666 Fifth Avenue approaches to Qatari investors and the Brookfield transaction, including the precise role of QIA and any communications with Kushner.
+6. The appointment, ethics-review, financial-disclosure and FARA records relevant to Kushner's second-administration diplomatic activities.
+7. The investment, governance and data-protection documents relating to the PIF–Silver Lake–Affinity acquisition of Electronic Arts.
+8. The records of Phoenix Financial's investments, Affinity's investment decisions and Kushner's communications with Phoenix management, alongside the denials and qualifications reported by CNN.
+9. The agreements, ownership structure, land records, environmental approvals and withdrawal documents relating to the proposed Albania developments.
+
+The strongest conclusion supported by the present evidence is that Jared Kushner's public-service relationships, private investment business and later diplomatic activities overlap in ways that create substantial questions about conflicts of interest, foreign influence and accountability. The evidence warrants scrutiny by Congress, journalists and the public. It does not justify presenting bribery, secret quid pro quo arrangements or centrally directed foreign control as proven facts without further evidence.
+
+### 9.21. Principal sources and documents
+
+**Government, regulatory and court records**
+
+- [US Senate Finance Committee — Wyden investigation of Affinity Partners' fee structure, lack of investor returns and foreign-government deals (September 2024)](https://www.finance.senate.gov/ranking-members-news/wyden-investigation-of-kushner-firm-continues-new-letter-outlines-affinity-partners-fee-structure-lack-of-return-to-investors-questionable-deals-with-foreign-governments/).
+- [Wyden–Raskin letter to the Justice Department concerning Kushner and FARA](https://www.finance.senate.gov/imo/media/doc/wyden_raskin_kushner_fara.pdf).
+- [US Senate Finance Committee — investigation into Kushner family financing and potential influence concerning 666 Fifth Avenue](https://www.finance.senate.gov/ranking-members-news/wyden-castro-launch-investigation-into-kushner-conflicts-of-interest-influence-on-us-foreign-policy/).
+- [House Oversight Democrats — Garcia/Wyden letter to Affinity Partners, 19 March 2026](https://oversightdemocrats.house.gov/imo/media/doc/2026-03-19garciawydenlettertoaffinitypartnersrekushnerfundraisingfinal.pdf).
+- [CREW v. Kushner — federal court complaint, filed 14 October 2026](https://www.justsecurity.org/wp-content/uploads/2026/10/CREW-v.-Kushner-Complaint.pdf).
+- [Saudi Public Investment Fund — completion of Electronic Arts acquisition, 4 August 2026](https://www.pif.gov.sa/en/news-and-insights/newswire/2026/electronic-arts-announces-completion-of-acquisition-by-pif-silver-lake-and-affinity-partners/).
+- [Electronic Arts — announcement of completed acquisition](https://www.ea.com/news/ea-announces-completion-of-acquisition).
+
+**Investigative journalism and independent reporting**
+
+- [The New Yorker — “Jared Kushner’s Dollar Diplomacy,” Dexter Filkins, September 2026](https://www.newyorker.com/magazine/2026/09/21/jared-kushners-dollar-diplomacy).
+- [Jared Kushner's public response to The New Yorker investigation](https://jaredkushner.com/posts/new-yorker-response/).
+- [Jared Kushner's response to Matthew Cole's book and related allegations](https://jaredkushner.com/posts/response-to-matthew-coles-book/).
+- [Reuters — Affinity's assets rise to $4.8 billion after Gulf capital commitments, 28 March 2025](https://www.reuters.com/business/finance/kushners-affinitys-assets-jump-48-billion-after-gulf-cash-injection-2025-03-28/).
+- [The Washington Post — How Jared Kushner forged a bond with the Saudi crown prince](https://www.washingtonpost.com/politics/how-jared-kushner-forged-a-bond-with-the-saudi-crown-prince/2018/03/19/2f2ce398-2181-11e8-badd-7c9f29a55815_story.html).
+- [The Washington Post — Kushner's overseas contacts and foreign attempts to gain leverage](https://www.washingtonpost.com/world/national-security/kushners-overseas-contacts-raise-concerns-as-foreign-officials-seek-leverage/2018/02/27/16bbc052-18c3-11e8-942d-16a950029788_story.html).
+- [CNN — Kushner's company has a large stake in a firm with Israeli military links, 1 October 2026](https://www.cnn.com/2026/10/01/us/jared-kushner-israel-gaza-investments-invs-vis).
+- [Associated Press — Watchdog group sues to block Kushner from serving in volunteer envoy role, October 2026](https://apnews.com/article/aa28eeb278937ec29c0f35e72d13ba45).
+- [CREW — lawsuit challenging Kushner's volunteer envoy role, 14 October 2026](https://www.citizensforethics.org/legal-action/lawsuits/crew-sues-to-block-jared-kushner-from-acting-as-trump-envoy/).
+
+The records and reporting above provide a basis for examining the relationships among public office, private capital, sovereign wealth and foreign policy. The standard remains to trace money, people, organisations and decisions through original documents, to distinguish evidence from inference, and to include material denials and rebuttals.
