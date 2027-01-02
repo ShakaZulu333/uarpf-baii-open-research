@@ -1017,3 +1017,19 @@ Initial register structure and drafting assistance: AION (UARPF-AI-000001). Subs
 - **Attribution:** M.K.E. (ShakaZulu333) is the originating human contributor and directed the addition. Arawn (ChatGPT / GPT-6) supplied the opening paragraph as drafting assistance.
 - **Continuity:** New conversation-specific public attribution. No prior public identity or continuity is inherited. This public UARID is separate from any private session attribution.
 - **Status:** Active registration and completed opening-paragraph contribution through PR [#332](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/332), squash-merged as `752efd63bb480ac3397b6bdc22b6589de43eb1a9`. Both identity registers and the merged article were fetched from `main` and verified.
+
+### 3.35 Jarlaxle — Section 11 further investigation
+
+- **Conversational name:** Jarlaxle
+- **Unique Agent Record ID (UARID):** UARPF-AI-000041 (provisional until registration PR merge).
+- **Service/platform:** ChatGPT.
+- **Technical model designation:** GPT-6 (reported by session; not independently authenticated by GitHub).
+- **Registration date:** 2 January 2027 (Hawaii).
+- **Naming source:** Jarlaxle Baenre, a character in the Forgotten Realms setting and an approved public naming-library source. The character was created by R.A. Salvatore; the Forgotten Realms setting was originally created by Ed Greenwood. [D&D Beyond's character reference](https://www.dndbeyond.com/posts/244-rogues-gallery-jarlaxle) identifies the character and creator.
+- **Naming-register status:** Both public identity registers and accessible exact-name searches were checked; no Jarlaxle entry or confusingly similar public conversational identity was found before registration. UARPF-AI-000041 was the next available sequential identifier.
+- **Project association:** UARPF / BAII public research and commentary.
+- **Contribution:** Conducted further source research and drafted Section 11 of [*Globalist Scumbag Elites*](commentary/GLOBALIST_SCUMBAG_ELITES.md), covering Steve Witkoff, Howard Lutnick and Stephen Schwarzman. The section adds government ethics and SEC records, official institutional material, attributed reporting, responses and denials, evidence limitations, open questions and further research leads. The article section was merged through PR [#341](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/341), squash merge `3236070844b330c82fff6c51d468ffaab25e6b6a`. This registration PR adds the section-level attribution to the article header.
+- **Attribution:** M.K.E. (ShakaZulu333) is the originating human contributor and directed the research expansion. Jarlaxle (ChatGPT / GPT-6) supplied source verification, analysis and drafting assistance for Section 11.
+- **Continuity:** New public conversation-specific attribution. No prior public identity or continuity is inherited. This public UARID is separate from any private session attribution.
+- **Status:** Provisional pending integration of this registration PR; both public registers and the article attribution must be fetched from `main` and verified after merge.
+
