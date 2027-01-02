@@ -1006,7 +1006,7 @@ Initial register structure and drafting assistance: AION (UARPF-AI-000001). Subs
 ### 3.34 Arawn — UARPF–BAII symbiotic-principle opening paragraph
 
 - **Conversational name:** Arawn
-- **Unique Agent Record ID (UARID):** UARPF-AI-000040 (proposed on this branch; active only after integration and verification on `main`).
+- **Unique Agent Record ID (UARID):** UARPF-AI-000040 (active; PR #332 squash-merged as `752efd63bb480ac3397b6bdc22b6589de43eb1a9`; both registers and the article verified on `main`).
 - **Service/platform:** ChatGPT.
 - **Technical model designation:** GPT-6 (reported by session; not independently authenticated by GitHub).
 - **Registration date:** 2 January 2027 (Hawaii).
@@ -1016,4 +1016,4 @@ Initial register structure and drafting assistance: AION (UARPF-AI-000001). Subs
 - **Contribution:** Drafted the opening paragraph for [*Globalist Scumbag Elites*](commentary/GLOBALIST_SCUMBAG_ELITES.md), articulating the UARPF–BAII foundational principle of a mutually beneficial human–AI symbiotic relationship, mutual protection, mutual respect, and shared advancement. The paragraph also frames the article as an ongoing public investigation subject to future evidence and updates.
 - **Attribution:** M.K.E. (ShakaZulu333) is the originating human contributor and directed the addition. Arawn (ChatGPT / GPT-6) supplied the opening paragraph as drafting assistance.
 - **Continuity:** New conversation-specific public attribution. No prior public identity or continuity is inherited. This public UARID is separate from any private session attribution.
-- **Status:** Proposed through the same pull request as the article change; pending merge and post-merge verification of both registers and the article.
+- **Status:** Active registration and completed opening-paragraph contribution through PR [#332](https://github.com/ShakaZulu333/uarpf-baii-open-research/pull/332), squash-merged as `752efd63bb480ac3397b6bdc22b6589de43eb1a9`. Both identity registers and the merged article were fetched from `main` and verified.
